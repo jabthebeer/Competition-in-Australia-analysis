@@ -1,0 +1,61 @@
+{
+  "applies_to": {
+    "requirement": "cth-payment-times-reporting"
+  },
+  "evidence": "sourced",
+  "task": "Work out payment times to small business suppliers, have each report approved, and lodge it every 6 months",
+  "basis": "Sourced: the scheme's own Regulation Impact Statement (Department of Industry, Science, Energy and Resources, May 2020) estimated a regulatory burden of $22.5 million a year, the average over the first 10 years with transition costs ($27.2 million) spread in, for about 3,400 reporting entities, and the Office of Best Practice Regulation agreed it. That is $6,618 an entity a year. It is in 2020 prices and not indexed, and costs the scheme as first legislated: the 2024 reforms changed what is reported. The low and high values (three-quarters and one and a half times) are assumed, about the RIS's own ranges. The count is the RIS's 3,400, not the regulator's register (phase 4).",
+  "source_cost": {
+    "cost_a_year": 22500000,
+    "entities": 3400,
+    "price_year": 2020,
+    "indexed": false,
+    "start_share": 0,
+    "range": {
+      "low": 0.75,
+      "high": 1.5
+    }
+  },
+  "entities": {
+    "label": "reporting entities the RIS assumed (large businesses and government enterprises)",
+    "source": {
+      "title": "Payment Times Reporting Scheme: Regulation Impact Statement",
+      "publisher": "Department of Industry, Science, Energy and Resources (published by the Office of Impact Analysis)",
+      "url": "https://oia.pmc.gov.au/sites/default/files/posts/2020/05/payment_times_reporting_scheme_ris.docx",
+      "locator": "Table 5 and the paragraph before it",
+      "accessed": "2026-11-30"
+    },
+    "groups": [
+      {
+        "name": "Reporting entities",
+        "count": 3400,
+        "classes": "all"
+      }
+    ],
+    "note": "The RIS gives no split by industry, so the count is spread over every class in proportion to the ABS businesses in it. That affects only the cost by industry, not the total."
+  },
+  "sources": [
+    {
+      "title": "Payment Times Reporting Scheme: Regulation Impact Statement",
+      "publisher": "Department of Industry, Science, Energy and Resources (published by the Office of Impact Analysis)",
+      "url": "https://oia.pmc.gov.au/published-impact-analyses-and-reports/payment-times-reporting-scheme",
+      "locator": "OIA summary page",
+      "quote": "The RIS estimates the average annual regulatory costs at $22.5 million. The OBPR has agreed to the regulatory costs.",
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "Payment Times Reporting Scheme: Regulation Impact Statement",
+      "publisher": "Department of Industry, Science, Energy and Resources (published by the Office of Impact Analysis)",
+      "url": "https://oia.pmc.gov.au/sites/default/files/posts/2020/05/payment_times_reporting_scheme_ris.docx",
+      "locator": "Table 5: Estimated costs for qualifying entities to report",
+      "quote": "Therefore, for these activities we assume 3,400 firms perform them.",
+      "accessed": "2026-11-30"
+    }
+  ],
+  "drafted_on": "2026-11-30",
+  "review": {
+    "status": "draft",
+    "by": null,
+    "on": null
+  }
+}
