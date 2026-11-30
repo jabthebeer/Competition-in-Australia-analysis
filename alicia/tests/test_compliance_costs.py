@@ -147,6 +147,10 @@ def test_every_costing_card_is_well_formed():
         assert card["evidence"] in ("sourced", "analogue"), card["file"]
         assert card["basis"] and card["task"], card["file"]
         assert ("source_cost" in card) or ("yearly_hours" in card), card["file"]
+        if card.get("spread"):
+            # A total spread over the register's count (E-704): its hours are set when it is costed.
+            assert card["source_cost"]["start_share"] == 0, card["file"]
+            continue
         for when in ("start_hours", "yearly_hours"):
             h = card[when]
             assert 0 <= h["low"] <= h["central"] <= h["high"], card["file"]
@@ -276,6 +280,55 @@ def test_a_calculated_figure_uses_the_frequency_it_quotes(published):
     rows = [r for r in published if r["evidence"] == "calculated"]
     assert rows
     for r in rows:
-        task = a["tasks"]["kinds"][r["kind"]]
+        law = a["law"].get(r["requirement"]) or {}
+        task = a["tasks"]["kinds"][law.get("task_kind") or r["kind"]]
         assert float(r["yearly_hours"]) == pytest.approx(task["hours_a_time"]["central"] * float(r["times_a_year"]))
         assert r["frequency_phrase"] and r["frequency_from"], r["requirement"]
+
+
+def test_a_total_from_a_source_with_no_count_is_spread_over_the_registers(published):
+    """A card whose source gives a total but no count (E-704) costs exactly the source's total, a business taking
+    the total ÷ the register's count ÷ the work rate."""
+    a = C.load_assumptions()
+    spread = [rid for rid, o in a["overrides"].items() if o.get("spread")]
+    assert "cth-sex-discrimination-positive-duty" in spread
+    byid = {r["requirement"]: r for r in published}
+    for rid in spread:
+        sc, r = a["overrides"][rid]["source_cost"], byid[rid]
+        assert r["evidence"] == "sourced" and r["upper_bound"] == "no", rid
+        assert float(r["cost"]) == pytest.approx(sc["cost_a_year"], rel=1e-3), rid
+        assert float(r["cost_low"]) == pytest.approx(sc["cost_a_year"] * sc["range"]["low"], rel=1e-3), rid
+
+
+def test_payment_times_reporting_counts_the_reporting_entities_not_every_business(published):
+    """The phase 3 fix (E-704): the $100 million revenue test is coded, and the RIS's 3,400 entities are counted."""
+    r = next(x for x in published if x["requirement"] == "cth-payment-times-reporting")
+    assert int(r["businesses"]) == 3400 and r["evidence"] == "sourced"
+    assert float(r["cost"]) == pytest.approx(22.5e6, rel=1e-3)
+    q = next(q for q in load_requirements().requirements if q.id == "cth-payment-times-reporting")
+    assert any(t.type == "revenue" and t.value == 100e6 for t in q.triggers)
+
+
+def test_every_law_reading_is_well_formed_and_sets_the_frequency_it_quotes(published):
+    """Each law read for the largest costs (E-704) names a requirement on the register, keeps its words short, and,
+    where it sets a frequency, the published figure uses it."""
+    import json
+
+    doc = json.loads(C.LAW_READING.read_text("utf-8"))
+    ids = {q.id for q in load_requirements().requirements}
+    byid = {r["requirement"]: r for r in published}
+    assert len(doc["read"]) == 40
+    for e in doc["read"]:
+        rid = e["requirement"]
+        assert rid in ids, rid
+        assert e["finding"] in ("frequency", "none"), rid
+        assert (e["finding"] == "frequency") == (e["times_a_year"] is not None), rid
+        assert e["quote"] or e["paraphrase"], rid
+        assert e["quote"] is None or len(e["quote"]) <= 300, rid
+        if rid.startswith(("vic-", "act-")):
+            assert e["quote"] is None, f"{rid}: Victorian and ACT laws are paraphrased"
+        assert byid[rid]["law_read"] == e["finding"], rid
+        r = byid[rid]
+        if e["times_a_year"] is not None and r["costed"] == "yes" and r["hours_from"] == "tasks":
+            assert float(r["times_a_year"]) == e["times_a_year"], rid
+            assert r["evidence"] == "calculated" and r["frequency_from"].startswith("law"), rid

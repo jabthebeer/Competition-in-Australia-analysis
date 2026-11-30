@@ -1,0 +1,747 @@
+{
+  "note": "What the laws behind the 40 largest exact costs say about how often each requirement's recurring task is done, and how each figure compares with an impact analysis (phase 3 of the costing plan, DECISIONS E-704). Where the law sets a frequency (times_a_year), it replaces the frequency read from the register's own words and the kind's default, and the figure is labelled calculated; task_kind names another kind whose recurring task (and hours each time) fits better. Where it sets none, the entry records that the law was read and the kind's default stays. Quotes are kept short (300 characters at most); Victorian and ACT laws, published all rights reserved, are paraphrased. Drafted by AI-assisted desk research; not yet checked by a person.",
+  "drafted_on": "2026-11-30",
+  "ranked_from": "data/processed/legislation/compliance_costs.csv on main, 29 November 2026 (the 40 largest exact costs, the FAR card aside)",
+  "read": [
+    {
+      "requirement": "cth-payment-times-reporting",
+      "law": "Payment Times Reporting Act 2020",
+      "url": "https://www.legislation.gov.au/C2020A00091/latest/text",
+      "locator": "s 8(1) (compilation C2025C00133)",
+      "quote": "each of the following is a reporting period for a reporting entity: (a) the first 6 months of each financial year for the entity in which the entity is a reporting entity; (b) the remainder of each such financial year.",
+      "accessed": "2026-11-30",
+      "finding": "frequency",
+      "name": "half-yearly",
+      "times_a_year": 2,
+      "note": "Two reports a year. The law also limits the duty to entities whose consolidated revenue for the previous financial year is more than $100 million (s 7(2)(b)); that threshold is now coded on the requirement. The costing card from the scheme's RIS overrides the hours and the count.",
+      "impact_analysis": {
+        "found": true,
+        "title": "Payment Times Reporting Scheme: Regulation Impact Statement (2020)",
+        "url": "https://oia.pmc.gov.au/published-impact-analyses-and-reports/payment-times-reporting-scheme",
+        "figure": "$22.5 million a year for about 3,400 reporting entities (OBPR agreed)",
+        "finding": "Material: the register's assumed figure ($2.0 billion) counted every business; the RIS's is about 1% of it. Card added (sourced)."
+      },
+      "action": "card",
+      "paraphrase": null
+    },
+    {
+      "requirement": "cth-sex-discrimination-positive-duty",
+      "law": "Sex Discrimination Act 1984",
+      "url": "https://www.legislation.gov.au/C2004A02868/latest/text",
+      "locator": "s 47C(1) (compilation C2025C00597)",
+      "quote": "An employer or a person conducting a business or undertaking (the duty holder) must take reasonable and proportionate measures to eliminate, as far as possible:",
+      "accessed": "2026-11-30",
+      "finding": "none",
+      "times_a_year": null,
+      "note": "A continuing duty with no frequency. The costing card from the Respect@Work impact analysis overrides the hours.",
+      "impact_analysis": {
+        "found": true,
+        "title": "Fully implement the Respect@Work Report: package (impact analysis, 2022)",
+        "url": "https://oia.pmc.gov.au/published-impact-analyses-and-reports/fully-implement-respect-work-report-package",
+        "figure": "$226.4 million a year for the enforceable positive duty (the Attorney-General's Department's estimate)",
+        "finding": "Material: about a ninth of the register's assumed $2.0 billion. Card added (sourced)."
+      },
+      "action": "card",
+      "paraphrase": null
+    },
+    {
+      "requirement": "cth-fair-work-employee-records",
+      "law": "Fair Work Act 2009",
+      "url": "https://www.legislation.gov.au/C2009A00028/latest/text",
+      "locator": "s 323(1)(c), with ss 535(1) and 536(1) (compilation read 30 November 2026)",
+      "quote": "An employer must pay an employee amounts payable to the employee in relation to the performance of work: (a) in full ... and (c) at least monthly.",
+      "accessed": "2026-11-30",
+      "finding": "frequency",
+      "name": "monthly (at least)",
+      "times_a_year": 12,
+      "note": "Records and a pay slip go with each payment of wages (s 536(1): a pay slip within one working day of paying), and wages must be paid at least monthly, so the records are made at least 12 times a year. Many employers pay weekly or fortnightly, so this is a floor.",
+      "impact_analysis": {
+        "found": false,
+        "searched": "Office of Impact Analysis published impact analyses (site search), 30 November 2026",
+        "finding": "No impact analysis of the record-keeping duty found."
+      },
+      "action": "frequency",
+      "paraphrase": null
+    },
+    {
+      "requirement": "cth-income-tax",
+      "law": "Taxation Administration Act 1953",
+      "url": "https://www.legislation.gov.au/C1953A00001/latest/text",
+      "locator": "Schedule 1, s 45-50(1), with s 161(1) of the Income Tax Assessment Act 1936",
+      "quote": "you are liable to pay an instalment for an *instalment quarter in an income year if, at the end of that instalment quarter, you are: (a) a *quarterly payer ...",
+      "accessed": "2026-11-30",
+      "finding": "frequency",
+      "name": "quarterly",
+      "times_a_year": 4,
+      "note": "Quarterly pay-as-you-go instalments, with a yearly return when the Commissioner requires one (ITAA 1936 s 161(1)). Coded as 4 times a year, the year's return counted with the last quarter. Only instalment payers pay quarterly, so this leans high for businesses with no tax payable.",
+      "impact_analysis": {
+        "found": false,
+        "searched": "Office of Impact Analysis published impact analyses (site search), 30 November 2026",
+        "finding": "No impact analysis of the income tax system as a whole; it predates impact analysis. Published studies of tax compliance costs are still to be checked (plan tier 2)."
+      },
+      "action": "frequency",
+      "paraphrase": null
+    },
+    {
+      "requirement": "cth-fair-work-employment-terms",
+      "law": "Fair Work Act 2009",
+      "url": "https://www.legislation.gov.au/C2009A00028/latest/text",
+      "locator": "ss 44, 45 (compilation read 30 November 2026)",
+      "quote": null,
+      "paraphrase": "Sections 44 and 45 bar contravening the National Employment Standards or an applicable award; neither sets a frequency.",
+      "accessed": "2026-11-30",
+      "finding": "none",
+      "times_a_year": null,
+      "note": "A continuing duty. The kind's default (one check a year) stays, labelled assumed.",
+      "impact_analysis": {
+        "found": false,
+        "searched": "Office of Impact Analysis published impact analyses (site search), 30 November 2026"
+      },
+      "action": "none"
+    },
+    {
+      "requirement": "cth-migration-work-rights",
+      "law": "Migration Act 1958",
+      "url": "https://www.legislation.gov.au/C1958A00062/latest/text",
+      "locator": "s 245AB(1)-(2) (compilation C2026C00461)",
+      "quote": "Subsection (1) does not apply if the first person takes reasonable steps at reasonable times to verify that the worker is not an unlawful non-citizen",
+      "accessed": "2026-11-30",
+      "finding": "none",
+      "times_a_year": null,
+      "note": "The check is made 'at reasonable times' (in practice, when hiring a non-citizen and when a visa ends), not on a fixed cycle. The kind's default stays, labelled assumed. The count (every employer) leans high, because most employers hire no non-citizens in a year.",
+      "impact_analysis": {
+        "found": true,
+        "title": "Reform of employer sanctions: Regulation Impact Statement (2011)",
+        "url": "https://oia.pmc.gov.au/published-impact-analyses-and-reports/sanctions-reform-employing-or-referring-illegal-workers",
+        "figure": null,
+        "finding": "Not comparable: the RIS describes the compliance cost as the time to make a work entitlements check (an online check takes a few minutes) and to read guidance, but gives no total."
+      },
+      "action": "none",
+      "paraphrase": null
+    },
+    {
+      "requirement": "cth-paid-parental-leave-employer",
+      "law": "Paid Parental Leave Act 2010",
+      "url": "https://www.legislation.gov.au/C2010A00104/latest/text",
+      "locator": "s 72(1) (compilation C2026C00425)",
+      "quote": "An employer must pay an instalment to a person on the payday for the instalment if: (a) the instalment is payable to the person; and (b) an employer determination is in force",
+      "accessed": "2026-11-30",
+      "finding": "none",
+      "times_a_year": null,
+      "note": "Instalments are paid on each payday while an employer determination is in force, so the task recurs only for employers with an employee on parental leave pay. The costing card from the RIS overrides the hours.",
+      "impact_analysis": {
+        "found": true,
+        "title": "Paid parental leave: remove mandatory employer role: Regulation Impact Statement (published 2014)",
+        "url": "https://oia.pmc.gov.au/published-impact-analyses-and-reports/removing-mandatory-employer-role-current-paid-parental-leave",
+        "figure": "$44 million a year saved by business if the employer role were removed (administrative costs)",
+        "finding": "Material: the register's assumed figure was $728 million, counting every employer every year. Card added (sourced): the RIS's figure is the cost of the employer role, which is still in the Act (s 72)."
+      },
+      "action": "card",
+      "paraphrase": null
+    },
+    {
+      "requirement": "cth-single-touch-payroll",
+      "law": "Taxation Administration Act 1953",
+      "url": "https://www.legislation.gov.au/C1953A00001/latest/text",
+      "locator": "Schedule 1, s 389-5(1) (compilation read 30 November 2026), with s 323(1)(c) of the Fair Work Act 2009",
+      "quote": "An entity must notify the Commissioner of an amount of a kind referred to in column 1 of an item in the following table on or before the day referred to in column 2 of that item",
+      "accessed": "2026-11-30",
+      "finding": "frequency",
+      "name": "each pay day (at least monthly)",
+      "times_a_year": 12,
+      "task_kind": "notification",
+      "task": "Notify the ATO of the pay run's amounts",
+      "note": "The table's due day for withheld amounts and wages is the day they are paid, so a report goes with every pay run, at least monthly under the Fair Work Act. Most employers pay more often, so 12 is a floor. Each report is a notification sent from payroll software, so it takes a notification's hours each time (half an hour), not a report's.",
+      "impact_analysis": {
+        "found": true,
+        "title": "Single Touch Payroll: Regulation Impact Statements (published 2016, and for small business employers 2019)",
+        "url": "https://oia.pmc.gov.au/published-impact-analyses-and-reports/single-touch-payroll-small-business-employers",
+        "figure": "Net savings: $55 million a year (the first, OBPR agreed) and $176 million a year (small business employers, OBPR agreed)",
+        "finding": "Not comparable: both RISs cost the change from the old reporting, which STP replaced, not STP's own cost."
+      },
+      "action": "frequency",
+      "paraphrase": null
+    },
+    {
+      "requirement": "nsw-whs-primary-duty",
+      "law": "Work Health and Safety Act 2011 (NSW)",
+      "url": null,
+      "locator": "s 19 (primary duty of care)",
+      "quote": null,
+      "paraphrase": "The person conducting a business or undertaking must ensure, so far as is reasonably practicable, the health and safety of workers and others.",
+      "accessed": "2026-11-30",
+      "finding": "none",
+      "times_a_year": null,
+      "note": "Not re-read: the NSW legislation register refuses automated requests and the open legal corpus is not yet downloaded in this environment. Section 19 sets a continuing duty (ensure health and safety so far as is reasonably practicable). It sets no frequency for any task, so the kind's default (one check a year) stays, labelled assumed.",
+      "impact_analysis": {
+        "found": true,
+        "title": "National harmonisation of work health and safety regulations and codes of practice: Regulation Impact Statement (2011)",
+        "url": "https://oia.pmc.gov.au/published-impact-analyses-and-reports/national-harmonisation-work-health-and-safety-regulations-and",
+        "figure": null,
+        "finding": "Not comparable: the RIS costs the change to harmonised laws (it expects lower compliance costs, especially for businesses in several jurisdictions), not the total cost of the primary duty."
+      },
+      "action": "none"
+    },
+    {
+      "requirement": "qld-whs-primary-duty",
+      "law": "Work Health and Safety Act 2011 (Qld)",
+      "url": null,
+      "locator": "s 19 (primary duty of care)",
+      "quote": null,
+      "paraphrase": "The person conducting a business or undertaking must ensure, so far as is reasonably practicable, the health and safety of workers and others.",
+      "accessed": "2026-11-30",
+      "finding": "none",
+      "times_a_year": null,
+      "note": "Read from the register's quote of s 19. Section 19 sets a continuing duty (ensure health and safety so far as is reasonably practicable). It sets no frequency for any task, so the kind's default (one check a year) stays, labelled assumed.",
+      "impact_analysis": {
+        "found": true,
+        "title": "National harmonisation of work health and safety regulations and codes of practice: Regulation Impact Statement (2011)",
+        "url": "https://oia.pmc.gov.au/published-impact-analyses-and-reports/national-harmonisation-work-health-and-safety-regulations-and",
+        "figure": null,
+        "finding": "Not comparable: the RIS costs the change to harmonised laws (it expects lower compliance costs, especially for businesses in several jurisdictions), not the total cost of the primary duty."
+      },
+      "action": "none"
+    },
+    {
+      "requirement": "cth-child-support-employer-deductions",
+      "law": "Child Support (Registration and Collection) Act 1988",
+      "url": "https://www.legislation.gov.au/C2004A03596/latest/text",
+      "locator": "s 47(1) (compilation C2026C00287)",
+      "quote": "An employer who has during any calendar month made deductions under this Part shall, not later than the seventh day of the following calendar month: (a) pay to the Registrar the amounts so deducted",
+      "accessed": "2026-11-30",
+      "finding": "frequency",
+      "name": "monthly",
+      "times_a_year": 12,
+      "note": "Deductions are remitted each month. The duty binds only employers given a Registrar's notice about an employee (s 46(1)), so the requirement's reach now carries that condition: counted at every employer it is only an upper bound, and too wide to count. A count of employers with a deduction notice (Services Australia) would make it exact.",
+      "impact_analysis": {
+        "found": false,
+        "searched": "Office of Impact Analysis published impact analyses (site search), 30 November 2026"
+      },
+      "action": "frequency and reach",
+      "paraphrase": null
+    },
+    {
+      "requirement": "cth-fringe-benefits-tax",
+      "law": "Fringe Benefits Tax Assessment Act 1986",
+      "url": "https://www.legislation.gov.au/C2004A03280/latest/text",
+      "locator": "s 68 (compilation C2026C00332)",
+      "quote": "Where there is a fringe benefits taxable amount of an employer of a year of tax, the employer shall ... furnish to the Commissioner a return not later than 21 May in the next year of tax",
+      "accessed": "2026-11-30",
+      "finding": "frequency",
+      "name": "yearly",
+      "times_a_year": 1,
+      "note": "One return a year (instalments, where they apply, are paid with activity statements). The duty binds only employers with a fringe benefits taxable amount, so the requirement's reach now carries that condition: counted at every employer it is only an upper bound, and too wide to count. The ATO's count of FBT returns would make it exact.",
+      "impact_analysis": {
+        "found": false,
+        "searched": "Office of Impact Analysis published impact analyses (site search), 30 November 2026",
+        "finding": "No impact analysis of FBT as a whole (it predates impact analysis); later RISs cost single changes (car fringe benefits, meal entertainment caps)."
+      },
+      "action": "frequency and reach",
+      "paraphrase": null
+    },
+    {
+      "requirement": "nsw-long-service-leave",
+      "law": "Long Service Leave Act 1955 (NSW)",
+      "url": null,
+      "locator": "ss 4, 8",
+      "quote": null,
+      "paraphrase": "An employee who completes the qualifying period of service is entitled to long service leave, and the employer must keep records of service and leave.",
+      "accessed": "2026-11-30",
+      "finding": "none",
+      "times_a_year": null,
+      "note": "Not re-read: the NSW legislation register refuses automated requests and the open legal corpus is not yet downloaded in this environment. The long service leave law sets an entitlement after a qualifying period and a duty to keep records. It sets no frequency for any task, so the kind's default (one check a year) stays, labelled assumed.",
+      "impact_analysis": {
+        "found": false,
+        "searched": "Office of Impact Analysis published impact analyses (site search), 30 November 2026"
+      },
+      "action": "none"
+    },
+    {
+      "requirement": "wa-whs-primary-duty",
+      "law": "Work Health and Safety Act 2020 (WA)",
+      "url": null,
+      "locator": "s 19 (primary duty of care)",
+      "quote": null,
+      "paraphrase": "The person conducting a business or undertaking must ensure, so far as is reasonably practicable, the health and safety of workers and others.",
+      "accessed": "2026-11-30",
+      "finding": "none",
+      "times_a_year": null,
+      "note": "Read from the register's quote of s 19. Section 19 sets a continuing duty (ensure health and safety so far as is reasonably practicable). It sets no frequency for any task, so the kind's default (one check a year) stays, labelled assumed.",
+      "impact_analysis": {
+        "found": true,
+        "title": "National harmonisation of work health and safety regulations and codes of practice: Regulation Impact Statement (2011)",
+        "url": "https://oia.pmc.gov.au/published-impact-analyses-and-reports/national-harmonisation-work-health-and-safety-regulations-and",
+        "figure": null,
+        "finding": "Not comparable: the RIS costs the change to harmonised laws (it expects lower compliance costs, especially for businesses in several jurisdictions), not the total cost of the primary duty."
+      },
+      "action": "none"
+    },
+    {
+      "requirement": "vic-long-service-leave",
+      "law": "Long Service Leave Act 2018 (Vic)",
+      "url": null,
+      "locator": "ss 6, 37",
+      "quote": null,
+      "paraphrase": "An employee who completes the qualifying period of service is entitled to long service leave, and the employer must keep records of service and leave.",
+      "accessed": "2026-11-30",
+      "finding": "none",
+      "times_a_year": null,
+      "note": "Not re-read: Victorian legislation is published all rights reserved, so only the register's own short quote is used. The long service leave law sets an entitlement after a qualifying period and a duty to keep records. It sets no frequency for any task, so the kind's default (one check a year) stays, labelled assumed.",
+      "impact_analysis": {
+        "found": false,
+        "searched": "Office of Impact Analysis published impact analyses (site search), 30 November 2026"
+      },
+      "action": "none"
+    },
+    {
+      "requirement": "vic-whs-primary-duty",
+      "law": "Occupational Health and Safety Act 2004 (Vic)",
+      "url": null,
+      "locator": "s 21",
+      "quote": null,
+      "paraphrase": "An employer must provide and maintain, so far as is reasonably practicable, a working environment that is safe and without risks to health.",
+      "accessed": "2026-11-30",
+      "finding": "none",
+      "times_a_year": null,
+      "note": "Not re-read: Victorian legislation is published all rights reserved, so only the register's own short quote is used. Section 21 sets a continuing duty with no frequency, so the kind's default stays, labelled assumed.",
+      "impact_analysis": {
+        "found": false,
+        "searched": "Office of Impact Analysis published impact analyses (site search), 30 November 2026",
+        "finding": "No impact analysis found; Victoria's own impact statements were not searched."
+      },
+      "action": "none"
+    },
+    {
+      "requirement": "cth-gst-registration",
+      "law": "A New Tax System (Goods and Services Tax) Act 1999",
+      "url": "https://www.legislation.gov.au/C2004A00446/latest/text",
+      "locator": "ss 27-5 and 31-5(1) (compilation C2026C00081)",
+      "quote": "The tax periods that apply to you are each period of 3 months ending on 31 March, 30 June, 30 September or 31 December in any year",
+      "accessed": "2026-11-30",
+      "finding": "frequency",
+      "name": "quarterly",
+      "times_a_year": 4,
+      "task_kind": "tax-or-levy",
+      "task": "Work out the GST and lodge the GST return",
+      "note": "Once registered, a business must give a GST return for each tax period (s 31-5(1)), quarterly unless it elects or is put on monthly periods (s 27-10, 27-15). The recurring task is the return, not the registration, so it takes a tax return's hours each time (1 hour, from 15 minutes to 3 hours). Businesses on monthly periods do 12, and those that elect annual returns 1.",
+      "impact_analysis": {
+        "found": false,
+        "searched": "Office of Impact Analysis published impact analyses (site search), 30 November 2026",
+        "finding": "No impact analysis of GST as a whole (it predates the current framework). Published studies of GST compliance costs are still to be checked (plan tier 2)."
+      },
+      "action": "frequency",
+      "paraphrase": null
+    },
+    {
+      "requirement": "qld-long-service-leave",
+      "law": "Industrial Relations Act 2016 (Qld)",
+      "url": null,
+      "locator": "ss 95-111",
+      "quote": null,
+      "paraphrase": "An employee who completes the qualifying period of service is entitled to long service leave, and the employer must keep records of service and leave.",
+      "accessed": "2026-11-30",
+      "finding": "none",
+      "times_a_year": null,
+      "note": "Read from the register's quotes. The long service leave law sets an entitlement after a qualifying period and a duty to keep records. It sets no frequency for any task, so the kind's default (one check a year) stays, labelled assumed.",
+      "impact_analysis": {
+        "found": false,
+        "searched": "Office of Impact Analysis published impact analyses (site search), 30 November 2026"
+      },
+      "action": "none"
+    },
+    {
+      "requirement": "cth-right-to-disconnect",
+      "law": "Fair Work Act 2009",
+      "url": "https://www.legislation.gov.au/C2009A00028/latest/text",
+      "locator": "s 333M(1) (compilation read 30 November 2026)",
+      "quote": "An employee may refuse to monitor, read or respond to contact, or attempted contact, from an employer outside of the employee’s working hours unless the refusal is unreasonable.",
+      "accessed": "2026-11-30",
+      "finding": "none",
+      "times_a_year": null,
+      "note": "A right of the employee, with no task or frequency for the employer. The kind's default stays, labelled assumed.",
+      "impact_analysis": {
+        "found": false,
+        "searched": "Office of Impact Analysis published impact analyses (site search), 30 November 2026",
+        "finding": "None found: the right was added by Senate amendment to the Closing Loopholes No. 2 Bill, and the OIA lists no impact analysis of it."
+      },
+      "action": "none",
+      "paraphrase": null
+    },
+    {
+      "requirement": "cth-building-energy-efficiency-disclosure",
+      "law": "Building Energy Efficiency Disclosure Act 2010",
+      "url": "https://www.legislation.gov.au/C2010A00067/latest/text",
+      "locator": "s 13(3) (compilation C2024C00453)",
+      "quote": "the period set out in the certificate must be a period of no more than 12 months beginning on the start day set out in the certificate.",
+      "accessed": "2026-11-30",
+      "finding": "frequency",
+      "name": "yearly",
+      "times_a_year": 1,
+      "note": "A certificate lasts at most 12 months, so an owner who keeps offering space renews it each year (the kind's default, now labelled calculated). The count leans far high: the requirement counts every non-residential property operator (ANZSIC 6712) exactly, while the duty binds only owners offering 1,000 square metres or more of office space for sale or lease. Its reach was left as coded, because making the property operators conditional would spread it over every industry. The program's own count of certificates would make it exact (phase 4); its website (cbd.gov.au) could not be reached from this environment.",
+      "impact_analysis": {
+        "found": false,
+        "searched": "Office of Impact Analysis published impact analyses (site search), 30 November 2026",
+        "finding": "None found on the OIA site for the disclosure program itself (its 2010 RIS is not listed); the commercial building RISs listed cost the construction code's energy efficiency standards."
+      },
+      "action": "frequency; count flagged",
+      "paraphrase": null
+    },
+    {
+      "requirement": "sa-whs-primary-duty",
+      "law": "Work Health and Safety Act 2012 (SA)",
+      "url": null,
+      "locator": "s 19 (primary duty of care)",
+      "quote": null,
+      "paraphrase": "The person conducting a business or undertaking must ensure, so far as is reasonably practicable, the health and safety of workers and others.",
+      "accessed": "2026-11-30",
+      "finding": "none",
+      "times_a_year": null,
+      "note": "Read from the register's quote of s 19. Section 19 sets a continuing duty (ensure health and safety so far as is reasonably practicable). It sets no frequency for any task, so the kind's default (one check a year) stays, labelled assumed.",
+      "impact_analysis": {
+        "found": true,
+        "title": "National harmonisation of work health and safety regulations and codes of practice: Regulation Impact Statement (2011)",
+        "url": "https://oia.pmc.gov.au/published-impact-analyses-and-reports/national-harmonisation-work-health-and-safety-regulations-and",
+        "figure": null,
+        "finding": "Not comparable: the RIS costs the change to harmonised laws (it expects lower compliance costs, especially for businesses in several jurisdictions), not the total cost of the primary duty."
+      },
+      "action": "none"
+    },
+    {
+      "requirement": "cth-privacy-health-service-providers",
+      "law": "Privacy Act 1988",
+      "url": "https://www.legislation.gov.au/C2004A03712/latest/text",
+      "locator": "ss 6D(4)(b), 15",
+      "quote": null,
+      "paraphrase": "A small business that provides a health service and holds health information is not exempt from the Act, so it must not breach an Australian Privacy Principle.",
+      "accessed": "2026-11-30",
+      "finding": "none",
+      "times_a_year": null,
+      "note": "A continuing duty with no frequency. The kind's default stays, labelled assumed.",
+      "impact_analysis": {
+        "found": false,
+        "searched": "Office of Impact Analysis published impact analyses (site search), 30 November 2026"
+      },
+      "action": "none"
+    },
+    {
+      "requirement": "cth-award-ma000020",
+      "law": "Building and Construction General On-site Award 2020",
+      "url": null,
+      "locator": "cl 4 (coverage); Fair Work Act 2009 s 45",
+      "quote": null,
+      "paraphrase": "The award sets minimum terms for the employees it covers; s 45 bars contravening it.",
+      "accessed": "2026-11-30",
+      "finding": "none",
+      "times_a_year": null,
+      "note": "An award sets minimum terms (pay, hours, rosters); the register costs the time to check the business meets them. Neither the award's coverage clause nor s 45 of the Fair Work Act sets a frequency for that check, so the kind's default stays, labelled assumed.",
+      "impact_analysis": {
+        "found": false,
+        "searched": "Office of Impact Analysis published impact analyses (site search), 30 November 2026",
+        "finding": "None found for the award itself; modern awards are made by the Fair Work Commission, not by a regulation that needs an impact analysis."
+      },
+      "action": "none"
+    },
+    {
+      "requirement": "wa-long-service-leave",
+      "law": "Long Service Leave Act 1958 (WA)",
+      "url": null,
+      "locator": "ss 8, 26",
+      "quote": null,
+      "paraphrase": "An employee who completes the qualifying period of service is entitled to long service leave, and the employer must keep records of service and leave.",
+      "accessed": "2026-11-30",
+      "finding": "none",
+      "times_a_year": null,
+      "note": "Read from the register's quotes. The long service leave law sets an entitlement after a qualifying period and a duty to keep records. It sets no frequency for any task, so the kind's default (one check a year) stays, labelled assumed.",
+      "impact_analysis": {
+        "found": false,
+        "searched": "Office of Impact Analysis published impact analyses (site search), 30 November 2026"
+      },
+      "action": "none"
+    },
+    {
+      "requirement": "nsw-workers-compensation-insurance",
+      "law": "Workers Compensation Act 1987 (NSW)",
+      "url": null,
+      "locator": "s 155",
+      "quote": null,
+      "paraphrase": "An employer must hold a workers compensation policy covering every worker, unless a licensed self-insurer.",
+      "accessed": "2026-11-30",
+      "finding": "none",
+      "times_a_year": null,
+      "note": "Not re-read: the NSW legislation register refuses automated requests and the open legal corpus is not yet downloaded in this environment. The kind's default (arrange or renew the policy once a year) stays, labelled assumed.",
+      "impact_analysis": {
+        "found": false,
+        "searched": "Office of Impact Analysis published impact analyses (site search), 30 November 2026"
+      },
+      "action": "none"
+    },
+    {
+      "requirement": "cth-payg-withholding-registration",
+      "law": "Taxation Administration Act 1953",
+      "url": "https://www.legislation.gov.au/C1953A00001/latest/text",
+      "locator": "Schedule 1, s 16-140",
+      "quote": null,
+      "paraphrase": "An entity must apply to be registered by the day it first has to withhold an amount; the registration then stays in force until cancelled.",
+      "accessed": "2026-11-30",
+      "finding": "none",
+      "times_a_year": null,
+      "note": "A one-off registration with no renewal in the law. The kind's default (half an hour a year to keep it up to date) stays, labelled assumed; withholding itself is reported through Single Touch Payroll.",
+      "impact_analysis": {
+        "found": false,
+        "searched": "Office of Impact Analysis published impact analyses (site search), 30 November 2026"
+      },
+      "action": "none"
+    },
+    {
+      "requirement": "cth-award-ma000034",
+      "law": "Nurses Award 2020",
+      "url": null,
+      "locator": "cl 4 (coverage); Fair Work Act 2009 s 45",
+      "quote": null,
+      "paraphrase": "The award sets minimum terms for the employees it covers; s 45 bars contravening it.",
+      "accessed": "2026-11-30",
+      "finding": "none",
+      "times_a_year": null,
+      "note": "An award sets minimum terms (pay, hours, rosters); the register costs the time to check the business meets them. Neither the award's coverage clause nor s 45 of the Fair Work Act sets a frequency for that check, so the kind's default stays, labelled assumed.",
+      "impact_analysis": {
+        "found": false,
+        "searched": "Office of Impact Analysis published impact analyses (site search), 30 November 2026",
+        "finding": "None found for the award itself; modern awards are made by the Fair Work Commission, not by a regulation that needs an impact analysis."
+      },
+      "action": "none"
+    },
+    {
+      "requirement": "cth-award-ma000027",
+      "law": "Health Professionals and Support Services Award 2020",
+      "url": null,
+      "locator": "cl 4 (coverage); Fair Work Act 2009 s 45",
+      "quote": null,
+      "paraphrase": "The award sets minimum terms for the employees it covers; s 45 bars contravening it.",
+      "accessed": "2026-11-30",
+      "finding": "none",
+      "times_a_year": null,
+      "note": "An award sets minimum terms (pay, hours, rosters); the register costs the time to check the business meets them. Neither the award's coverage clause nor s 45 of the Fair Work Act sets a frequency for that check, so the kind's default stays, labelled assumed.",
+      "impact_analysis": {
+        "found": false,
+        "searched": "Office of Impact Analysis published impact analyses (site search), 30 November 2026",
+        "finding": "None found for the award itself; modern awards are made by the Fair Work Commission, not by a regulation that needs an impact analysis."
+      },
+      "action": "none"
+    },
+    {
+      "requirement": "cth-award-ma000004",
+      "law": "General Retail Industry Award 2020",
+      "url": null,
+      "locator": "cl 4 (coverage); Fair Work Act 2009 s 45",
+      "quote": null,
+      "paraphrase": "The award sets minimum terms for the employees it covers; s 45 bars contravening it.",
+      "accessed": "2026-11-30",
+      "finding": "none",
+      "times_a_year": null,
+      "note": "An award sets minimum terms (pay, hours, rosters); the register costs the time to check the business meets them. Neither the award's coverage clause nor s 45 of the Fair Work Act sets a frequency for that check, so the kind's default stays, labelled assumed.",
+      "impact_analysis": {
+        "found": false,
+        "searched": "Office of Impact Analysis published impact analyses (site search), 30 November 2026",
+        "finding": "None found for the award itself; modern awards are made by the Fair Work Commission, not by a regulation that needs an impact analysis."
+      },
+      "action": "none"
+    },
+    {
+      "requirement": "vic-workers-compensation-insurance",
+      "law": "Workplace Injury Rehabilitation and Compensation Act 2013 (Vic)",
+      "url": null,
+      "locator": "s 434",
+      "quote": null,
+      "paraphrase": "An employer paying more than a set amount of remuneration a year must register with WorkSafe Victoria.",
+      "accessed": "2026-11-30",
+      "finding": "none",
+      "times_a_year": null,
+      "note": "Not re-read: Victorian legislation is published all rights reserved, so only the register's own short quote is used. The kind's default (once a year) stays, labelled assumed.",
+      "impact_analysis": {
+        "found": false,
+        "searched": "Office of Impact Analysis published impact analyses (site search), 30 November 2026"
+      },
+      "action": "none"
+    },
+    {
+      "requirement": "sa-long-service-leave",
+      "law": "Long Service Leave Act 1987 (SA)",
+      "url": null,
+      "locator": "ss 5, 10",
+      "quote": null,
+      "paraphrase": "An employee who completes the qualifying period of service is entitled to long service leave, and the employer must keep records of service and leave.",
+      "accessed": "2026-11-30",
+      "finding": "none",
+      "times_a_year": null,
+      "note": "Read from the register's quotes. The long service leave law sets an entitlement after a qualifying period and a duty to keep records. It sets no frequency for any task, so the kind's default (one check a year) stays, labelled assumed.",
+      "impact_analysis": {
+        "found": false,
+        "searched": "Office of Impact Analysis published impact analyses (site search), 30 November 2026"
+      },
+      "action": "none"
+    },
+    {
+      "requirement": "qld-workers-compensation-insurance",
+      "law": "Workers’ Compensation and Rehabilitation Act 2003 (Qld)",
+      "url": "https://www.legislation.qld.gov.au/view/whole/html/inforce/current/act-2003-027",
+      "locator": "ss 48, 54",
+      "quote": "The premium payable for the policy for a period of insurance must be assessed according to the method",
+      "accessed": "2026-11-30",
+      "finding": "none",
+      "times_a_year": null,
+      "note": "Premiums are set for each period of insurance (s 54(2)), but the Act does not fix its length, so the kind's default (once a year) stays, labelled assumed.",
+      "impact_analysis": {
+        "found": false,
+        "searched": "Office of Impact Analysis published impact analyses (site search), 30 November 2026"
+      },
+      "action": "none",
+      "paraphrase": null
+    },
+    {
+      "requirement": "tas-whs-primary-duty",
+      "law": "Work Health and Safety Act 2012 (Tas)",
+      "url": null,
+      "locator": "s 19 (primary duty of care)",
+      "quote": null,
+      "paraphrase": "The person conducting a business or undertaking must ensure, so far as is reasonably practicable, the health and safety of workers and others.",
+      "accessed": "2026-11-30",
+      "finding": "none",
+      "times_a_year": null,
+      "note": "Read from the register's quote of s 19. Section 19 sets a continuing duty (ensure health and safety so far as is reasonably practicable). It sets no frequency for any task, so the kind's default (one check a year) stays, labelled assumed.",
+      "impact_analysis": {
+        "found": true,
+        "title": "National harmonisation of work health and safety regulations and codes of practice: Regulation Impact Statement (2011)",
+        "url": "https://oia.pmc.gov.au/published-impact-analyses-and-reports/national-harmonisation-work-health-and-safety-regulations-and",
+        "figure": null,
+        "finding": "Not comparable: the RIS costs the change to harmonised laws (it expects lower compliance costs, especially for businesses in several jurisdictions), not the total cost of the primary duty."
+      },
+      "action": "none"
+    },
+    {
+      "requirement": "cth-award-ma000119",
+      "law": "Restaurant Industry Award 2020",
+      "url": null,
+      "locator": "cl 4 (coverage); Fair Work Act 2009 s 45",
+      "quote": null,
+      "paraphrase": "The award sets minimum terms for the employees it covers; s 45 bars contravening it.",
+      "accessed": "2026-11-30",
+      "finding": "none",
+      "times_a_year": null,
+      "note": "An award sets minimum terms (pay, hours, rosters); the register costs the time to check the business meets them. Neither the award's coverage clause nor s 45 of the Fair Work Act sets a frequency for that check, so the kind's default stays, labelled assumed.",
+      "impact_analysis": {
+        "found": false,
+        "searched": "Office of Impact Analysis published impact analyses (site search), 30 November 2026",
+        "finding": "None found for the award itself; modern awards are made by the Fair Work Commission, not by a regulation that needs an impact analysis."
+      },
+      "action": "none"
+    },
+    {
+      "requirement": "cth-award-ma000084",
+      "law": "Storage Services and Wholesale Award 2020",
+      "url": null,
+      "locator": "cl 4 (coverage); Fair Work Act 2009 s 45",
+      "quote": null,
+      "paraphrase": "The award sets minimum terms for the employees it covers; s 45 bars contravening it.",
+      "accessed": "2026-11-30",
+      "finding": "none",
+      "times_a_year": null,
+      "note": "An award sets minimum terms (pay, hours, rosters); the register costs the time to check the business meets them. Neither the award's coverage clause nor s 45 of the Fair Work Act sets a frequency for that check, so the kind's default stays, labelled assumed.",
+      "impact_analysis": {
+        "found": false,
+        "searched": "Office of Impact Analysis published impact analyses (site search), 30 November 2026",
+        "finding": "None found for the award itself; modern awards are made by the Fair Work Commission, not by a regulation that needs an impact analysis."
+      },
+      "action": "none"
+    },
+    {
+      "requirement": "cth-award-ma000019",
+      "law": "Banking, Finance and Insurance Award 2020",
+      "url": null,
+      "locator": "cl 4 (coverage); Fair Work Act 2009 s 45",
+      "quote": null,
+      "paraphrase": "The award sets minimum terms for the employees it covers; s 45 bars contravening it.",
+      "accessed": "2026-11-30",
+      "finding": "none",
+      "times_a_year": null,
+      "note": "An award sets minimum terms (pay, hours, rosters); the register costs the time to check the business meets them. Neither the award's coverage clause nor s 45 of the Fair Work Act sets a frequency for that check, so the kind's default stays, labelled assumed.",
+      "impact_analysis": {
+        "found": false,
+        "searched": "Office of Impact Analysis published impact analyses (site search), 30 November 2026",
+        "finding": "None found for the award itself; modern awards are made by the Fair Work Commission, not by a regulation that needs an impact analysis."
+      },
+      "action": "none"
+    },
+    {
+      "requirement": "act-whs-primary-duty",
+      "law": "Work Health and Safety Act 2011 (ACT)",
+      "url": null,
+      "locator": "s 19 (primary duty of care)",
+      "quote": null,
+      "paraphrase": "The person conducting a business or undertaking must ensure, so far as is reasonably practicable, the health and safety of workers and others.",
+      "accessed": "2026-11-30",
+      "finding": "none",
+      "times_a_year": null,
+      "note": "Not re-read: ACT legislation is published all rights reserved, so only the register's own short quote is used. Section 19 sets a continuing duty (ensure health and safety so far as is reasonably practicable). It sets no frequency for any task, so the kind's default (one check a year) stays, labelled assumed.",
+      "impact_analysis": {
+        "found": true,
+        "title": "National harmonisation of work health and safety regulations and codes of practice: Regulation Impact Statement (2011)",
+        "url": "https://oia.pmc.gov.au/published-impact-analyses-and-reports/national-harmonisation-work-health-and-safety-regulations-and",
+        "figure": null,
+        "finding": "Not comparable: the RIS costs the change to harmonised laws (it expects lower compliance costs, especially for businesses in several jurisdictions), not the total cost of the primary duty."
+      },
+      "action": "none"
+    },
+    {
+      "requirement": "nsw-retail-trading-hours",
+      "law": "Retail Trading Act 2008 (NSW)",
+      "url": null,
+      "locator": "ss 4, 5",
+      "quote": null,
+      "paraphrase": "A shop must stay closed on the restricted trading days unless exempt.",
+      "accessed": "2026-11-30",
+      "finding": "none",
+      "times_a_year": null,
+      "note": "Not re-read: the NSW legislation register refuses automated requests and the open legal corpus is not yet downloaded in this environment. The law fixes 5 restricted days a year, but the task (keeping closed) takes no paperwork; the kind's default check stays, labelled assumed.",
+      "impact_analysis": {
+        "found": false,
+        "searched": "Office of Impact Analysis published impact analyses (site search), 30 November 2026"
+      },
+      "action": "none"
+    },
+    {
+      "requirement": "vic-retail-trading-hours",
+      "law": "Shop Trading Reform Act 1996 (Vic)",
+      "url": null,
+      "locator": "ss 3, 5",
+      "quote": null,
+      "paraphrase": "A shop that is not exempt must stay closed on Good Friday, Christmas Day and the morning of Anzac Day.",
+      "accessed": "2026-11-30",
+      "finding": "none",
+      "times_a_year": null,
+      "note": "Not re-read: Victorian legislation is published all rights reserved, so only the register's own short quote is used. The task (keeping closed) takes no paperwork; the kind's default check stays, labelled assumed.",
+      "impact_analysis": {
+        "found": false,
+        "searched": "Office of Impact Analysis published impact analyses (site search), 30 November 2026"
+      },
+      "action": "none"
+    },
+    {
+      "requirement": "cth-award-ma000089",
+      "law": "Vehicle Repair, Services and Retail Award 2020",
+      "url": null,
+      "locator": "cl 4 (coverage); Fair Work Act 2009 s 45",
+      "quote": null,
+      "paraphrase": "The award sets minimum terms for the employees it covers; s 45 bars contravening it.",
+      "accessed": "2026-11-30",
+      "finding": "none",
+      "times_a_year": null,
+      "note": "An award sets minimum terms (pay, hours, rosters); the register costs the time to check the business meets them. Neither the award's coverage clause nor s 45 of the Fair Work Act sets a frequency for that check, so the kind's default stays, labelled assumed.",
+      "impact_analysis": {
+        "found": false,
+        "searched": "Office of Impact Analysis published impact analyses (site search), 30 November 2026",
+        "finding": "None found for the award itself; modern awards are made by the Fair Work Commission, not by a regulation that needs an impact analysis."
+      },
+      "action": "none"
+    }
+  ]
+}

@@ -29,6 +29,7 @@ ROOT = Path(__file__).resolve().parents[2]
 OUT = ROOT / "data" / "processed" / "legislation" / "compliance_costs.csv"
 OUT_CLASS = ROOT / "data" / "processed" / "legislation" / "compliance_costs_by_class.csv"
 NOTE = ROOT / "docs" / "compliance_costs.md"
+REVIEW = ROOT / "docs" / "review" / "compliance_law_reading.csv"
 SAMPLE_SEED = 20261127
 SAMPLE_SIZE = 20
 
@@ -49,6 +50,7 @@ FIELDS = (
     "times_a_year",
     "frequency_from",
     "frequency_phrase",
+    "law_read",
     "upper_bound",
     "upper_why",
     "classes",
@@ -107,6 +109,7 @@ def row_out(r: dict) -> dict:
         costed="yes" if r["costed"] else "no",
         why_not=r["why"] or "",
         records=";".join(r["records"]),
+        law_read=(r["law"] or {}).get("finding", ""),
     )
     if not r["costed"]:
         return base
@@ -310,7 +313,16 @@ def note(out: dict, assumptions: dict) -> str:
                 "",
             ]
             sc = o.get("source_cost")
-            if sc:
+            if sc and o.get("spread"):
+                prices = f"{sc['price_year']} prices" + ("" if sc.get("indexed") else ", not indexed")
+                if r and r["costed"]:
+                    lines.append(
+                        f"- **Hours:** ${sc['cost_a_year']:,.0f} a year ({prices}) ÷ {r['businesses']:,} businesses "
+                        f"counted ÷ ${rate:.2f} an hour = {r['yearlyHours']['central']:.2g} hours a business a year "
+                        f"({r['yearlyHours']['low']:.2g} to {r['yearlyHours']['high']:.2g}). The source gives no "
+                        "count, so its total is spread over the register's."
+                    )
+            elif sc:
                 per = sc["cost_a_year"] / sc["entities"]
                 prices = f"{sc['price_year']} prices" + ("" if sc.get("indexed") else ", not indexed")
                 lines.append(
@@ -364,6 +376,46 @@ def note(out: dict, assumptions: dict) -> str:
             lines.append(
                 f"| `{r['id']}` | {f['times']:g} | '{phrase}' ({f['where']}) | {r['yearlyHours']['central']:g} | "
                 f"{'up to ' if r['upper'] else ''}{C.money(r['cost']['central'])} |"
+            )
+    law = [r for r in rows if r["law"]]
+    if law:
+        found = [r for r in law if r["law"].get("times_a_year") is not None]
+        ia = [r for r in law if r["law"]["impact_analysis"].get("found")]
+        lines += [
+            "",
+            "## Laws read for the largest costs",
+            "",
+            f"The laws behind the {len(law)} largest exact costs (as ranked on 29 November 2026) were read for how "
+            "often each requirement's recurring task is done, and each figure was checked against an impact analysis "
+            "(phase 3 of the costing plan, E-704; `regulation-register/compliance-law-reading.json`). "
+            f"{len(found)} laws set a frequency, which replaces the kind's default and makes the figure *calculated*; "
+            f"the rest set a continuing duty with no frequency, so their default stays, labelled *assumed*. "
+            f"{len(ia)} have an impact analysis; where its figure is comparable and differs materially, a costing card "
+            "now carries it. New South Wales laws were not re-read (the register refuses automated requests), and "
+            "Victorian and ACT laws are paraphrased (published all rights reserved). The full list, with each law's "
+            "words and the impact analysis found, is in `docs/review/compliance_law_reading.csv`.",
+            "",
+            "| Requirement | The law | Times a year | Impact analysis | Cost a year now |",
+            "|---|---|---:|---|---|",
+        ]
+        for r in sorted(law, key=lambda r: (-(r["cost"]["central"] if r["costed"] else 0), r["id"])):
+            e = r["law"]
+            times = "–" if e.get("times_a_year") is None else f"{e['times_a_year']:g}"
+            i = e["impact_analysis"]
+            ia_text = (
+                f"[{i['title']}]({i['url']}): {i['finding']}"
+                if i.get("found")
+                else i["finding"]
+                if i.get("finding")
+                else "None found"
+            )
+            now = (
+                ("up to " if r["upper"] else "") + C.money(r["cost"]["central"]) + f" ({r['evidence']})"
+                if r["costed"]
+                else "Not counted"
+            )
+            lines.append(
+                f"| `{r['id']}` | {e['law']}, {e['locator']} | {times} | {ia_text.replace('|', '/')} | {now} |"
             )
     withheld = [r for r in rows if r.get("withheld")]
     lines += [
@@ -443,9 +495,9 @@ def note(out: dict, assumptions: dict) -> str:
         "",
         "## Known coding gaps that move a figure",
         "",
-        '- `cth-payment-times-reporting` binds only large businesses ("reporting entities"), but its triggers carry '
-        "no revenue threshold, so it is counted at every business. Adding its threshold, with a quote, would make it "
-        "an upper bound.",
+        "- Several of the largest costs count every employer although the law binds only some: a work rights check "
+        "binds employers hiring non-citizens, and the child support and fringe benefits tax duties now carry that "
+        "condition and are not counted until a regulator's count is found (plan phase 4).",
         "- A turnover or revenue threshold above GST's $75,000 can't be counted from employment size bands. The ABS "
         "publishes counts by turnover band too; adding them would tighten these upper bounds.",
         "",
@@ -459,6 +511,60 @@ def note(out: dict, assumptions: dict) -> str:
     return "\n".join(lines)
 
 
+REVIEW_FIELDS = (
+    "requirement",
+    "law",
+    "locator",
+    "url",
+    "finding",
+    "frequency",
+    "times_a_year",
+    "task_kind",
+    "words",
+    "words_are",
+    "note",
+    "impact_analysis",
+    "impact_analysis_url",
+    "impact_analysis_figure",
+    "comparison",
+    "action",
+    "evidence_now",
+    "cost_now",
+    "accessed",
+)
+
+
+def review_rows(rows: list[dict]) -> list[dict]:
+    """The laws read for the largest costs (E-704), one row each, with the figure each requirement now has."""
+    out = []
+    for r in sorted((r for r in rows if r["law"]), key=lambda r: r["id"]):
+        e, i = r["law"], r["law"]["impact_analysis"]
+        out.append(
+            {
+                "requirement": r["id"],
+                "law": e["law"],
+                "locator": e["locator"],
+                "url": e.get("url") or "",
+                "finding": e["finding"],
+                "frequency": e.get("name") or "",
+                "times_a_year": "" if e.get("times_a_year") is None else f"{e['times_a_year']:g}",
+                "task_kind": e.get("task_kind") or "",
+                "words": e.get("quote") or e.get("paraphrase") or "",
+                "words_are": "quote" if e.get("quote") else "paraphrase",
+                "note": e["note"],
+                "impact_analysis": i.get("title", "") if i.get("found") else "",
+                "impact_analysis_url": i.get("url", "") if i.get("found") else "",
+                "impact_analysis_figure": i.get("figure") or "",
+                "comparison": i.get("finding", ""),
+                "action": e["action"],
+                "evidence_now": r.get("evidence", "") if r["costed"] else "",
+                "cost_now": r2(r["cost"]["central"]) if r["costed"] else "",
+                "accessed": e["accessed"],
+            }
+        )
+    return out
+
+
 def build() -> dict[Path, str]:
     assumptions = C.load_assumptions()
     out = C.cost_all(load_requirements().requirements, assumptions=assumptions)
@@ -466,6 +572,7 @@ def build() -> dict[Path, str]:
         OUT: csv_text([row_out(r) for r in out["rows"]], FIELDS),
         OUT_CLASS: csv_text(class_rows(out["classes"]), CLASS_FIELDS),
         NOTE: note(out, assumptions),
+        REVIEW: csv_text(review_rows(out["rows"]), REVIEW_FIELDS),
     }
 
 

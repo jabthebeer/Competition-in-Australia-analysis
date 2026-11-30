@@ -50,6 +50,7 @@ ROOT = Path(__file__).resolve().parents[4]
 ASSUMPTIONS = ROOT / "regulation-register" / "compliance-cost-assumptions.json"
 COSTINGS = ROOT / "regulation-register" / "costings"
 TASKS = ROOT / "regulation-register" / "compliance-tasks.json"
+LAW_READING = ROOT / "regulation-register" / "compliance-law-reading.json"
 EVIDENCE = ("sourced", "analogue", "calculated", "assumed")
 PARAMETERS = ROOT / "regulatory-burden-tool" / "src" / "engine" / "parameters.ts"
 SCENARIOS = ("low", "central", "high")
@@ -77,7 +78,13 @@ def load_cards(folder: Path = COSTINGS, rate: float | None = None) -> tuple[dict
         card = json.loads(f.read_text("utf-8"))
         card["file"] = f.name
         sc = card.get("source_cost")
-        if sc:
+        if sc and sc["entities"] == "register":
+            # The source gives a total for the businesses bound, not a count: spread it over the register's own count
+            # when the requirement is costed, so the total equals the source's (E-704).
+            card["spread"] = True
+            card["start_hours"] = {s: 0.0 for s in SCENARIOS}
+            card["yearly_hours"] = {s: 0.0 for s in SCENARIOS}  # set when the requirement is costed
+        elif sc:
             per = sc["cost_a_year"] / sc["entities"] / rate
             mult = {"low": sc["range"]["low"], "central": 1.0, "high": sc["range"]["high"]}
             share = sc.get("start_share", 0)
@@ -88,13 +95,38 @@ def load_cards(folder: Path = COSTINGS, rate: float | None = None) -> tuple[dict
     return by_req, by_family
 
 
-def load_assumptions(path: Path = ASSUMPTIONS, cards: Path = COSTINGS, tasks: Path = TASKS) -> dict:
-    """The hours for each kind, with the costing cards beside them (``overrides`` by requirement id, ``families``)
-    and the recurring task of each kind with the frequency phrases (``tasks``, E-703)."""
+def load_assumptions(
+    path: Path = ASSUMPTIONS, cards: Path = COSTINGS, tasks: Path = TASKS, law: Path = LAW_READING
+) -> dict:
+    """The hours for each kind, with the costing cards beside them (``overrides`` by requirement id, ``families``),
+    the recurring task of each kind with the frequency phrases (``tasks``, E-703), and what was read in the laws
+    behind the largest costs (``law``, by requirement id, E-704)."""
     a = json.loads(path.read_text("utf-8"))
     a["overrides"], a["families"] = load_cards(cards)
     a["tasks"] = json.loads(tasks.read_text("utf-8")) if tasks.exists() else None
+    a["law"] = {e["requirement"]: e for e in json.loads(law.read_text("utf-8"))["read"]} if law.exists() else {}
     return a
+
+
+def law_frequency(q: Requirement, assumptions: dict) -> tuple[dict, dict] | None:
+    """How often the requirement's recurring task is done, as its law's text says (E-704): ``(task, frequency)``,
+    or None when the law was not read or sets no frequency. The task is the kind's, or another kind's where the
+    law's recurring task is of that kind (a GST return for GST registration)."""
+    e = assumptions.get("law", {}).get(q.id)
+    rules = assumptions.get("tasks") or {}
+    if not e or e.get("times_a_year") is None:
+        return None
+    task = rules.get("kinds", {}).get(e.get("task_kind") or q.kind)
+    if not task:
+        return None
+    task = {**task, "task": e.get("task") or task["task"]}
+    words = e.get("quote") or e.get("paraphrase") or ""
+    return task, {
+        "times": float(e["times_a_year"]),
+        "name": e["name"],
+        "phrase": words,
+        "where": f"law ({e['law']}, {e['locator']})",
+    }
 
 
 def frequency(q: Requirement, rules: dict) -> dict | None:
@@ -196,6 +228,7 @@ def hours_for(q: Requirement, assumptions: dict, licences: dict[str, dict]) -> d
             "feesStart": None,
             "feesYearly": None,
             "entities": over.get("entities"),
+            "spread": over.get("source_cost") if over.get("spread") else None,
             "evidence": over["evidence"],
             "card": over["file"],
         }
@@ -222,14 +255,18 @@ def hours_for(q: Requirement, assumptions: dict, licences: dict[str, dict]) -> d
     rules = assumptions.get("tasks")
     task = (rules or {}).get("kinds", {}).get(q.kind)
     freq = frequency(q, rules) if task else None
+    from_law = law_frequency(q, assumptions)
+    if from_law:
+        task, freq = from_law
     if freq:
         times = freq["times"]
         return {
             "start": kind["start_hours"],
             "yearly": {s: task["hours_a_time"][s] * times for s in SCENARIOS},
             "from": "tasks",
-            "basis": f"{task['task']}, {freq['name']} ({times:g} times a year), as the requirement's {freq['where']} "
-            f"says: '{freq['phrase']}'. The hours each time are assumed.",
+            "basis": f"{task['task']}, {freq['name']} ({times:g} times a year), as "
+            + (f"the {freq['where']} says" if from_law else f"the requirement's {freq['where']} says")
+            + f": '{freq['phrase']}'. The hours each time are assumed.",
             "task": f"{task['task']} ({freq['name']})",
             "feesStart": None,
             "feesYearly": None,
@@ -272,6 +309,7 @@ def cost_requirement(q: Requirement, flows: Flows | None, assumptions: dict, lic
         "records": list(q.records),
         "costed": False,
         "why": None,
+        "law": assumptions.get("law", {}).get(q.id),
     }
     h = hours_for(q, assumptions, licences)
     if q.tier == "local":
@@ -305,6 +343,20 @@ def cost_requirement(q: Requirement, flows: Flows | None, assumptions: dict, lic
         )
         row["withheld"] = True
         return row, {}
+    if h.get("spread") and stock:
+        # A source's total spread over the businesses the register counts (E-704): hours a business = the total ÷
+        # the count ÷ the work rate, split by the share paid once on entry.
+        sc = h["spread"]
+        per = sc["cost_a_year"] / stock / rate
+        mult = {"low": sc["range"]["low"], "central": 1.0, "high": sc["range"]["high"]}
+        share = sc.get("start_share", 0)
+        h = {
+            **h,
+            "start": {s: 0.0 for s in SCENARIOS},
+            # Rounded to 4 significant figures, so the working the CSV shows reproduces the cost.
+            "yearly": {s: float(f"{per * mult[s]:.4g}") for s in SCENARIOS},
+        }
+        assert share == 0, "a spread card averages its start-up costs into the yearly figure"
     per_start = {s: h["start"][s] * rate for s in SCENARIOS}
     per_year = {s: h["yearly"][s] * rate for s in SCENARIOS}
     cost = {s: per_start[s] * new + per_year[s] * stock for s in SCENARIOS}
@@ -366,7 +418,7 @@ def entity_classes(ents: dict, flows: Flows, jurisdiction: str = "CTH") -> dict[
     for g in ents["groups"]:
         if g.get("states") and jurisdiction != "CTH" and jurisdiction not in g["states"]:
             continue
-        cs = sorted(g["classes"])
+        cs = sorted(flows.all_by_class) if g["classes"] == "all" else sorted(g["classes"])
         w = {c: flows.all_by_class.get(c, 0.0) for c in cs}
         tot = sum(w.values())
         for c in cs:

@@ -10,7 +10,8 @@
     "reporting": {"task": "Prepare and lodge the report or return", "hours_a_time": {"low": 2, "central": 8, "high": 40}, "times_a_year": 1},
     "tax-or-levy": {"task": "Work out and pay the amount, with any return", "hours_a_time": {"low": 0.25, "central": 1, "high": 3}, "times_a_year": 4},
     "insurance": {"task": "Arrange or renew the insurance", "hours_a_time": {"low": 1, "central": 2, "high": 4}, "times_a_year": 1},
-    "standard": {"task": "Check the business meets the standard", "hours_a_time": {"low": 2, "central": 8, "high": 20}, "times_a_year": 1}
+    "standard": {"task": "Check the business meets the standard", "hours_a_time": {"low": 2, "central": 8, "high": 20}, "times_a_year": 1},
+    "record-keeping": {"task": "Make and keep the records", "hours_a_time": {"low": 0.4166666667, "central": 1, "high": 2.1666666667}, "times_a_year": 12}
   },
   "frequencies": [
     {"name": "every few years", "pattern": "\\b(?:at least )?every (\\d+|two|three|four|five|ten) years\\b", "times_a_year": "1/n"},

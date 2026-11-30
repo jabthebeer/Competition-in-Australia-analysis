@@ -40,7 +40,7 @@ In a steady state every entrant pays the start-up hours once, so this is the fra
 | Hold a licence, permit or accreditation | 943 | 418 | Apply for the licence, then renew it | 4 (2 to 8) | 1 (0.5 to 2) | Assumed, as for the licence costs (E-175): an application means gathering identity, qualification and insurance documents and completing the form; a renewal, taken as yearly, is mostly an online payment. |
 | Get an approval for premises, a project or a product | 68 | 46 | Prepare and lodge an application for approval | 0 (0 to 0) | 10 (4 to 40) | Assumed: an approval is sought for each project, premises or product, so it is counted as one application a year for each business bound. Plans, reports and fees paid to consultants are not counted. |
 | Notify a regulator | 22 | 9 | Notify the regulator | 0 (0 to 0) | 0.5 (0.25 to 2) | Assumed: one notice a year, mostly a short form. |
-| Pay a tax, levy or fee | 90 | 69 | Work out and pay the tax, levy or fee (the time, not the amount) | 0 (0 to 0) | 4 (1 to 12) | Assumed: from one yearly payment to a monthly or quarterly return. The amount paid is a transfer to government and is left out (Regulatory Burden Measurement Framework, p. 4). |
+| Pay a tax, levy or fee | 90 | 67 | Work out and pay the tax, levy or fee (the time, not the amount) | 0 (0 to 0) | 4 (1 to 12) | Assumed: from one yearly payment to a monthly or quarterly return. The amount paid is a transfer to government and is left out (Regulatory Burden Measurement Framework, p. 4). |
 | Hold insurance | 16 | 16 | Arrange and renew the insurance (the time, not the premium) | 0 (0 to 0) | 2 (1 to 4) | Assumed: a yearly renewal. The premium is a substantive cost and is not counted. |
 | Report or lodge | 36 | 23 | Prepare and lodge a report or return | 0 (0 to 0) | 8 (2 to 40) | Assumed: one report or return a year. Reports the law requires more often, or audited reports, cost more. |
 | Keep records | 4 | 3 | Keep the records the law requires | 0 (0 to 0) | 12 (5 to 26) | Assumed: about an hour a month (central), from 5 hours to half an hour a week. |
@@ -62,9 +62,40 @@ Analogue: taken from the impact statement for the Banking Executive Accountabili
 - Source: Parliament of Australia (Federal Register of Legislation), [Financial Accountability Regime Bill 2023: Explanatory Memorandum](https://www.legislation.gov.au/bills/C2023B00023EM_1.pdf), General outline, Impact Analysis.
 - Card: `regulation-register/costings/cth-financial-accountability-regime.json`, review status draft.
 
+### `cth-paid-parental-leave-employer`: Pay government-funded parental leave to eligible employees (sourced)
+
+Sourced: the Regulation Impact Statement for removing the mandatory employer role (Department of Social Services, published January 2014) estimated that removing it would save business $44 million a year in administrative costs, which is the cost of the role to business. The change was not made: the employer role is still in the Act (s 72). Its count of employers is not published, so the total is spread over the employers the register counts: the total equals the source's. It is in 2013-14 prices and not indexed, and the scheme has grown since (more weeks of pay), so the figure may lean low. The low and high values (half and double) are assumed.
+
+- **Hours:** $44,000,000 a year (2013 prices, not indexed) ÷ 993,931 businesses counted ÷ $91.54 an hour = 0.48 hours a business a year (0.24 to 0.97). The source gives no count, so its total is spread over the register's.
+- **Result:** 0.4836 hours × $91.54 × 993,931 businesses = $44 million ($22 million to $88 million).
+- Source: Department of Social Services (published by the Office of Impact Analysis), [Paid parental leave: remove mandatory employer role: Regulation Impact Statement](https://oia.pmc.gov.au/sites/default/files/posts/2014/01/02-RIS_Remove-mandatory-employer-role-20130107.docx), Regulatory Burden Estimate Table (average annual change in compliance costs, business).
+- Source: Federal Register of Legislation, [Paid Parental Leave Act 2010](https://www.legislation.gov.au/C2010A00104/latest/text), s 72(1) (compilation C2026C00425).
+- Card: `regulation-register/costings/cth-paid-parental-leave-employer.json`, review status draft.
+
+### `cth-payment-times-reporting`: Report payment times to small business suppliers (sourced)
+
+Sourced: the scheme's own Regulation Impact Statement (Department of Industry, Science, Energy and Resources, May 2020) estimated a regulatory burden of $22.5 million a year, the average over the first 10 years with transition costs ($27.2 million) spread in, for about 3,400 reporting entities, and the Office of Best Practice Regulation agreed it. That is $6,618 an entity a year. It is in 2020 prices and not indexed, and costs the scheme as first legislated: the 2024 reforms changed what is reported. The low and high values (three-quarters and one and a half times) are assumed, about the RIS's own ranges. The count is the RIS's 3,400, not the regulator's register (phase 4).
+
+- **Hours:** $22,500,000 a year ÷ 3,400 entities = $6,618 an entity (2020 prices, not indexed) ÷ $91.54 an hour = 72.3 hours a year (54.2 to 108.4).
+- **Entities bound:** 3,400 reporting entities the RIS assumed (large businesses and government enterprises) (Reporting entities 3,400), from Department of Industry, Science, Energy and Resources (published by the Office of Impact Analysis), [Payment Times Reporting Scheme: Regulation Impact Statement](https://oia.pmc.gov.au/sites/default/files/posts/2020/05/payment_times_reporting_scheme_ris.docx). The RIS gives no split by industry, so the count is spread over every class in proportion to the ABS businesses in it. That affects only the cost by industry, not the total.
+- **Result:** 72.3 hours × $91.54 × 3,400 businesses = $23 million ($17 million to $34 million).
+- Source: Department of Industry, Science, Energy and Resources (published by the Office of Impact Analysis), [Payment Times Reporting Scheme: Regulation Impact Statement](https://oia.pmc.gov.au/published-impact-analyses-and-reports/payment-times-reporting-scheme), OIA summary page.
+- Source: Department of Industry, Science, Energy and Resources (published by the Office of Impact Analysis), [Payment Times Reporting Scheme: Regulation Impact Statement](https://oia.pmc.gov.au/sites/default/files/posts/2020/05/payment_times_reporting_scheme_ris.docx), Table 5: Estimated costs for qualifying entities to report.
+- Card: `regulation-register/costings/cth-payment-times-reporting.json`, review status draft.
+
+### `cth-sex-discrimination-positive-duty`: Take measures to eliminate sex discrimination and sexual harassment at work (sourced)
+
+Sourced: the Attorney-General's Department estimated the average annual regulatory cost of the enforceable positive duty at $226.4 million (impact analysis for fully implementing the Respect@Work Report, 2022). The department's certification letter says these are mostly minor start-up costs (understanding the change, updating policies and training), because employers already had like duties under work health and safety laws. The estimate's count of businesses is not published, so the total is spread over the businesses the register counts: the total equals the source's, and the hours a business are the total ÷ that count ÷ the work rate. It is in 2022 prices and not indexed. The low and high values (half and double) are assumed.
+
+- **Hours:** $226,400,000 a year (2022 prices, not indexed) ÷ 2,726,420 businesses counted ÷ $91.54 an hour = 0.91 hours a business a year (0.45 to 1.8). The source gives no count, so its total is spread over the register's.
+- **Result:** 0.9071 hours × $91.54 × 2,726,420 businesses = $230 million ($110 million to $450 million).
+- Source: Attorney-General's Department (published by the Office of Impact Analysis), [Fully implement the Respect@Work Report: package](https://oia.pmc.gov.au/published-impact-analyses-and-reports/fully-implement-respect-work-report-package), Regulatory burden.
+- Source: Attorney-General's Department (published by the Office of Impact Analysis), [Respect@Work: certification letter](https://oia.pmc.gov.au/sites/default/files/posts/2022/11/Respect%40Work%20certification%20letter%20clean.docx), Implementation of the Report.
+- Card: `regulation-register/costings/cth-sex-discrimination-positive-duty.json`, review status draft.
+
 ## Frequencies read from the register
 
-25 requirements say in their own words how often their recurring task is done (E-703). Their hours each year are the hours each time, assumed for the kind, times the number of times a year the words give, in place of the kind's default. The phrase is searched for in the requirement's *what* first, then its title, then the quotes from its law (`regulation-register/compliance-tasks.json`). Every other requirement keeps the default times a year for its kind:
+29 requirements say in their own words how often their recurring task is done (E-703). Their hours each year are the hours each time, assumed for the kind, times the number of times a year the words give, in place of the kind's default. The phrase is searched for in the requirement's *what* first, then its title, then the quotes from its law (`regulation-register/compliance-tasks.json`). Every other requirement keeps the default times a year for its kind:
 
 | Kind | Recurring task | Hours each time | Default times a year |
 |---|---|---|---:|
@@ -76,10 +107,15 @@ Analogue: taken from the impact statement for the Banking Executive Accountabili
 | Pay a tax, levy or fee | Work out and pay the amount, with any return | 1 (0.25 to 3) | 4 |
 | Hold insurance | Arrange or renew the insurance | 2 (1 to 4) | 1 |
 | Meet a standard or code | Check the business meets the standard | 8 (2 to 20) | 1 |
+| Keep records | Make and keep the records | 1 (0.416667 to 2.16667) | 12 |
 
 | Requirement | Times a year | Words that set it | Hours each year (central) | Cost a year |
 |---|---:|---|---:|---|
-| `cth-payment-times-reporting` | 1 | 've the Regulator a payment times report for each reporting period.' (what) | 8 | $2 billion |
+| `cth-fair-work-employee-records` | 12 | 'An employer must pay an employee amounts payable to the employee in relation to the performance of work: (a) in full ... and (c) at least monthly.' (law (Fair Work Act 2009, s 323(1)(c), with ss 535(1) and 536(1) (compilation read 30 November 2026))) | 12 | $1.1 billion |
+| `cth-gst-registration` | 4 | 'The tax periods that apply to you are each period of 3 months ending on 31 March, 30 June, 30 September or 31 December in any year' (law (A New Tax System (Goods and Services Tax) Act 1999, ss 27-5 and 31-5(1) (compilation C2026C00081))) | 4 | $1 billion |
+| `cth-income-tax` | 4 | 'you are liable to pay an instalment for an *instalment quarter in an income year if, at the end of that instalment quarter, you are: (a) a *quarterly payer ...' (law (Taxation Administration Act 1953, Schedule 1, s 45-50(1), with s 161(1) of the Income Tax Assessment Act 1936)) | 4 | $1 billion |
+| `cth-single-touch-payroll` | 12 | 'An entity must notify the Commissioner of an amount of a kind referred to in column 1 of an item in the following table on or before the day referred to in column 2 of that item' (law (Taxation Administration Act 1953, Schedule 1, s 389-5(1) (compilation read 30 November 2026), with s 323(1)(c) of the Fair Work Act 2009)) | 6 | $550 million |
+| `cth-building-energy-efficiency-disclosure` | 1 | 'the period set out in the certificate must be a period of no more than 12 months beginning on the start day set out in the certificate.' (law (Building Energy Efficiency Disclosure Act 2010, s 13(3) (compilation C2024C00453))) | 8 | $130 million |
 | `cth-workplace-gender-equality-reporting` | 1 | 'ic report on gender equality indicators each year, once the business employs 100 or more' (what) | 8 | up to $54 million |
 | `cth-cslr-levy` | 1 | 'in the subsectors the Act covers pay an annual levy that funds the compensation scheme' (what) | 1 | up to $6.3 million |
 | `nsw-parking-space-levy` | 1 | 'Pay the annual parking space levy on off-street parkin' (what) | 1 | up to $5.2 million |
@@ -105,25 +141,72 @@ Analogue: taken from the impact statement for the Banking Executive Accountabili
 | `nt-resource-financial-provisioning` | 1 | 'environmental (mining) licence, pay the annual levy into the Mining Remediation Fund.' (what) | 1 | up to $5,200 |
 | `act-point-of-consumption-tax` | 1 | 'erations tax on net ACT betting revenue each financial year.' (what) | 1 | up to $920 |
 
+## Laws read for the largest costs
+
+The laws behind the 40 largest exact costs (as ranked on 29 November 2026) were read for how often each requirement's recurring task is done, and each figure was checked against an impact analysis (phase 3 of the costing plan, E-704; `regulation-register/compliance-law-reading.json`). 8 laws set a frequency, which replaces the kind's default and makes the figure *calculated*; the rest set a continuing duty with no frequency, so their default stays, labelled *assumed*. 11 have an impact analysis; where its figure is comparable and differs materially, a costing card now carries it. New South Wales laws were not re-read (the register refuses automated requests), and Victorian and ACT laws are paraphrased (published all rights reserved). The full list, with each law's words and the impact analysis found, is in `docs/review/compliance_law_reading.csv`.
+
+| Requirement | The law | Times a year | Impact analysis | Cost a year now |
+|---|---|---:|---|---|
+| `cth-fair-work-employee-records` | Fair Work Act 2009, s 323(1)(c), with ss 535(1) and 536(1) (compilation read 30 November 2026) | 12 | No impact analysis of the record-keeping duty found. | $1.1 billion (calculated) |
+| `cth-gst-registration` | A New Tax System (Goods and Services Tax) Act 1999, ss 27-5 and 31-5(1) (compilation C2026C00081) | 4 | No impact analysis of GST as a whole (it predates the current framework). Published studies of GST compliance costs are still to be checked (plan tier 2). | $1 billion (calculated) |
+| `cth-income-tax` | Taxation Administration Act 1953, Schedule 1, s 45-50(1), with s 161(1) of the Income Tax Assessment Act 1936 | 4 | No impact analysis of the income tax system as a whole; it predates impact analysis. Published studies of tax compliance costs are still to be checked (plan tier 2). | $1 billion (calculated) |
+| `cth-fair-work-employment-terms` | Fair Work Act 2009, ss 44, 45 (compilation read 30 November 2026) | – | None found | $730 million (assumed) |
+| `cth-migration-work-rights` | Migration Act 1958, s 245AB(1)-(2) (compilation C2026C00461) | – | [Reform of employer sanctions: Regulation Impact Statement (2011)](https://oia.pmc.gov.au/published-impact-analyses-and-reports/sanctions-reform-employing-or-referring-illegal-workers): Not comparable: the RIS describes the compliance cost as the time to make a work entitlements check (an online check takes a few minutes) and to read guidance, but gives no total. | $730 million (assumed) |
+| `nsw-whs-primary-duty` | Work Health and Safety Act 2011 (NSW), s 19 (primary duty of care) | – | [National harmonisation of work health and safety regulations and codes of practice: Regulation Impact Statement (2011)](https://oia.pmc.gov.au/published-impact-analyses-and-reports/national-harmonisation-work-health-and-safety-regulations-and): Not comparable: the RIS costs the change to harmonised laws (it expects lower compliance costs, especially for businesses in several jurisdictions), not the total cost of the primary duty. | $670 million (assumed) |
+| `cth-single-touch-payroll` | Taxation Administration Act 1953, Schedule 1, s 389-5(1) (compilation read 30 November 2026), with s 323(1)(c) of the Fair Work Act 2009 | 12 | [Single Touch Payroll: Regulation Impact Statements (published 2016, and for small business employers 2019)](https://oia.pmc.gov.au/published-impact-analyses-and-reports/single-touch-payroll-small-business-employers): Not comparable: both RISs cost the change from the old reporting, which STP replaced, not STP's own cost. | $550 million (calculated) |
+| `qld-whs-primary-duty` | Work Health and Safety Act 2011 (Qld), s 19 (primary duty of care) | – | [National harmonisation of work health and safety regulations and codes of practice: Regulation Impact Statement (2011)](https://oia.pmc.gov.au/published-impact-analyses-and-reports/national-harmonisation-work-health-and-safety-regulations-and): Not comparable: the RIS costs the change to harmonised laws (it expects lower compliance costs, especially for businesses in several jurisdictions), not the total cost of the primary duty. | $380 million (assumed) |
+| `nsw-long-service-leave` | Long Service Leave Act 1955 (NSW), ss 4, 8 | – | None found | $260 million (assumed) |
+| `cth-sex-discrimination-positive-duty` | Sex Discrimination Act 1984, s 47C(1) (compilation C2025C00597) | – | [Fully implement the Respect@Work Report: package (impact analysis, 2022)](https://oia.pmc.gov.au/published-impact-analyses-and-reports/fully-implement-respect-work-report-package): Material: about a ninth of the register's assumed $2.0 billion. Card added (sourced). | $230 million (sourced) |
+| `wa-whs-primary-duty` | Work Health and Safety Act 2020 (WA), s 19 (primary duty of care) | – | [National harmonisation of work health and safety regulations and codes of practice: Regulation Impact Statement (2011)](https://oia.pmc.gov.au/published-impact-analyses-and-reports/national-harmonisation-work-health-and-safety-regulations-and): Not comparable: the RIS costs the change to harmonised laws (it expects lower compliance costs, especially for businesses in several jurisdictions), not the total cost of the primary duty. | $190 million (assumed) |
+| `vic-long-service-leave` | Long Service Leave Act 2018 (Vic), ss 6, 37 | – | None found | $180 million (assumed) |
+| `vic-whs-primary-duty` | Occupational Health and Safety Act 2004 (Vic), s 21 | – | No impact analysis found; Victoria's own impact statements were not searched. | $180 million (assumed) |
+| `qld-long-service-leave` | Industrial Relations Act 2016 (Qld), ss 95-111 | – | None found | $150 million (assumed) |
+| `cth-right-to-disconnect` | Fair Work Act 2009, s 333M(1) (compilation read 30 November 2026) | – | None found: the right was added by Senate amendment to the Closing Loopholes No. 2 Bill, and the OIA lists no impact analysis of it. | $140 million (assumed) |
+| `cth-building-energy-efficiency-disclosure` | Building Energy Efficiency Disclosure Act 2010, s 13(3) (compilation C2024C00453) | 1 | None found on the OIA site for the disclosure program itself (its 2010 RIS is not listed); the commercial building RISs listed cost the construction code's energy efficiency standards. | $130 million (calculated) |
+| `sa-whs-primary-duty` | Work Health and Safety Act 2012 (SA), s 19 (primary duty of care) | – | [National harmonisation of work health and safety regulations and codes of practice: Regulation Impact Statement (2011)](https://oia.pmc.gov.au/published-impact-analyses-and-reports/national-harmonisation-work-health-and-safety-regulations-and): Not comparable: the RIS costs the change to harmonised laws (it expects lower compliance costs, especially for businesses in several jurisdictions), not the total cost of the primary duty. | $120 million (assumed) |
+| `cth-privacy-health-service-providers` | Privacy Act 1988, ss 6D(4)(b), 15 | – | None found | $120 million (assumed) |
+| `cth-award-ma000020` | Building and Construction General On-site Award 2020, cl 4 (coverage); Fair Work Act 2009 s 45 | – | None found for the award itself; modern awards are made by the Fair Work Commission, not by a regulation that needs an impact analysis. | $91 million (assumed) |
+| `wa-long-service-leave` | Long Service Leave Act 1958 (WA), ss 8, 26 | – | None found | $69 million (assumed) |
+| `nsw-workers-compensation-insurance` | Workers Compensation Act 1987 (NSW), s 155 | – | None found | $65 million (assumed) |
+| `cth-payg-withholding-registration` | Taxation Administration Act 1953, Schedule 1, s 16-140 | – | None found | $55 million (assumed) |
+| `cth-award-ma000034` | Nurses Award 2020, cl 4 (coverage); Fair Work Act 2009 s 45 | – | None found for the award itself; modern awards are made by the Fair Work Commission, not by a regulation that needs an impact analysis. | $48 million (assumed) |
+| `cth-award-ma000027` | Health Professionals and Support Services Award 2020, cl 4 (coverage); Fair Work Act 2009 s 45 | – | None found for the award itself; modern awards are made by the Fair Work Commission, not by a regulation that needs an impact analysis. | $47 million (assumed) |
+| `cth-award-ma000004` | General Retail Industry Award 2020, cl 4 (coverage); Fair Work Act 2009 s 45 | – | None found for the award itself; modern awards are made by the Fair Work Commission, not by a regulation that needs an impact analysis. | $46 million (assumed) |
+| `vic-workers-compensation-insurance` | Workplace Injury Rehabilitation and Compensation Act 2013 (Vic), s 434 | – | None found | $46 million (assumed) |
+| `cth-paid-parental-leave-employer` | Paid Parental Leave Act 2010, s 72(1) (compilation C2026C00425) | – | [Paid parental leave: remove mandatory employer role: Regulation Impact Statement (published 2014)](https://oia.pmc.gov.au/published-impact-analyses-and-reports/removing-mandatory-employer-role-current-paid-parental-leave): Material: the register's assumed figure was $728 million, counting every employer every year. Card added (sourced): the RIS's figure is the cost of the employer role, which is still in the Act (s 72). | $44 million (sourced) |
+| `sa-long-service-leave` | Long Service Leave Act 1987 (SA), ss 5, 10 | – | None found | $40 million (assumed) |
+| `qld-workers-compensation-insurance` | Workers’ Compensation and Rehabilitation Act 2003 (Qld), ss 48, 54 | – | None found | $36 million (assumed) |
+| `tas-whs-primary-duty` | Work Health and Safety Act 2012 (Tas), s 19 (primary duty of care) | – | [National harmonisation of work health and safety regulations and codes of practice: Regulation Impact Statement (2011)](https://oia.pmc.gov.au/published-impact-analyses-and-reports/national-harmonisation-work-health-and-safety-regulations-and): Not comparable: the RIS costs the change to harmonised laws (it expects lower compliance costs, especially for businesses in several jurisdictions), not the total cost of the primary duty. | $32 million (assumed) |
+| `cth-award-ma000119` | Restaurant Industry Award 2020, cl 4 (coverage); Fair Work Act 2009 s 45 | – | None found for the award itself; modern awards are made by the Fair Work Commission, not by a regulation that needs an impact analysis. | $32 million (assumed) |
+| `cth-award-ma000084` | Storage Services and Wholesale Award 2020, cl 4 (coverage); Fair Work Act 2009 s 45 | – | None found for the award itself; modern awards are made by the Fair Work Commission, not by a regulation that needs an impact analysis. | $29 million (assumed) |
+| `cth-award-ma000019` | Banking, Finance and Insurance Award 2020, cl 4 (coverage); Fair Work Act 2009 s 45 | – | None found for the award itself; modern awards are made by the Fair Work Commission, not by a regulation that needs an impact analysis. | $28 million (assumed) |
+| `act-whs-primary-duty` | Work Health and Safety Act 2011 (ACT), s 19 (primary duty of care) | – | [National harmonisation of work health and safety regulations and codes of practice: Regulation Impact Statement (2011)](https://oia.pmc.gov.au/published-impact-analyses-and-reports/national-harmonisation-work-health-and-safety-regulations-and): Not comparable: the RIS costs the change to harmonised laws (it expects lower compliance costs, especially for businesses in several jurisdictions), not the total cost of the primary duty. | $27 million (assumed) |
+| `nsw-retail-trading-hours` | Retail Trading Act 2008 (NSW), ss 4, 5 | – | None found | $27 million (assumed) |
+| `vic-retail-trading-hours` | Shop Trading Reform Act 1996 (Vic), ss 3, 5 | – | None found | $25 million (assumed) |
+| `cth-award-ma000089` | Vehicle Repair, Services and Retail Award 2020, cl 4 (coverage); Fair Work Act 2009 s 45 | – | None found for the award itself; modern awards are made by the Fair Work Commission, not by a regulation that needs an impact analysis. | $25 million (assumed) |
+| `cth-payment-times-reporting` | Payment Times Reporting Act 2020, s 8(1) (compilation C2025C00133) | 2 | [Payment Times Reporting Scheme: Regulation Impact Statement (2020)](https://oia.pmc.gov.au/published-impact-analyses-and-reports/payment-times-reporting-scheme): Material: the register's assumed figure ($2.0 billion) counted every business; the RIS's is about 1% of it. Card added (sourced). | $23 million (sourced) |
+| `cth-child-support-employer-deductions` | Child Support (Registration and Collection) Act 1988, s 47(1) (compilation C2026C00287) | 12 | None found | Not counted |
+| `cth-fringe-benefits-tax` | Fringe Benefits Tax Assessment Act 1986, s 68 (compilation C2026C00332) | 1 | No impact analysis of FBT as a whole (it predates impact analysis); later RISs cost single changes (car fringe benefits, meal entertainment caps). | Not counted |
+
 ## Totals
 
-Of 1,667 requirements, 977 are costed: 382 exactly and 595 as upper bounds. 182 are not counted because their upper bound covers a quarter or more of their jurisdiction's businesses, and 508 are councils' rules or of kind other.
+Of 1,667 requirements, 975 are costed: 380 exactly and 595 as upper bounds. 184 are not counted because their upper bound covers a quarter or more of their jurisdiction's businesses, and 508 are councils' rules or of kind other.
 
 | | Low | Central | High |
 |---|---|---|---|
-| Commonwealth requirements, counted exactly | $3 billion | $11 billion | $35 billion |
+| Commonwealth requirements, counted exactly | $2.1 billion | $6.5 billion | $18 billion |
 | State and territory requirements, counted exactly | $770 million | $2.8 billion | $6.9 billion |
-| **All requirements counted exactly** | $3.8 billion | **$14 billion** | $42 billion |
+| **All requirements counted exactly** | $2.8 billion | **$9.3 billion** | $25 billion |
 | Upper bounds, apart (up to) | $700 million | $2.3 billion | $7.4 billion |
 
 How the exact total is evidenced:
 
 | Evidence | Requirements counted exactly | Exact total (central) |
 |---|---:|---:|
-| Sourced | 0 | $0 (0.0%) |
-| Analogue | 1 | $25 million (0.2%) |
-| Calculated | 2 | $2 billion (14.5%) |
-| Assumed | 379 | $12 billion (85.3%) |
+| Sourced | 3 | $290 million (3.1%) |
+| Analogue | 1 | $25 million (0.3%) |
+| Calculated | 6 | $3.8 billion (40.7%) |
+| Assumed | 370 | $5.2 billion (55.8%) |
 
 The total is a sum of assumed paperwork time, not an estimate of the burden of regulation. It leaves out substantive compliance costs, the rules not counted, and every law not yet on the register (Victoria has only 32 requirements so far). State totals are not compared, because each state's law is recorded to a different extent.
 
@@ -131,26 +214,26 @@ The total is a sum of assumed paperwork time, not an estimate of the burden of r
 
 | Requirement | Kind | Businesses bound | Working (central) | Range |
 |---|---|---|---|---|
-| `cth-payment-times-reporting`: Report payment times to small business suppliers | reporting | 2,726,420 (every business) | 8 hours × $91.54 × 2,726,420 businesses = $2 billion | $500 million to $10 billion |
-| `cth-sex-discrimination-positive-duty`: Take measures to eliminate sex discrimination and sexual harassment at work | standard | 2,726,420 (every business) | 8 hours × $91.54 × 2,726,420 businesses = $2 billion | $500 million to $5 billion |
 | `cth-fair-work-employee-records`: Keep employee records for 7 years | record-keeping | 993,931 (employing businesses) | 12 hours × $91.54 × 993,931 businesses = $1.1 billion | $450 million to $2.4 billion |
+| `cth-gst-registration`: Register for GST | registration | 2,726,420 (every business) | 1 hour × $91.54 × 436,644 new businesses a year + 4 hours × $91.54 × 2,726,420 businesses = $1 billion | $270 million to $3.1 billion |
 | `cth-income-tax`: Pay income tax | tax-or-levy | 2,726,420 (every business) | 4 hours × $91.54 × 2,726,420 businesses = $1 billion | $250 million to $3 billion |
 | `cth-fair-work-employment-terms`: Meet the National Employment Standards and award terms | standard | 993,931 (employing businesses) | 8 hours × $91.54 × 993,931 businesses = $730 million | $180 million to $1.8 billion |
 | `cth-migration-work-rights`: Employ only people allowed to work in Australia | standard | 993,931 (employing businesses) | 8 hours × $91.54 × 993,931 businesses = $730 million | $180 million to $1.8 billion |
-| `cth-paid-parental-leave-employer`: Pay government-funded parental leave to eligible employees | standard | 993,931 (employing businesses) | 8 hours × $91.54 × 993,931 businesses = $730 million | $180 million to $1.8 billion |
-| `cth-single-touch-payroll`: Report payroll to the ATO each payday (Single Touch Payroll) | reporting | 993,931 (employing businesses) | 8 hours × $91.54 × 993,931 businesses = $730 million | $180 million to $3.6 billion |
 | `nsw-whs-primary-duty`: Meet the primary duty of care for health and safety | standard | 916,110 (every business) | 8 hours × $91.54 × 916,110 businesses = $670 million | $170 million to $1.7 billion |
+| `cth-single-touch-payroll`: Report payroll to the ATO each payday (Single Touch Payroll) | reporting | 993,931 (employing businesses) | 6 hours × $91.54 × 993,931 businesses = $550 million | $270 million to $2.2 billion |
 | `qld-whs-primary-duty`: Meet the primary duty of care for health and safety | standard | 523,770 (every business) | 8 hours × $91.54 × 523,770 businesses = $380 million | $96 million to $960 million |
-| `cth-child-support-employer-deductions`: Deduct child support from an employee's pay when notified | tax-or-levy | 993,931 (employing businesses) | 4 hours × $91.54 × 993,931 businesses = $360 million | $91 million to $1.1 billion |
-| `cth-fringe-benefits-tax`: Pay fringe benefits tax on benefits given to employees | tax-or-levy | 993,931 (employing businesses) | 4 hours × $91.54 × 993,931 businesses = $360 million | $91 million to $1.1 billion |
 | `nsw-long-service-leave`: Give employees long service leave | standard | 355,966 (employing businesses) | 8 hours × $91.54 × 355,966 businesses = $260 million | $65 million to $650 million |
+| `cth-sex-discrimination-positive-duty`: Take measures to eliminate sex discrimination and sexual harassment at work | standard | 2,726,420 (every business) | 0.9071 hours × $91.54 × 2,726,420 businesses = $230 million | $110 million to $450 million |
 | `wa-whs-primary-duty`: Meet the primary duty of care for health and safety | standard | 266,109 (every business) | 8 hours × $91.54 × 266,109 businesses = $190 million | $49 million to $490 million |
 | `vic-long-service-leave`: Give employees long service leave | standard | 250,001 (employing businesses) | 8 hours × $91.54 × 250,001 businesses = $180 million | $46 million to $460 million |
 | `vic-whs-primary-duty`: Meet the employer's general health and safety duty | standard | 250,001 (employing businesses) | 8 hours × $91.54 × 250,001 businesses = $180 million | $46 million to $460 million |
-| `cth-gst-registration`: Register for GST | registration | 2,726,420 (every business) | 1 hour × $91.54 × 436,644 new businesses a year + 0.5 hours × $91.54 × 2,726,420 businesses = $160 million | $82 million to $370 million |
 | `qld-long-service-leave`: Give employees long service leave | standard | 199,206 (employing businesses) | 8 hours × $91.54 × 199,206 businesses = $150 million | $36 million to $360 million |
 | `cth-right-to-disconnect`: Respect employees' right to refuse out-of-hours contact | standard | 189,246 (employing businesses) | 8 hours × $91.54 × 189,246 businesses = $140 million | $35 million to $350 million |
 | `cth-building-energy-efficiency-disclosure`: Disclose energy efficiency when selling or leasing large office space | reporting | 172,108 (every business) | 8 hours × $91.54 × 172,108 businesses = $130 million | $32 million to $630 million |
+| `sa-whs-primary-duty`: Meet the primary duty of care for health and safety | standard | 168,545 (every business) | 8 hours × $91.54 × 168,545 businesses = $120 million | $31 million to $310 million |
+| `cth-privacy-health-service-providers`: Comply with the Australian Privacy Principles (health services, any size) | standard | 168,009 (every business) | 8 hours × $91.54 × 168,009 businesses = $120 million | $31 million to $310 million |
+| `cth-award-ma000020`: Employ staff under the Building and Construction General On-site Award 2020 | standard | 124,693 (employing businesses) | 8 hours × $91.54 × 124,693 businesses = $91 million | $23 million to $230 million |
+| `wa-long-service-leave`: Give employees long service leave | standard | 94,117 (employing businesses) | 8 hours × $91.54 × 94,117 businesses = $69 million | $17 million to $170 million |
 
 ## A sample to check
 
@@ -158,26 +241,26 @@ The total is a sum of assumed paperwork time, not an estimate of the burden of r
 
 | Requirement | Hours from | Businesses bound | Working (central) | Upper bound? |
 |---|---|---|---|---|
+| `act-gas-appliance-approval`: Sell or connect only approved gas appliances | kind | 182 (every business) | 8 hours × $91.54 × 182 businesses = $130,000 | up to: it binds only the businesses doing some activity, and the whole industry is counted |
 | `act-home-warranty-insurance`: Insure residential building work (home warranty) | kind | 4,212 (every business) | 2 hours × $91.54 × 4,212 businesses = $770,000 | up to: it binds only the businesses doing some activity, and the whole industry is counted |
 | `cth-antarctic-activity-authorisation`: Be authorised before carrying on activities in the Antarctic | kind | 10,792 (every business) | 10 hours × $91.54 × 10,792 businesses = $9.9 million | up to: it binds only the businesses doing some activity, and the whole industry is counted |
 | `cth-award-ma000058`: Employ staff under the Registered and Licensed Clubs Award 2020 | kind | 2,742 (employing businesses) | 8 hours × $91.54 × 2,742 businesses = $2 million | no |
 | `cth-award-ma000074`: Employ staff under the Poultry Processing Award 2020 | kind | 128 (employing businesses) | 8 hours × $91.54 × 128 businesses = $94,000 | no |
 | `cth-award-ma000079`: Employ staff under the Architects Award 2020 | kind | 6,352 (employing businesses) | 8 hours × $91.54 × 6,352 businesses = $4.7 million | no |
-| `cth-fair-work-employment-terms`: Meet the National Employment Standards and award terms | kind | 993,931 (employing businesses) | 8 hours × $91.54 × 993,931 businesses = $730 million | no |
-| `cth-interactive-wagering-cost-recovery-levy`: Pay the interactive wagering cost recovery levy | kind | 681 (every business) | 4 hours × $91.54 × 681 businesses = $250,000 | up to: it binds only the businesses doing some activity, and the whole industry is counted |
-| `cth-marine-navigation-levy`: Pay the marine navigation levy on sea-going ships | kind | 721 (every business) | 4 hours × $91.54 × 721 businesses = $260,000 | up to: it binds only the businesses doing some activity, and the whole industry is counted |
-| `cth-nuclear-material-permit`: Hold a permit to possess nuclear material | kind | 9,726 (every business) | 4 hours × $91.54 × 1,643 new businesses a year + 1 hour × $91.54 × 9,726 businesses = $1.5 million | up to: it binds only the businesses doing some activity, and the whole industry is counted |
-| `cth-radiocommunications-licence`: Operate radiocommunications devices only under a licence | kind | 2,481 (every business) | 4 hours × $91.54 × 369 new businesses a year + 1 hour × $91.54 × 2,481 businesses = $360,000 | up to: it binds only the businesses doing some activity, and the whole industry is counted |
-| `nsw-forest-practices-plan`: Have an approved private native forestry plan | kind | 1,023 (every business) | 10 hours × $91.54 × 1,023 businesses = $940,000 | up to: it binds only the businesses doing some activity, and the whole industry is counted |
-| `nsw-whs-primary-duty`: Meet the primary duty of care for health and safety | kind | 916,110 (every business) | 8 hours × $91.54 × 916,110 businesses = $670 million | no |
-| `nt-workers-compensation-insurance`: Insure workers for workers' compensation | kind | 6,887 (employing businesses) | 2 hours × $91.54 × 6,887 businesses = $1.3 million | no |
-| `qld-inbound-tour-operator-registration`: Register as an inbound tour operator | kind | 1,715 (every business) | 1 hour × $91.54 × 285 new businesses a year + 0.5 hours × $91.54 × 1,715 businesses = $100,000 | up to: it binds only the businesses doing some activity, and the whole industry is counted |
-| `tas-long-service-leave`: Give employees long service leave | kind | 17,131 (employing businesses) | 8 hours × $91.54 × 17,131 businesses = $13 million | no |
-| `tas-racecourse-licence`: Hold race meetings only on a registered racecourse | kind | 0 (every business) | 1 hour × $91.54 × 0 new businesses a year + 0.5 hours × $91.54 × 0 businesses = $0 | no |
-| `vic-exploration-licence`: Hold an exploration licence | kind | 233 (every business) | 4 hours × $91.54 × 24 new businesses a year + 1 hour × $91.54 × 233 businesses = $30,000 | no |
-| `wa-plumbing-licence`: Hold a plumbing licence | licence | 3,045 (every business) | 4 hours × $91.54 × 464 new businesses a year + 0.333333 hours × $91.54 × 3,045 businesses = $260,000 | no |
-| `wa-teacher-accreditation-employer`: Employ only registered teachers | kind | 201 (every business) | 8 hours × $91.54 × 201 businesses = $150,000 | no |
-| `wa-workers-compensation-insurance`: Insure workers for workers' compensation | kind | 94,117 (employing businesses) | 2 hours × $91.54 × 94,117 businesses = $17 million | no |
+| `cth-financial-accountability-regime`: Meet the Financial Accountability Regime obligations | override | 329 (accountable entities APRA regulates, 31 March 2026) | 843.1 hours × $91.54 × 329 businesses = $25 million | no |
+| `cth-labour-hire-protected-rate`: Pay labour hire workers at least the host's rate when an order applies | kind | 22,869 (every business) | 8 hours × $91.54 × 22,869 businesses = $17 million | up to: it binds only the businesses doing some activity, and the whole industry is counted |
+| `cth-marriage-celebrant-registration`: Register as a marriage celebrant | kind | 20,192 (every business) | 1 hour × $91.54 × 4,465 new businesses a year + 0.5 hours × $91.54 × 20,192 businesses = $1.3 million | up to: it binds only the businesses doing some activity, and the whole industry is counted |
+| `cth-offshore-minerals-licence`: Hold a licence to explore for or recover minerals offshore | kind | 3,264 (every business) | 4 hours × $91.54 × 326 new businesses a year + 1 hour × $91.54 × 3,264 businesses = $420,000 | up to: it binds only the businesses doing some activity, and the whole industry is counted |
+| `cth-regional-broadband-scheme-charge`: Pay the regional broadband scheme charge | kind | 1,461 (every business) | 4 hours × $91.54 × 1,461 businesses = $530,000 | up to: it binds only the businesses doing some activity, and the whole industry is counted |
+| `nsw-fuel-price-reporting`: Report fuel prices to the price reporting system | kind | 1,465 (every business) | 8 hours × $91.54 × 1,465 businesses = $1.1 million | up to: it binds only the businesses doing some activity, and the whole industry is counted |
+| `nsw-workers-compensation-insurance`: Insure workers for workers' compensation | kind | 355,966 (employing businesses) | 2 hours × $91.54 × 355,966 businesses = $65 million | no |
+| `qld-aerial-chemical-distribution-licence`: Distribute agricultural chemicals from the air only under licence | kind | 3,975 (every business) | 4 hours × $91.54 × 616 new businesses a year + 1 hour × $91.54 × 3,975 businesses = $590,000 | up to: it binds only the businesses doing some activity, and the whole industry is counted |
+| `qld-insurance-duty-payment`: Pay insurance duty on premiums (insurers) | kind | 1,070 (every business) | 4 hours × $91.54 × 1,070 businesses = $390,000 | no |
+| `tas-motor-dealer-licence`: Hold a motor vehicle trader licence | licence | 97 (every business) | 4 hours × $91.54 × 10 new businesses a year + 0.333333 hours × $91.54 × 97 businesses = $6,600 | no |
+| `tas-recreation-area-commercial-permit`: Hold a business licence to trade in national parks and reserves | kind | 210 (every business) | 4 hours × $91.54 × 32 new businesses a year + 1 hour × $91.54 × 210 businesses = $31,000 | up to: it binds only the businesses doing some activity, and the whole industry is counted |
+| `vic-food-safety-supervisor`: Appoint a food safety supervisor | kind | 32,983 (every business) | 8 hours × $91.54 × 32,983 businesses = $24 million | up to: it binds only the businesses doing some activity, and the whole industry is counted |
+| `wa-poisons-wholesale-authority`: Hold a licence to manufacture or supply medicines and poisons | kind | 181 (every business) | 4 hours × $91.54 × 23 new businesses a year + 1 hour × $91.54 × 181 businesses = $25,000 | up to: it binds only the businesses doing some activity, and the whole industry is counted |
+| `wa-tow-truck-operator-licence`: Hold a towing business authorisation | kind | 7,143 (every business) | 4 hours × $91.54 × 1,502 new businesses a year + 1 hour × $91.54 × 7,143 businesses = $1.2 million | up to: it binds only the businesses doing some activity, and the whole industry is counted |
 
 ## Rules not counted because their upper bound is too wide
 
@@ -218,6 +301,7 @@ The total is a sum of assumed paperwork time, not an estimate of the burden of r
 | `cth-award-ma000117`: Employ staff under the Mannequins and Models Award 2020 | Not counted: it binds only some businesses (it binds only the businesses doing some activity, and the whole industry is counted), across industries holding 36% of the businesses in its jurisdiction, so the ABS counts can't say how many it binds. |
 | `cth-business-name-registration`: Register a business name | Not counted: it binds only some businesses (it binds only the businesses doing some activity, and the whole industry is counted), across industries holding 100% of the businesses in its jurisdiction, so the ABS counts can't say how many it binds. |
 | `cth-catsi-corporation-reporting`: Prepare and lodge a general report each year (CATSI corporations) | Not counted: it binds only some businesses (it binds only the businesses doing some activity, and the whole industry is counted), across industries holding 100% of the businesses in its jurisdiction, so the ABS counts can't say how many it binds. |
+| `cth-child-support-employer-deductions`: Deduct child support from an employee's pay when notified | Not counted: it binds only some businesses (it binds only the businesses doing some activity, and the whole industry is counted), across industries holding 36% of the businesses in its jurisdiction, so the ABS counts can't say how many it binds. |
 | `cth-customs-duty`: Pay customs duty on imported goods | Not counted: it binds only some businesses (it binds only the businesses doing some activity, and the whole industry is counted), across industries holding 100% of the businesses in its jurisdiction, so the ABS counts can't say how many it binds. |
 | `cth-do-not-call-register`: Do not make telemarketing calls to numbers on the Do Not Call Register | Not counted: it binds only some businesses (it binds only the businesses doing some activity, and the whole industry is counted), across industries holding 100% of the businesses in its jurisdiction, so the ABS counts can't say how many it binds. |
 | `cth-domestic-minimum-tax`: Pay domestic minimum tax (large multinational groups) | Not counted: it binds only some businesses (it binds only the businesses doing some activity, and the whole industry is counted), across industries holding 100% of the businesses in its jurisdiction, so the ABS counts can't say how many it binds. |
@@ -225,6 +309,7 @@ The total is a sum of assumed paperwork time, not an estimate of the burden of r
 | `cth-false-trade-descriptions-imports`: Do not import goods with a false trade description | Not counted: it binds only some businesses (it binds only the businesses doing some activity, and the whole industry is counted), across industries holding 100% of the businesses in its jurisdiction, so the ABS counts can't say how many it binds. |
 | `cth-foreign-investment-notification`: Notify the Treasurer before notifiable foreign investment actions | Not counted: it binds only some businesses (it binds only the businesses doing some activity, and the whole industry is counted), across industries holding 100% of the businesses in its jurisdiction, so the ABS counts can't say how many it binds. |
 | `cth-franchising-code`: Give prospective franchisees the Franchising Code's documents before entering into a franchise | Not counted: it binds only some businesses (it binds only the businesses doing some activity, and the whole industry is counted), across industries holding 100% of the businesses in its jurisdiction, so the ABS counts can't say how many it binds. |
+| `cth-fringe-benefits-tax`: Pay fringe benefits tax on benefits given to employees | Not counted: it binds only some businesses (it binds only the businesses doing some activity, and the whole industry is counted), across industries holding 36% of the businesses in its jurisdiction, so the ABS counts can't say how many it binds. |
 | `cth-import-entry`: Lodge an import declaration for imports over $1,000 | Not counted: it binds only some businesses (it binds only the businesses doing some activity, and the whole industry is counted), across industries holding 100% of the businesses in its jurisdiction, so the ABS counts can't say how many it binds. |
 | `cth-modern-slavery-statement`: Give a modern slavery statement | Not counted: it binds only some businesses (it binds only businesses above a size threshold the ABS size bands can't pin down), across industries holding 100% of the businesses in its jurisdiction, so the ABS counts can't say how many it binds. |
 | `cth-nger-reporting`: Register and report greenhouse emissions and energy above the NGER thresholds | Not counted: it binds only some businesses (it binds only the businesses doing some activity, and the whole industry is counted), across industries holding 100% of the businesses in its jurisdiction, so the ABS counts can't say how many it binds. |
@@ -368,7 +453,7 @@ The total is a sum of assumed paperwork time, not an estimate of the burden of r
 
 ## Known coding gaps that move a figure
 
-- `cth-payment-times-reporting` binds only large businesses ("reporting entities"), but its triggers carry no revenue threshold, so it is counted at every business. Adding its threshold, with a quote, would make it an upper bound.
+- Several of the largest costs count every employer although the law binds only some: a work rights check binds employers hiring non-citizens, and the child support and fringe benefits tax duties now carry that condition and are not counted until a regulator's count is found (plan phase 4).
 - A turnover or revenue threshold above GST's $75,000 can't be counted from employment size bands. The ABS publishes counts by turnover band too; adding them would tighten these upper bounds.
 
 ## Files
