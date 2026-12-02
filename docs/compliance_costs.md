@@ -37,7 +37,7 @@ In a steady state every entrant pays the start-up hours once, so this is the fra
 | Kind | Requirements | Costed | Task costed | Hours to start | Hours each year | Basis |
 |---|---:|---:|---|---|---|---|
 | Register | 136 | 128 | Register, then keep the details up to date | 1 (0.5 to 3) | 0.5 (0.25 to 1) | Assumed: most registrations are a short online form; updating details is occasional. |
-| Hold a licence, permit or accreditation | 943 | 418 | Apply for the licence, then renew it | 4 (2 to 8) | 1 (0.5 to 2) | Assumed, as for the licence costs (E-175): an application means gathering identity, qualification and insurance documents and completing the form; a renewal, taken as yearly, is mostly an online payment. |
+| Hold a licence, permit or accreditation | 943 | 419 | Apply for the licence, then renew it | 4 (2 to 8) | 1 (0.5 to 2) | Assumed, as for the licence costs (E-175): an application means gathering identity, qualification and insurance documents and completing the form; a renewal, taken as yearly, is mostly an online payment. |
 | Get an approval for premises, a project or a product | 68 | 47 | Prepare and lodge an application for approval | 0 (0 to 0) | 10 (4 to 40) | Assumed: an approval is sought for each project, premises or product, so it is counted as one application a year for each business bound. Plans, reports and fees paid to consultants are not counted. |
 | Notify a regulator | 22 | 9 | Notify the regulator | 0 (0 to 0) | 0.5 (0.25 to 2) | Assumed: one notice a year, mostly a short form. |
 | Pay a tax, levy or fee | 90 | 69 | Work out and pay the tax, levy or fee (the time, not the amount) | 0 (0 to 0) | 4 (1 to 12) | Assumed: from one yearly payment to a monthly or quarterly return. The amount paid is a transfer to government and is left out (Regulatory Burden Measurement Framework, p. 4). |
@@ -105,7 +105,7 @@ Sourced: Treasury's Policy Impact Analysis for climate-related financial disclos
 
 ## Counts from regulators
 
-7 requirements take the number of entities they bind from a regulator's register, return statistics or report, in place of the ABS business counts (phase 4 of the costing plan, E-705; `regulation-register/compliance-counts.json`). Each was withheld before, because the ABS counts could give only an upper bound over a quarter or more of the economy; with a count it is counted exactly. The hours are unchanged: the kind's, or the frequency its law or its own words set. New entities are the source's figure where it gives one, or else the count × the ABS entry rate in the rule's classes. Counts from open data files are recounted by `alicia/scripts/regulator_counts.py`.
+8 requirements take the number of entities they bind from a regulator's register, return statistics or report, in place of the ABS business counts (phase 4 of the costing plan, E-705; `regulation-register/compliance-counts.json`). Each was withheld before, because the ABS counts could give only an upper bound over a quarter or more of the economy; with a count it is counted exactly. The hours are unchanged: the kind's, or the frequency its law or its own words set. New entities are the source's figure where it gives one, or else the count × the ABS entry rate in the rule's classes. Counts from open data files are recounted by `alicia/scripts/regulator_counts.py`.
 
 | Requirement | Entities counted | New a year | Source | Cost a year (central) |
 |---|---|---:|---|---|
@@ -116,6 +116,7 @@ Sourced: Treasury's Policy Impact Analysis for climate-related financial disclos
 | `cth-catsi-corporation-reporting` | 2,967 Aboriginal and Torres Strait Islander corporations registered, 8 November 2026 | 475 | Office of the Registrar of Indigenous Corporations (data.gov.au, CC BY 3.0 AU), [Aboriginal and Torres Strait Islander Corporations (ORIC), 8 November 2026 dataset](https://data.gov.au/data/dataset/aboriginal-and-torres-strait-islander-corporations-oric), Rows with Status Reason 'Registered' (1,890 small, 782 medium, 295 large) | $2.2 million (calculated hours) |
 | `cth-foreign-investment-notification` | 1,473 commercial foreign investment proposals decided or withdrawn, 2023-24 | 236 | The Treasury (Foreign Investment Review Board), [Quarterly report on foreign investment, 1 April to 30 June 2024](https://foreigninvestment.gov.au/sites/foreigninvestment.gov.au/files/2024-10/quarterly-report-apr-jun-2024_0.pdf), Table 1, Commercial, 2023-24: approved 1,224 (472 with conditions, 752 without) and withdrawn 249 | $1.3 million (assumed hours) |
 | `cth-nger-reporting` | 890 controlling corporations registered under the NGER Act, 2024-25 reporting year | 143 | Clean Energy Regulator, [National Greenhouse and Energy Register 2024-25](https://cer.gov.au/markets/reports-and-data/nger-reporting-data-and-registers/national-greenhouse-and-energy-register-2024-25), Controlling corporations registered under the NGER Act (including Reporting Transfer Certificate holders) | $650,000 (calculated hours) |
+| `qld-environment-protection-licence` | 3,588 environmental authorities for prescribed environmentally relevant activities in force in Queensland, September 2026 | 563 | Queensland Department of the Environment, Tourism, Science and Innovation (data.gov.au, CC BY 4.0), [Environmental authorities register](https://data.gov.au/data/dataset/environmental-authorities), ea-register.xlsx: Permit Type 'Prescribed ERA', Status 'Granted' (3,588 authorities held by 2,733 holders) | $530,000 (assumed hours) |
 
 Notes on each count:
 
@@ -126,6 +127,7 @@ Notes on each count:
 - `cth-fringe-benefits-tax`: Returns processed by 31 October 2025, so not complete. Industries are ATO broad industries, matched to ANZSIC divisions and spread over each division's classes by ABS business counts. Not counted: 70,845 returns with no tax payable (no industry given) and 105 Australian Government departments. Since E-704 the rule binds only employers with a fringe benefits taxable amount, which these returns are.
 - `cth-modern-slavery-statement`: A count of statements, not entities: a joint statement covers several reporting entities in a group but is prepared once, so the statement is the unit of work. Voluntary statements are left out. The register publishes non-compliant statements too.
 - `cth-nger-reporting`: Includes Reporting Transfer Certificate holders and corporations registered that did not meet a threshold in the year. Spread over the classes the register gives the rule, by ABS business counts.
+- `qld-environment-protection-licence`: A count of authorities, not businesses: 2,733 holders hold the 3,588, and each authority is kept up to date on its own. Resource activities (mining, petroleum and gas: 4,642 granted) are left out, as they are licensed under the resources laws the register records apart. ERAs devolved to councils are not on the state register, so the count understates. The register's industry for each authority is matched to the ANZSIC division it mostly falls in.
 
 ## Frequencies read from the register
 
@@ -229,7 +231,7 @@ The laws behind the 40 largest exact costs (as ranked on 29 November 2026) were 
 
 ## Totals
 
-Of 1,667 requirements, 983 are costed: 388 exactly and 595 as upper bounds. 176 are not counted because their upper bound covers a quarter or more of their jurisdiction's businesses, and 508 are councils' rules or of kind other.
+Of 1,667 requirements, 984 are costed: 389 exactly and 595 as upper bounds. 175 are not counted because their upper bound covers a quarter or more of their jurisdiction's businesses, and 508 are councils' rules or of kind other.
 
 | | Low | Central | High |
 |---|---|---|---|
@@ -245,7 +247,7 @@ How the exact total is evidenced:
 | Sourced | 4 | $1.4 billion (13.1%) |
 | Analogue | 1 | $25 million (0.2%) |
 | Calculated | 11 | $4.2 billion (37.7%) |
-| Assumed | 372 | $5.4 billion (48.9%) |
+| Assumed | 373 | $5.4 billion (48.9%) |
 
 The total is a sum of assumed paperwork time, not an estimate of the burden of regulation. It leaves out substantive compliance costs, the rules not counted, and every law not yet on the register (Victoria has only 32 requirements so far). State totals are not compared, because each state's law is recorded to a different extent.
 
@@ -293,13 +295,13 @@ The total is a sum of assumed paperwork time, not an estimate of the burden of r
 | `nsw-exclusive-totalizator-licence`: Run an off-course totalizator only under the TAB's exclusive licence | kind | 230 (every business) | 4 hours × $91.54 × 28 new businesses a year + 1 hour × $91.54 × 230 businesses = $31,000 | up to: it binds only the businesses doing some activity, and the whole industry is counted |
 | `nsw-transfer-duty`: Pay transfer (stamp) duty when buying land or other dutiable property | kind | 61,720 (every business) | 4 hours × $91.54 × 61,720 businesses = $23 million | up to: it binds only the businesses doing some activity, and the whole industry is counted |
 | `nt-tobacco-retail-notification`: Hold a tobacco retail licence | kind | 316 (every business) | 4 hours × $91.54 × 37 new businesses a year + 1 hour × $91.54 × 316 businesses = $42,000 | up to: it binds only the businesses doing some activity, and the whole industry is counted |
-| `qld-gaming-machine-tax`: Pay gaming machine tax | tasks | 1,818 (every business) | 12 hours × $91.54 × 1,818 businesses = $2 million | up to: it binds only the businesses doing some activity, and the whole industry is counted |
-| `tas-industrial-hemp-licence`: Hold a licence to grow or process industrial hemp | kind | 52 (every business) | 4 hours × $91.54 × 0 new businesses a year + 1 hour × $91.54 × 52 businesses = $4,800 | up to: it binds only the businesses doing some activity, and the whole industry is counted |
-| `tas-poisons-wholesale-authority`: Be authorised to wholesale medicines and poisons | kind | 18 (every business) | 4 hours × $91.54 × 0 new businesses a year + 1 hour × $91.54 × 18 businesses = $1,600 | up to: it binds only the businesses doing some activity, and the whole industry is counted |
-| `tas-whs-primary-duty`: Meet the primary duty of care for health and safety | kind | 44,223 (every business) | 8 hours × $91.54 × 44,223 businesses = $32 million | no |
-| `wa-pet-shop-approval`: Hold a pet shop approval to sell dogs | kind | 1,135 (every business) | 10 hours × $91.54 × 1,135 businesses = $1 million | up to: it binds only the businesses doing some activity, and the whole industry is counted |
-| `wa-security-licence`: Hold a security business licence | licence | 976 (every business) | 4 hours × $91.54 × 141 new businesses a year + 0.333333 hours × $91.54 × 976 businesses = $81,000 | up to: it binds only the businesses doing some activity, and the whole industry is counted |
-| `wa-valuer-registration`: Be a licensed land valuer | kind | 3,063 (every business) | 4 hours × $91.54 × 379 new businesses a year + 1 hour × $91.54 × 3,063 businesses = $420,000 | up to: it binds only the businesses doing some activity, and the whole industry is counted |
+| `qld-gaming-machine-cap`: Run no more gaming machines than the licence fixes | kind | 1,818 (every business) | 4 hours × $91.54 × 190 new businesses a year + 1 hour × $91.54 × 1,818 businesses = $240,000 | up to: it binds only the businesses doing some activity, and the whole industry is counted |
+| `tas-health-practitioner-registration`: Use only registered health practitioners | kind | 2,888 (every business) | 4 hours × $91.54 × 384 new businesses a year + 1 hour × $91.54 × 2,888 businesses = $400,000 | no |
+| `tas-point-of-consumption-tax`: Pay point of consumption tax on wagering | kind | 7 (every business) | 4 hours × $91.54 × 7 businesses = $2,600 | up to: it binds only businesses above a size threshold the ABS size bands can't pin down; it binds only the businesses doing some activity, and the whole industry is counted |
+| `tas-water-industry-licence`: Hold a water and sewerage licence | kind | 21 (every business) | 4 hours × $91.54 × 3 new businesses a year + 1 hour × $91.54 × 21 businesses = $3,000 | no |
+| `wa-pesticide-work-licence`: Hold a pest management technician licence | kind | 4,515 (every business) | 4 hours × $91.54 × 1,108 new businesses a year + 1 hour × $91.54 × 4,515 businesses = $820,000 | no |
+| `wa-second-hand-dealer-licence`: Hold a second-hand dealer's licence | kind | 180 (every business) | 4 hours × $91.54 × 17 new businesses a year + 1 hour × $91.54 × 180 businesses = $23,000 | up to: it binds only the businesses doing some activity, and the whole industry is counted |
+| `wa-transfer-duty`: Pay transfer (stamp) duty when buying land or other dutiable property | kind | 12,295 (every business) | 4 hours × $91.54 × 12,295 businesses = $4.5 million | up to: it binds only the businesses doing some activity, and the whole industry is counted |
 
 ## Rules not counted because their upper bound is too wide
 
@@ -395,7 +397,6 @@ The total is a sum of assumed paperwork time, not an estimate of the burden of r
 | `qld-charitable-fundraising-authority`: Appeal for charitable support only if registered or sanctioned | Not counted: it binds only some businesses (it binds only the businesses doing some activity, and the whole industry is counted), across industries holding 100% of the businesses in its jurisdiction, so the ABS counts can't say how many it binds. |
 | `qld-cultural-heritage-duty-of-care`: Take care not to harm Aboriginal and Torres Strait Islander cultural heritage | Not counted: it binds only some businesses (it binds only the businesses doing some activity, and the whole industry is counted), across industries holding 100% of the businesses in its jurisdiction, so the ABS counts can't say how many it binds. |
 | `qld-dangerous-goods-vehicle-licence`: License vehicles that carry dangerous goods in bulk | Not counted: it binds only some businesses (it binds only the businesses doing some activity, and the whole industry is counted), across industries holding 100% of the businesses in its jurisdiction, so the ABS counts can't say how many it binds. |
-| `qld-environment-protection-licence`: Hold an environment protection licence for listed activities | Not counted: it binds only some businesses (it binds only the businesses doing some activity, and the whole industry is counted), across industries holding 100% of the businesses in its jurisdiction, so the ABS counts can't say how many it binds. |
 | `qld-explosives-licence`: Hold an authority to possess explosives | Not counted: it binds only some businesses (it binds only the businesses doing some activity, and the whole industry is counted), across industries holding 100% of the businesses in its jurisdiction, so the ABS counts can't say how many it binds. |
 | `qld-hazardous-chemicals-manifest`: Notify the regulator of hazardous chemicals above manifest quantities | Not counted: it binds only some businesses (it binds only the businesses doing some activity, and the whole industry is counted), across industries holding 100% of the businesses in its jurisdiction, so the ABS counts can't say how many it binds. |
 | `qld-heavy-vehicle-chain-of-responsibility`: Ensure the safety of heavy vehicle transport activities | Not counted: it binds only some businesses (it binds only the businesses doing some activity, and the whole industry is counted), across industries holding 100% of the businesses in its jurisdiction, so the ABS counts can't say how many it binds. |

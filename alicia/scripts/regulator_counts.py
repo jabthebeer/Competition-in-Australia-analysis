@@ -42,6 +42,10 @@ FILES = {
         "https://data.gov.au/data/dataset/7b8656f9-606d-4337-af29-66b89b2eeefb/resource/"
         "d6d03876-71a4-4e82-8c77-2e4df5da4236/download/company_202612.zip",
     ),
+    "qld_ea": (
+        "qld_ea_register.xlsx",
+        "https://storagesolutiondocsprod.blob.core.windows.net/register-documents-ea/ea-register.xlsx",
+    ),
     "fbt": (
         "ts24fbt02selecteditemsbyindustrytaxablestatus.xlsx",
         "https://data.gov.au/data/dataset/faea4485-f407-457d-97f8-3f0822ccd654/resource/"
@@ -119,10 +123,41 @@ def fbt(offline: bool) -> dict:
     return {"cth-fringe-benefits-tax": {"groups": by}}
 
 
+# The Queensland register's industry for each prescribed environmentally relevant activity (ERA), matched to the
+# ANZSIC division it mostly falls in; industries that span divisions spread over the rule's own classes.
+QLD_EA_DIVISIONS = {
+    "Waste & Resource Recovery": "D",
+    "Sewage Treatment": "D",
+    "Water Treatment": "D",
+    "Energy": "D",
+    "Extractive": "B",
+    "Minerals": "B",
+    "Coal": "B",
+    "Chemical": "C",
+    "Manufacturing": "C",
+    "Food Production": "C",
+    "Transport": "I",
+    "Aquaculture": "A",
+    "Reef": "A",
+}
+
+
+def qld_ea(offline: bool) -> dict:
+    import openpyxl
+
+    ws = openpyxl.load_workbook(path("qld_ea", offline), read_only=True)["ea-register"]
+    by: dict[str, int] = {}
+    for row in list(ws.iter_rows(values_only=True))[1:]:
+        if row[1] == "Prescribed ERA" and row[4] == "Granted":
+            key = QLD_EA_DIVISIONS.get(row[6] or "", "other")
+            by[key] = by.get(key, 0) + 1
+    return {"qld-environment-protection-licence": {"groups": by}}
+
+
 def main(argv: list[str]) -> int:
     offline = "--offline" in argv
     got: dict[str, dict] = {}
-    for f in (oric, fbt, names, companies):
+    for f in (oric, fbt, qld_ea, names, companies):
         got.update(f(offline))
     file = {e["requirement"]: e for e in json.loads(COUNTS.read_text("utf-8"))["counts"]}
     bad = 0
@@ -132,7 +167,8 @@ def main(argv: list[str]) -> int:
             have = {}
             for grp in e["groups"]:
                 cls = grp["classes"]
-                have["other" if cls == "all" else cls["divisions"][0]] = grp["count"]
+                key = "other" if cls in ("all", "register") else cls["divisions"][0]
+                have[key] = grp["count"]
             ok = have == g["groups"]
             print(f"{rid}: {sum(g['groups'].values()):,} by division {'matches' if ok else 'DIFFERS: ' + str(g)}")
         else:
