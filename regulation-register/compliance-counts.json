@@ -349,6 +349,76 @@
         "by": null,
         "on": null
       }
+    },
+    {
+      "requirement": "qld-environment-protection-licence",
+      "label": "environmental authorities for prescribed environmentally relevant activities in force in Queensland, September 2026",
+      "groups": [
+        {
+          "name": "Electricity, gas, water and waste services",
+          "count": 2207,
+          "classes": {
+            "divisions": [
+              "D"
+            ]
+          }
+        },
+        {
+          "name": "Mining (extractive and minerals)",
+          "count": 677,
+          "classes": {
+            "divisions": [
+              "B"
+            ]
+          }
+        },
+        {
+          "name": "Manufacturing (chemical, food and other)",
+          "count": 425,
+          "classes": {
+            "divisions": [
+              "C"
+            ]
+          }
+        },
+        {
+          "name": "Agriculture (aquaculture and reef activities)",
+          "count": 90,
+          "classes": {
+            "divisions": [
+              "A"
+            ]
+          }
+        },
+        {
+          "name": "Transport",
+          "count": 73,
+          "classes": {
+            "divisions": [
+              "I"
+            ]
+          }
+        },
+        {
+          "name": "Other industries (industry and development, coastal, not given)",
+          "count": 116,
+          "classes": "register"
+        }
+      ],
+      "source": {
+        "title": "Environmental authorities register",
+        "publisher": "Queensland Department of the Environment, Tourism, Science and Innovation (data.gov.au, CC BY 4.0)",
+        "url": "https://data.gov.au/data/dataset/environmental-authorities",
+        "locator": "ea-register.xlsx: Permit Type 'Prescribed ERA', Status 'Granted' (3,588 authorities held by 2,733 holders)",
+        "accessed": "2026-12-02"
+      },
+      "note": "A count of authorities, not businesses: 2,733 holders hold the 3,588, and each authority is kept up to date on its own. Resource activities (mining, petroleum and gas: 4,642 granted) are left out, as they are licensed under the resources laws the register records apart. ERAs devolved to councils are not on the state register, so the count understates. The register's industry for each authority is matched to the ANZSIC division it mostly falls in.",
+      "recount": "alicia/scripts/regulator_counts.py",
+      "review": {
+        "status": "draft",
+        "by": null,
+        "on": null
+      }
     }
   ]
 }
