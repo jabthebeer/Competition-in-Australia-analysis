@@ -1,0 +1,2012 @@
+{
+ "note": "Regulatory map for work health and safety (beta). Model laws adopted by each jurisdiction except Victoria, with each state's regulations and codes of practice under its Act. Nodes are the regime, the principal laws the ALICIA register cites for it in each jurisdiction, the instruments made under them (regulations, rules, codes of practice and modern awards) and the register requirements they impose; links run from parent to child and are typed. Built by alicia/scripts/regime_maps.py from the register, the state and Commonwealth legislation catalogues and the Open Australian Legal Corpus (v7.1.0, CC BY 4.0; legislation sourced from each register at 10 March 2025). Victorian, ACT and NT instruments are matched by name only. Methods: docs/regime_maps.md.",
+ "built_on": "2026-12-02",
+ "node_types": [
+  "code-of-practice",
+  "instrument",
+  "principal-law",
+  "regime",
+  "requirement"
+ ],
+ "relations": [
+  "cited-with",
+  "imposes",
+  "made-under",
+  "principal-law"
+ ],
+ "nodes": [
+  {
+   "id": "regime-work-health-and-safety",
+   "type": "regime",
+   "label": "Work health and safety",
+   "jurisdiction": "national",
+   "what": "Manage risks to workers and others, consult workers, keep records, report incidents and hold high-risk work licences where needed.",
+   "consistency": "Model laws adopted state by state, with variations. When the Productivity Commission reported in 2016, Victoria and Western Australia had not adopted them.",
+   "source": {
+    "publisher": "Open Australian Legal Corpus v7.1.0 (Isaacus)",
+    "url": "https://huggingface.co/datasets/isaacus/open-australian-legal-corpus",
+    "licence": "CC BY 4.0",
+    "as_at": "2025-03-10"
+   }
+  },
+  {
+   "id": "law-act-work-health-and-safety-act-2011",
+   "type": "principal-law",
+   "label": "Work Health and Safety Act 2011",
+   "jurisdiction": "ACT",
+   "register_id": "A2011-35",
+   "url": "https://legislation.act.gov.au/a/2011-35/",
+   "register_records": [
+    "act-whs-2012",
+    "act-whs-primary-duty"
+   ]
+  },
+  {
+   "id": "law-cth-work-health-and-safety-act-2011",
+   "type": "principal-law",
+   "label": "Work Health and Safety Act 2011",
+   "jurisdiction": "CTH",
+   "register_id": "C2011A00137",
+   "url": "https://www.legislation.gov.au/C2011A00137/asmade/text",
+   "register_records": [
+    "cth-whs-2012"
+   ]
+  },
+  {
+   "id": "law-nsw-work-health-and-safety-act-2011",
+   "type": "principal-law",
+   "label": "Work Health and Safety Act 2011",
+   "jurisdiction": "NSW",
+   "register_id": "act-2011-010",
+   "url": "https://legislation.nsw.gov.au/view/whole/html/inforce/2024-09-16/act-2011-010",
+   "register_records": [
+    "nsw-whs-2012",
+    "nsw-whs-primary-duty"
+   ]
+  },
+  {
+   "id": "law-nt-work-health-and-safety-national-uniform-legislation-act-2011",
+   "type": "principal-law",
+   "label": "Work Health and Safety (National Uniform Legislation) Act 2011",
+   "jurisdiction": "NT",
+   "register_id": "Act No. 39 of 2011",
+   "url": "https://legislation.nt.gov.au/en/Legislation/WORK-HEALTH-AND-SAFETY-NATIONAL-UNIFORM-LEGISLATION-ACT-2011",
+   "register_records": [
+    "nt-whs-2012",
+    "nt-whs-primary-duty"
+   ]
+  },
+  {
+   "id": "law-qld-work-health-and-safety-act-2011",
+   "type": "principal-law",
+   "label": "Work Health and Safety Act 2011",
+   "jurisdiction": "QLD",
+   "register_id": "act-2011-018",
+   "url": "https://www.legislation.qld.gov.au/view/html/inforce/current/act-2011-018",
+   "register_records": [
+    "qld-whs-2012",
+    "qld-whs-primary-duty"
+   ]
+  },
+  {
+   "id": "law-sa-work-health-and-safety-act-2012",
+   "type": "principal-law",
+   "label": "Work Health and Safety Act 2012",
+   "jurisdiction": "SA",
+   "url": "https://legislation.sa.gov.au/__legislation/lz/c/a/work%20health%20and%20safety%20act%202012/2012.12.31_(2012.11.15)/2012.40.auth.pdf",
+   "register_records": [
+    "sa-whs-2013",
+    "sa-whs-primary-duty"
+   ],
+   "register_id": "2012.40"
+  },
+  {
+   "id": "law-tas-work-health-and-safety-act-2012",
+   "type": "principal-law",
+   "label": "Work Health and Safety Act 2012",
+   "jurisdiction": "TAS",
+   "register_id": "Act No. 1 of 2012",
+   "url": "https://www.legislation.tas.gov.au/view/html/inforce/current/act-2012-001",
+   "register_records": [
+    "tas-whs-2013",
+    "tas-whs-primary-duty"
+   ]
+  },
+  {
+   "id": "law-vic-occupational-health-and-safety-act-2004",
+   "type": "principal-law",
+   "label": "Occupational Health and Safety Act 2004",
+   "jurisdiction": "VIC",
+   "url": "https://www.legislation.vic.gov.au/in-force/acts/occupational-health-and-safety-act-2004",
+   "register_records": [
+    "vic-ohs-not-harmonised",
+    "vic-whs-primary-duty"
+   ],
+   "register_id": "107/2004"
+  },
+  {
+   "id": "law-wa-work-health-and-safety-act-2020",
+   "type": "principal-law",
+   "label": "Work Health and Safety Act 2020",
+   "jurisdiction": "WA",
+   "url": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/RedirectURL?OpenAgent&query=mrdoc_49498.docx",
+   "register_records": [
+    "wa-whs-2022",
+    "wa-whs-primary-duty"
+   ],
+   "register_id": "law_a147282"
+  },
+  {
+   "id": "law-act-work-health-and-safety-regulation-2011",
+   "type": "instrument",
+   "label": "Work Health and Safety Regulation 2011",
+   "jurisdiction": "ACT",
+   "register_id": "SL2011-36",
+   "url": "https://www.legislation.act.gov.au/DownloadFile/sl/2011-36/current/PDF/2011-36.PDF",
+   "register_records": [
+    "act-asbestos-removal-licence",
+    "act-high-risk-work-licence"
+   ],
+   "matched": "register"
+  },
+  {
+   "id": "req-act-asbestos-removal-licence",
+   "type": "requirement",
+   "label": "Hold an asbestos removal licence",
+   "jurisdiction": "ACT",
+   "register_records": [
+    "act-asbestos-removal-licence"
+   ],
+   "kind": "licence"
+  },
+  {
+   "id": "req-act-high-risk-work-licence",
+   "type": "requirement",
+   "label": "See workers' licences for high-risk work",
+   "jurisdiction": "ACT",
+   "register_records": [
+    "act-high-risk-work-licence"
+   ],
+   "kind": "licence"
+  },
+  {
+   "id": "req-act-whs-primary-duty",
+   "type": "requirement",
+   "label": "Meet the primary duty of care for health and safety",
+   "jurisdiction": "ACT",
+   "register_records": [
+    "act-whs-primary-duty"
+   ],
+   "kind": "standard"
+  },
+  {
+   "id": "law-cth-occupational-health-and-safety-maritime-industry-act-1993",
+   "type": "principal-law",
+   "label": "Occupational Health and Safety (Maritime Industry) Act 1993",
+   "jurisdiction": "CTH",
+   "register_id": "C2004A04686",
+   "url": "https://www.legislation.gov.au/C2004A04686/latest/text",
+   "register_records": [
+    "cth-seacare-operator-whs-duties"
+   ]
+  },
+  {
+   "id": "req-cth-seacare-operator-whs-duties",
+   "type": "requirement",
+   "label": "Meet work health and safety duties to employees (Seacare operators)",
+   "jurisdiction": "CTH",
+   "register_records": [
+    "cth-seacare-operator-whs-duties"
+   ],
+   "kind": "standard"
+  },
+  {
+   "id": "law-cth-federal-safety-commissioner-act-2022",
+   "type": "principal-law",
+   "label": "Federal Safety Commissioner Act 2022",
+   "jurisdiction": "CTH",
+   "register_id": "C2016A00087",
+   "url": "https://www.legislation.gov.au/C2016A00087/latest/text",
+   "register_records": [
+    "cth-whs-accreditation-commonwealth-building"
+   ]
+  },
+  {
+   "id": "req-cth-whs-accreditation-commonwealth-building",
+   "type": "requirement",
+   "label": "Hold WHS accreditation to build for the Commonwealth",
+   "jurisdiction": "CTH",
+   "register_records": [
+    "cth-whs-accreditation-commonwealth-building"
+   ],
+   "kind": "approval"
+  },
+  {
+   "id": "law-nsw-work-health-and-safety-regulation-2017",
+   "type": "instrument",
+   "label": "Work Health and Safety Regulation 2017",
+   "jurisdiction": "NSW",
+   "register_id": "sl-2017-0404",
+   "url": "https://legislation.nsw.gov.au/view/whole/html/inforce/2025-03-01/sl-2017-0404",
+   "register_records": [
+    "nsw-asbestos-removal-licence",
+    "nsw-high-risk-work-licence"
+   ],
+   "matched": "text"
+  },
+  {
+   "id": "req-nsw-asbestos-removal-licence",
+   "type": "requirement",
+   "label": "Hold an asbestos removal licence",
+   "jurisdiction": "NSW",
+   "register_records": [
+    "nsw-asbestos-removal-licence"
+   ],
+   "kind": "licence"
+  },
+  {
+   "id": "req-nsw-high-risk-work-licence",
+   "type": "requirement",
+   "label": "See workers' licences for high-risk work",
+   "jurisdiction": "NSW",
+   "register_records": [
+    "nsw-high-risk-work-licence"
+   ],
+   "kind": "licence"
+  },
+  {
+   "id": "law-nsw-work-health-and-safety-mines-and-petroleum-sites-regulation-2022",
+   "type": "instrument",
+   "label": "Work Health and Safety (Mines and Petroleum Sites) Regulation 2022",
+   "jurisdiction": "NSW",
+   "register_id": "sl-2022-0509",
+   "url": "https://legislation.nsw.gov.au/view/whole/html/inforce/2024-12-13/sl-2022-0509",
+   "register_records": [
+    "nsw-mine-licensed-activity",
+    "nsw-mine-safety-management-system"
+   ],
+   "matched": "register"
+  },
+  {
+   "id": "req-nsw-mine-licensed-activity",
+   "type": "requirement",
+   "label": "Hold a licence for specialist work at coal mines",
+   "jurisdiction": "NSW",
+   "register_records": [
+    "nsw-mine-licensed-activity"
+   ],
+   "kind": "licence"
+  },
+  {
+   "id": "req-nsw-mine-safety-management-system",
+   "type": "requirement",
+   "label": "Have a safety and health management system for the mine",
+   "jurisdiction": "NSW",
+   "register_records": [
+    "nsw-mine-safety-management-system"
+   ],
+   "kind": "standard"
+  },
+  {
+   "id": "req-nsw-whs-primary-duty",
+   "type": "requirement",
+   "label": "Meet the primary duty of care for health and safety",
+   "jurisdiction": "NSW",
+   "register_records": [
+    "nsw-whs-primary-duty"
+   ],
+   "kind": "standard"
+  },
+  {
+   "id": "law-nt-work-health-and-safety-national-uniform-legislation-regulations-2011",
+   "type": "instrument",
+   "label": "Work Health and Safety (National Uniform Legislation) Regulations 2011",
+   "jurisdiction": "NT",
+   "url": "https://legislation.nt.gov.au/api/sitecore/Act/PDF?id=12283",
+   "register_records": [
+    "nt-asbestos-removal-licence",
+    "nt-high-risk-work-licence"
+   ],
+   "matched": "register",
+   "register_id": "WORK-HEALTH-AND-SAFETY-NATIONAL-UNIFORM-LEGISLATION-REGULATIONS-2011"
+  },
+  {
+   "id": "req-nt-asbestos-removal-licence",
+   "type": "requirement",
+   "label": "Hold an asbestos removal licence",
+   "jurisdiction": "NT",
+   "register_records": [
+    "nt-asbestos-removal-licence"
+   ],
+   "kind": "licence"
+  },
+  {
+   "id": "req-nt-high-risk-work-licence",
+   "type": "requirement",
+   "label": "See workers' licences for high-risk work",
+   "jurisdiction": "NT",
+   "register_records": [
+    "nt-high-risk-work-licence"
+   ],
+   "kind": "licence"
+  },
+  {
+   "id": "req-nt-whs-primary-duty",
+   "type": "requirement",
+   "label": "Meet the primary duty of care for health and safety",
+   "jurisdiction": "NT",
+   "register_records": [
+    "nt-whs-primary-duty"
+   ],
+   "kind": "standard"
+  },
+  {
+   "id": "law-qld-work-health-and-safety-regulation-2011",
+   "type": "instrument",
+   "label": "Work Health and Safety Regulation 2011",
+   "jurisdiction": "QLD",
+   "register_id": "sl-2011-0240",
+   "url": "https://www.legislation.qld.gov.au/view/whole/html/inforce/current/sl-2011-0240",
+   "register_records": [
+    "qld-asbestos-removal-licence",
+    "qld-high-risk-work-licence"
+   ],
+   "matched": "register"
+  },
+  {
+   "id": "req-qld-asbestos-removal-licence",
+   "type": "requirement",
+   "label": "Hold an asbestos removal licence",
+   "jurisdiction": "QLD",
+   "register_records": [
+    "qld-asbestos-removal-licence"
+   ],
+   "kind": "licence"
+  },
+  {
+   "id": "req-qld-high-risk-work-licence",
+   "type": "requirement",
+   "label": "See workers' licences for high-risk work",
+   "jurisdiction": "QLD",
+   "register_records": [
+    "qld-high-risk-work-licence"
+   ],
+   "kind": "licence"
+  },
+  {
+   "id": "law-qld-coal-mining-safety-and-health-act-1999",
+   "type": "principal-law",
+   "label": "Coal Mining Safety and Health Act 1999",
+   "jurisdiction": "QLD",
+   "register_id": "act-1999-039",
+   "url": "https://www.legislation.qld.gov.au/view/whole/html/inforce/current/act-1999-039",
+   "register_records": [
+    "qld-mine-safety-management-system"
+   ]
+  },
+  {
+   "id": "law-qld-mining-and-quarrying-safety-and-health-act-1999",
+   "type": "principal-law",
+   "label": "Mining and Quarrying Safety and Health Act 1999",
+   "jurisdiction": "QLD",
+   "register_id": "act-1999-040",
+   "url": "https://www.legislation.qld.gov.au/view/whole/html/inforce/current/act-1999-040",
+   "register_records": [
+    "qld-mine-safety-management-system"
+   ]
+  },
+  {
+   "id": "req-qld-mine-safety-management-system",
+   "type": "requirement",
+   "label": "Have a safety and health management system for the mine",
+   "jurisdiction": "QLD",
+   "register_records": [
+    "qld-mine-safety-management-system"
+   ],
+   "kind": "standard"
+  },
+  {
+   "id": "law-qld-safety-in-recreational-water-activities-act-2011",
+   "type": "principal-law",
+   "label": "Safety in Recreational Water Activities Act 2011",
+   "jurisdiction": "QLD",
+   "register_id": "act-2011-019",
+   "url": "https://www.legislation.qld.gov.au/view/whole/html/inforce/current/act-2011-019",
+   "register_records": [
+    "qld-recreational-water-safety"
+   ]
+  },
+  {
+   "id": "req-qld-recreational-water-safety",
+   "type": "requirement",
+   "label": "Keep recreational water activities safe",
+   "jurisdiction": "QLD",
+   "register_records": [
+    "qld-recreational-water-safety"
+   ],
+   "kind": "standard"
+  },
+  {
+   "id": "req-qld-whs-primary-duty",
+   "type": "requirement",
+   "label": "Meet the primary duty of care for health and safety",
+   "jurisdiction": "QLD",
+   "register_records": [
+    "qld-whs-primary-duty"
+   ],
+   "kind": "standard"
+  },
+  {
+   "id": "law-sa-work-health-and-safety-regulations-2012",
+   "type": "instrument",
+   "label": "Work Health and Safety Regulations 2012",
+   "jurisdiction": "SA",
+   "register_id": "2012.268",
+   "url": "https://www.legislation.sa.gov.au/__legislation/lz/c/r/work%20health%20and%20safety%20regulations%202012/current/2012.268.un.rtf",
+   "register_records": [
+    "sa-asbestos-removal-licence",
+    "sa-high-risk-work-licence",
+    "sa-mine-safety-management-system"
+   ],
+   "matched": "text"
+  },
+  {
+   "id": "req-sa-asbestos-removal-licence",
+   "type": "requirement",
+   "label": "Hold an asbestos removal licence",
+   "jurisdiction": "SA",
+   "register_records": [
+    "sa-asbestos-removal-licence"
+   ],
+   "kind": "licence"
+  },
+  {
+   "id": "req-sa-high-risk-work-licence",
+   "type": "requirement",
+   "label": "See workers' licences for high-risk work",
+   "jurisdiction": "SA",
+   "register_records": [
+    "sa-high-risk-work-licence"
+   ],
+   "kind": "licence"
+  },
+  {
+   "id": "req-sa-mine-safety-management-system",
+   "type": "requirement",
+   "label": "Have a safety and health management system for the mine",
+   "jurisdiction": "SA",
+   "register_records": [
+    "sa-mine-safety-management-system"
+   ],
+   "kind": "standard"
+  },
+  {
+   "id": "req-sa-whs-primary-duty",
+   "type": "requirement",
+   "label": "Meet the primary duty of care for health and safety",
+   "jurisdiction": "SA",
+   "register_records": [
+    "sa-whs-primary-duty"
+   ],
+   "kind": "standard"
+  },
+  {
+   "id": "law-tas-work-health-and-safety-regulations-2022",
+   "type": "instrument",
+   "label": "Work Health and Safety Regulations 2022",
+   "jurisdiction": "TAS",
+   "register_id": "sr-2022-109",
+   "url": "https://www.legislation.tas.gov.au/view/whole/html/inforce/current/sr-2022-109",
+   "register_records": [
+    "tas-asbestos-removal-licence",
+    "tas-high-risk-work-licence"
+   ],
+   "matched": "text"
+  },
+  {
+   "id": "req-tas-asbestos-removal-licence",
+   "type": "requirement",
+   "label": "Hold an asbestos removal licence",
+   "jurisdiction": "TAS",
+   "register_records": [
+    "tas-asbestos-removal-licence"
+   ],
+   "kind": "licence"
+  },
+  {
+   "id": "req-tas-high-risk-work-licence",
+   "type": "requirement",
+   "label": "See workers' licences for high-risk work",
+   "jurisdiction": "TAS",
+   "register_records": [
+    "tas-high-risk-work-licence"
+   ],
+   "kind": "licence"
+  },
+  {
+   "id": "law-tas-mines-work-health-and-safety-supplementary-requirements-act-2012",
+   "type": "principal-law",
+   "label": "Mines Work Health and Safety (Supplementary Requirements) Act 2012",
+   "jurisdiction": "TAS",
+   "register_id": "act-2012-046",
+   "url": "https://www.legislation.tas.gov.au/view/whole/html/inforce/current/act-2012-046",
+   "register_records": [
+    "tas-mine-safety-management-system"
+   ]
+  },
+  {
+   "id": "req-tas-mine-safety-management-system",
+   "type": "requirement",
+   "label": "Have a health and safety management system for the mine",
+   "jurisdiction": "TAS",
+   "register_records": [
+    "tas-mine-safety-management-system"
+   ],
+   "kind": "standard"
+  },
+  {
+   "id": "req-tas-whs-primary-duty",
+   "type": "requirement",
+   "label": "Meet the primary duty of care for health and safety",
+   "jurisdiction": "TAS",
+   "register_records": [
+    "tas-whs-primary-duty"
+   ],
+   "kind": "standard"
+  },
+  {
+   "id": "law-vic-occupational-health-and-safety-regulations-2017",
+   "type": "instrument",
+   "label": "Occupational Health and Safety Regulations 2017",
+   "jurisdiction": "VIC",
+   "register_id": "S.R. No. 22/2017",
+   "url": "https://www.legislation.vic.gov.au/in-force/statutory-rules/occupational-health-and-safety-regulations-2017",
+   "register_records": [
+    "vic-asbestos-removal-licence",
+    "vic-high-risk-work-licence"
+   ],
+   "matched": "register"
+  },
+  {
+   "id": "req-vic-asbestos-removal-licence",
+   "type": "requirement",
+   "label": "Hold an asbestos removal licence",
+   "jurisdiction": "VIC",
+   "register_records": [
+    "vic-asbestos-removal-licence"
+   ],
+   "kind": "licence"
+  },
+  {
+   "id": "req-vic-high-risk-work-licence",
+   "type": "requirement",
+   "label": "Allow only licensed employees to do high-risk work",
+   "jurisdiction": "VIC",
+   "register_records": [
+    "vic-high-risk-work-licence"
+   ],
+   "kind": "licence"
+  },
+  {
+   "id": "req-vic-whs-primary-duty",
+   "type": "requirement",
+   "label": "Meet the employer's general health and safety duty",
+   "jurisdiction": "VIC",
+   "register_records": [
+    "vic-whs-primary-duty"
+   ],
+   "kind": "standard"
+  },
+  {
+   "id": "law-wa-work-health-and-safety-general-regulations-2022",
+   "type": "instrument",
+   "label": "Work Health and Safety (General) Regulations 2022",
+   "jurisdiction": "WA",
+   "register_id": "law_s53267",
+   "url": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/RedirectURL?OpenAgent&query=mrdoc_49982.docx",
+   "register_records": [
+    "wa-asbestos-removal-licence",
+    "wa-high-risk-work-licence"
+   ],
+   "matched": "register"
+  },
+  {
+   "id": "req-wa-asbestos-removal-licence",
+   "type": "requirement",
+   "label": "Hold an asbestos removal licence",
+   "jurisdiction": "WA",
+   "register_records": [
+    "wa-asbestos-removal-licence"
+   ],
+   "kind": "licence"
+  },
+  {
+   "id": "req-wa-high-risk-work-licence",
+   "type": "requirement",
+   "label": "See workers' licences for high-risk work",
+   "jurisdiction": "WA",
+   "register_records": [
+    "wa-high-risk-work-licence"
+   ],
+   "kind": "licence"
+  },
+  {
+   "id": "law-wa-work-health-and-safety-mines-regulations-2022",
+   "type": "instrument",
+   "label": "Work Health and Safety (Mines) Regulations 2022",
+   "jurisdiction": "WA",
+   "register_id": "law_s53266",
+   "url": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/RedirectURL?OpenAgent&query=mrdoc_47924.docx",
+   "register_records": [
+    "wa-mine-safety-management-system"
+   ],
+   "matched": "register"
+  },
+  {
+   "id": "req-wa-mine-safety-management-system",
+   "type": "requirement",
+   "label": "Have a safety and health management system for the mine",
+   "jurisdiction": "WA",
+   "register_records": [
+    "wa-mine-safety-management-system"
+   ],
+   "kind": "standard"
+  },
+  {
+   "id": "req-wa-whs-primary-duty",
+   "type": "requirement",
+   "label": "Meet the primary duty of care for health and safety",
+   "jurisdiction": "WA",
+   "register_records": [
+    "wa-whs-primary-duty"
+   ],
+   "kind": "standard"
+  },
+  {
+   "id": "law-cth-work-health-and-safety-abrasive-blasting-code-of-practice-2015",
+   "type": "code-of-practice",
+   "label": "Work Health and Safety (Abrasive Blasting) Code of Practice 2015",
+   "jurisdiction": "CTH",
+   "register_id": "F2016L00417",
+   "url": "https://www.legislation.gov.au/F2016L00417/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-work-health-and-safety-class-of-worker-declaration-2022-no-1",
+   "type": "instrument",
+   "label": "Work Health and Safety (Class of Worker) Declaration 2022 (No. 1)",
+   "jurisdiction": "CTH",
+   "register_id": "F2022L01258",
+   "url": "https://www.legislation.gov.au/F2022L01258/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-work-health-and-safety-confined-spaces-code-of-practice-2015",
+   "type": "code-of-practice",
+   "label": "Work Health and Safety (Confined Spaces) Code of Practice 2015",
+   "jurisdiction": "CTH",
+   "register_id": "F2016L00405",
+   "url": "https://www.legislation.gov.au/F2016L00405/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-work-health-and-safety-construction-work-code-of-practice-2015",
+   "type": "code-of-practice",
+   "label": "Work Health and Safety (Construction Work) Code of Practice 2015",
+   "jurisdiction": "CTH",
+   "register_id": "F2016L00394",
+   "url": "https://www.legislation.gov.au/F2016L00394/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-work-health-and-safety-demolition-work-code-of-practice-2015",
+   "type": "code-of-practice",
+   "label": "Work Health and Safety (Demolition Work) Code of Practice 2015",
+   "jurisdiction": "CTH",
+   "register_id": "F2016L00409",
+   "url": "https://www.legislation.gov.au/F2016L00409/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-work-health-and-safety-excavation-work-code-of-practice-2015",
+   "type": "code-of-practice",
+   "label": "Work Health and Safety (Excavation Work) Code of Practice 2015",
+   "jurisdiction": "CTH",
+   "register_id": "F2016L00416",
+   "url": "https://www.legislation.gov.au/F2016L00416/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-work-health-and-safety-first-aid-in-the-workplace-code-of-practice-2015",
+   "type": "code-of-practice",
+   "label": "Work Health and Safety (First Aid in the Workplace) Code of Practice 2015",
+   "jurisdiction": "CTH",
+   "register_id": "F2016L00415",
+   "url": "https://www.legislation.gov.au/F2016L00415/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-work-health-and-safety-hazardous-manual-tasks-code-of-practice-2015",
+   "type": "code-of-practice",
+   "label": "Work Health and Safety (Hazardous Manual Tasks) Code of Practice 2015",
+   "jurisdiction": "CTH",
+   "register_id": "F2016L00406",
+   "url": "https://www.legislation.gov.au/F2016L00406/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-work-health-and-safety-how-to-manage-work-health-and-safety-risks-code-of-practi",
+   "type": "code-of-practice",
+   "label": "Work Health and Safety (How to Manage Work Health and Safety Risks) Code of Practice 2015",
+   "jurisdiction": "CTH",
+   "register_id": "F2016L00414",
+   "url": "https://www.legislation.gov.au/F2016L00414/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-work-health-and-safety-how-to-manage-and-control-asbestos-in-the-workplace-code-",
+   "type": "code-of-practice",
+   "label": "Work Health and Safety (How to Manage and Control Asbestos in the Workplace) Code of Practice 2015",
+   "jurisdiction": "CTH",
+   "register_id": "F2016L00423",
+   "url": "https://www.legislation.gov.au/F2016L00423/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-work-health-and-safety-how-to-safely-remove-asbestos-code-of-practice-2015",
+   "type": "code-of-practice",
+   "label": "Work Health and Safety (How to Safely Remove Asbestos) Code of Practice 2015",
+   "jurisdiction": "CTH",
+   "register_id": "F2016L00418",
+   "url": "https://www.legislation.gov.au/F2016L00418/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-work-health-and-safety-labelling-of-workplace-hazardous-chemicals-code-of-practi",
+   "type": "code-of-practice",
+   "label": "Work Health and Safety (Labelling of Workplace Hazardous Chemicals) Code of Practice 2015",
+   "jurisdiction": "CTH",
+   "register_id": "F2016L00413",
+   "url": "https://www.legislation.gov.au/F2016L00413/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-work-health-and-safety-managing-electrical-risks-in-the-workplace-code-of-practi",
+   "type": "code-of-practice",
+   "label": "Work Health and Safety (Managing Electrical Risks in the Workplace) Code of Practice 2015",
+   "jurisdiction": "CTH",
+   "register_id": "F2016L00407",
+   "url": "https://www.legislation.gov.au/F2016L00407/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-work-health-and-safety-managing-noise-and-preventing-hearing-loss-at-work-code-o",
+   "type": "code-of-practice",
+   "label": "Work Health and Safety (Managing Noise and Preventing Hearing Loss at Work) Code of Practice 2015",
+   "jurisdiction": "CTH",
+   "register_id": "F2016L00426",
+   "url": "https://www.legislation.gov.au/F2016L00426/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-work-health-and-safety-managing-psychosocial-hazards-at-work-code-of-practice-20",
+   "type": "code-of-practice",
+   "label": "Work Health and Safety (Managing Psychosocial Hazards at Work) Code of Practice 2024",
+   "jurisdiction": "CTH",
+   "register_id": "F2024L01380",
+   "url": "https://www.legislation.gov.au/F2024L01380/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-work-health-and-safety-managing-risks-in-stevedoring-code-of-practice-2017",
+   "type": "code-of-practice",
+   "label": "Work Health and Safety (Managing Risks in Stevedoring) Code of Practice 2017",
+   "jurisdiction": "CTH",
+   "register_id": "F2017L01588",
+   "url": "https://www.legislation.gov.au/F2017L01588/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-work-health-and-safety-managing-risks-of-hazardous-chemicals-in-the-workplace-co",
+   "type": "code-of-practice",
+   "label": "Work Health and Safety (Managing Risks of Hazardous Chemicals in the Workplace) Code of Practice 2015",
+   "jurisdiction": "CTH",
+   "register_id": "F2016L00420",
+   "url": "https://www.legislation.gov.au/F2016L00420/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-work-health-and-safety-managing-risks-of-plant-in-the-workplace-code-of-practice",
+   "type": "code-of-practice",
+   "label": "Work Health and Safety (Managing Risks of Plant in the Workplace) Code of Practice 2015",
+   "jurisdiction": "CTH",
+   "register_id": "F2016L00422",
+   "url": "https://www.legislation.gov.au/F2016L00422/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-work-health-and-safety-managing-the-risk-of-falls-at-workplaces-code-of-practice",
+   "type": "code-of-practice",
+   "label": "Work Health and Safety (Managing the Risk of Falls at Workplaces) Code of Practice 2015",
+   "jurisdiction": "CTH",
+   "register_id": "F2016L00425",
+   "url": "https://www.legislation.gov.au/F2016L00425/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-work-health-and-safety-managing-the-work-environment-and-facilities-code-of-prac",
+   "type": "code-of-practice",
+   "label": "Work Health and Safety (Managing the Work Environment and Facilities) Code of Practice 2015",
+   "jurisdiction": "CTH",
+   "register_id": "F2016L00421",
+   "url": "https://www.legislation.gov.au/F2016L00421/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-work-health-and-safety-operation-sovereign-borders-declaration-2024",
+   "type": "instrument",
+   "label": "Work Health and Safety (Operation Sovereign Borders) Declaration 2024",
+   "jurisdiction": "CTH",
+   "register_id": "F2024L00425",
+   "url": "https://www.legislation.gov.au/F2024L00425/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-work-health-and-safety-preparation-of-safety-data-sheets-for-hazardous-chemicals",
+   "type": "code-of-practice",
+   "label": "Work Health and Safety (Preparation of Safety Data Sheets for Hazardous Chemicals) Code of Practice 2015",
+   "jurisdiction": "CTH",
+   "register_id": "F2016L00424",
+   "url": "https://www.legislation.gov.au/F2016L00424/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-work-health-and-safety-preventing-falls-in-housing-construction-code-of-practice",
+   "type": "code-of-practice",
+   "label": "Work Health and Safety (Preventing Falls in Housing Construction) Code of Practice 2015",
+   "jurisdiction": "CTH",
+   "register_id": "F2016L00411",
+   "url": "https://www.legislation.gov.au/F2016L00411/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-work-health-and-safety-safe-design-of-structures-code-of-practice-2015",
+   "type": "code-of-practice",
+   "label": "Work Health and Safety (Safe Design of Structures) Code of Practice 2015",
+   "jurisdiction": "CTH",
+   "register_id": "F2016L00410",
+   "url": "https://www.legislation.gov.au/F2016L00410/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-work-health-and-safety-sexual-and-gender-based-harassment-code-of-practice-2025",
+   "type": "code-of-practice",
+   "label": "Work Health and Safety (Sexual and Gender-based Harassment) Code of Practice 2025",
+   "jurisdiction": "CTH",
+   "register_id": "F2025L00326",
+   "url": "https://www.legislation.gov.au/F2025L00326/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-work-health-and-safety-spray-painting-and-powder-coating-code-of-practice-2015",
+   "type": "code-of-practice",
+   "label": "Work Health and Safety (Spray Painting and Powder Coating) Code of Practice 2015",
+   "jurisdiction": "CTH",
+   "register_id": "F2016L00412",
+   "url": "https://www.legislation.gov.au/F2016L00412/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-work-health-and-safety-welding-processes-code-of-practice-2015",
+   "type": "code-of-practice",
+   "label": "Work Health and Safety (Welding Processes) Code of Practice 2015",
+   "jurisdiction": "CTH",
+   "register_id": "F2016L00419",
+   "url": "https://www.legislation.gov.au/F2016L00419/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-work-health-and-safety-work-health-and-safety-consultation-co-operation-and-co-o",
+   "type": "code-of-practice",
+   "label": "Work Health and Safety (Work Health and Safety Consultation, Co-operation and Co-ordination) Code of Practice 2015",
+   "jurisdiction": "CTH",
+   "register_id": "F2016L00408",
+   "url": "https://www.legislation.gov.au/F2016L00408/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-work-health-and-safety-regulations-2011",
+   "type": "instrument",
+   "label": "Work Health and Safety Regulations 2011",
+   "jurisdiction": "CTH",
+   "register_id": "F2011L02664",
+   "url": "https://www.legislation.gov.au/F2011L02664/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-occupational-health-and-safety-maritime-industry-prescribed-ship-or-unit-intra-s",
+   "type": "instrument",
+   "label": "Occupational Health and Safety (Maritime Industry) (Prescribed Ship or Unit — Intra-State Trade) Declaration 2017",
+   "jurisdiction": "CTH",
+   "register_id": "F2017L00673",
+   "url": "https://www.legislation.gov.au/F2017L00673/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-federal-safety-commissioner-accreditation-scheme-rules-2023",
+   "type": "instrument",
+   "label": "Federal Safety Commissioner (Accreditation Scheme) Rules 2023",
+   "jurisdiction": "CTH",
+   "register_id": "F2019L00320",
+   "url": "https://www.legislation.gov.au/F2019L00320/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-tas-mines-work-health-and-safety-supplementary-requirements-regulations-2022",
+   "type": "instrument",
+   "label": "Mines Work Health and Safety (Supplementary Requirements) Regulations 2022",
+   "jurisdiction": "TAS",
+   "register_id": "sr-2022-117",
+   "url": "https://www.legislation.tas.gov.au/view/whole/html/inforce/current/sr-2022-117",
+   "matched": "text"
+  },
+  {
+   "id": "law-vic-occupational-health-and-safety-psychological-health-regulations-2025",
+   "type": "instrument",
+   "label": "Occupational Health and Safety (Psychological Health) Regulations 2025",
+   "jurisdiction": "VIC",
+   "register_id": "occupational-health-and-safety-psychological-health-regulations-2025",
+   "url": "https://www.legislation.vic.gov.au/in-force/statutory-rules/occupational-health-and-safety-psychological-health-regulations-2025",
+   "matched": "title"
+  }
+ ],
+ "links": [
+  {
+   "source": "regime-work-health-and-safety",
+   "target": "law-act-work-health-and-safety-act-2011",
+   "relation": "principal-law",
+   "jurisdiction": "ACT",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Register item act-whs-2012"
+   }
+  },
+  {
+   "source": "regime-work-health-and-safety",
+   "target": "law-cth-work-health-and-safety-act-2011",
+   "relation": "principal-law",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Register item cth-whs-2012"
+   }
+  },
+  {
+   "source": "regime-work-health-and-safety",
+   "target": "law-nsw-work-health-and-safety-act-2011",
+   "relation": "principal-law",
+   "jurisdiction": "NSW",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Register item nsw-whs-2012"
+   }
+  },
+  {
+   "source": "regime-work-health-and-safety",
+   "target": "law-nt-work-health-and-safety-national-uniform-legislation-act-2011",
+   "relation": "principal-law",
+   "jurisdiction": "NT",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Register item nt-whs-2012"
+   }
+  },
+  {
+   "source": "regime-work-health-and-safety",
+   "target": "law-qld-work-health-and-safety-act-2011",
+   "relation": "principal-law",
+   "jurisdiction": "QLD",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Register item qld-whs-2012"
+   }
+  },
+  {
+   "source": "regime-work-health-and-safety",
+   "target": "law-sa-work-health-and-safety-act-2012",
+   "relation": "principal-law",
+   "jurisdiction": "SA",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Register item sa-whs-2013"
+   }
+  },
+  {
+   "source": "regime-work-health-and-safety",
+   "target": "law-tas-work-health-and-safety-act-2012",
+   "relation": "principal-law",
+   "jurisdiction": "TAS",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Register item tas-whs-2013"
+   }
+  },
+  {
+   "source": "regime-work-health-and-safety",
+   "target": "law-vic-occupational-health-and-safety-act-2004",
+   "relation": "principal-law",
+   "jurisdiction": "VIC",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Register item vic-ohs-not-harmonised"
+   }
+  },
+  {
+   "source": "regime-work-health-and-safety",
+   "target": "law-wa-work-health-and-safety-act-2020",
+   "relation": "principal-law",
+   "jurisdiction": "WA",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Register item wa-whs-2022"
+   }
+  },
+  {
+   "source": "law-act-work-health-and-safety-regulation-2011",
+   "target": "req-act-asbestos-removal-licence",
+   "relation": "imposes",
+   "jurisdiction": "ACT",
+   "basis": {
+    "source": "Work Health and Safety Regulation 2011",
+    "locator": "rr 485, 487"
+   }
+  },
+  {
+   "source": "law-act-work-health-and-safety-regulation-2011",
+   "target": "req-act-high-risk-work-licence",
+   "relation": "imposes",
+   "jurisdiction": "ACT",
+   "basis": {
+    "source": "Work Health and Safety Regulation 2011",
+    "locator": "r 85"
+   }
+  },
+  {
+   "source": "law-act-work-health-and-safety-act-2011",
+   "target": "req-act-whs-primary-duty",
+   "relation": "imposes",
+   "jurisdiction": "ACT",
+   "basis": {
+    "source": "Work Health and Safety Act 2011",
+    "locator": "s 19"
+   }
+  },
+  {
+   "source": "regime-work-health-and-safety",
+   "target": "law-cth-occupational-health-and-safety-maritime-industry-act-1993",
+   "relation": "principal-law",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Requirement cth-seacare-operator-whs-duties"
+   }
+  },
+  {
+   "source": "law-cth-occupational-health-and-safety-maritime-industry-act-1993",
+   "target": "req-cth-seacare-operator-whs-duties",
+   "relation": "imposes",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Occupational Health and Safety (Maritime Industry) Act 1993",
+    "locator": "s 11 (compilation C2025C00382 from 2025-06-11)",
+    "quote": "11 Duties of operators in relation to their employees (1) An operator of a prescribed ship or prescribed unit must take all reasonable steps to protect the health and safety at work of employees."
+   }
+  },
+  {
+   "source": "regime-work-health-and-safety",
+   "target": "law-cth-federal-safety-commissioner-act-2022",
+   "relation": "principal-law",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Requirement cth-whs-accreditation-commonwealth-building"
+   }
+  },
+  {
+   "source": "law-cth-federal-safety-commissioner-act-2022",
+   "target": "req-cth-whs-accreditation-commonwealth-building",
+   "relation": "imposes",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Federal Safety Commissioner Act 2022",
+    "locator": "s 43 (compilation C2023C00358 from 2023-10-18)",
+    "quote": "43 WHS Accreditation Scheme for Commonwealth building work Accreditation scheme (1) The rules may prescribe an accreditation scheme, to be known as the Work Health and Safety Accreditation Scheme, for persons who wish to carry out building work funded by the Commonwealth or a corporate…"
+   }
+  },
+  {
+   "source": "law-nsw-work-health-and-safety-regulation-2017",
+   "target": "req-nsw-asbestos-removal-licence",
+   "relation": "imposes",
+   "jurisdiction": "NSW",
+   "basis": {
+    "source": "Work Health and Safety Regulation 2017",
+    "locator": "cl 485(1) (version of 2025-03-01)",
+    "quote": "(1) A person must not carry out the removal of the following at a workplace unless the person, or the person on whose behalf the work is carried out, holds a Class A asbestos removal licence— (a) friable asbestos,"
+   }
+  },
+  {
+   "source": "law-nsw-work-health-and-safety-regulation-2017",
+   "target": "req-nsw-high-risk-work-licence",
+   "relation": "imposes",
+   "jurisdiction": "NSW",
+   "basis": {
+    "source": "Work Health and Safety Regulation 2017",
+    "locator": "cl 85(1) (version of 2025-03-01)",
+    "quote": "(1) A person conducting a business or undertaking at a workplace must not direct or allow a worker to carry out high risk work for which a high risk work licence is required unless the person sees written evidence provided by the worker that the worker has the relevant high risk work licence for…"
+   }
+  },
+  {
+   "source": "law-nsw-work-health-and-safety-act-2011",
+   "target": "law-nsw-work-health-and-safety-mines-and-petroleum-sites-regulation-2022",
+   "relation": "cited-with",
+   "jurisdiction": "NSW",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Requirement nsw-mine-licensed-activity cites both laws"
+   }
+  },
+  {
+   "source": "law-nsw-work-health-and-safety-mines-and-petroleum-sites-regulation-2022",
+   "target": "req-nsw-mine-licensed-activity",
+   "relation": "imposes",
+   "jurisdiction": "NSW",
+   "basis": {
+    "source": "Work Health and Safety (Mines and Petroleum Sites) Regulation 2022",
+    "locator": "s 154(1) (version of 2024-12-13)",
+    "quote": "A person must not carry out an activity to which this Part applies unless the activity is carried out under, and in accordance with, a licence"
+   }
+  },
+  {
+   "source": "law-nsw-work-health-and-safety-mines-and-petroleum-sites-regulation-2022",
+   "target": "req-nsw-mine-safety-management-system",
+   "relation": "imposes",
+   "jurisdiction": "NSW",
+   "basis": {
+    "source": "Work Health and Safety (Mines and Petroleum Sites) Regulation 2022",
+    "locator": "cl 18(1) (version of 2024-12-13)",
+    "quote": "The operator of a mine or petroleum site must establish a safety management system for the mine or petroleum site, in accordance with this Subdivision"
+   }
+  },
+  {
+   "source": "law-nsw-work-health-and-safety-act-2011",
+   "target": "req-nsw-whs-primary-duty",
+   "relation": "imposes",
+   "jurisdiction": "NSW",
+   "basis": {
+    "source": "Work Health and Safety Act 2011",
+    "locator": "s 19(1) (version of 2 Mar 2025)",
+    "quote": "A person conducting a business or undertaking must ensure, so far as is reasonably practicable, the health and safety of— (a) workers engaged, or caused to be engaged by the person, and (b) workers whose activities in carrying out work are influenced or directed by the person"
+   }
+  },
+  {
+   "source": "law-nt-work-health-and-safety-national-uniform-legislation-regulations-2011",
+   "target": "req-nt-asbestos-removal-licence",
+   "relation": "imposes",
+   "jurisdiction": "NT",
+   "basis": {
+    "source": "Work Health and Safety (National Uniform Legislation) Regulations 2011",
+    "locator": "r 485(1) (current reprint)",
+    "quote": "(1) A person must not carry out the removal of the following at a workplace unless the person, or the person on whose behalf the work is carried out, holds a Class A asbestos removal licence: (a) friable asbestos;"
+   }
+  },
+  {
+   "source": "law-nt-work-health-and-safety-national-uniform-legislation-regulations-2011",
+   "target": "req-nt-high-risk-work-licence",
+   "relation": "imposes",
+   "jurisdiction": "NT",
+   "basis": {
+    "source": "Work Health and Safety (National Uniform Legislation) Regulations 2011",
+    "locator": "r 85(1) (current reprint)",
+    "quote": "(1) A person conducting a business or undertaking at a workplace must not direct or allow a worker to carry out high risk work for which a high risk work licence is required unless the person sees written evidence provided by the worker that the worker has the relevant high risk work licence for…"
+   }
+  },
+  {
+   "source": "law-nt-work-health-and-safety-national-uniform-legislation-act-2011",
+   "target": "req-nt-whs-primary-duty",
+   "relation": "imposes",
+   "jurisdiction": "NT",
+   "basis": {
+    "source": "Work Health and Safety (National Uniform Legislation) Act 2011",
+    "locator": "s 19(1) (current reprint)",
+    "quote": "A person conducting a business or undertaking must ensure, so far as is reasonably practicable, the health and safety of: (a) workers engaged, or caused to be engaged, by the person; and (b) workers whose activities in carrying out work are influenced or directed by the person;"
+   }
+  },
+  {
+   "source": "law-qld-work-health-and-safety-regulation-2011",
+   "target": "req-qld-asbestos-removal-licence",
+   "relation": "imposes",
+   "jurisdiction": "QLD",
+   "basis": {
+    "source": "Work Health and Safety Regulation 2011",
+    "locator": "s 485(1) (current)",
+    "quote": "(1) A person must not carry out the removal of the following at a workplace unless the person, or the person on whose behalf the work is carried out, holds a class A asbestos removal licence— (a) friable asbestos;"
+   }
+  },
+  {
+   "source": "law-qld-work-health-and-safety-regulation-2011",
+   "target": "req-qld-high-risk-work-licence",
+   "relation": "imposes",
+   "jurisdiction": "QLD",
+   "basis": {
+    "source": "Work Health and Safety Regulation 2011",
+    "locator": "s 85(1) (current)",
+    "quote": "(1) A person conducting a business or undertaking at a workplace must not direct or allow a worker to carry out high risk work for which a high risk work licence is required unless the person sees written evidence provided by the worker that the worker has the relevant high risk work licence for…"
+   }
+  },
+  {
+   "source": "regime-work-health-and-safety",
+   "target": "law-qld-coal-mining-safety-and-health-act-1999",
+   "relation": "principal-law",
+   "jurisdiction": "QLD",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Requirement qld-mine-safety-management-system"
+   }
+  },
+  {
+   "source": "regime-work-health-and-safety",
+   "target": "law-qld-mining-and-quarrying-safety-and-health-act-1999",
+   "relation": "principal-law",
+   "jurisdiction": "QLD",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Requirement qld-mine-safety-management-system"
+   }
+  },
+  {
+   "source": "law-qld-coal-mining-safety-and-health-act-1999",
+   "target": "req-qld-mine-safety-management-system",
+   "relation": "imposes",
+   "jurisdiction": "QLD",
+   "basis": {
+    "source": "Coal Mining Safety and Health Act 1999",
+    "locator": "s 42 (current)",
+    "quote": "A site senior executive for a coal mine has the following obligations in relation to the safety and health of persons who may be affected by coal mining operations"
+   }
+  },
+  {
+   "source": "law-qld-mining-and-quarrying-safety-and-health-act-1999",
+   "target": "req-qld-mine-safety-management-system",
+   "relation": "imposes",
+   "jurisdiction": "QLD",
+   "basis": {
+    "source": "Mining and Quarrying Safety and Health Act 1999",
+    "locator": "s 39(1)(c)"
+   }
+  },
+  {
+   "source": "regime-work-health-and-safety",
+   "target": "law-qld-safety-in-recreational-water-activities-act-2011",
+   "relation": "principal-law",
+   "jurisdiction": "QLD",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Requirement qld-recreational-water-safety"
+   }
+  },
+  {
+   "source": "law-qld-safety-in-recreational-water-activities-act-2011",
+   "target": "req-qld-recreational-water-safety",
+   "relation": "imposes",
+   "jurisdiction": "QLD",
+   "basis": {
+    "source": "Safety in Recreational Water Activities Act 2011",
+    "locator": "s 16(1) (current)",
+    "quote": "A person conducting a business or undertaking that provides recreational water activities must ensure, so far as is reasonably practicable, that the health and safety of persons for whom the activities are provided are not put at risk by the provision of the recreational water activity"
+   }
+  },
+  {
+   "source": "law-qld-work-health-and-safety-act-2011",
+   "target": "req-qld-whs-primary-duty",
+   "relation": "imposes",
+   "jurisdiction": "QLD",
+   "basis": {
+    "source": "Work Health and Safety Act 2011",
+    "locator": "s 19(1) (current)",
+    "quote": "A person conducting a business or undertaking must ensure, so far as is reasonably practicable, the health and safety of— (a) workers engaged, or caused to be engaged by the person; and (b) workers whose activities in carrying out work are influenced or directed by the person"
+   }
+  },
+  {
+   "source": "law-sa-work-health-and-safety-regulations-2012",
+   "target": "req-sa-asbestos-removal-licence",
+   "relation": "imposes",
+   "jurisdiction": "SA",
+   "basis": {
+    "source": "Work Health and Safety Regulations 2012",
+    "locator": "r 485(1) (version of 2024-09-01)",
+    "quote": "(1) A person must not carry out the removal of the following at a workplace unless the person, or the person on whose behalf the work is carried out, holds a Class A asbestos removal licence: (a) friable asbestos;"
+   }
+  },
+  {
+   "source": "law-sa-work-health-and-safety-regulations-2012",
+   "target": "req-sa-high-risk-work-licence",
+   "relation": "imposes",
+   "jurisdiction": "SA",
+   "basis": {
+    "source": "Work Health and Safety Regulations 2012",
+    "locator": "r 85(1) (version of 2024-09-01)",
+    "quote": "(1) A person conducting a business or undertaking at a workplace must not direct or allow a worker to carry out high risk work for which a high risk work licence is required unless the person sees written evidence provided by the worker that the worker has the relevant high risk work licence for…"
+   }
+  },
+  {
+   "source": "law-sa-work-health-and-safety-act-2012",
+   "target": "law-sa-work-health-and-safety-regulations-2012",
+   "relation": "made-under",
+   "jurisdiction": "SA",
+   "basis": {
+    "source": "Work Health and Safety Regulations 2012 (SA)",
+    "url": "https://www.legislation.sa.gov.au/__legislation/lz/c/r/work%20health%20and%20safety%20regulations%202012/current/2012.268.un.rtf",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Work Health and Safety Act 2012"
+   }
+  },
+  {
+   "source": "law-sa-work-health-and-safety-regulations-2012",
+   "target": "req-sa-mine-safety-management-system",
+   "relation": "imposes",
+   "jurisdiction": "SA",
+   "basis": {
+    "source": "Work Health and Safety Regulations 2012",
+    "locator": "reg 621(1) (version of 2024-09-01)",
+    "quote": "The mine operator of a mine must establish a safety management system for the mine, in accordance with this Subdivision"
+   }
+  },
+  {
+   "source": "law-sa-work-health-and-safety-act-2012",
+   "target": "req-sa-whs-primary-duty",
+   "relation": "imposes",
+   "jurisdiction": "SA",
+   "basis": {
+    "source": "Work Health and Safety Act 2012",
+    "locator": "s 19(1) (version of 1 Dec 2024)",
+    "quote": "A person conducting a business or undertaking must ensure, so far as is reasonably practicable, the health and safety of— (a) workers engaged, or caused to be engaged by the person; and (b) workers whose activities in carrying out work are influenced or directed by the person"
+   }
+  },
+  {
+   "source": "law-tas-work-health-and-safety-regulations-2022",
+   "target": "req-tas-asbestos-removal-licence",
+   "relation": "imposes",
+   "jurisdiction": "TAS",
+   "basis": {
+    "source": "Work Health and Safety Regulations 2022",
+    "locator": "r 485(1) (current)",
+    "quote": "(1) A person must not carry out the removal of the following at a workplace unless the person, or the person on whose behalf the work is carried out, holds a Class A asbestos removal licence: (a) friable asbestos;"
+   }
+  },
+  {
+   "source": "law-tas-work-health-and-safety-regulations-2022",
+   "target": "req-tas-high-risk-work-licence",
+   "relation": "imposes",
+   "jurisdiction": "TAS",
+   "basis": {
+    "source": "Work Health and Safety Regulations 2022",
+    "locator": "r 85(1) (current)",
+    "quote": "(1) A person conducting a business or undertaking at a workplace must not direct or allow a worker to carry out high risk work for which a high risk work licence is required unless the person sees written evidence provided by the worker that the worker has the relevant high risk work licence for…"
+   }
+  },
+  {
+   "source": "regime-work-health-and-safety",
+   "target": "law-tas-mines-work-health-and-safety-supplementary-requirements-act-2012",
+   "relation": "principal-law",
+   "jurisdiction": "TAS",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Requirement tas-mine-safety-management-system"
+   }
+  },
+  {
+   "source": "law-tas-mines-work-health-and-safety-supplementary-requirements-act-2012",
+   "target": "req-tas-mine-safety-management-system",
+   "relation": "imposes",
+   "jurisdiction": "TAS",
+   "basis": {
+    "source": "Mines Work Health and Safety (Supplementary Requirements) Act 2012",
+    "locator": "s 20(1) (current)",
+    "quote": "A mine operator must develop, implement, maintain and review a health and safety management system for the mine that is both effective for and commensurate with the nature, size and complexity of the mine and mining operations, and the associated risks"
+   }
+  },
+  {
+   "source": "law-tas-work-health-and-safety-act-2012",
+   "target": "req-tas-whs-primary-duty",
+   "relation": "imposes",
+   "jurisdiction": "TAS",
+   "basis": {
+    "source": "Work Health and Safety Act 2012",
+    "locator": "s 19(1) (version of 2 Oct 2024)",
+    "quote": "A person conducting a business or undertaking must ensure, so far as is reasonably practicable, the health and safety of – (a) workers engaged, or caused to be engaged by the person; and (b) workers whose activities in carrying out work are influenced or directed by the person"
+   }
+  },
+  {
+   "source": "law-vic-occupational-health-and-safety-regulations-2017",
+   "target": "req-vic-asbestos-removal-licence",
+   "relation": "imposes",
+   "jurisdiction": "VIC",
+   "basis": {
+    "source": "Occupational Health and Safety Regulations 2017",
+    "locator": "rr 264, 265"
+   }
+  },
+  {
+   "source": "law-vic-occupational-health-and-safety-regulations-2017",
+   "target": "req-vic-high-risk-work-licence",
+   "relation": "imposes",
+   "jurisdiction": "VIC",
+   "basis": {
+    "source": "Occupational Health and Safety Regulations 2017",
+    "locator": "r 129"
+   }
+  },
+  {
+   "source": "law-vic-occupational-health-and-safety-act-2004",
+   "target": "req-vic-whs-primary-duty",
+   "relation": "imposes",
+   "jurisdiction": "VIC",
+   "basis": {
+    "source": "Occupational Health and Safety Act 2004",
+    "locator": "s 21"
+   }
+  },
+  {
+   "source": "law-wa-work-health-and-safety-general-regulations-2022",
+   "target": "req-wa-asbestos-removal-licence",
+   "relation": "imposes",
+   "jurisdiction": "WA",
+   "basis": {
+    "source": "Work Health and Safety (General) Regulations 2022",
+    "locator": "r 485(1) (version current from )",
+    "quote": "(1) A person must not carry out the removal of the following at a workplace unless the person, or the person on whose behalf the work is carried out, holds a Class A asbestos removal licence — (a) friable asbestos;"
+   }
+  },
+  {
+   "source": "law-wa-work-health-and-safety-general-regulations-2022",
+   "target": "req-wa-high-risk-work-licence",
+   "relation": "imposes",
+   "jurisdiction": "WA",
+   "basis": {
+    "source": "Work Health and Safety (General) Regulations 2022",
+    "locator": "r 85(1) (version current from )",
+    "quote": "(1) A person conducting a business or undertaking at a workplace must not direct or allow a worker to carry out high risk work for which a high risk work licence is required unless the person sees written evidence provided by the worker that the worker has the relevant high risk work licence for…"
+   }
+  },
+  {
+   "source": "law-wa-work-health-and-safety-act-2020",
+   "target": "law-wa-work-health-and-safety-mines-regulations-2022",
+   "relation": "cited-with",
+   "jurisdiction": "WA",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Requirement wa-mine-safety-management-system cites both laws"
+   }
+  },
+  {
+   "source": "law-wa-work-health-and-safety-mines-regulations-2022",
+   "target": "req-wa-mine-safety-management-system",
+   "relation": "imposes",
+   "jurisdiction": "WA",
+   "basis": {
+    "source": "Work Health and Safety (Mines) Regulations 2022",
+    "locator": "reg 621(1) (version of mrdoc_47924)",
+    "quote": "The mine operator of a mine must establish a mine safety management system for the mine in accordance with this Subdivision"
+   }
+  },
+  {
+   "source": "law-wa-work-health-and-safety-act-2020",
+   "target": "req-wa-whs-primary-duty",
+   "relation": "imposes",
+   "jurisdiction": "WA",
+   "basis": {
+    "source": "Work Health and Safety Act 2020",
+    "locator": "s 19(1) (version current from 28 May 2026)",
+    "quote": "A person conducting a business or undertaking must ensure, so far as is reasonably practicable, the health and safety of — (a) workers engaged, or caused to be engaged, by the person; and (b) workers whose activities in carrying out work are influenced or directed by the person"
+   }
+  },
+  {
+   "source": "law-act-work-health-and-safety-act-2011",
+   "target": "law-act-work-health-and-safety-regulation-2011",
+   "relation": "cited-with",
+   "jurisdiction": "ACT",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Requirement act-asbestos-removal-licence"
+   }
+  },
+  {
+   "source": "law-nsw-work-health-and-safety-act-2011",
+   "target": "law-nsw-work-health-and-safety-regulation-2017",
+   "relation": "made-under",
+   "jurisdiction": "NSW",
+   "basis": {
+    "source": "Work Health and Safety Regulation 2017 (NSW)",
+    "url": "https://legislation.nsw.gov.au/view/whole/html/inforce/2025-03-01/sl-2017-0404",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "the Act means the Work Health and Safety Act 2011"
+   }
+  },
+  {
+   "source": "law-nt-work-health-and-safety-national-uniform-legislation-act-2011",
+   "target": "law-nt-work-health-and-safety-national-uniform-legislation-regulations-2011",
+   "relation": "cited-with",
+   "jurisdiction": "NT",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Requirement nt-asbestos-removal-licence"
+   }
+  },
+  {
+   "source": "law-qld-work-health-and-safety-act-2011",
+   "target": "law-qld-work-health-and-safety-regulation-2011",
+   "relation": "cited-with",
+   "jurisdiction": "QLD",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Requirement qld-asbestos-removal-licence"
+   }
+  },
+  {
+   "source": "law-tas-work-health-and-safety-act-2012",
+   "target": "law-tas-work-health-and-safety-regulations-2022",
+   "relation": "made-under",
+   "jurisdiction": "TAS",
+   "basis": {
+    "source": "Work Health and Safety Regulations 2022 (TAS)",
+    "url": "https://www.legislation.tas.gov.au/view/whole/html/inforce/current/sr-2022-109",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "the Act means the Work Health and Safety Act 2012"
+   }
+  },
+  {
+   "source": "law-vic-occupational-health-and-safety-act-2004",
+   "target": "law-vic-occupational-health-and-safety-regulations-2017",
+   "relation": "cited-with",
+   "jurisdiction": "VIC",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Requirement vic-asbestos-removal-licence"
+   }
+  },
+  {
+   "source": "law-wa-work-health-and-safety-act-2020",
+   "target": "law-wa-work-health-and-safety-general-regulations-2022",
+   "relation": "cited-with",
+   "jurisdiction": "WA",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Requirement wa-asbestos-removal-licence"
+   }
+  },
+  {
+   "source": "law-act-work-health-and-safety-act-2011",
+   "target": "law-act-work-health-and-safety-regulation-2011",
+   "relation": "made-under",
+   "jurisdiction": "ACT",
+   "basis": {
+    "source": "ACT legislation catalogue",
+    "locator": "Matched by name only: the instrument's text is not in the corpus, so the Act it is made under was not read"
+   }
+  },
+  {
+   "source": "law-cth-work-health-and-safety-act-2011",
+   "target": "law-cth-work-health-and-safety-abrasive-blasting-code-of-practice-2015",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Work Health and Safety (Abrasive Blasting) Code of Practice 2015 (CTH)",
+    "url": "https://www.legislation.gov.au/F2016L00417/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "and Safety (Abrasive Blasting) Code of Practice 2015 made under the Work Health and Safety Act 2011"
+   }
+  },
+  {
+   "source": "law-cth-work-health-and-safety-act-2011",
+   "target": "law-cth-work-health-and-safety-class-of-worker-declaration-2022-no-1",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Work Health and Safety (Class of Worker) Declaration 2022 (No. 1) (CTH)",
+    "url": "https://www.legislation.gov.au/F2022L01258/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Work Health and Safety Act 2011"
+   }
+  },
+  {
+   "source": "law-cth-work-health-and-safety-act-2011",
+   "target": "law-cth-work-health-and-safety-confined-spaces-code-of-practice-2015",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Work Health and Safety (Confined Spaces) Code of Practice 2015 (CTH)",
+    "url": "https://www.legislation.gov.au/F2016L00405/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Health and Safety (Confined Spaces) Code of Practice 201 made under the Work Health and Safety Act 2011"
+   }
+  },
+  {
+   "source": "law-cth-work-health-and-safety-act-2011",
+   "target": "law-cth-work-health-and-safety-construction-work-code-of-practice-2015",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Work Health and Safety (Construction Work) Code of Practice 2015 (CTH)",
+    "url": "https://www.legislation.gov.au/F2016L00394/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "and Safety (Construction Work) Code of Practice 2015 made under the Work Health and Safety Act 2011"
+   }
+  },
+  {
+   "source": "law-cth-work-health-and-safety-act-2011",
+   "target": "law-cth-work-health-and-safety-demolition-work-code-of-practice-2015",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Work Health and Safety (Demolition Work) Code of Practice 2015 (CTH)",
+    "url": "https://www.legislation.gov.au/F2016L00409/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Health and Safety (Demolition Work) Code of Practice 201 made under the Work Health and Safety Act 2011"
+   }
+  },
+  {
+   "source": "law-cth-work-health-and-safety-act-2011",
+   "target": "law-cth-work-health-and-safety-excavation-work-code-of-practice-2015",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Work Health and Safety (Excavation Work) Code of Practice 2015 (CTH)",
+    "url": "https://www.legislation.gov.au/F2016L00416/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Health and Safety (Excavation Work) Code of Practice 201 made under the Work Health and Safety Act 2011"
+   }
+  },
+  {
+   "source": "law-cth-work-health-and-safety-act-2011",
+   "target": "law-cth-work-health-and-safety-first-aid-in-the-workplace-code-of-practice-2015",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Work Health and Safety (First Aid in the Workplace) Code of Practice 2015 (CTH)",
+    "url": "https://www.legislation.gov.au/F2016L00415/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Aid in the Workplace) Code of Practice 2015 made under the Work Health and Safety Act 2011"
+   }
+  },
+  {
+   "source": "law-cth-work-health-and-safety-act-2011",
+   "target": "law-cth-work-health-and-safety-hazardous-manual-tasks-code-of-practice-2015",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Work Health and Safety (Hazardous Manual Tasks) Code of Practice 2015 (CTH)",
+    "url": "https://www.legislation.gov.au/F2016L00406/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Safety (Hazardous Manual Tasks) Code of Practice 2015 made under the Work Health and Safety Act 2011"
+   }
+  },
+  {
+   "source": "law-cth-work-health-and-safety-act-2011",
+   "target": "law-cth-work-health-and-safety-how-to-manage-work-health-and-safety-risks-code-of-practi",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Work Health and Safety (How to Manage Work Health and Safety Risks) Code of Practice 2015 (CTH)",
+    "url": "https://www.legislation.gov.au/F2016L00414/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Health and Safety Risks) Code of Practice 2015 made under the Work Health and Safety Act 2011"
+   }
+  },
+  {
+   "source": "law-cth-work-health-and-safety-act-2011",
+   "target": "law-cth-work-health-and-safety-how-to-manage-and-control-asbestos-in-the-workplace-code-",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Work Health and Safety (How to Manage and Control Asbestos in the Workplace) Code of Practice 2015 (CTH)",
+    "url": "https://www.legislation.gov.au/F2016L00423/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Asbestos in the Workplace) Code of Practice 2015 made under the Work Health and Safety Act 2011"
+   }
+  },
+  {
+   "source": "law-cth-work-health-and-safety-act-2011",
+   "target": "law-cth-work-health-and-safety-how-to-safely-remove-asbestos-code-of-practice-2015",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Work Health and Safety (How to Safely Remove Asbestos) Code of Practice 2015 (CTH)",
+    "url": "https://www.legislation.gov.au/F2016L00418/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "to Safely Remove Asbestos) Code of Practice 2015 made under the Work Health and Safety Act 2011"
+   }
+  },
+  {
+   "source": "law-cth-work-health-and-safety-act-2011",
+   "target": "law-cth-work-health-and-safety-labelling-of-workplace-hazardous-chemicals-code-of-practi",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Work Health and Safety (Labelling of Workplace Hazardous Chemicals) Code of Practice 2015 (CTH)",
+    "url": "https://www.legislation.gov.au/F2016L00413/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "of Workplace Hazardous Chemicals) Code of Practice 2015 made under the Work Health and Safety Act 2011"
+   }
+  },
+  {
+   "source": "law-cth-work-health-and-safety-act-2011",
+   "target": "law-cth-work-health-and-safety-managing-electrical-risks-in-the-workplace-code-of-practi",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Work Health and Safety (Managing Electrical Risks in the Workplace) Code of Practice 2015 (CTH)",
+    "url": "https://www.legislation.gov.au/F2016L00407/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Risks in the Workplace) Code of Practice 2015 made under the Work Health and Safety Act 2011"
+   }
+  },
+  {
+   "source": "law-cth-work-health-and-safety-act-2011",
+   "target": "law-cth-work-health-and-safety-managing-noise-and-preventing-hearing-loss-at-work-code-o",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Work Health and Safety (Managing Noise and Preventing Hearing Loss at Work) Code of Practice 2015 (CTH)",
+    "url": "https://www.legislation.gov.au/F2016L00426/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Hearing Loss at Work) Code of Practice 2015 made under the Work Health and Safety Act 2011"
+   }
+  },
+  {
+   "source": "law-cth-work-health-and-safety-act-2011",
+   "target": "law-cth-work-health-and-safety-managing-psychosocial-hazards-at-work-code-of-practice-20",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Work Health and Safety (Managing Psychosocial Hazards at Work) Code of Practice 2024 (CTH)",
+    "url": "https://www.legislation.gov.au/F2024L01380/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "3 Authority This instrument is made under section 274 (Approved Codes of Practice) of the Work Health and Safety Act 2011"
+   }
+  },
+  {
+   "source": "law-cth-work-health-and-safety-act-2011",
+   "target": "law-cth-work-health-and-safety-managing-risks-in-stevedoring-code-of-practice-2017",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Work Health and Safety (Managing Risks in Stevedoring) Code of Practice 2017 (CTH)",
+    "url": "https://www.legislation.gov.au/F2017L01588/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "(Managing Risks in Stevedoring) Code of Practice 2017 Made under the Work Health and Safety Act 2011"
+   }
+  },
+  {
+   "source": "law-cth-work-health-and-safety-act-2011",
+   "target": "law-cth-work-health-and-safety-managing-risks-of-hazardous-chemicals-in-the-workplace-co",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Work Health and Safety (Managing Risks of Hazardous Chemicals in the Workplace) Code of Practice 2015 (CTH)",
+    "url": "https://www.legislation.gov.au/F2016L00420/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Chemicals in the Workplace) Code of Practice 2015 made under the Work Health and Safety Act 2011"
+   }
+  },
+  {
+   "source": "law-cth-work-health-and-safety-act-2011",
+   "target": "law-cth-work-health-and-safety-managing-risks-of-plant-in-the-workplace-code-of-practice",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Work Health and Safety (Managing Risks of Plant in the Workplace) Code of Practice 2015 (CTH)",
+    "url": "https://www.legislation.gov.au/F2016L00422/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Plant in the Workplace) Code of Practice 2015 made under the Work Health and Safety Act 2011"
+   }
+  },
+  {
+   "source": "law-cth-work-health-and-safety-act-2011",
+   "target": "law-cth-work-health-and-safety-managing-the-risk-of-falls-at-workplaces-code-of-practice",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Work Health and Safety (Managing the Risk of Falls at Workplaces) Code of Practice 2015 (CTH)",
+    "url": "https://www.legislation.gov.au/F2016L00425/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "of Falls at Workplaces) Code of Practice 2015 made under the Work Health and Safety Act 2011"
+   }
+  },
+  {
+   "source": "law-cth-work-health-and-safety-act-2011",
+   "target": "law-cth-work-health-and-safety-managing-the-work-environment-and-facilities-code-of-prac",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Work Health and Safety (Managing the Work Environment and Facilities) Code of Practice 2015 (CTH)",
+    "url": "https://www.legislation.gov.au/F2016L00421/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Work Environment and Facilities) Code of Practice 2015 made under the Work Health and Safety Act 2011"
+   }
+  },
+  {
+   "source": "law-cth-work-health-and-safety-act-2011",
+   "target": "law-cth-work-health-and-safety-operation-sovereign-borders-declaration-2024",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Work Health and Safety (Operation Sovereign Borders) Declaration 2024 (CTH)",
+    "url": "https://www.legislation.gov.au/F2024L00425/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Work Health and Safety Act 2011"
+   }
+  },
+  {
+   "source": "law-cth-work-health-and-safety-act-2011",
+   "target": "law-cth-work-health-and-safety-preparation-of-safety-data-sheets-for-hazardous-chemicals",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Work Health and Safety (Preparation of Safety Data Sheets for Hazardous Chemicals) Code of Practice 2015 (CTH)",
+    "url": "https://www.legislation.gov.au/F2016L00424/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Sheets for Hazardous Chemicals) Code of Practice 2015 made under the Work Health and Safety Act 2011"
+   }
+  },
+  {
+   "source": "law-cth-work-health-and-safety-act-2011",
+   "target": "law-cth-work-health-and-safety-preventing-falls-in-housing-construction-code-of-practice",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Work Health and Safety (Preventing Falls in Housing Construction) Code of Practice 2015 (CTH)",
+    "url": "https://www.legislation.gov.au/F2016L00411/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Falls in Housing Construction) Code of Practice 2015 made under the Work Health and Safety Act 2011"
+   }
+  },
+  {
+   "source": "law-cth-work-health-and-safety-act-2011",
+   "target": "law-cth-work-health-and-safety-safe-design-of-structures-code-of-practice-2015",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Work Health and Safety (Safe Design of Structures) Code of Practice 2015 (CTH)",
+    "url": "https://www.legislation.gov.au/F2016L00410/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "(Safe Design of Structures) Code of Practice 2015 made under the Work Health and Safety Act 2011"
+   }
+  },
+  {
+   "source": "law-cth-work-health-and-safety-act-2011",
+   "target": "law-cth-work-health-and-safety-sexual-and-gender-based-harassment-code-of-practice-2025",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Work Health and Safety (Sexual and Gender-based Harassment) Code of Practice 2025 (CTH)",
+    "url": "https://www.legislation.gov.au/F2025L00326/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "3 Authority This instrument is made under section 274 (Approved Codes of Practice) of the Work Health and Safety Act 2011"
+   }
+  },
+  {
+   "source": "law-cth-work-health-and-safety-act-2011",
+   "target": "law-cth-work-health-and-safety-spray-painting-and-powder-coating-code-of-practice-2015",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Work Health and Safety (Spray Painting and Powder Coating) Code of Practice 2015 (CTH)",
+    "url": "https://www.legislation.gov.au/F2016L00412/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Painting and Powder Coating) Code of Practice 2015 made under the Work Health and Safety Act 2011"
+   }
+  },
+  {
+   "source": "law-cth-work-health-and-safety-act-2011",
+   "target": "law-cth-work-health-and-safety-welding-processes-code-of-practice-2015",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Work Health and Safety (Welding Processes) Code of Practice 2015 (CTH)",
+    "url": "https://www.legislation.gov.au/F2016L00419/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "and Safety (Welding Processes) Code of Practice 2015 made under the Work Health and Safety Act 2011"
+   }
+  },
+  {
+   "source": "law-cth-work-health-and-safety-act-2011",
+   "target": "law-cth-work-health-and-safety-work-health-and-safety-consultation-co-operation-and-co-o",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Work Health and Safety (Work Health and Safety Consultation, Co-operation and Co-ordination) Code of Practice 2015 (CTH)",
+    "url": "https://www.legislation.gov.au/F2016L00408/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Consultation, Co-operation and Co-ordination) Code of Practice 2015 made under the Work Health and Safety Act 2011"
+   }
+  },
+  {
+   "source": "law-cth-work-health-and-safety-act-2011",
+   "target": "law-cth-work-health-and-safety-regulations-2011",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Work Health and Safety Regulations 2011 (CTH)",
+    "url": "https://www.legislation.gov.au/F2011L02664/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Work Health and Safety Act 2011"
+   }
+  },
+  {
+   "source": "law-cth-occupational-health-and-safety-maritime-industry-act-1993",
+   "target": "law-cth-occupational-health-and-safety-maritime-industry-prescribed-ship-or-unit-intra-s",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Occupational Health and Safety (Maritime Industry) (Prescribed Ship or Unit — Intra-State Trade) Declaration 2017 (CTH)",
+    "url": "https://www.legislation.gov.au/F2017L00673/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Declaration 2017 I, Michaelia Cash, Minister for Employment, pursuant to sections 4A and 4B of the Occupational Health and Safety (Maritime Industry) Act 1993"
+   }
+  },
+  {
+   "source": "law-cth-federal-safety-commissioner-act-2022",
+   "target": "law-cth-federal-safety-commissioner-accreditation-scheme-rules-2023",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Federal Safety Commissioner (Accreditation Scheme) Rules 2023 (CTH)",
+    "url": "https://www.legislation.gov.au/F2019L00320/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Federal Safety Commissioner Act 2022"
+   }
+  },
+  {
+   "source": "law-nt-work-health-and-safety-national-uniform-legislation-act-2011",
+   "target": "law-nt-work-health-and-safety-national-uniform-legislation-regulations-2011",
+   "relation": "made-under",
+   "jurisdiction": "NT",
+   "basis": {
+    "source": "NT legislation catalogue",
+    "locator": "Matched by name only: the instrument's text is not in the corpus, so the Act it is made under was not read"
+   }
+  },
+  {
+   "source": "law-tas-mines-work-health-and-safety-supplementary-requirements-act-2012",
+   "target": "law-tas-mines-work-health-and-safety-supplementary-requirements-regulations-2022",
+   "relation": "made-under",
+   "jurisdiction": "TAS",
+   "basis": {
+    "source": "Mines Work Health and Safety (Supplementary Requirements) Regulations 2022 (TAS)",
+    "url": "https://www.legislation.tas.gov.au/view/whole/html/inforce/current/sr-2022-117",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Mines Work Health and Safety (Supplementary Requirements) Act 2012"
+   }
+  },
+  {
+   "source": "law-vic-occupational-health-and-safety-act-2004",
+   "target": "law-vic-occupational-health-and-safety-psychological-health-regulations-2025",
+   "relation": "made-under",
+   "jurisdiction": "VIC",
+   "basis": {
+    "source": "VIC legislation catalogue",
+    "locator": "Matched by name only: the instrument's text is not in the corpus, so the Act it is made under was not read"
+   }
+  },
+  {
+   "source": "law-vic-occupational-health-and-safety-act-2004",
+   "target": "law-vic-occupational-health-and-safety-regulations-2017",
+   "relation": "made-under",
+   "jurisdiction": "VIC",
+   "basis": {
+    "source": "VIC legislation catalogue",
+    "locator": "Matched by name only: the instrument's text is not in the corpus, so the Act it is made under was not read"
+   }
+  }
+ ]
+}

@@ -40,16 +40,34 @@ NODE_KEYS = (
     "replaced",
     "deleted",
     "source",
+    "what",
+    "consistency",
+    "kind",
+    "matched",
 )
 LINK_KEYS = ("source", "target", "relation", "jurisdiction", "weight", "topic", "basis")
 JURISDICTIONS = tuple(STATE_SHORT)
 # The notes on how each map is built and its limits, by the map's folder.
 METHODS = {"ncc": ("docs/ncc_variability.md", "docs/plan_ncc_ingestion.md")}
+# Maps of register regimes (DECISIONS E-601), built by alicia/scripts/regime_maps.py.
+REGIME_MAPS = (
+    "work-health-and-safety",
+    "employment-law",
+    "energy-markets",
+    "health-practitioners-and-facilities",
+    "financial-services",
+)
+METHODS.update({m: ("docs/regime_maps.md", "docs/plan_ncc_ingestion.md") for m in REGIME_MAPS})
+# The order maps are offered in: the National Construction Code first, then the regimes as listed.
+ORDER = ("ncc", *REGIME_MAPS)
 
 
 def map_files(base: Path = MAPS) -> list[Path]:
     """Every regulatory map the build can find, in folder order."""
-    return sorted(base.glob("*/regulatory_map.json"))
+    found = base.glob("*/regulatory_map.json")
+    return sorted(
+        found, key=lambda p: (ORDER.index(p.parent.name) if p.parent.name in ORDER else len(ORDER), p.parent.name)
+    )
 
 
 def _register_index(menu: dict | None) -> dict[tuple[str, str], list[dict]]:
@@ -90,9 +108,11 @@ def summary(data: dict) -> dict:
     nodes = {n["id"]: n for n in data["nodes"]}
     contains = {lk["target"]: lk["source"] for lk in data["links"] if lk["relation"] == "contains"}
     volumes = [n for n in data["nodes"] if n["type"] == "volume"]
+    # Regime maps also carry Commonwealth laws, so they get a Commonwealth row; the code map has none.
+    regime = not volumes
     rows = {
         j: {"j": j, "byVolume": {}, "provisions": 0, "sets": 0, "laws": 0, "otherLaws": 0, "adoptions": []}
-        for j in JURISDICTIONS
+        for j in (("CTH",) if regime else ()) + JURISDICTIONS
     }
     for lk in data["links"]:
         j = lk.get("jurisdiction")
@@ -119,12 +139,27 @@ def summary(data: dict) -> dict:
                     "transition": a.get("transition"),
                 }
             )
+    # Maps of regimes: principal laws, the instruments made under them and the register requirements, by jurisdiction.
+    for n in data["nodes"]:
+        j = n.get("jurisdiction")
+        if j not in rows:
+            continue
+        key = {
+            "principal-law": "principal",
+            "instrument": "instruments",
+            "code-of-practice": "codes",
+            "award": "awards",
+            "requirement": "requirements",
+        }.get(n["type"])
+        if key:
+            rows[j][key] = rows[j].get(key, 0) + 1
     used = [v for v in volumes if any(r["byVolume"].get(v["id"]) for r in rows.values())]
     editions = sorted({a["edition"] for r in rows.values() for a in r["adoptions"]})
     return {
         "volumes": [{"id": v["id"], "label": v["label"]} for v in used],
         "editions": editions,
-        "rows": [r for r in rows.values() if r["sets"] or r["adoptions"] or r["laws"]],
+        "kind": "code" if volumes else "regime",
+        "rows": [r for r in rows.values() if r["sets"] or r["adoptions"] or r["laws"] or r.get("principal")],
     }
 
 
