@@ -41,6 +41,7 @@ from dataclasses import dataclass, field
 from functools import lru_cache
 from pathlib import Path
 
+from .. import anzsic
 from ..menu import exposure as X
 from ..pipeline import schema, store
 from ..register.requirements import Requirement
@@ -51,6 +52,7 @@ ASSUMPTIONS = ROOT / "regulation-register" / "compliance-cost-assumptions.json"
 COSTINGS = ROOT / "regulation-register" / "costings"
 TASKS = ROOT / "regulation-register" / "compliance-tasks.json"
 LAW_READING = ROOT / "regulation-register" / "compliance-law-reading.json"
+COUNTS = ROOT / "regulation-register" / "compliance-counts.json"
 EVIDENCE = ("sourced", "analogue", "calculated", "assumed")
 PARAMETERS = ROOT / "regulatory-burden-tool" / "src" / "engine" / "parameters.ts"
 SCENARIOS = ("low", "central", "high")
@@ -96,15 +98,23 @@ def load_cards(folder: Path = COSTINGS, rate: float | None = None) -> tuple[dict
 
 
 def load_assumptions(
-    path: Path = ASSUMPTIONS, cards: Path = COSTINGS, tasks: Path = TASKS, law: Path = LAW_READING
+    path: Path = ASSUMPTIONS,
+    cards: Path = COSTINGS,
+    tasks: Path = TASKS,
+    law: Path = LAW_READING,
+    counts: Path = COUNTS,
 ) -> dict:
     """The hours for each kind, with the costing cards beside them (``overrides`` by requirement id, ``families``),
-    the recurring task of each kind with the frequency phrases (``tasks``, E-703), and what was read in the laws
-    behind the largest costs (``law``, by requirement id, E-704)."""
+    the recurring task of each kind with the frequency phrases (``tasks``, E-703), what was read in the laws
+    behind the largest costs (``law``, by requirement id, E-704), and the regulators' counts of the entities bound
+    (``counts``, by requirement id, E-705)."""
     a = json.loads(path.read_text("utf-8"))
     a["overrides"], a["families"] = load_cards(cards)
     a["tasks"] = json.loads(tasks.read_text("utf-8")) if tasks.exists() else None
     a["law"] = {e["requirement"]: e for e in json.loads(law.read_text("utf-8"))["read"]} if law.exists() else {}
+    a["counts"] = (
+        {e["requirement"]: e for e in json.loads(counts.read_text("utf-8"))["counts"]} if counts.exists() else {}
+    )
     return a
 
 
@@ -325,9 +335,22 @@ def cost_requirement(q: Requirement, flows: Flows | None, assumptions: dict, lic
     upper, why_upper = upper_bound(q)
     pairs = X.requirement_pairs(q)
     ents = h.get("entities")
-    if ents:
+    counted = None if ents else assumptions.get("counts", {}).get(q.id)
+    if counted:
+        # A regulator's count of the entities bound, with the hours worked out as usual (E-705). New entities are the
+        # source's own figure, or the count × the ABS entry rate in the classes and states the rule reaches.
+        ents = counted
+        alloc = entity_classes(ents, flows, q.jurisdiction, pairs, basis)
+        stock = sum(alloc.values())
+        if ents.get("new_a_year") is not None:
+            new = float(ents["new_a_year"])
+        else:
+            abs_stock = flows.sum("stock", basis, pairs)
+            new = stock * flows.sum("entries", basis, pairs) / abs_stock if abs_stock else 0.0
+        upper, why_upper = False, []
+    elif ents:
         # A regulator's list of the entities bound replaces the ABS counts, so the count is exact (DECISIONS E-701).
-        alloc = entity_classes(ents, flows, q.jurisdiction)
+        alloc = entity_classes(ents, flows, q.jurisdiction, pairs, basis)
         stock, new, upper, why_upper = sum(alloc.values()), 0.0, False, []
     else:
         stock = flows.sum("stock", basis, pairs)
@@ -376,6 +399,7 @@ def cost_requirement(q: Requirement, flows: Flows | None, assumptions: dict, lic
             "sizeBasis": basis,
             "sizeBasisLabel": ents["label"] if ents else X.BASIS_LABELS[basis],
             "countsFrom": ents["label"] if ents else "abs",
+            "regulatorCount": counted,
             "upper": upper,
             "upperWhy": why_upper,
             "states": sorted({s for _, s in pairs}, key=schema.STATES.index),
@@ -397,7 +421,8 @@ def cost_requirement(q: Requirement, flows: Flows | None, assumptions: dict, lic
     by_class: dict[str, dict[str, float]] = {}
     if ents:
         for c, n in sorted(alloc.items()):
-            by_class[c] = {k: per_year[k] * n for k in SCENARIOS}
+            share_new = new * n / stock if stock else 0.0
+            by_class[c] = {k: per_year[k] * n + per_start[k] * share_new for k in SCENARIOS}
         return row, by_class
     for c, s in sorted(pairs):
         st = flows.stock[basis].get((c, s), 0.0)
@@ -410,16 +435,35 @@ def cost_requirement(q: Requirement, flows: Flows | None, assumptions: dict, lic
     return row, by_class
 
 
-def entity_classes(ents: dict, flows: Flows, jurisdiction: str = "CTH") -> dict[str, float]:
+def entity_classes(
+    ents: dict, flows: Flows, jurisdiction: str = "CTH", pairs=(), basis: str = "all"
+) -> dict[str, float]:
     """The entities a regulator lists, by ANZSIC class: each group's count goes to its classes in proportion to the
-    ABS businesses in them (evenly where the ABS counts none). A group limited to some ``states`` counts only for a
-    requirement of one of them (or a Commonwealth one)."""
+    ABS businesses in them (evenly where the ABS counts none). ``classes`` is a list of classes, ``"all"`` (every
+    class), ``"register"`` (the classes and states the requirement reaches, weighted by their ABS businesses in its
+    size bands) or ``{"divisions": [...]}`` (every class in those ANZSIC divisions). A group limited to some
+    ``states`` counts only for a requirement of one of them (or a Commonwealth one)."""
     out: dict[str, float] = {}
     for g in ents["groups"]:
         if g.get("states") and jurisdiction != "CTH" and jurisdiction not in g["states"]:
             continue
-        cs = sorted(flows.all_by_class) if g["classes"] == "all" else sorted(g["classes"])
-        w = {c: flows.all_by_class.get(c, 0.0) for c in cs}
+        cls = g["classes"]
+        if cls == "register":
+            w: dict[str, float] = {}
+            for c, s in sorted(pairs):
+                w[c] = w.get(c, 0.0) + flows.stock[basis].get((c, s), 0.0)
+            cs = sorted(w)
+            if not cs:
+                raise ValueError(f"group {g['name']!r} spreads over the register's classes, but the rule reaches none")
+        else:
+            if cls == "all":
+                cs = sorted(flows.all_by_class)
+            elif isinstance(cls, dict):
+                divs = set(cls["divisions"])
+                cs = sorted(c for c in flows.all_by_class if anzsic.division(c) in divs)
+            else:
+                cs = sorted(cls)
+            w = {c: flows.all_by_class.get(c, 0.0) for c in cs}
         tot = sum(w.values())
         for c in cs:
             out[c] = out.get(c, 0.0) + g["count"] * (w[c] / tot if tot else 1 / len(cs))

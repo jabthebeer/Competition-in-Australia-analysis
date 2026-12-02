@@ -1,0 +1,354 @@
+{
+  "about": "Regulators' counts of the entities a requirement binds (DECISIONS E-705, phase 4 of the costing plan). A count here replaces the ABS business counts for that requirement, so a rule withheld because its ABS upper bound was too wide is counted exactly. The hours stay as they were (the kind's, the law's frequency or the register's words); a costing card in costings/ with its own entities takes precedence. Fields: requirement; label (what is counted); groups of {name, count, classes} where classes is a list of ANZSIC classes, \"all\", \"register\" (the classes and states the rule reaches, weighted by ABS businesses) or {\"divisions\": [...]}; new_a_year (new entities a year, where the source gives it; otherwise the count times the ABS entry rate in the rule's classes); source; note; recount (the script that recounts it from open data, if any); review.",
+  "counts": [
+    {
+      "requirement": "cth-fringe-benefits-tax",
+      "label": "employers lodging an FBT return with tax payable, 2024-25 FBT year",
+      "groups": [
+        {
+          "name": "Division A",
+          "count": 786,
+          "classes": {
+            "divisions": [
+              "A"
+            ]
+          }
+        },
+        {
+          "name": "Division B",
+          "count": 1068,
+          "classes": {
+            "divisions": [
+              "B"
+            ]
+          }
+        },
+        {
+          "name": "Division C",
+          "count": 4740,
+          "classes": {
+            "divisions": [
+              "C"
+            ]
+          }
+        },
+        {
+          "name": "Division D",
+          "count": 442,
+          "classes": {
+            "divisions": [
+              "D"
+            ]
+          }
+        },
+        {
+          "name": "Division E",
+          "count": 3999,
+          "classes": {
+            "divisions": [
+              "E"
+            ]
+          }
+        },
+        {
+          "name": "Division F",
+          "count": 4876,
+          "classes": {
+            "divisions": [
+              "F"
+            ]
+          }
+        },
+        {
+          "name": "Division G",
+          "count": 2782,
+          "classes": {
+            "divisions": [
+              "G"
+            ]
+          }
+        },
+        {
+          "name": "Division H",
+          "count": 1311,
+          "classes": {
+            "divisions": [
+              "H"
+            ]
+          }
+        },
+        {
+          "name": "Division I",
+          "count": 1422,
+          "classes": {
+            "divisions": [
+              "I"
+            ]
+          }
+        },
+        {
+          "name": "Division J",
+          "count": 954,
+          "classes": {
+            "divisions": [
+              "J"
+            ]
+          }
+        },
+        {
+          "name": "Division K",
+          "count": 2984,
+          "classes": {
+            "divisions": [
+              "K"
+            ]
+          }
+        },
+        {
+          "name": "Division L",
+          "count": 2082,
+          "classes": {
+            "divisions": [
+              "L"
+            ]
+          }
+        },
+        {
+          "name": "Division M",
+          "count": 9432,
+          "classes": {
+            "divisions": [
+              "M"
+            ]
+          }
+        },
+        {
+          "name": "Division N",
+          "count": 2085,
+          "classes": {
+            "divisions": [
+              "N"
+            ]
+          }
+        },
+        {
+          "name": "Division O",
+          "count": 954,
+          "classes": {
+            "divisions": [
+              "O"
+            ]
+          }
+        },
+        {
+          "name": "Division P",
+          "count": 1973,
+          "classes": {
+            "divisions": [
+              "P"
+            ]
+          }
+        },
+        {
+          "name": "Division Q",
+          "count": 2713,
+          "classes": {
+            "divisions": [
+              "Q"
+            ]
+          }
+        },
+        {
+          "name": "Division R",
+          "count": 680,
+          "classes": {
+            "divisions": [
+              "R"
+            ]
+          }
+        },
+        {
+          "name": "Division S",
+          "count": 1739,
+          "classes": {
+            "divisions": [
+              "S"
+            ]
+          }
+        },
+        {
+          "name": "Industry other or unknown",
+          "count": 87,
+          "classes": "all"
+        }
+      ],
+      "source": {
+        "title": "Taxation statistics 2023-24: Fringe benefits tax, Table 2 (selected items by industry and taxable status, 2024-25 FBT return year)",
+        "publisher": "Australian Taxation Office (data.gov.au, CC BY 3.0 AU)",
+        "url": "https://data.gov.au/data/dataset/taxation-statistics-2023-24",
+        "locator": "Table 2, rows 'Taxable', column 'Returns no.'",
+        "accessed": "2026-12-02"
+      },
+      "note": "Returns processed by 31 October 2025, so not complete. Industries are ATO broad industries, matched to ANZSIC divisions and spread over each division's classes by ABS business counts. Not counted: 70,845 returns with no tax payable (no industry given) and 105 Australian Government departments. Since E-704 the rule binds only employers with a fringe benefits taxable amount, which these returns are.",
+      "recount": "alicia/scripts/regulator_counts.py",
+      "review": {
+        "status": "draft",
+        "by": null,
+        "on": null
+      }
+    },
+    {
+      "requirement": "cth-nger-reporting",
+      "label": "controlling corporations registered under the NGER Act, 2024-25 reporting year",
+      "groups": [
+        {
+          "name": "Registered controlling corporations",
+          "count": 890,
+          "classes": "register"
+        }
+      ],
+      "source": {
+        "title": "National Greenhouse and Energy Register 2024-25",
+        "publisher": "Clean Energy Regulator",
+        "url": "https://cer.gov.au/markets/reports-and-data/nger-reporting-data-and-registers/national-greenhouse-and-energy-register-2024-25",
+        "locator": "Controlling corporations registered under the NGER Act (including Reporting Transfer Certificate holders)",
+        "quote": "Number of registered controlling corporations: 890",
+        "accessed": "2026-12-02"
+      },
+      "note": "Includes Reporting Transfer Certificate holders and corporations registered that did not meet a threshold in the year. Spread over the classes the register gives the rule, by ABS business counts.",
+      "recount": null,
+      "review": {
+        "status": "draft",
+        "by": null,
+        "on": null
+      }
+    },
+    {
+      "requirement": "cth-modern-slavery-statement",
+      "label": "mandatory modern slavery statements a year (reporting periods starting 1 July 2023 to 30 June 2024)",
+      "groups": [
+        {
+          "name": "Mandatory statements",
+          "count": 3237,
+          "classes": "register"
+        }
+      ],
+      "source": {
+        "title": "Modern Slavery Statements Register: search",
+        "publisher": "Attorney-General's Department",
+        "url": "https://modernslaveryregister.gov.au/statements/",
+        "locator": "Search counts, 2 December 2026: statements with a period starting from 1 July 2023 and ending by 30 June 2025 (5,245; voluntary 332), less those starting from 1 July 2024 (1,777; voluntary 101): 3,468 statements, 231 of them voluntary",
+        "accessed": "2026-12-02"
+      },
+      "note": "A count of statements, not entities: a joint statement covers several reporting entities in a group but is prepared once, so the statement is the unit of work. Voluntary statements are left out. The register publishes non-compliant statements too.",
+      "recount": null,
+      "review": {
+        "status": "draft",
+        "by": null,
+        "on": null
+      }
+    },
+    {
+      "requirement": "cth-catsi-corporation-reporting",
+      "label": "Aboriginal and Torres Strait Islander corporations registered, 8 November 2026",
+      "groups": [
+        {
+          "name": "Registered corporations",
+          "count": 2967,
+          "classes": "register"
+        }
+      ],
+      "source": {
+        "title": "Aboriginal and Torres Strait Islander Corporations (ORIC), 8 November 2026 dataset",
+        "publisher": "Office of the Registrar of Indigenous Corporations (data.gov.au, CC BY 3.0 AU)",
+        "url": "https://data.gov.au/data/dataset/aboriginal-and-torres-strait-islander-corporations-oric",
+        "locator": "Rows with Status Reason 'Registered' (1,890 small, 782 medium, 295 large)",
+        "accessed": "2026-12-02"
+      },
+      "note": "Every registered corporation lodges a report each year; medium and large ones lodge more than the general report, which the kind's hours do not distinguish.",
+      "recount": "alicia/scripts/regulator_counts.py",
+      "review": {
+        "status": "draft",
+        "by": null,
+        "on": null
+      }
+    },
+    {
+      "requirement": "cth-business-name-registration",
+      "label": "business names registered with ASIC, November 2026",
+      "groups": [
+        {
+          "name": "Registered business names",
+          "count": 2965178,
+          "classes": "register"
+        }
+      ],
+      "new_a_year": 372669,
+      "source": {
+        "title": "Business Names Dataset (November 2026)",
+        "publisher": "Australian Securities and Investments Commission (data.gov.au, CC BY 3.0 AU)",
+        "url": "https://data.gov.au/data/dataset/asic-business-names",
+        "locator": "BN_STATUS 'Registered'; new: BN_REG_DT in 2024-25",
+        "accessed": "2026-12-02"
+      },
+      "note": "A count of names, not businesses: 2,021,442 ABNs hold them, and each name is renewed (every 1 or 3 years) and kept up to date on its own. New names registered in 2024-25 that were later cancelled are still counted as new.",
+      "recount": "alicia/scripts/regulator_counts.py",
+      "review": {
+        "status": "draft",
+        "by": null,
+        "on": null
+      }
+    },
+    {
+      "requirement": "cth-asic-annual-review-fee",
+      "label": "companies registered with ASIC, December 2026",
+      "groups": [
+        {
+          "name": "Registered companies",
+          "count": 3741723,
+          "classes": "register"
+        }
+      ],
+      "new_a_year": 330672,
+      "source": {
+        "title": "Company Dataset (December 2026)",
+        "publisher": "Australian Securities and Investments Commission (data.gov.au, CC BY 3.0 AU)",
+        "url": "https://data.gov.au/data/dataset/asic-companies",
+        "locator": "Distinct ACNs with Status 'REGD'; new: Date of Registration in 2024-25",
+        "accessed": "2026-12-02"
+      },
+      "note": "More companies than the ABS counts as businesses (2.7 million), because holding, trustee and dormant companies pay the review fee too. Spread over the classes the register gives the rule. The fee itself is not in the figure (E-700).",
+      "recount": "alicia/scripts/regulator_counts.py",
+      "review": {
+        "status": "draft",
+        "by": null,
+        "on": null
+      }
+    },
+    {
+      "requirement": "cth-foreign-investment-notification",
+      "label": "commercial foreign investment proposals decided or withdrawn, 2023-24",
+      "groups": [
+        {
+          "name": "Commercial proposals",
+          "count": 1473,
+          "classes": "register"
+        }
+      ],
+      "source": {
+        "title": "Quarterly report on foreign investment, 1 April to 30 June 2024",
+        "publisher": "The Treasury (Foreign Investment Review Board)",
+        "url": "https://foreigninvestment.gov.au/sites/foreigninvestment.gov.au/files/2024-10/quarterly-report-apr-jun-2024_0.pdf",
+        "locator": "Table 1, Commercial, 2023-24: approved 1,224 (472 with conditions, 752 without) and withdrawn 249",
+        "accessed": "2026-12-02"
+      },
+      "note": "A count of applications, which suits an approval costed per application. Residential real estate (5,581 approved) is left out, as the register counts businesses. One investor can lodge several.",
+      "recount": null,
+      "review": {
+        "status": "draft",
+        "by": null,
+        "on": null
+      }
+    }
+  ]
+}
