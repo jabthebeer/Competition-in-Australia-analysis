@@ -157,6 +157,7 @@ E-2 and E-3 can start straight away. E-5 and E-6 depend on reaching council webs
 - **WA pilot, E-11 done 2 Dec 2026 (E-369).** Amendments read, a sample checked against council websites, and 22 more requirements filed: 436 WA council requirements, 482 local in all. The pilot is complete.
 - **D5 decided 2 Dec 2026 (E-372).** The owner chose Queensland next, with the scope widened to every requirement a local law places on businesses: see [`plan_councils_qld.md`](plan_councils_qld.md).
 - **Sydney fix done 2 Dec 2026 (E-373).** Sydney's busking, filming and outdoor dining permits are now NSW state requirements (methods rule 7), with 2 more s 68 approvals: selling from a stall or vehicle in a public place, and operating a caravan park.
+- **Queensland Q-1 done 2 Dec 2026 (E-374).** 1,241 local laws listed for 59 of 77 councils.
 
 ## Limits
 
