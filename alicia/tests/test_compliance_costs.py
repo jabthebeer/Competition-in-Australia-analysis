@@ -332,3 +332,78 @@ def test_every_law_reading_is_well_formed_and_sets_the_frequency_it_quotes(publi
         if e["times_a_year"] is not None and r["costed"] == "yes" and r["hours_from"] == "tasks":
             assert float(r["times_a_year"]) == e["times_a_year"], rid
             assert r["evidence"] == "calculated" and r["frequency_from"].startswith("law"), rid
+
+
+def test_every_regulator_count_is_well_formed_and_counts_its_rule_exactly(published):
+    """Each count (E-705) names a requirement on the register and its source, and the rule it counts is costed
+    exactly, at the count, with its hours worked out as before."""
+    a = C.load_assumptions()
+    ids = {q.id for q in load_requirements().requirements}
+    by = {r["requirement"]: r for r in published}
+    assert a["counts"], "the regulator counts are missing"
+    for rid, e in a["counts"].items():
+        assert rid in ids, rid
+        assert rid not in a["overrides"], f"{rid}: a costing card's own entities would take precedence"
+        assert e["label"] and e["note"] and e["groups"], rid
+        assert all(g["count"] > 0 for g in e["groups"]), rid
+        s = e["source"]
+        assert s["url"].startswith("https://") and s["locator"] and s["accessed"], rid
+        assert e["review"]["status"] in ("draft", "checked"), rid
+        r = by[rid]
+        assert r["costed"] == "yes" and r["upper_bound"] == "no", rid
+        assert int(r["businesses"]) == round(sum(g["count"] for g in e["groups"])), rid
+        assert r["counts_from"] == e["label"], rid
+        assert r["hours_from"] != "override", rid
+        if e.get("new_a_year") is not None:
+            assert int(r["new_per_year"]) == e["new_a_year"], rid
+
+
+def test_a_count_by_division_spreads_over_that_divisions_classes():
+    """FBT returns by ATO broad industry go to the ANZSIC classes of the matching division, and the classes add up
+    to the cost."""
+    from alicia import anzsic
+
+    a = C.load_assumptions()
+    q = next(q for q in load_requirements().requirements if q.id == "cth-fringe-benefits-tax")
+    flows = C.load_flows()
+    row, by_class = C.cost_requirement(q, flows, a, C.load_licences(), C.work_rate())
+    e = a["counts"][q.id]
+    mining = next(g["count"] for g in e["groups"] if g["classes"] == {"divisions": ["B"]})
+    alloc = C.entity_classes(e, flows, q.jurisdiction)
+    in_b = sum(n for c, n in alloc.items() if anzsic.division(c) == "B")
+    other = next(g["count"] for g in e["groups"] if g["classes"] == "all")
+    assert mining <= in_b <= mining + other
+    assert sum(v["central"] for v in by_class.values()) == pytest.approx(row["cost"]["central"], rel=1e-6)
+
+
+def test_a_count_with_no_new_entities_takes_the_abs_entry_rate(tmp_path):
+    """Where the source gives no new entities a year, they are the count × the ABS entry rate in the rule's
+    classes and states; the count spread over the register's classes keeps to the classes the rule reaches."""
+    import json
+
+    q = next(q for q in load_requirements().requirements if q.id == "qld-builder-licence")
+    (tmp_path / "counts.json").write_text(
+        json.dumps(
+            {
+                "counts": [
+                    {
+                        "requirement": q.id,
+                        "label": "licensees",
+                        "groups": [{"name": "Licensees", "count": 1000, "classes": "register"}],
+                        "source": {},
+                        "note": "",
+                    }
+                ]
+            }
+        )
+    )
+    a = C.load_assumptions(counts=tmp_path / "counts.json")
+    flows = C.load_flows()
+    row, by_class = C.cost_requirement(q, flows, a, C.load_licences(), 91.54)
+    basis, _ = X.size_basis(q.triggers)
+    pairs = X.requirement_pairs(q)
+    rate = flows.sum("entries", basis, pairs) / flows.sum("stock", basis, pairs)
+    assert row["businesses"] == 1000 and not row["upper"]
+    assert row["newPerYear"] == round(1000 * rate)
+    assert set(by_class) <= {c for c, _ in pairs}
+    assert sum(v["central"] for v in by_class.values()) == pytest.approx(row["cost"]["central"], rel=1e-6)

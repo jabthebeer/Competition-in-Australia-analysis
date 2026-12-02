@@ -347,6 +347,34 @@ def note(out: dict, assumptions: dict) -> str:
             for s in o.get("sources", []):
                 lines.append(f"- Source: {s['publisher']}, [{s['title']}]({s['url']}), {s['locator']}.")
             lines.append(f"- Card: `regulation-register/costings/{o['file']}`, review status {o['review']['status']}.")
+    counted = [r for r in costed if r.get("regulatorCount")]
+    if counted:
+        lines += [
+            "",
+            "## Counts from regulators",
+            "",
+            f"{len(counted)} requirements take the number of entities they bind from a regulator's register, return "
+            "statistics or report, in place of the ABS business counts (phase 4 of the costing plan, E-705; "
+            "`regulation-register/compliance-counts.json`). Each was withheld before, because the ABS counts could "
+            "give only an upper bound over a quarter or more of the economy; with a count it is counted exactly. "
+            "The hours are unchanged: the kind's, or the frequency its law or its own words set. New entities are the "
+            "source's figure where it gives one, or else the count × the ABS entry rate in the rule's classes. "
+            "Counts from open data files are recounted by `alicia/scripts/regulator_counts.py`.",
+            "",
+            "| Requirement | Entities counted | New a year | Source | Cost a year (central) |",
+            "|---|---|---:|---|---|",
+        ]
+        for r in sorted(counted, key=lambda r: (-r["cost"]["central"], r["id"])):
+            e = r["regulatorCount"]
+            src = e["source"]
+            lines.append(
+                f"| `{r['id']}` | {r['businesses']:,} {e['label']} | {r['newPerYear']:,} | "
+                f"{src['publisher']}, [{src['title']}]({src['url']}), {src['locator']} | "
+                f"{C.money(r['cost']['central'])} ({r['evidence']} hours) |"
+            )
+        lines += ["", "Notes on each count:", ""]
+        for r in sorted(counted, key=lambda r: r["id"]):
+            lines.append(f"- `{r['id']}`: {r['regulatorCount']['note']}")
     calc = [r for r in costed if r["frequency"]]
     if calc:
         tk = assumptions["tasks"]["kinds"]

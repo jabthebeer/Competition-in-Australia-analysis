@@ -1,0 +1,68 @@
+{
+  "applies_to": {
+    "requirement": "cth-sustainability-reporting"
+  },
+  "evidence": "sourced",
+  "task": "Prepare an annual sustainability report on climate risks and emissions, and have it assured",
+  "basis": "Sourced: Treasury's Policy Impact Analysis for climate-related financial disclosures estimated the recommended option (1b, which the law follows: Group 3 reports only material climate risks, with limited assurance) would cost businesses $1,400.19 million a year, against $249.99 million under the status quo, an added burden of $1,150.20 million a year. It covers 729 Group 1, 755 Group 2 and 278 Group 3 entities and 362 NGER reporters (2,124 in all). Transition costs are spread over 10 years in the source, so nothing is paid apart at the start. It is in 2023 prices and not indexed. The low and high values (half and double) are assumed.",
+  "source_cost": {
+    "cost_a_year": 1150200000,
+    "entities": 2124,
+    "price_year": 2023,
+    "indexed": false,
+    "start_share": 0,
+    "range": {
+      "low": 0.5,
+      "high": 2
+    }
+  },
+  "entities": {
+    "label": "entities Treasury expects to report",
+    "source": {
+      "title": "Climate-related financial disclosures: Policy Impact Analysis",
+      "publisher": "The Treasury",
+      "url": "https://treasury.gov.au/sites/default/files/2024-01/c2024-466491-pia.pdf",
+      "locator": "Option 1b, p. 26 and Table 9",
+      "accessed": "2026-12-02"
+    },
+    "groups": [
+      {
+        "name": "Group 1",
+        "count": 729,
+        "classes": "register"
+      },
+      {
+        "name": "Group 2",
+        "count": 755,
+        "classes": "register"
+      },
+      {
+        "name": "Group 3 with material climate risks",
+        "count": 278,
+        "classes": "register"
+      },
+      {
+        "name": "NGER reporters",
+        "count": 362,
+        "classes": "register"
+      }
+    ],
+    "note": "Counts are Treasury's, from 2021 data, which it says marginally underestimate the entities captured. Spread over the classes the register gives the rule, by ABS business counts."
+  },
+  "sources": [
+    {
+      "title": "Climate-related financial disclosures: Policy Impact Analysis (September 2023)",
+      "publisher": "The Treasury",
+      "url": "https://treasury.gov.au/sites/default/files/2024-01/c2024-466491-pia.pdf",
+      "locator": "Table 14 (approximate regulatory burden estimate) and Option 1b (pp. 26-27)",
+      "quote": "Option 1b $0 $1,400.19 $0 $1,150.20",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "drafted_on": "2026-12-02",
+  "review": {
+    "status": "draft",
+    "by": null,
+    "on": null
+  }
+}
