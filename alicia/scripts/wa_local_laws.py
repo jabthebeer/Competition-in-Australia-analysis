@@ -57,6 +57,8 @@ FAMILIES = {
 CATEGORIES = {
     "thoroughfares": r"thoroughfare|trading|street|footpath|verge",
     "property": r"property|reserve|public place|foreshore|beach",
+    # omnibus laws: one local law holding most of a council's rules
+    "omnibus": r"consolidated|\(local government act\) local laws|^local laws?$",
     "signs": r"\bsigns?\b|advertis",
     "dining": r"dining|outdoor eating|alfresco",
     "markets": r"market",
@@ -230,6 +232,7 @@ class Laws:
                 if LG_ACT.match(ln):
                     c, t = self.heading(lines, i)
                     if c and re.search(r"LOCAL LAW", t, re.I):
+                        t = re.sub(r"([A-Za-z])- ([A-Za-z])", r"\1\2", t)  # words broken across lines
                         self.rows.append(
                             {"gazette": g, "line": i + 1, "council": c, "lga": self.codes[c], "title": t.title()}
                         )
@@ -294,7 +297,8 @@ def in_force(laws: Laws, meta: dict) -> list[dict]:
                     sec = words(laws.section(r["gazette"], r["line"]))
                     for m in re.finditer(r"repeal", sec):
                         win = sec[m.start() : m.start() + 1200]
-                        if key in win and "amendment local law" not in win[: win.find(key)][-60:]:
+                        before = win[: win.find(key)][-80:]
+                        if key in win and "amendment local law" not in before[-60:] and "provisions of" not in before:
                             repealed = r["gazette"]
                             break
                 if repealed:
