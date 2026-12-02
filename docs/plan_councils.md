@@ -80,6 +80,7 @@ The Commonwealth and state rules apply (methods rules 1 to 13), with these chang
 | **E-6** | Local laws for the 12 regional and rural councils, family by family across all 18 councils | As for E-5 |
 | **E-7** | Quality check, variation note and the D4 decision on covering every council | Results of E-5 and E-6 |
 | **Later** | Victoria's 3 councils and its planning provisions, with the Victorian state batch. All other councils, if D4 says yes | Victorian uploads. ABLIS API key |
+| **Q-1 to Q-6** | Every Queensland council, and every requirement a local law places on businesses; then WA widened to the same scope (D5, [`plan_councils_qld.md`](plan_councils_qld.md)) | Council websites; 6 refuse automated requests |
 
 E-2 and E-3 can start straight away. E-5 and E-6 depend on reaching council websites.
 
@@ -154,6 +155,8 @@ E-2 and E-3 can start straight away. E-5 and E-6 depend on reaching council webs
 
 - **WA pilot, E-8 to E-10 done 28 Nov 2026 (E-368).** Every WA council's local laws read from the Gazette, 1996 to 2026. 414 WA council requirements filed in 109 councils, so the register now holds 460 local requirements. See [`plan_councils_wa.md`](plan_councils_wa.md).
 - **WA pilot, E-11 done 2 Dec 2026 (E-369).** Amendments read, a sample checked against council websites, and 22 more requirements filed: 436 WA council requirements, 482 local in all. The pilot is complete.
+- **D5 decided 2 Dec 2026 (E-372).** The owner chose Queensland next, with the scope widened to every requirement a local law places on businesses: see [`plan_councils_qld.md`](plan_councils_qld.md).
+- **Sydney fix done 2 Dec 2026 (E-373).** Sydney's busking, filming and outdoor dining permits are now NSW state requirements (methods rule 7), with 2 more s 68 approvals: selling from a stall or vehicle in a public place, and operating a caravan park.
 
 ## Limits
 
