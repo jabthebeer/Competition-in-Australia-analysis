@@ -153,6 +153,7 @@ E-2 and E-3 can start straight away. E-5 and E-6 depend on reaching council webs
   - **D4:** decided 28 Nov 2026 (E-367). The owner chose to pilot every council in one state now. WA is the pilot: see [`plan_councils_wa.md`](plan_councils_wa.md).
 
 - **WA pilot, E-8 to E-10 done 28 Nov 2026 (E-368).** Every WA council's local laws read from the Gazette, 1996 to 2026. 414 WA council requirements filed in 109 councils, so the register now holds 460 local requirements. See [`plan_councils_wa.md`](plan_councils_wa.md).
+- **WA pilot, E-11 done 2 Dec 2026 (E-369).** Amendments read, a sample checked against council websites, and 22 more requirements filed: 436 WA council requirements, 482 local in all. The pilot is complete.
 
 ## Limits
 
