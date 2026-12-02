@@ -53,7 +53,10 @@ ALL = tuple(FAMILIES)
 # - none-published: the council publishes no local laws or by-laws.
 NSW_S68 = "Local Government Act 1993 (NSW) s 68"
 CELLS: dict[str, dict[str, tuple[str, str]]] = {
-    "17200": {  # Sydney
+    "17200": {  # Sydney: its 3 permits moved to NSW state requirements on 2 Dec 2026 (E-373)
+        "council-busking-permit": ("state-act", f"{NSW_S68}, table, Part D item 4"),
+        "council-filming-permit": ("state-act", "Local Government Act 1993 (NSW) ch 7 pt 1 div 4 (ss 114 to 121)"),
+        "council-outdoor-dining-permit": ("state-act", "Roads Act 1993 (NSW) s 125"),
         "council-street-trading-permit": ("state-act", f"{NSW_S68}, table, Part F item 7 and Part E item 2"),
         "council-caravan-park-approval": ("state-act", f"{NSW_S68}, table, Part F item 2"),
         "council-market-licence": ("to-check", "City of Sydney approvals policies not read"),

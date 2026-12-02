@@ -1,22 +1,22 @@
 {
-  "id": "lga-17200-council-busking-permit",
+  "id": "nsw-busking-approval",
   "family": "council-busking-permit",
   "jurisdiction": "NSW",
-  "tier": "local",
-  "lga": "17200",
-  "lga_name": "Sydney",
+  "tier": "state",
+  "lga": null,
+  "lga_name": null,
   "regime": "public-space-permits",
-  "title": "Get a permit to busk or perform in public places",
+  "title": "Get the council's approval to busk on community land",
   "kind": "licence",
-  "what": "Get the council's permit before busking or performing in streets, malls or other public places.",
+  "what": "Get the council's approval before playing a musical instrument or singing for fee or reward on community land (Local Government Act 1993 (NSW) s 68, Part D).",
   "laws": [
     {
-      "title": "Local Government Act 1993 New South Wales",
+      "title": "Local Government Act 1993 (NSW)",
       "jurisdiction": "NSW",
       "kind": "act",
-      "register_id": null,
-      "register_url": "https://ablis.business.gov.au/service/nsw/busking-permit-council-of-the-city-of-sydney/15456",
-      "provisions": "s 68, table, Part D item 4",
+      "register_id": "act-1993-030",
+      "register_url": "https://legislation.nsw.gov.au/view/whole/html/inforce/2025-01-01/act-1993-030",
+      "provisions": "s 68(1); table, Part D item 4",
       "applied": false
     }
   ],
@@ -40,24 +40,14 @@
       "accessed": "2026-12-02",
       "checked": "corpus-copy",
       "corpus_version_id": "nsw_legislation:2025-01-01/act-1993-030"
-    },
-    {
-      "title": "Busking permit council of the city of sydney",
-      "publisher": "Australian Business Licence and Information Service (ABLIS)",
-      "url": "https://ablis.business.gov.au/service/nsw/busking-permit-council-of-the-city-of-sydney/15456",
-      "locator": "Description",
-      "quote": "You will need this permit if you intend to busk or perform other forms of entertainment in a public place.",
-      "accessed": "2026-11-06",
-      "checked": "web-page",
-      "corpus_version_id": null
     }
   ],
   "administered_by": [],
-  "administered_by_councils": false,
+  "administered_by_councils": true,
   "administration": [
     {
       "function": "licenses",
-      "who": "Sydney",
+      "who": "Local councils (NSW)",
       "bodies": [],
       "tier": "local",
       "jurisdictions": [],
@@ -111,24 +101,32 @@
       "note": null,
       "sources": [
         {
-          "title": "Busking permit council of the city of sydney",
-          "publisher": "Australian Business Licence and Information Service (ABLIS)",
-          "url": "https://ablis.business.gov.au/service/nsw/busking-permit-council-of-the-city-of-sydney/15456",
-          "locator": "Description",
-          "quote": "You will need this permit if you intend to busk or perform other forms of entertainment in a public place.",
-          "accessed": "2026-11-06",
-          "checked": "web-page",
-          "corpus_version_id": null
+          "title": "Local Government Act 1993 (NSW)",
+          "publisher": "Official register text via the Open Australian Legal Corpus",
+          "url": "https://legislation.nsw.gov.au/view/whole/html/inforce/2025-01-01/act-1993-030",
+          "locator": "s 68(1) (version of 2025-01-01)",
+          "quote": "A person may carry out an activity specified in the following Table only with the prior approval of the council",
+          "accessed": "2026-12-02",
+          "checked": "corpus-copy",
+          "corpus_version_id": "nsw_legislation:2025-01-01/act-1993-030"
+        },
+        {
+          "title": "Local Government Act 1993 (NSW)",
+          "publisher": "Official register text via the Open Australian Legal Corpus",
+          "url": "https://legislation.nsw.gov.au/view/whole/html/inforce/2025-01-01/act-1993-030",
+          "locator": "s 68, table, Part D item 4 (version of 2025-01-01)",
+          "quote": "For fee or reward, play a musical instrument or sing",
+          "accessed": "2026-12-02",
+          "checked": "corpus-copy",
+          "corpus_version_id": "nsw_legislation:2025-01-01/act-1993-030"
         }
       ]
     }
   ],
-  "confidence": "high",
-  "confidence_note": "The City of Sydney's busking and cultural practice local approvals policy (2025, Part 2) also says that buskers need an approval under s 68 of the Local Government Act 1993 (NSW). It is summarised, not quoted, because the City's terms do not allow reproduction without written permission (data licensing approach, approved 2 December 2026).",
+  "confidence": "medium",
+  "confidence_note": "A permit that every NSW council issues under a state Act, so one state requirement (methods rule 7). Moved on 2 Dec 2026 from the City of Sydney's local requirement (E-373). Quoted from the Open Australian Legal Corpus copy of the version shown; later changes not checked. Councils also set busking rules in their own approvals policies; the City of Sydney's is summarised, not quoted, because its terms do not allow reproduction.",
   "records": [],
-  "ablis": [
-    "15456"
-  ],
+  "ablis": [],
   "assessment": {
     "summary": "Busking or performing in public places needs the council's permit, with conditions on where and when.",
     "marks": [
@@ -142,12 +140,12 @@
     "main_driver": "burden",
     "reach": "narrow",
     "confidence": "low",
-    "confidence_note": "Economic reasoning and desk research only; no evaluation of this requirement found. Drafted 7 Nov 2026, not yet checked.",
+    "confidence_note": "Economic reasoning and desk research only; no evaluation of this requirement found. Drafted 2 Dec 2026, not yet checked.",
     "evidence": [],
     "framework": "1.0",
-    "assessed_on": "2026-11-07"
+    "assessed_on": "2026-12-02"
   },
-  "drafted_on": "2026-11-06",
+  "drafted_on": "2026-12-02",
   "review": {
     "status": "draft",
     "by": null,

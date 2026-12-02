@@ -6,15 +6,15 @@ This note shows how the requirements that councils make for businesses differ be
 
 ## What the register holds
 
-The register holds 46 council requirements in 8 families for 11 of the 18 councils. 3 of them, for Perth, Busselton and Victoria Plains, came from the WA pilot below. Each family was searched for in all 18 councils. The register also holds 3 City of Melbourne permits, which wait for the Victorian batch and are not counted here.
+The register holds 43 council requirements in 8 families for 10 of the 18 councils. 3 of them, for Perth, Busselton and Victoria Plains, came from the WA pilot below. Each family was searched for in all 18 councils. The register also holds 3 City of Melbourne permits, which wait for the Victorian batch and are not counted here.
 
 The table is `data/processed/legislation/council_variation.csv`, with one row for each family and council. A summary for each family is in `council_variation_summary.csv`. Both are written by `alicia/scripts/council_variation.py`, which also checks that the families are drafted consistently.
 
 | Family | Councils with it | Covered by another requirement | Under a state Act | Laws read, none found | Not yet checked | Laws could not be read |
 |---|---|---|---|---|---|---|
-| Busking | 8 | 0 | 2 | 1 | 2 | 5 |
-| Filming | 5 | 0 | 2 | 4 | 1 | 6 |
-| Outdoor dining | 8 | 2 | 2 | 0 | 1 | 5 |
+| Busking | 7 | 0 | 3 | 1 | 2 | 5 |
+| Filming | 4 | 0 | 3 | 4 | 1 | 6 |
+| Outdoor dining | 7 | 2 | 3 | 0 | 1 | 5 |
 | Street trading and stalls | 8 | 0 | 3 | 0 | 0 | 7 |
 | Markets | 3 | 1 | 0 | 0 | 7 | 7 |
 | Advertising signs | 7 | 0 | 0 | 0 | 4 | 7 |
@@ -55,7 +55,7 @@ Adelaide and Hobart still have 5 requirements between them, taken from ABLIS lis
   - Perth (3): its laws are quoted as made, from the Gazette.
   - Alice Springs (5): the register copy is as in force at 5 August 2010, and a 2012 amendment was not read.
   - Brisbane filming: its local law covers commercial activity in parks but does not name filming.
-- **A methods inconsistency to fix.** Sydney's busking, filming and outdoor dining permits are filed as council requirements. They are approvals under state Acts: busking under the Local Government Act 1993 s 68, filming under ch 7 pt 1 div 4 of the same Act, and outdoor dining under the Roads Act 1993 s 125. By methods rule 7 they should each be one NSW state requirement marked as council-administered, as Shoalhaven and Temora are treated here.
+- **Sydney's permits are now state requirements.** Sydney's busking, filming and outdoor dining permits are approvals under state Acts: busking under the Local Government Act 1993 s 68, filming under ch 7 pt 1 div 4 of the same Act, and outdoor dining under the Roads Act 1993 s 125. On 2 December 2026 they were moved to NSW state requirements marked as council-administered (methods rule 7, E-373), with 2 more s 68 approvals that the table already counted as state ones: selling from a stall or vehicle in a public place, and operating a caravan park.
 - **Regimes:** the busking, filming and outdoor dining families belong to the "Council permits for public spaces" regime. Street trading, markets, signs, events and caravan parks have no regime yet.
 - **Kinds:** street trading, signs and events are recorded as approvals in Queensland and as licences or permits in WA and the NT. This follows the words each law uses.
 

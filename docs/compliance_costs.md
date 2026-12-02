@@ -37,7 +37,7 @@ In a steady state every entrant pays the start-up hours once, so this is the fra
 | Kind | Requirements | Costed | Task costed | Hours to start | Hours each year | Basis |
 |---|---:|---:|---|---|---|---|
 | Register | 136 | 128 | Register, then keep the details up to date | 1 (0.5 to 3) | 0.5 (0.25 to 1) | Assumed: most registrations are a short online form; updating details is occasional. |
-| Hold a licence, permit or accreditation | 965 | 419 | Apply for the licence, then renew it | 4 (2 to 8) | 1 (0.5 to 2) | Assumed, as for the licence costs (E-175): an application means gathering identity, qualification and insurance documents and completing the form; a renewal, taken as yearly, is mostly an online payment. |
+| Hold a licence, permit or accreditation | 967 | 424 | Apply for the licence, then renew it | 4 (2 to 8) | 1 (0.5 to 2) | Assumed, as for the licence costs (E-175): an application means gathering identity, qualification and insurance documents and completing the form; a renewal, taken as yearly, is mostly an online payment. |
 | Get an approval for premises, a project or a product | 68 | 47 | Prepare and lodge an application for approval | 0 (0 to 0) | 10 (4 to 40) | Assumed: an approval is sought for each project, premises or product, so it is counted as one application a year for each business bound. Plans, reports and fees paid to consultants are not counted. |
 | Notify a regulator | 22 | 9 | Notify the regulator | 0 (0 to 0) | 0.5 (0.25 to 2) | Assumed: one notice a year, mostly a short form. |
 | Pay a tax, levy or fee | 90 | 69 | Work out and pay the tax, levy or fee (the time, not the amount) | 0 (0 to 0) | 4 (1 to 12) | Assumed: from one yearly payment to a monthly or quarterly return. The amount paid is a transfer to government and is left out (Regulatory Burden Measurement Framework, p. 4). |
@@ -231,14 +231,14 @@ The laws behind the 40 largest exact costs (as ranked on 29 November 2026) were 
 
 ## Totals
 
-Of 1,689 requirements, 984 are costed: 389 exactly and 595 as upper bounds. 175 are not counted because their upper bound covers a quarter or more of their jurisdiction's businesses, and 530 are councils' rules or of kind other.
+Of 1,691 requirements, 989 are costed: 389 exactly and 600 as upper bounds. 175 are not counted because their upper bound covers a quarter or more of their jurisdiction's businesses, and 527 are councils' rules or of kind other.
 
 | | Low | Central | High |
 |---|---|---|---|
 | Commonwealth requirements, counted exactly | $2.8 billion | $8.2 billion | $22 billion |
 | State and territory requirements, counted exactly | $770 million | $2.8 billion | $6.9 billion |
 | **All requirements counted exactly** | $3.6 billion | **$11 billion** | $29 billion |
-| Upper bounds, apart (up to) | $700 million | $2.3 billion | $7.4 billion |
+| Upper bounds, apart (up to) | $710 million | $2.3 billion | $7.4 billion |
 
 How the exact total is evidenced:
 
@@ -292,16 +292,16 @@ The total is a sum of assumed paperwork time, not an estimate of the burden of r
 | `cth-low-aromatic-fuel`: Supply low aromatic fuel instead of regular unleaded petrol in designated areas | kind | 4,690 (every business) | 8 hours × $91.54 × 4,690 businesses = $3.4 million | up to: it binds only the businesses doing some activity, and the whole industry is counted |
 | `cth-national-guarantee-fund-levy`: Pay National Guarantee Fund levies | kind | 65,535 (every business) | 4 hours × $91.54 × 65,535 businesses = $24 million | up to: it binds only the businesses doing some activity, and the whole industry is counted |
 | `cth-primary-industries-levies`: Pay primary industries levies on prescribed products | kind | 144,645 (every business) | 4 hours × $91.54 × 144,645 businesses = $53 million | up to: it binds only the businesses doing some activity, and the whole industry is counted |
-| `nsw-exclusive-totalizator-licence`: Run an off-course totalizator only under the TAB's exclusive licence | kind | 230 (every business) | 4 hours × $91.54 × 28 new businesses a year + 1 hour × $91.54 × 230 businesses = $31,000 | up to: it binds only the businesses doing some activity, and the whole industry is counted |
-| `nsw-transfer-duty`: Pay transfer (stamp) duty when buying land or other dutiable property | kind | 61,720 (every business) | 4 hours × $91.54 × 61,720 businesses = $23 million | up to: it binds only the businesses doing some activity, and the whole industry is counted |
-| `nt-tobacco-retail-notification`: Hold a tobacco retail licence | kind | 316 (every business) | 4 hours × $91.54 × 37 new businesses a year + 1 hour × $91.54 × 316 businesses = $42,000 | up to: it binds only the businesses doing some activity, and the whole industry is counted |
-| `qld-gaming-machine-cap`: Run no more gaming machines than the licence fixes | kind | 1,818 (every business) | 4 hours × $91.54 × 190 new businesses a year + 1 hour × $91.54 × 1,818 businesses = $240,000 | up to: it binds only the businesses doing some activity, and the whole industry is counted |
-| `tas-health-practitioner-registration`: Use only registered health practitioners | kind | 2,888 (every business) | 4 hours × $91.54 × 384 new businesses a year + 1 hour × $91.54 × 2,888 businesses = $400,000 | no |
-| `tas-point-of-consumption-tax`: Pay point of consumption tax on wagering | kind | 7 (every business) | 4 hours × $91.54 × 7 businesses = $2,600 | up to: it binds only businesses above a size threshold the ABS size bands can't pin down; it binds only the businesses doing some activity, and the whole industry is counted |
-| `tas-water-industry-licence`: Hold a water and sewerage licence | kind | 21 (every business) | 4 hours × $91.54 × 3 new businesses a year + 1 hour × $91.54 × 21 businesses = $3,000 | no |
-| `wa-pesticide-work-licence`: Hold a pest management technician licence | kind | 4,515 (every business) | 4 hours × $91.54 × 1,108 new businesses a year + 1 hour × $91.54 × 4,515 businesses = $820,000 | no |
-| `wa-second-hand-dealer-licence`: Hold a second-hand dealer's licence | kind | 180 (every business) | 4 hours × $91.54 × 17 new businesses a year + 1 hour × $91.54 × 180 businesses = $23,000 | up to: it binds only the businesses doing some activity, and the whole industry is counted |
-| `wa-transfer-duty`: Pay transfer (stamp) duty when buying land or other dutiable property | kind | 12,295 (every business) | 4 hours × $91.54 × 12,295 businesses = $4.5 million | up to: it binds only the businesses doing some activity, and the whole industry is counted |
+| `nsw-ethanol-mandate`: Sell a minimum share of ethanol-blended petrol | kind | 1,465 (every business) | 8 hours × $91.54 × 1,465 businesses = $1.1 million | up to: it binds only the businesses doing some activity, and the whole industry is counted |
+| `nsw-tattoo-licence`: Hold a tattoo licence | kind | 6,731 (every business) | 4 hours × $91.54 × 1,477 new businesses a year + 1 hour × $91.54 × 6,731 businesses = $1.2 million | up to: it binds only the businesses doing some activity, and the whole industry is counted |
+| `nt-stevedore-licence`: Hold a stevedoring licence in a designated port | kind | 0 (every business) | 4 hours × $91.54 × 0 new businesses a year + 1 hour × $91.54 × 0 businesses = $0 | up to: it binds only the businesses doing some activity, and the whole industry is counted |
+| `qld-food-safety-scheme-licence`: Hold a food safety scheme accreditation | kind | 1,186 (every business) | 4 hours × $91.54 × 147 new businesses a year + 1 hour × $91.54 × 1,186 businesses = $160,000 | up to: it binds only the businesses doing some activity, and the whole industry is counted |
+| `tas-fuel-price-reporting`: Report fuel prices to the price reporting system | kind | 119 (every business) | 8 hours × $91.54 × 119 businesses = $87,000 | up to: it binds only the businesses doing some activity, and the whole industry is counted |
+| `tas-petroleum-title-onshore`: Hold a licence to explore for or produce petroleum | kind | 6 (every business) | 4 hours × $91.54 × 4 new businesses a year + 1 hour × $91.54 × 6 businesses = $2,000 | up to: it binds only the businesses doing some activity, and the whole industry is counted |
+| `tas-tobacco-retail-notification`: Hold a smoking product licence | kind | 653 (every business) | 4 hours × $91.54 × 76 new businesses a year + 1 hour × $91.54 × 653 businesses = $88,000 | up to: it binds only the businesses doing some activity, and the whole industry is counted |
+| `wa-non-government-school-registration`: Register a non-government school | kind | 144 (every business) | 1 hour × $91.54 × 8 new businesses a year + 0.5 hours × $91.54 × 144 businesses = $7,300 | up to: it binds only the businesses doing some activity, and the whole industry is counted |
+| `wa-rail-operator-accreditation`: Be an accredited rail transport operator | kind | 18 (every business) | 4 hours × $91.54 × 3 new businesses a year + 1 hour × $91.54 × 18 businesses = $2,700 | up to: it binds only the businesses doing some activity, and the whole industry is counted |
+| `wa-swimming-pool-barrier`: Keep swimming pools behind a child-resistant barrier | kind | 5,600 (every business) | 8 hours × $91.54 × 5,600 businesses = $4.1 million | up to: it binds only the businesses doing some activity, and the whole industry is counted |
 
 ## Rules not counted because their upper bound is too wide
 
