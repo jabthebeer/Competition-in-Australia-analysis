@@ -60,3 +60,23 @@ def test_register_items_match_on_jurisdiction_and_id():
 
 def test_payload_without_maps(tmp_path):
     assert regmap.payload(None, base=tmp_path)["maps"] == []
+
+
+REGIME_FILES = [f for f in FILES if f.parent.name in regmap.REGIME_MAPS]
+
+
+@pytest.mark.skipif(not REGIME_FILES, reason="no regime map built")
+@pytest.mark.parametrize("path", REGIME_FILES, ids=lambda p: p.parent.name)
+def test_regime_map_quotes_and_counts(path):
+    # E-601: quotes are short and never from Victorian or ACT legislation; the summary counts the map's own parts.
+    raw = json.loads(path.read_text("utf-8"))
+    for lk in raw["links"]:
+        quote = (lk.get("basis") or {}).get("quote")
+        if quote:
+            assert len(quote) <= 300
+            assert lk["jurisdiction"] not in ("VIC", "ACT")
+    m = regmap.load_map(path)
+    assert m["summary"]["kind"] == "regime" and m["root"] == f"regime-{path.parent.name}"
+    for row in m["summary"]["rows"]:
+        laws = [n for n in raw["nodes"] if n["type"] == "principal-law" and n["jurisdiction"] == row["j"]]
+        assert row.get("principal", 0) == len(laws)

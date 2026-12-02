@@ -1,0 +1,2538 @@
+{
+ "note": "Regulatory map for electricity and gas market regulation (beta). The national energy laws, applied in each participating state by its own application Act, with each state's regulations and the retail and pricing laws the register cites. Nodes are the regime, the principal laws the ALICIA register cites for it in each jurisdiction, the instruments made under them (regulations, rules, codes of practice and modern awards) and the register requirements they impose; links run from parent to child and are typed. Built by alicia/scripts/regime_maps.py from the register, the state and Commonwealth legislation catalogues and the Open Australian Legal Corpus (v7.1.0, CC BY 4.0; legislation sourced from each register at 10 March 2025). Victorian, ACT and NT instruments are matched by name only. Methods: docs/regime_maps.md.",
+ "built_on": "2026-12-02",
+ "node_types": [
+  "instrument",
+  "principal-law",
+  "regime",
+  "requirement"
+ ],
+ "relations": [
+  "covers",
+  "imposes",
+  "made-under",
+  "principal-law"
+ ],
+ "nodes": [
+  {
+   "id": "regime-energy-markets",
+   "type": "regime",
+   "label": "Electricity and gas market regulation",
+   "jurisdiction": "national",
+   "what": "Hold the authorisations or licences needed to generate, transmit, distribute or retail energy and meet national market rules and state-specific obligations.",
+   "consistency": "National laws for the eastern and southern states; Western Australia and the Northern Territory run their own systems, and the Harper review found the national retail law applied with major derogations in Victoria and Queensland.",
+   "source": {
+    "publisher": "Open Australian Legal Corpus v7.1.0 (Isaacus)",
+    "url": "https://huggingface.co/datasets/isaacus/open-australian-legal-corpus",
+    "licence": "CC BY 4.0",
+    "as_at": "2025-03-10"
+   }
+  },
+  {
+   "id": "law-act-national-energy-retail-law-as-applied-in-the-act-application-act-title-not-check",
+   "type": "principal-law",
+   "label": "National Energy Retail Law as applied in the ACT (application Act title not checked)",
+   "jurisdiction": "ACT",
+   "register_records": [
+    "act-necf-2012"
+   ]
+  },
+  {
+   "id": "law-cth-competition-and-consumer-industry-code-electricity-retail-regulations-2019",
+   "type": "instrument",
+   "label": "Competition and Consumer (Industry Code—Electricity Retail) Regulations 2019",
+   "jurisdiction": "CTH",
+   "register_id": "F2019L00530",
+   "url": "https://www.legislation.gov.au/F2019L00530/asmade/versions",
+   "register_records": [
+    "cth-default-market-offer-2019",
+    "cth-default-market-offer-cap",
+    "cth-electricity-retail-code"
+   ]
+  },
+  {
+   "id": "law-cth-competition-and-consumer-gas-market-emergency-price-order-2022",
+   "type": "instrument",
+   "label": "Competition and Consumer (Gas Market Emergency Price) Order 2022",
+   "jurisdiction": "CTH",
+   "register_records": [
+    "cth-gas-market-code-2023"
+   ]
+  },
+  {
+   "id": "law-cth-competition-and-consumer-gas-market-code-regulations-2023",
+   "type": "instrument",
+   "label": "Competition and Consumer (Gas Market Code) Regulations 2023",
+   "jurisdiction": "CTH",
+   "url": "https://www.legislation.gov.au/F2023L00994/latest/text",
+   "register_records": [
+    "cth-gas-market-code",
+    "cth-gas-market-code-2023"
+   ],
+   "register_id": "F2023L00994"
+  },
+  {
+   "id": "law-nsw-electricity-supply-act-1995",
+   "type": "principal-law",
+   "label": "Electricity Supply Act 1995",
+   "jurisdiction": "NSW",
+   "register_records": [
+    "nsw-electricity-generation-authority",
+    "nsw-energy-price-deregulation-2014"
+   ],
+   "register_id": "act-1995-094",
+   "url": "https://legislation.nsw.gov.au/view/whole/html/inforce/2025-01-01/act-1995-094"
+  },
+  {
+   "id": "law-nsw-national-energy-retail-law-as-applied-in-nsw-adoption-act-title-not-checked",
+   "type": "principal-law",
+   "label": "National Energy Retail Law as applied in NSW (adoption Act title not checked)",
+   "jurisdiction": "NSW",
+   "register_records": [
+    "nsw-necf-2013"
+   ]
+  },
+  {
+   "id": "law-qld-national-energy-retail-law-queensland-act-2014",
+   "type": "principal-law",
+   "label": "National Energy Retail Law (Queensland) Act 2014",
+   "jurisdiction": "QLD",
+   "url": "https://www.legislation.qld.gov.au/view/html/inforce/current/act-2014-nerlq/lh",
+   "register_records": [
+    "qld-necf-2015"
+   ]
+  },
+  {
+   "id": "law-sa-national-energy-retail-law-south-australia-act-2011",
+   "type": "principal-law",
+   "label": "National Energy Retail Law (South Australia) Act 2011",
+   "jurisdiction": "SA",
+   "register_records": [
+    "sa-energy-price-deregulation-2013",
+    "sa-necf-2013"
+   ]
+  },
+  {
+   "id": "law-tas-tasmanian-electricity-retail-competition-arrangements-instruments-not-checked",
+   "type": "instrument",
+   "label": "Tasmanian electricity retail competition arrangements (instruments not checked)",
+   "jurisdiction": "TAS",
+   "register_records": [
+    "tas-electricity-frc-2014"
+   ]
+  },
+  {
+   "id": "law-tas-national-energy-retail-law-as-applied-in-tasmania-application-act-title-not-chec",
+   "type": "principal-law",
+   "label": "National Energy Retail Law as applied in Tasmania (application Act title not checked)",
+   "jurisdiction": "TAS",
+   "register_records": [
+    "tas-necf-2012"
+   ]
+  },
+  {
+   "id": "law-vic-electricity-industry-act-2000-s-13-order-in-council-victorian-default-offer",
+   "type": "principal-law",
+   "label": "Electricity Industry Act 2000 s 13 Order in Council (Victorian Default Offer)",
+   "jurisdiction": "VIC",
+   "register_id": "Victoria Government Gazette No. S 208, 30 May 2019",
+   "register_records": [
+    "vic-default-offer-2019"
+   ]
+  },
+  {
+   "id": "law-vic-electricity-industry-act-2000",
+   "type": "principal-law",
+   "label": "Electricity Industry Act 2000",
+   "jurisdiction": "VIC",
+   "register_records": [
+    "vic-energy-price-deregulation-2009"
+   ]
+  },
+  {
+   "id": "law-wa-wa-domestic-gas-policy",
+   "type": "instrument",
+   "label": "WA Domestic Gas Policy",
+   "jurisdiction": "WA",
+   "url": "https://www.wa.gov.au/government/wa-domestic-gas-policy",
+   "register_records": [
+    "wa-domestic-gas-reservation"
+   ]
+  },
+  {
+   "id": "law-act-utilities-act-2000",
+   "type": "principal-law",
+   "label": "Utilities Act 2000",
+   "jurisdiction": "ACT",
+   "register_id": "2000-65",
+   "url": "https://www.legislation.act.gov.au/DownloadFile/a/2000-65/current/PDF/2000-65.PDF",
+   "register_records": [
+    "act-electricity-generation-authority",
+    "act-gas-reticulation-authorisation"
+   ]
+  },
+  {
+   "id": "req-act-electricity-generation-authority",
+   "type": "requirement",
+   "label": "Hold a utility licence to generate or transmit electricity",
+   "jurisdiction": "ACT",
+   "register_records": [
+    "act-electricity-generation-authority"
+   ],
+   "kind": "licence"
+  },
+  {
+   "id": "law-act-national-energy-retail-law-act-as-set-out-in-the-schedule-to-the-national-energy",
+   "type": "principal-law",
+   "label": "National Energy Retail Law (ACT), as set out in the Schedule to the National Energy Retail Law (South Australia) Act 2011",
+   "jurisdiction": "ACT",
+   "register_id": "2011.6.un",
+   "url": "https://www.legislation.sa.gov.au/__legislation/lz/c/a/national%20energy%20retail%20law%20(south%20australia)%20act%202011/current/2011.6.un.rtf",
+   "register_records": [
+    "act-energy-retailer-authorisation"
+   ]
+  },
+  {
+   "id": "law-act-national-energy-retail-law-act-act-2012",
+   "type": "principal-law",
+   "label": "National Energy Retail Law (ACT) Act 2012",
+   "jurisdiction": "ACT",
+   "register_id": "2012-31",
+   "url": "https://www.legislation.act.gov.au/a/2012-31/",
+   "register_records": [
+    "act-energy-retailer-authorisation"
+   ]
+  },
+  {
+   "id": "req-act-energy-retailer-authorisation",
+   "type": "requirement",
+   "label": "Hold a retailer authorisation to sell electricity or gas",
+   "jurisdiction": "ACT",
+   "register_records": [
+    "act-energy-retailer-authorisation"
+   ],
+   "kind": "licence"
+  },
+  {
+   "id": "req-act-gas-reticulation-authorisation",
+   "type": "requirement",
+   "label": "Hold a utility licence",
+   "jurisdiction": "ACT",
+   "register_records": [
+    "act-gas-reticulation-authorisation"
+   ],
+   "kind": "licence"
+  },
+  {
+   "id": "law-act-national-electricity-act-law-as-set-out-in-the-schedule-to-the-national-electric",
+   "type": "principal-law",
+   "label": "National Electricity (ACT) Law, as set out in the Schedule to the National Electricity (South Australia) Act 1996",
+   "jurisdiction": "ACT",
+   "register_id": "1996.44.un",
+   "url": "https://www.legislation.sa.gov.au/__legislation/lz/c/a/national%20electricity%20(south%20australia)%20act%201996/current/1996.44.un.rtf",
+   "register_records": [
+    "act-nem-registered-participant"
+   ]
+  },
+  {
+   "id": "law-act-electricity-national-scheme-act-1997",
+   "type": "principal-law",
+   "label": "Electricity (National Scheme) Act 1997",
+   "jurisdiction": "ACT",
+   "register_id": "1997-79",
+   "url": "https://www.legislation.act.gov.au/a/1997-79/",
+   "register_records": [
+    "act-nem-registered-participant"
+   ]
+  },
+  {
+   "id": "req-act-nem-registered-participant",
+   "type": "requirement",
+   "label": "Register with AEMO to generate or transport electricity in the national grid",
+   "jurisdiction": "ACT",
+   "register_records": [
+    "act-nem-registered-participant"
+   ],
+   "kind": "registration"
+  },
+  {
+   "id": "req-cth-default-market-offer-cap",
+   "type": "requirement",
+   "label": "Keep standing offer prices within the Default Market Offer",
+   "jurisdiction": "CTH",
+   "register_records": [
+    "cth-default-market-offer-cap"
+   ],
+   "kind": "other"
+  },
+  {
+   "id": "req-cth-electricity-retail-code",
+   "type": "requirement",
+   "label": "Follow the Electricity Retail Code's rules on advertising prices",
+   "jurisdiction": "CTH",
+   "register_records": [
+    "cth-electricity-retail-code"
+   ],
+   "kind": "standard"
+  },
+  {
+   "id": "req-cth-gas-market-code",
+   "type": "requirement",
+   "label": "Sell regulated gas at or below the reasonable price (Gas Market Code)",
+   "jurisdiction": "CTH",
+   "register_records": [
+    "cth-gas-market-code"
+   ],
+   "kind": "standard"
+  },
+  {
+   "id": "law-cth-offshore-electricity-infrastructure-act-2021",
+   "type": "principal-law",
+   "label": "Offshore Electricity Infrastructure Act 2021",
+   "jurisdiction": "CTH",
+   "register_id": "C2021A00120",
+   "url": "https://www.legislation.gov.au/C2021A00120/latest/text",
+   "register_records": [
+    "cth-offshore-electricity-infrastructure-licence"
+   ]
+  },
+  {
+   "id": "req-cth-offshore-electricity-infrastructure-licence",
+   "type": "requirement",
+   "label": "Hold a licence for offshore renewable energy or transmission infrastructure",
+   "jurisdiction": "CTH",
+   "register_records": [
+    "cth-offshore-electricity-infrastructure-licence"
+   ],
+   "kind": "licence"
+  },
+  {
+   "id": "law-cth-renewable-energy-electricity-act-2000",
+   "type": "principal-law",
+   "label": "Renewable Energy (Electricity) Act 2000",
+   "jurisdiction": "CTH",
+   "register_id": "C2004A00767",
+   "url": "https://www.legislation.gov.au/C2004A00767/latest/text",
+   "register_records": [
+    "cth-renewable-energy-target"
+   ]
+  },
+  {
+   "id": "req-cth-renewable-energy-target",
+   "type": "requirement",
+   "label": "Surrender large-scale generation certificates or pay the shortfall charge",
+   "jurisdiction": "CTH",
+   "register_records": [
+    "cth-renewable-energy-target"
+   ],
+   "kind": "tax-or-levy"
+  },
+  {
+   "id": "req-nsw-electricity-generation-authority",
+   "type": "requirement",
+   "label": "Hold a transmission operator's licence",
+   "jurisdiction": "NSW",
+   "register_records": [
+    "nsw-electricity-generation-authority"
+   ],
+   "kind": "licence"
+  },
+  {
+   "id": "law-nsw-national-energy-retail-law",
+   "type": "principal-law",
+   "label": "National Energy Retail Law",
+   "jurisdiction": "NSW",
+   "register_id": "act-2012-37a",
+   "url": "https://legislation.nsw.gov.au/view/whole/html/inforce/2024-08-09/act-2012-37a",
+   "register_records": [
+    "nsw-energy-retailer-authorisation"
+   ]
+  },
+  {
+   "id": "req-nsw-energy-retailer-authorisation",
+   "type": "requirement",
+   "label": "Hold a retailer authorisation to sell electricity or gas",
+   "jurisdiction": "NSW",
+   "register_records": [
+    "nsw-energy-retailer-authorisation"
+   ],
+   "kind": "licence"
+  },
+  {
+   "id": "law-nsw-gas-supply-act-1996",
+   "type": "principal-law",
+   "label": "Gas Supply Act 1996",
+   "jurisdiction": "NSW",
+   "register_id": "act-1996-038",
+   "url": "https://legislation.nsw.gov.au/view/whole/html/inforce/2024-08-09/act-1996-038",
+   "register_records": [
+    "nsw-gas-reticulation-authorisation"
+   ]
+  },
+  {
+   "id": "req-nsw-gas-reticulation-authorisation",
+   "type": "requirement",
+   "label": "Be authorised to reticulate natural gas",
+   "jurisdiction": "NSW",
+   "register_records": [
+    "nsw-gas-reticulation-authorisation"
+   ],
+   "kind": "licence"
+  },
+  {
+   "id": "law-nsw-national-electricity-nsw-law",
+   "type": "principal-law",
+   "label": "National Electricity (NSW) Law",
+   "jurisdiction": "NSW",
+   "register_id": "act-1997-20a",
+   "url": "https://legislation.nsw.gov.au/view/whole/html/inforce/2024-12-05/act-1997-20a",
+   "register_records": [
+    "nsw-nem-registered-participant"
+   ]
+  },
+  {
+   "id": "req-nsw-nem-registered-participant",
+   "type": "requirement",
+   "label": "Register with AEMO to generate or transport electricity in the national grid",
+   "jurisdiction": "NSW",
+   "register_records": [
+    "nsw-nem-registered-participant"
+   ],
+   "kind": "registration"
+  },
+  {
+   "id": "law-nsw-pipelines-act-1967",
+   "type": "principal-law",
+   "label": "Pipelines Act 1967",
+   "jurisdiction": "NSW",
+   "register_id": "act-1967-090",
+   "url": "https://legislation.nsw.gov.au/view/whole/html/inforce/2024-08-02/act-1967-090",
+   "register_records": [
+    "nsw-pipeline-licence"
+   ]
+  },
+  {
+   "id": "req-nsw-pipeline-licence",
+   "type": "requirement",
+   "label": "Hold a pipeline licence",
+   "jurisdiction": "NSW",
+   "register_records": [
+    "nsw-pipeline-licence"
+   ],
+   "kind": "licence"
+  },
+  {
+   "id": "law-nt-electricity-reform-act-2000",
+   "type": "principal-law",
+   "label": "Electricity Reform Act 2000",
+   "jurisdiction": "NT",
+   "register_id": "ELECTRICITY-REFORM-ACT-2000",
+   "url": "https://legislation.nt.gov.au/api/sitecore/Act/PDF?id=11781",
+   "register_records": [
+    "nt-electricity-generation-authority",
+    "nt-energy-retailer-authorisation"
+   ]
+  },
+  {
+   "id": "req-nt-electricity-generation-authority",
+   "type": "requirement",
+   "label": "Hold an authority to generate or transmit electricity",
+   "jurisdiction": "NT",
+   "register_records": [
+    "nt-electricity-generation-authority"
+   ],
+   "kind": "licence"
+  },
+  {
+   "id": "req-nt-energy-retailer-authorisation",
+   "type": "requirement",
+   "label": "Hold an electricity retail licence",
+   "jurisdiction": "NT",
+   "register_records": [
+    "nt-energy-retailer-authorisation"
+   ],
+   "kind": "licence"
+  },
+  {
+   "id": "law-nt-energy-pipelines-act-1981",
+   "type": "principal-law",
+   "label": "Energy Pipelines Act 1981",
+   "jurisdiction": "NT",
+   "register_id": "ENERGY-PIPELINES-ACT-1981",
+   "url": "https://legislation.nt.gov.au/api/sitecore/Act/PDF?id=11791",
+   "register_records": [
+    "nt-pipeline-licence"
+   ]
+  },
+  {
+   "id": "req-nt-pipeline-licence",
+   "type": "requirement",
+   "label": "Hold a pipeline licence",
+   "jurisdiction": "NT",
+   "register_records": [
+    "nt-pipeline-licence"
+   ],
+   "kind": "licence"
+  },
+  {
+   "id": "law-qld-electricity-act-1994",
+   "type": "principal-law",
+   "label": "Electricity Act 1994",
+   "jurisdiction": "QLD",
+   "register_id": "act-1994-064",
+   "url": "https://www.legislation.qld.gov.au/view/whole/html/inforce/current/act-1994-064",
+   "register_records": [
+    "qld-electricity-generation-authority"
+   ]
+  },
+  {
+   "id": "req-qld-electricity-generation-authority",
+   "type": "requirement",
+   "label": "Hold an authority to generate or transmit electricity",
+   "jurisdiction": "QLD",
+   "register_records": [
+    "qld-electricity-generation-authority"
+   ],
+   "kind": "licence"
+  },
+  {
+   "id": "law-qld-national-energy-retail-law-queensland",
+   "type": "principal-law",
+   "label": "National Energy Retail Law (Queensland)",
+   "jurisdiction": "QLD",
+   "register_id": "act-2014-nerlq",
+   "url": "https://www.legislation.qld.gov.au/view/whole/html/inforce/current/act-2014-nerlq",
+   "register_records": [
+    "qld-energy-retailer-authorisation"
+   ]
+  },
+  {
+   "id": "req-qld-energy-retailer-authorisation",
+   "type": "requirement",
+   "label": "Hold a retailer authorisation to sell electricity or gas",
+   "jurisdiction": "QLD",
+   "register_records": [
+    "qld-energy-retailer-authorisation"
+   ],
+   "kind": "licence"
+  },
+  {
+   "id": "law-qld-gas-supply-act-2003",
+   "type": "principal-law",
+   "label": "Gas Supply Act 2003",
+   "jurisdiction": "QLD",
+   "register_id": "act-2003-029",
+   "url": "https://www.legislation.qld.gov.au/view/whole/html/inforce/current/act-2003-029",
+   "register_records": [
+    "qld-gas-reticulation-authorisation"
+   ]
+  },
+  {
+   "id": "req-qld-gas-reticulation-authorisation",
+   "type": "requirement",
+   "label": "Hold a gas distribution authority",
+   "jurisdiction": "QLD",
+   "register_records": [
+    "qld-gas-reticulation-authorisation"
+   ],
+   "kind": "licence"
+  },
+  {
+   "id": "law-qld-national-electricity-queensland-law",
+   "type": "principal-law",
+   "label": "National Electricity (Queensland) Law",
+   "jurisdiction": "QLD",
+   "register_id": "act-2005-neql",
+   "url": "https://www.legislation.qld.gov.au/view/whole/html/inforce/current/act-2005-neql",
+   "register_records": [
+    "qld-nem-registered-participant"
+   ]
+  },
+  {
+   "id": "req-qld-nem-registered-participant",
+   "type": "requirement",
+   "label": "Register with AEMO to generate or transport electricity in the national grid",
+   "jurisdiction": "QLD",
+   "register_records": [
+    "qld-nem-registered-participant"
+   ],
+   "kind": "registration"
+  },
+  {
+   "id": "law-qld-petroleum-and-gas-production-and-safety-act-2004",
+   "type": "principal-law",
+   "label": "Petroleum and Gas (Production and Safety) Act 2004",
+   "jurisdiction": "QLD",
+   "register_id": "act-2004-025",
+   "url": "https://www.legislation.qld.gov.au/view/whole/html/inforce/current/act-2004-025",
+   "register_records": [
+    "qld-pipeline-licence"
+   ]
+  },
+  {
+   "id": "req-qld-pipeline-licence",
+   "type": "requirement",
+   "label": "Hold a pipeline licence",
+   "jurisdiction": "QLD",
+   "register_records": [
+    "qld-pipeline-licence"
+   ],
+   "kind": "licence"
+  },
+  {
+   "id": "law-sa-electricity-act-1996",
+   "type": "principal-law",
+   "label": "Electricity Act 1996",
+   "jurisdiction": "SA",
+   "register_id": "1996.96.un",
+   "url": "https://www.legislation.sa.gov.au/__legislation/lz/c/a/electricity%20act%201996/current/1996.96.un.rtf",
+   "register_records": [
+    "sa-electricity-generation-authority"
+   ]
+  },
+  {
+   "id": "req-sa-electricity-generation-authority",
+   "type": "requirement",
+   "label": "Hold an authority to generate or transmit electricity",
+   "jurisdiction": "SA",
+   "register_records": [
+    "sa-electricity-generation-authority"
+   ],
+   "kind": "licence"
+  },
+  {
+   "id": "law-sa-national-energy-retail-law-south-australia-act-2011-sa-schedule-national-energy-",
+   "type": "principal-law",
+   "label": "National Energy Retail Law (South Australia) Act 2011 (SA), Schedule (National Energy Retail Law)",
+   "jurisdiction": "SA",
+   "register_id": "2011.6.un",
+   "url": "https://www.legislation.sa.gov.au/__legislation/lz/c/a/national%20energy%20retail%20law%20(south%20australia)%20act%202011/current/2011.6.un.rtf",
+   "register_records": [
+    "sa-energy-retailer-authorisation"
+   ]
+  },
+  {
+   "id": "req-sa-energy-retailer-authorisation",
+   "type": "requirement",
+   "label": "Hold a retailer authorisation to sell electricity or gas",
+   "jurisdiction": "SA",
+   "register_records": [
+    "sa-energy-retailer-authorisation"
+   ],
+   "kind": "licence"
+  },
+  {
+   "id": "law-sa-gas-act-1997",
+   "type": "principal-law",
+   "label": "Gas Act 1997",
+   "jurisdiction": "SA",
+   "register_id": "1997.24.un",
+   "url": "https://www.legislation.sa.gov.au/__legislation/lz/c/a/gas%20act%201997/current/1997.24.un.rtf",
+   "register_records": [
+    "sa-gas-reticulation-authorisation"
+   ]
+  },
+  {
+   "id": "req-sa-gas-reticulation-authorisation",
+   "type": "requirement",
+   "label": "Hold a gas distribution licence",
+   "jurisdiction": "SA",
+   "register_records": [
+    "sa-gas-reticulation-authorisation"
+   ],
+   "kind": "licence"
+  },
+  {
+   "id": "law-sa-national-electricity-south-australia-act-1996-sa-schedule-national-electricity-l",
+   "type": "principal-law",
+   "label": "National Electricity (South Australia) Act 1996 (SA), Schedule (National Electricity Law)",
+   "jurisdiction": "SA",
+   "register_id": "1996.44.un",
+   "url": "https://www.legislation.sa.gov.au/__legislation/lz/c/a/national%20electricity%20(south%20australia)%20act%201996/current/1996.44.un.rtf",
+   "register_records": [
+    "sa-nem-registered-participant"
+   ]
+  },
+  {
+   "id": "req-sa-nem-registered-participant",
+   "type": "requirement",
+   "label": "Register with AEMO to generate or transport electricity in the national grid",
+   "jurisdiction": "SA",
+   "register_records": [
+    "sa-nem-registered-participant"
+   ],
+   "kind": "registration"
+  },
+  {
+   "id": "law-sa-energy-resources-act-2000",
+   "type": "principal-law",
+   "label": "Energy Resources Act 2000",
+   "jurisdiction": "SA",
+   "register_id": "2000.60.un",
+   "url": "https://www.legislation.sa.gov.au/__legislation/lz/c/a/energy%20resources%20act%202000/current/2000.60.un.rtf",
+   "register_records": [
+    "sa-pipeline-licence"
+   ]
+  },
+  {
+   "id": "req-sa-pipeline-licence",
+   "type": "requirement",
+   "label": "Hold a pipeline licence",
+   "jurisdiction": "SA",
+   "register_records": [
+    "sa-pipeline-licence"
+   ],
+   "kind": "licence"
+  },
+  {
+   "id": "law-tas-electricity-supply-industry-act-1995",
+   "type": "principal-law",
+   "label": "Electricity Supply Industry Act 1995",
+   "jurisdiction": "TAS",
+   "register_id": "act-1995-058",
+   "url": "https://www.legislation.tas.gov.au/view/whole/html/inforce/current/act-1995-058",
+   "register_records": [
+    "tas-electricity-generation-authority"
+   ]
+  },
+  {
+   "id": "req-tas-electricity-generation-authority",
+   "type": "requirement",
+   "label": "Hold an authority to generate or transmit electricity",
+   "jurisdiction": "TAS",
+   "register_records": [
+    "tas-electricity-generation-authority"
+   ],
+   "kind": "licence"
+  },
+  {
+   "id": "law-tas-national-energy-retail-law-tasmania-as-set-out-in-the-schedule-to-the-national-e",
+   "type": "principal-law",
+   "label": "National Energy Retail Law (Tasmania), as set out in the Schedule to the National Energy Retail Law (South Australia) Act 2011",
+   "jurisdiction": "TAS",
+   "register_id": "2011.6.un",
+   "url": "https://www.legislation.sa.gov.au/__legislation/lz/c/a/national%20energy%20retail%20law%20(south%20australia)%20act%202011/current/2011.6.un.rtf",
+   "register_records": [
+    "tas-energy-retailer-authorisation"
+   ]
+  },
+  {
+   "id": "law-tas-national-energy-retail-law-tasmania-register-note",
+   "type": "principal-law",
+   "label": "National Energy Retail Law (Tasmania) (register note)",
+   "jurisdiction": "TAS",
+   "register_id": "act-2012-11A",
+   "url": "https://www.legislation.tas.gov.au/view/whole/html/inforce/current/act-2012-11A",
+   "register_records": [
+    "tas-energy-retailer-authorisation"
+   ]
+  },
+  {
+   "id": "req-tas-energy-retailer-authorisation",
+   "type": "requirement",
+   "label": "Hold a retailer authorisation to sell electricity or gas",
+   "jurisdiction": "TAS",
+   "register_records": [
+    "tas-energy-retailer-authorisation"
+   ],
+   "kind": "licence"
+  },
+  {
+   "id": "law-tas-gas-industry-act-2019",
+   "type": "principal-law",
+   "label": "Gas Industry Act 2019",
+   "jurisdiction": "TAS",
+   "register_id": "act-2019-001",
+   "url": "https://www.legislation.tas.gov.au/view/whole/html/inforce/current/act-2019-001",
+   "register_records": [
+    "tas-gas-reticulation-authorisation"
+   ]
+  },
+  {
+   "id": "req-tas-gas-reticulation-authorisation",
+   "type": "requirement",
+   "label": "Hold a gas licence",
+   "jurisdiction": "TAS",
+   "register_records": [
+    "tas-gas-reticulation-authorisation"
+   ],
+   "kind": "licence"
+  },
+  {
+   "id": "law-tas-national-electricity-tasmania-law-as-set-out-in-the-schedule-to-the-national-ele",
+   "type": "principal-law",
+   "label": "National Electricity (Tasmania) Law, as set out in the Schedule to the National Electricity (South Australia) Act 1996",
+   "jurisdiction": "TAS",
+   "register_id": "1996.44.un",
+   "url": "https://www.legislation.sa.gov.au/__legislation/lz/c/a/national%20electricity%20(south%20australia)%20act%201996/current/1996.44.un.rtf",
+   "register_records": [
+    "tas-nem-registered-participant"
+   ]
+  },
+  {
+   "id": "law-tas-national-electricity-tasmania-law-register-note",
+   "type": "principal-law",
+   "label": "National Electricity (Tasmania) Law (register note)",
+   "jurisdiction": "TAS",
+   "register_id": "act-1999-28A",
+   "url": "https://www.legislation.tas.gov.au/view/whole/html/inforce/current/act-1999-28A",
+   "register_records": [
+    "tas-nem-registered-participant"
+   ]
+  },
+  {
+   "id": "req-tas-nem-registered-participant",
+   "type": "requirement",
+   "label": "Register with AEMO to generate or transport electricity in the national grid",
+   "jurisdiction": "TAS",
+   "register_records": [
+    "tas-nem-registered-participant"
+   ],
+   "kind": "registration"
+  },
+  {
+   "id": "law-wa-electricity-industry-act-2004",
+   "type": "principal-law",
+   "label": "Electricity Industry Act 2004",
+   "jurisdiction": "WA",
+   "register_id": "law_a7017",
+   "url": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/RedirectURL?OpenAgent&query=mrdoc_48279.docx",
+   "register_records": [
+    "wa-electricity-generation-authority",
+    "wa-energy-retailer-authorisation"
+   ]
+  },
+  {
+   "id": "req-wa-electricity-generation-authority",
+   "type": "requirement",
+   "label": "Hold an authority to generate or transmit electricity",
+   "jurisdiction": "WA",
+   "register_records": [
+    "wa-electricity-generation-authority"
+   ],
+   "kind": "licence"
+  },
+  {
+   "id": "req-wa-energy-retailer-authorisation",
+   "type": "requirement",
+   "label": "Hold an electricity retail licence",
+   "jurisdiction": "WA",
+   "register_records": [
+    "wa-energy-retailer-authorisation"
+   ],
+   "kind": "licence"
+  },
+  {
+   "id": "law-wa-energy-coordination-act-1994",
+   "type": "principal-law",
+   "label": "Energy Coordination Act 1994",
+   "jurisdiction": "WA",
+   "register_id": "law_a249",
+   "url": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/RedirectURL?OpenAgent&query=mrdoc_49447.docx",
+   "register_records": [
+    "wa-gas-reticulation-authorisation"
+   ]
+  },
+  {
+   "id": "req-wa-gas-reticulation-authorisation",
+   "type": "requirement",
+   "label": "Hold a gas distribution licence",
+   "jurisdiction": "WA",
+   "register_records": [
+    "wa-gas-reticulation-authorisation"
+   ],
+   "kind": "licence"
+  },
+  {
+   "id": "law-wa-petroleum-pipelines-act-1969",
+   "type": "principal-law",
+   "label": "Petroleum Pipelines Act 1969",
+   "jurisdiction": "WA",
+   "register_id": "law_a597",
+   "url": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/RedirectURL?OpenAgent&query=mrdoc_49468.docx",
+   "register_records": [
+    "wa-pipeline-licence"
+   ]
+  },
+  {
+   "id": "req-wa-pipeline-licence",
+   "type": "requirement",
+   "label": "Hold a pipeline licence",
+   "jurisdiction": "WA",
+   "register_records": [
+    "wa-pipeline-licence"
+   ],
+   "kind": "licence"
+  },
+  {
+   "id": "law-act-utilities-electricity-restrictions-regulation-2004",
+   "type": "instrument",
+   "label": "Utilities (Electricity Restrictions) Regulation 2004",
+   "jurisdiction": "ACT",
+   "register_id": "SL2004-61",
+   "url": "https://www.legislation.act.gov.au/sl/2004-61/",
+   "matched": "title"
+  },
+  {
+   "id": "law-act-utilities-gas-restrictions-regulation-2005",
+   "type": "instrument",
+   "label": "Utilities (Gas Restrictions) Regulation 2005",
+   "jurisdiction": "ACT",
+   "register_id": "SL2005-8",
+   "url": "https://www.legislation.act.gov.au/sl/2005-8/",
+   "matched": "title"
+  },
+  {
+   "id": "law-act-utilities-general-regulation-2017",
+   "type": "instrument",
+   "label": "Utilities (General) Regulation 2017",
+   "jurisdiction": "ACT",
+   "register_id": "SL2017-35",
+   "url": "https://www.legislation.act.gov.au/sl/2017-35/",
+   "matched": "title"
+  },
+  {
+   "id": "law-act-utilities-technical-regulation-light-rail-regulated-utility-service-regulation-2",
+   "type": "instrument",
+   "label": "Utilities (Technical Regulation) (Light Rail—Regulated Utility Service) Regulation 2016",
+   "jurisdiction": "ACT",
+   "register_id": "SL2016-2",
+   "url": "https://www.legislation.act.gov.au/sl/2016-2/",
+   "matched": "title"
+  },
+  {
+   "id": "law-act-utilities-technical-regulation-regulation-2017",
+   "type": "instrument",
+   "label": "Utilities (Technical Regulation) Regulation 2017",
+   "jurisdiction": "ACT",
+   "register_id": "SL2017-3",
+   "url": "https://www.legislation.act.gov.au/sl/2017-3/",
+   "matched": "title"
+  },
+  {
+   "id": "law-act-utilities-water-conservation-regulation-2006",
+   "type": "instrument",
+   "label": "Utilities (Water Conservation) Regulation 2006",
+   "jurisdiction": "ACT",
+   "register_id": "SL2006-9",
+   "url": "https://www.legislation.act.gov.au/sl/2006-9/",
+   "matched": "title"
+  },
+  {
+   "id": "law-act-national-energy-retail-law-act-regulation-2012",
+   "type": "instrument",
+   "label": "National Energy Retail Law (ACT) Regulation 2012",
+   "jurisdiction": "ACT",
+   "register_id": "SL2012-29",
+   "url": "https://www.legislation.act.gov.au/sl/2012-29/",
+   "matched": "title"
+  },
+  {
+   "id": "law-nsw-electricity-supply-corrosion-protection-regulation-2020",
+   "type": "instrument",
+   "label": "Electricity Supply (Corrosion Protection) Regulation 2020",
+   "jurisdiction": "NSW",
+   "register_id": "sl-2020-0507",
+   "url": "https://legislation.nsw.gov.au/view/whole/html/inforce/2020-08-28/sl-2020-0507",
+   "matched": "text"
+  },
+  {
+   "id": "law-nsw-electricity-supply-general-regulation-2014",
+   "type": "instrument",
+   "label": "Electricity Supply (General) Regulation 2014",
+   "jurisdiction": "NSW",
+   "register_id": "sl-2014-0523",
+   "url": "https://legislation.nsw.gov.au/view/whole/html/inforce/2024-12-13/sl-2014-0523",
+   "matched": "text"
+  },
+  {
+   "id": "law-nsw-electricity-supply-safety-and-network-management-regulation-2014",
+   "type": "instrument",
+   "label": "Electricity Supply (Safety and Network Management) Regulation 2014",
+   "jurisdiction": "NSW",
+   "register_id": "sl-2014-0524",
+   "url": "https://legislation.nsw.gov.au/view/whole/html/inforce/2018-09-01/sl-2014-0524",
+   "matched": "text"
+  },
+  {
+   "id": "law-nsw-gas-supply-natural-gas-retail-regulation-2023",
+   "type": "instrument",
+   "label": "Gas Supply (Natural Gas Retail) Regulation 2023",
+   "jurisdiction": "NSW",
+   "register_id": "sl-2023-0449",
+   "url": "https://legislation.nsw.gov.au/view/whole/html/inforce/2023-08-18/sl-2023-0449",
+   "matched": "text"
+  },
+  {
+   "id": "law-nsw-gas-supply-safety-and-network-management-regulation-2022",
+   "type": "instrument",
+   "label": "Gas Supply (Safety and Network Management) Regulation 2022",
+   "jurisdiction": "NSW",
+   "register_id": "sl-2022-0494",
+   "url": "https://legislation.nsw.gov.au/view/whole/html/inforce/2022-08-26/sl-2022-0494",
+   "matched": "text"
+  },
+  {
+   "id": "law-nsw-pipelines-regulation-2023",
+   "type": "instrument",
+   "label": "Pipelines Regulation 2023",
+   "jurisdiction": "NSW",
+   "register_id": "sl-2023-0450",
+   "url": "https://legislation.nsw.gov.au/view/whole/html/inforce/2024-08-02/sl-2023-0450",
+   "matched": "text"
+  },
+  {
+   "id": "law-sa-electricity-general-regulations-2012",
+   "type": "instrument",
+   "label": "Electricity (General) Regulations 2012",
+   "jurisdiction": "SA",
+   "register_id": "2012.199.un.rtf",
+   "url": "https://www.legislation.sa.gov.au/__legislation/lz/c/r/electricity%20(general)%20regulations%202012/current/2012.199.un.rtf",
+   "matched": "text"
+  },
+  {
+   "id": "law-sa-electricity-principles-of-vegetation-clearance-regulations-2021",
+   "type": "instrument",
+   "label": "Electricity (Principles of Vegetation Clearance) Regulations 2021",
+   "jurisdiction": "SA",
+   "register_id": "2021.114.un.rtf",
+   "url": "https://www.legislation.sa.gov.au/__legislation/lz/c/r/electricity%20(principles%20of%20vegetation%20clearance)%20regulations%202021/current/2021.114.un.rtf",
+   "matched": "text"
+  },
+  {
+   "id": "law-sa-energy-resources-regulations-2013",
+   "type": "instrument",
+   "label": "Energy Resources Regulations 2013",
+   "jurisdiction": "SA",
+   "register_id": "2013.25.un.rtf",
+   "url": "https://www.legislation.sa.gov.au/__legislation/lz/c/r/energy%20resources%20regulations%202013/current/2013.25.un.rtf",
+   "matched": "text"
+  },
+  {
+   "id": "law-tas-electricity-supply-industry-network-planning-requirements-regulations-2018",
+   "type": "instrument",
+   "label": "Electricity Supply Industry (Network Planning Requirements) Regulations 2018",
+   "jurisdiction": "TAS",
+   "register_id": "sr-2018-002",
+   "url": "https://www.legislation.tas.gov.au/view/whole/html/inforce/current/sr-2018-002",
+   "matched": "text"
+  },
+  {
+   "id": "law-tas-electricity-supply-industry-pricing-and-related-matters-regulations-2023",
+   "type": "instrument",
+   "label": "Electricity Supply Industry (Pricing and Related Matters) Regulations 2023",
+   "jurisdiction": "TAS",
+   "register_id": "sr-2023-016",
+   "url": "https://www.legislation.tas.gov.au/view/whole/html/inforce/current/sr-2023-016",
+   "matched": "text"
+  },
+  {
+   "id": "law-tas-electricity-supply-industry-regulations-2018",
+   "type": "instrument",
+   "label": "Electricity Supply Industry Regulations 2018",
+   "jurisdiction": "TAS",
+   "register_id": "sr-2018-080",
+   "url": "https://www.legislation.tas.gov.au/view/whole/html/inforce/current/sr-2018-080",
+   "matched": "text"
+  },
+  {
+   "id": "law-tas-gas-industry-planning-permit-exemption-regulations-2024",
+   "type": "instrument",
+   "label": "Gas Industry (Planning Permit Exemption) Regulations 2024",
+   "jurisdiction": "TAS",
+   "register_id": "sr-2024-018",
+   "url": "https://www.legislation.tas.gov.au/view/whole/html/inforce/current/sr-2024-018",
+   "matched": "text"
+  },
+  {
+   "id": "law-tas-gas-industry-regulations-2024",
+   "type": "instrument",
+   "label": "Gas Industry Regulations 2024",
+   "jurisdiction": "TAS",
+   "register_id": "sr-2024-004",
+   "url": "https://www.legislation.tas.gov.au/view/whole/html/inforce/current/sr-2024-004",
+   "matched": "text"
+  },
+  {
+   "id": "law-vic-electricity-industry-penalty-regime-regulations-2022",
+   "type": "instrument",
+   "label": "Electricity Industry (Penalty Regime) Regulations 2022",
+   "jurisdiction": "VIC",
+   "register_id": "electricity-industry-penalty-regime-regulations-2022",
+   "url": "https://www.legislation.vic.gov.au/in-force/statutory-rules/electricity-industry-penalty-regime-regulations-2022",
+   "matched": "title"
+  },
+  {
+   "id": "law-cth-offshore-electricity-infrastructure-declared-area-oei-01-2022-declaration-2022",
+   "type": "instrument",
+   "label": "Offshore Electricity Infrastructure (Declared Area OEI-01-2022) Declaration 2022",
+   "jurisdiction": "CTH",
+   "register_id": "F2022L01736",
+   "url": "https://www.legislation.gov.au/F2022L01736/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-offshore-electricity-infrastructure-declared-area-oei-01-2023-declaration-2023",
+   "type": "instrument",
+   "label": "Offshore Electricity Infrastructure (Declared Area OEI-01-2023) Declaration 2023",
+   "jurisdiction": "CTH",
+   "register_id": "F2023L01005",
+   "url": "https://www.legislation.gov.au/F2023L01005/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-offshore-electricity-infrastructure-declared-area-oei-01-2024-declaration-2024",
+   "type": "instrument",
+   "label": "Offshore Electricity Infrastructure (Declared Area OEI-01-2024) Declaration 2024",
+   "jurisdiction": "CTH",
+   "register_id": "F2024L00287",
+   "url": "https://www.legislation.gov.au/F2024L00287/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-offshore-electricity-infrastructure-declared-area-oei-02-2024-declaration-2024",
+   "type": "instrument",
+   "label": "Offshore Electricity Infrastructure (Declared Area OEI-02-2024) Declaration 2024",
+   "jurisdiction": "CTH",
+   "register_id": "F2024L00685",
+   "url": "https://www.legislation.gov.au/F2024L00685/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-offshore-electricity-infrastructure-declared-area-oei-03-2024-declaration-2024",
+   "type": "instrument",
+   "label": "Offshore Electricity Infrastructure (Declared Area OEI-03-2024) Declaration 2024",
+   "jurisdiction": "CTH",
+   "register_id": "F2024L01108",
+   "url": "https://www.legislation.gov.au/F2024L01108/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-offshore-electricity-infrastructure-declared-area-oei-04-2024-declaration-2024",
+   "type": "instrument",
+   "label": "Offshore Electricity Infrastructure (Declared Area OEI-04-2024) Declaration 2024",
+   "jurisdiction": "CTH",
+   "register_id": "F2024L01647",
+   "url": "https://www.legislation.gov.au/F2024L01647/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-offshore-electricity-infrastructure-regulations-2022",
+   "type": "instrument",
+   "label": "Offshore Electricity Infrastructure Regulations 2022",
+   "jurisdiction": "CTH",
+   "register_id": "F2022L01422",
+   "url": "https://www.legislation.gov.au/F2022L01422/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-renewable-energy-electricity-regulations-2001",
+   "type": "instrument",
+   "label": "Renewable Energy (Electricity) Regulations 2001",
+   "jurisdiction": "CTH",
+   "register_id": "F2001B00053",
+   "url": "https://www.legislation.gov.au/F2001B00053/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-nt-electricity-reform-administration-regulations-2000",
+   "type": "instrument",
+   "label": "Electricity Reform (Administration) Regulations 2000",
+   "jurisdiction": "NT",
+   "register_id": "ELECTRICITY-REFORM-ADMINISTRATION-REGULATIONS-2000",
+   "url": "https://legislation.nt.gov.au/en/Legislation/ELECTRICITY-REFORM-ADMINISTRATION-REGULATIONS-2000",
+   "matched": "title"
+  },
+  {
+   "id": "law-nt-electricity-reform-system-control-and-market-operator-functions-code-regulations",
+   "type": "instrument",
+   "label": "Electricity Reform (System Control and Market Operator Functions Code) Regulations 2015",
+   "jurisdiction": "NT",
+   "register_id": "ELECTRICITY-REFORM-SYSTEM-CONTROL-AND-MARKET-OPERATOR-FUNCTIONS-CODE-REGULATIONS-2015",
+   "url": "https://legislation.nt.gov.au/en/Legislation/ELECTRICITY-REFORM-SYSTEM-CONTROL-AND-MARKET-OPERATOR-FUNCTIONS-CODE-REGULATIONS-2015",
+   "matched": "title"
+  },
+  {
+   "id": "law-nt-energy-pipelines-regulations-2001",
+   "type": "instrument",
+   "label": "Energy Pipelines Regulations 2001",
+   "jurisdiction": "NT",
+   "register_id": "ENERGY-PIPELINES-REGULATIONS-2001",
+   "url": "https://legislation.nt.gov.au/en/Legislation/ENERGY-PIPELINES-REGULATIONS-2001",
+   "matched": "title"
+  },
+  {
+   "id": "law-wa-electricity-industry-solar-power-purchase-agreements-exemption-order-2016",
+   "type": "instrument",
+   "label": "Electricity Industry (Solar Power Purchase Agreements) Exemption Order 2016",
+   "jurisdiction": "WA",
+   "register_id": "mrdoc_45973.docx",
+   "url": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/RedirectURL?OpenAgent&query=mrdoc_45973.docx",
+   "matched": "text"
+  },
+  {
+   "id": "law-wa-electricity-industry-tariff-equalisation-regulations-2006",
+   "type": "instrument",
+   "label": "Electricity Industry (Tariff Equalisation) Regulations 2006",
+   "jurisdiction": "WA",
+   "register_id": "mrdoc_3002.docx",
+   "url": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/RedirectURL?OpenAgent&query=mrdoc_3002.docx",
+   "matched": "text"
+  },
+  {
+   "id": "law-wa-electricity-industry-exemption-order-2005",
+   "type": "instrument",
+   "label": "Electricity Industry Exemption Order 2005",
+   "jurisdiction": "WA",
+   "register_id": "mrdoc_47697.docx",
+   "url": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/RedirectURL?OpenAgent&query=mrdoc_47697.docx",
+   "matched": "text"
+  },
+  {
+   "id": "law-wa-energy-coordination-designation-of-inspectors-regulations-1995",
+   "type": "instrument",
+   "label": "Energy Coordination (Designation of Inspectors) Regulations 1995",
+   "jurisdiction": "WA",
+   "register_id": "mrdoc_43254.docx",
+   "url": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/RedirectURL?OpenAgent&query=mrdoc_43254.docx",
+   "matched": "text"
+  },
+  {
+   "id": "law-wa-energy-coordination-ombudsman-scheme-regulations-2004",
+   "type": "instrument",
+   "label": "Energy Coordination (Ombudsman Scheme) Regulations 2004",
+   "jurisdiction": "WA",
+   "register_id": "mrdoc_21631.docx",
+   "url": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/RedirectURL?OpenAgent&query=mrdoc_21631.docx",
+   "matched": "text"
+  },
+  {
+   "id": "law-wa-petroleum-pipelines-regulations-1970",
+   "type": "instrument",
+   "label": "Petroleum Pipelines Regulations 1970",
+   "jurisdiction": "WA",
+   "register_id": "mrdoc_47401.docx",
+   "url": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/RedirectURL?OpenAgent&query=mrdoc_47401.docx",
+   "matched": "text"
+  }
+ ],
+ "links": [
+  {
+   "source": "regime-energy-markets",
+   "target": "law-act-national-energy-retail-law-as-applied-in-the-act-application-act-title-not-check",
+   "relation": "principal-law",
+   "jurisdiction": "ACT",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Register item act-necf-2012"
+   }
+  },
+  {
+   "source": "regime-energy-markets",
+   "target": "law-cth-competition-and-consumer-industry-code-electricity-retail-regulations-2019",
+   "relation": "covers",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Register item cth-default-market-offer-2019"
+   }
+  },
+  {
+   "source": "regime-energy-markets",
+   "target": "law-cth-competition-and-consumer-gas-market-emergency-price-order-2022",
+   "relation": "covers",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Register item cth-gas-market-code-2023"
+   }
+  },
+  {
+   "source": "regime-energy-markets",
+   "target": "law-cth-competition-and-consumer-gas-market-code-regulations-2023",
+   "relation": "covers",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Register item cth-gas-market-code-2023"
+   }
+  },
+  {
+   "source": "regime-energy-markets",
+   "target": "law-nsw-electricity-supply-act-1995",
+   "relation": "principal-law",
+   "jurisdiction": "NSW",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Register item nsw-energy-price-deregulation-2014"
+   }
+  },
+  {
+   "source": "regime-energy-markets",
+   "target": "law-nsw-national-energy-retail-law-as-applied-in-nsw-adoption-act-title-not-checked",
+   "relation": "principal-law",
+   "jurisdiction": "NSW",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Register item nsw-necf-2013"
+   }
+  },
+  {
+   "source": "regime-energy-markets",
+   "target": "law-qld-national-energy-retail-law-queensland-act-2014",
+   "relation": "principal-law",
+   "jurisdiction": "QLD",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Register item qld-necf-2015"
+   }
+  },
+  {
+   "source": "regime-energy-markets",
+   "target": "law-sa-national-energy-retail-law-south-australia-act-2011",
+   "relation": "principal-law",
+   "jurisdiction": "SA",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Register item sa-energy-price-deregulation-2013"
+   }
+  },
+  {
+   "source": "regime-energy-markets",
+   "target": "law-tas-tasmanian-electricity-retail-competition-arrangements-instruments-not-checked",
+   "relation": "covers",
+   "jurisdiction": "TAS",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Register item tas-electricity-frc-2014"
+   }
+  },
+  {
+   "source": "regime-energy-markets",
+   "target": "law-tas-national-energy-retail-law-as-applied-in-tasmania-application-act-title-not-chec",
+   "relation": "principal-law",
+   "jurisdiction": "TAS",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Register item tas-necf-2012"
+   }
+  },
+  {
+   "source": "regime-energy-markets",
+   "target": "law-vic-electricity-industry-act-2000-s-13-order-in-council-victorian-default-offer",
+   "relation": "principal-law",
+   "jurisdiction": "VIC",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Register item vic-default-offer-2019"
+   }
+  },
+  {
+   "source": "regime-energy-markets",
+   "target": "law-vic-electricity-industry-act-2000",
+   "relation": "principal-law",
+   "jurisdiction": "VIC",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Register item vic-energy-price-deregulation-2009"
+   }
+  },
+  {
+   "source": "regime-energy-markets",
+   "target": "law-wa-wa-domestic-gas-policy",
+   "relation": "covers",
+   "jurisdiction": "WA",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Register item wa-domestic-gas-reservation"
+   }
+  },
+  {
+   "source": "regime-energy-markets",
+   "target": "law-act-utilities-act-2000",
+   "relation": "principal-law",
+   "jurisdiction": "ACT",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Requirement act-electricity-generation-authority"
+   }
+  },
+  {
+   "source": "law-act-utilities-act-2000",
+   "target": "req-act-electricity-generation-authority",
+   "relation": "imposes",
+   "jurisdiction": "ACT",
+   "basis": {
+    "source": "Utilities Act 2000",
+    "locator": "s 21(1), s 6"
+   }
+  },
+  {
+   "source": "regime-energy-markets",
+   "target": "law-act-national-energy-retail-law-act-as-set-out-in-the-schedule-to-the-national-energy",
+   "relation": "principal-law",
+   "jurisdiction": "ACT",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Requirement act-energy-retailer-authorisation"
+   }
+  },
+  {
+   "source": "regime-energy-markets",
+   "target": "law-act-national-energy-retail-law-act-act-2012",
+   "relation": "principal-law",
+   "jurisdiction": "ACT",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Requirement act-energy-retailer-authorisation"
+   }
+  },
+  {
+   "source": "law-act-national-energy-retail-law-act-as-set-out-in-the-schedule-to-the-national-energy",
+   "target": "req-act-energy-retailer-authorisation",
+   "relation": "imposes",
+   "jurisdiction": "ACT",
+   "basis": {
+    "source": "National Energy Retail Law (ACT), as set out in the Schedule to the National Energy Retail Law (South Australia) Act 2011",
+    "locator": "s 88(1) of the National Energy Retail Law"
+   }
+  },
+  {
+   "source": "law-act-national-energy-retail-law-act-act-2012",
+   "target": "req-act-energy-retailer-authorisation",
+   "relation": "imposes",
+   "jurisdiction": "ACT",
+   "basis": {
+    "source": "National Energy Retail Law (ACT) Act 2012",
+    "locator": "applies the National Energy Retail Law (section not quoted)"
+   }
+  },
+  {
+   "source": "law-act-utilities-act-2000",
+   "target": "req-act-gas-reticulation-authorisation",
+   "relation": "imposes",
+   "jurisdiction": "ACT",
+   "basis": {
+    "source": "Utilities Act 2000",
+    "locator": "s 21(1)"
+   }
+  },
+  {
+   "source": "regime-energy-markets",
+   "target": "law-act-national-electricity-act-law-as-set-out-in-the-schedule-to-the-national-electric",
+   "relation": "principal-law",
+   "jurisdiction": "ACT",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Requirement act-nem-registered-participant"
+   }
+  },
+  {
+   "source": "regime-energy-markets",
+   "target": "law-act-electricity-national-scheme-act-1997",
+   "relation": "principal-law",
+   "jurisdiction": "ACT",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Requirement act-nem-registered-participant"
+   }
+  },
+  {
+   "source": "law-act-national-electricity-act-law-as-set-out-in-the-schedule-to-the-national-electric",
+   "target": "req-act-nem-registered-participant",
+   "relation": "imposes",
+   "jurisdiction": "ACT",
+   "basis": {
+    "source": "National Electricity (ACT) Law, as set out in the Schedule to the National Electricity (South Australia) Act 1996",
+    "locator": "s 11(1) of the National Electricity Law, s 11(2) of the National Electricity Law"
+   }
+  },
+  {
+   "source": "law-act-electricity-national-scheme-act-1997",
+   "target": "req-act-nem-registered-participant",
+   "relation": "imposes",
+   "jurisdiction": "ACT",
+   "basis": {
+    "source": "Electricity (National Scheme) Act 1997",
+    "locator": "applies the National Electricity Law (section not quoted)"
+   }
+  },
+  {
+   "source": "law-cth-competition-and-consumer-industry-code-electricity-retail-regulations-2019",
+   "target": "req-cth-default-market-offer-cap",
+   "relation": "imposes",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Competition and Consumer (Industry Code—Electricity Retail) Regulations 2019",
+    "locator": "s 10(2) (compilation F2026C00795 from 2026-08-08)",
+    "quote": "(2) The electricity retailer must ensure that the standing offer prices comply with the price cap on that day. Civil penalty: 300 penalty units."
+   }
+  },
+  {
+   "source": "law-cth-competition-and-consumer-industry-code-electricity-retail-regulations-2019",
+   "target": "req-cth-electricity-retail-code",
+   "relation": "imposes",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Competition and Consumer (Industry Code—Electricity Retail) Regulations 2019",
+    "locator": "s 14(1) (compilation F2026C00795 from 2026-08-08)",
+    "quote": "14 Advertising conditional discounts (1) An electricity retailer must not advertise prices for supplying electricity in a distribution region to small customers if: (a) the advertisement mentions a conditional discount in relation to the prices; and (b) the advertisement does not meet the…"
+   }
+  },
+  {
+   "source": "law-cth-competition-and-consumer-gas-market-code-regulations-2023",
+   "target": "req-cth-gas-market-code",
+   "relation": "imposes",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Competition and Consumer (Gas Market Code) Regulations 2023",
+    "locator": "s 27 (compilation F2023L00994 from 2023-07-10)",
+    "quote": "27 Agreement for supply of regulated gas—price for supplied gas exceeds reasonable price (1) A person (the supplier) contravenes this subsection if: (a) the supplier is a covered supplier; and (b) the supplier entered into an agreement for the supply of regulated gas; and (c) the supplier supplies…"
+   }
+  },
+  {
+   "source": "regime-energy-markets",
+   "target": "law-cth-offshore-electricity-infrastructure-act-2021",
+   "relation": "principal-law",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Requirement cth-offshore-electricity-infrastructure-licence"
+   }
+  },
+  {
+   "source": "law-cth-offshore-electricity-infrastructure-act-2021",
+   "target": "req-cth-offshore-electricity-infrastructure-licence",
+   "relation": "imposes",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Offshore Electricity Infrastructure Act 2021",
+    "locator": "s 15(1) (compilation C2025C00179 from 2025-02-20)",
+    "quote": "15 Prohibition of unauthorised offshore infrastructure activities in the Commonwealth offshore area (1) A person contravenes this subsection if: (a) the person constructs, installs, commissions, operates, maintains or decommissions fixed or tethered infrastructure; and (b) the fixed or tethered…"
+   }
+  },
+  {
+   "source": "regime-energy-markets",
+   "target": "law-cth-renewable-energy-electricity-act-2000",
+   "relation": "principal-law",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Requirement cth-renewable-energy-target"
+   }
+  },
+  {
+   "source": "law-cth-renewable-energy-electricity-act-2000",
+   "target": "req-cth-renewable-energy-target",
+   "relation": "imposes",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Renewable Energy (Electricity) Act 2000",
+    "locator": "s 36 (compilation C2026C00019 from 2026-01-01)",
+    "quote": "36 Large-scale generation shortfall charge payable by liable entity (1) Subject to subsection (2), if a liable entity has a large-scale generation shortfall for a year, large-scale generation shortfall charge is payable in respect of the shortfall."
+   }
+  },
+  {
+   "source": "law-nsw-electricity-supply-act-1995",
+   "target": "req-nsw-electricity-generation-authority",
+   "relation": "imposes",
+   "jurisdiction": "NSW",
+   "basis": {
+    "source": "Electricity Supply Act 1995",
+    "locator": "s 93A(1) (version of 2025-01-01)",
+    "quote": "A person must not operate a transmission system that is a transacted transmission system under the Electricity Network Assets (Authorised Transactions) Act 2015 otherwise than under the authority of a transmission operator's licence"
+   }
+  },
+  {
+   "source": "regime-energy-markets",
+   "target": "law-nsw-national-energy-retail-law",
+   "relation": "principal-law",
+   "jurisdiction": "NSW",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Requirement nsw-energy-retailer-authorisation"
+   }
+  },
+  {
+   "source": "law-nsw-national-energy-retail-law",
+   "target": "req-nsw-energy-retailer-authorisation",
+   "relation": "imposes",
+   "jurisdiction": "NSW",
+   "basis": {
+    "source": "National Energy Retail Law",
+    "locator": "s 88(1) (version of 2024-08-09)",
+    "quote": "A person (the seller) must not, in this jurisdiction, engage in the activity of selling energy to a person for premises unless— (a) the seller is the holder of a current retailer authorisation; or (b) the seller is an exempt seller"
+   }
+  },
+  {
+   "source": "regime-energy-markets",
+   "target": "law-nsw-gas-supply-act-1996",
+   "relation": "principal-law",
+   "jurisdiction": "NSW",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Requirement nsw-gas-reticulation-authorisation"
+   }
+  },
+  {
+   "source": "law-nsw-gas-supply-act-1996",
+   "target": "req-nsw-gas-reticulation-authorisation",
+   "relation": "imposes",
+   "jurisdiction": "NSW",
+   "basis": {
+    "source": "Gas Supply Act 1996",
+    "locator": "s 5(1) (version of 2024-08-09)",
+    "quote": "A person must not operate a distribution pipeline for the purpose of conveying natural gas to any other person otherwise than under the authority of an authorisation"
+   }
+  },
+  {
+   "source": "regime-energy-markets",
+   "target": "law-nsw-national-electricity-nsw-law",
+   "relation": "principal-law",
+   "jurisdiction": "NSW",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Requirement nsw-nem-registered-participant"
+   }
+  },
+  {
+   "source": "law-nsw-national-electricity-nsw-law",
+   "target": "req-nsw-nem-registered-participant",
+   "relation": "imposes",
+   "jurisdiction": "NSW",
+   "basis": {
+    "source": "National Electricity (NSW) Law",
+    "locator": "s 11(1) (version of 2024-12-05)",
+    "quote": "A person must not engage in the activity of owning, controlling or operating, in this jurisdiction, a generating system connected to the interconnected national electricity system or directly or indirectly connected to a regulated stand-alone power system unless— (a) the person is a Registered…"
+   }
+  },
+  {
+   "source": "regime-energy-markets",
+   "target": "law-nsw-pipelines-act-1967",
+   "relation": "principal-law",
+   "jurisdiction": "NSW",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Requirement nsw-pipeline-licence"
+   }
+  },
+  {
+   "source": "law-nsw-pipelines-act-1967",
+   "target": "req-nsw-pipeline-licence",
+   "relation": "imposes",
+   "jurisdiction": "NSW",
+   "basis": {
+    "source": "Pipelines Act 1967",
+    "locator": "s 11(2) (version of 2024-08-02)",
+    "quote": "A person shall not operate a pipeline— (a) unless the person is, or is acting on behalf of, the registered holder of a licence and the operation is in pursuance of the licence,"
+   }
+  },
+  {
+   "source": "regime-energy-markets",
+   "target": "law-nt-electricity-reform-act-2000",
+   "relation": "principal-law",
+   "jurisdiction": "NT",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Requirement nt-electricity-generation-authority"
+   }
+  },
+  {
+   "source": "law-nt-electricity-reform-act-2000",
+   "target": "req-nt-electricity-generation-authority",
+   "relation": "imposes",
+   "jurisdiction": "NT",
+   "basis": {
+    "source": "Electricity Reform Act 2000",
+    "locator": "s 14(1) (current reprint)",
+    "quote": "A person must not carry on operations in the electricity supply industry for which a licence is required unless the person holds a licence under this Part authorising the relevant operations"
+   }
+  },
+  {
+   "source": "law-nt-electricity-reform-act-2000",
+   "target": "req-nt-energy-retailer-authorisation",
+   "relation": "imposes",
+   "jurisdiction": "NT",
+   "basis": {
+    "source": "Electricity Reform Act 2000",
+    "locator": "s 14(1) (current reprint)",
+    "quote": "A person must not carry on operations in the electricity supply industry for which a licence is required unless the person holds a licence under this Part authorising the relevant operations"
+   }
+  },
+  {
+   "source": "regime-energy-markets",
+   "target": "law-nt-energy-pipelines-act-1981",
+   "relation": "principal-law",
+   "jurisdiction": "NT",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Requirement nt-pipeline-licence"
+   }
+  },
+  {
+   "source": "law-nt-energy-pipelines-act-1981",
+   "target": "req-nt-pipeline-licence",
+   "relation": "imposes",
+   "jurisdiction": "NT",
+   "basis": {
+    "source": "Energy Pipelines Act 1981",
+    "locator": "s 12(1) (current reprint)",
+    "quote": "A person shall not: (a) commence, or continue, the construction of a pipeline; or (b) alter or reconstruct a pipeline, except under and in pursuance of a licence."
+   }
+  },
+  {
+   "source": "regime-energy-markets",
+   "target": "law-qld-electricity-act-1994",
+   "relation": "principal-law",
+   "jurisdiction": "QLD",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Requirement qld-electricity-generation-authority"
+   }
+  },
+  {
+   "source": "law-qld-electricity-act-1994",
+   "target": "req-qld-electricity-generation-authority",
+   "relation": "imposes",
+   "jurisdiction": "QLD",
+   "basis": {
+    "source": "Electricity Act 1994",
+    "locator": "s 87(1) (current)",
+    "quote": "A person must not connect generating plant to a transmission grid or supply network unless the person is the holder of a generation authority"
+   }
+  },
+  {
+   "source": "regime-energy-markets",
+   "target": "law-qld-national-energy-retail-law-queensland",
+   "relation": "principal-law",
+   "jurisdiction": "QLD",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Requirement qld-energy-retailer-authorisation"
+   }
+  },
+  {
+   "source": "law-qld-national-energy-retail-law-queensland",
+   "target": "req-qld-energy-retailer-authorisation",
+   "relation": "imposes",
+   "jurisdiction": "QLD",
+   "basis": {
+    "source": "National Energy Retail Law (Queensland)",
+    "locator": "s 88(1) (current)",
+    "quote": "A person (the seller ) must not, in this jurisdiction, engage in the activity of selling energy to a person for premises unless— (a) the seller is the holder of a current retailer authorisation; or (b) the seller is an exempt seller"
+   }
+  },
+  {
+   "source": "regime-energy-markets",
+   "target": "law-qld-gas-supply-act-2003",
+   "relation": "principal-law",
+   "jurisdiction": "QLD",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Requirement qld-gas-reticulation-authorisation"
+   }
+  },
+  {
+   "source": "law-qld-gas-supply-act-2003",
+   "target": "req-qld-gas-reticulation-authorisation",
+   "relation": "imposes",
+   "jurisdiction": "QLD",
+   "basis": {
+    "source": "Gas Supply Act 2003",
+    "locator": "s 286(1) (current)",
+    "quote": "A person must not unlawfully operate a distribution pipeline"
+   }
+  },
+  {
+   "source": "regime-energy-markets",
+   "target": "law-qld-national-electricity-queensland-law",
+   "relation": "principal-law",
+   "jurisdiction": "QLD",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Requirement qld-nem-registered-participant"
+   }
+  },
+  {
+   "source": "law-qld-national-electricity-queensland-law",
+   "target": "req-qld-nem-registered-participant",
+   "relation": "imposes",
+   "jurisdiction": "QLD",
+   "basis": {
+    "source": "National Electricity (Queensland) Law",
+    "locator": "s 11(1) (current)",
+    "quote": "A person must not engage in the activity of owning, controlling or operating, in this jurisdiction, a generating system connected to the interconnected national electricity system or directly or indirectly connected to a regulated stand-alone power system unless— (a) the person is a Registered…"
+   }
+  },
+  {
+   "source": "regime-energy-markets",
+   "target": "law-qld-petroleum-and-gas-production-and-safety-act-2004",
+   "relation": "principal-law",
+   "jurisdiction": "QLD",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Requirement qld-pipeline-licence"
+   }
+  },
+  {
+   "source": "law-qld-petroleum-and-gas-production-and-safety-act-2004",
+   "target": "req-qld-pipeline-licence",
+   "relation": "imposes",
+   "jurisdiction": "QLD",
+   "basis": {
+    "source": "Petroleum and Gas (Production and Safety) Act 2004",
+    "locator": "s 802(1) (current)",
+    "quote": "A person must not construct or operate a pipeline, other than a distribution pipeline or a produced water pipeline, unless— (a) the construction or operation is— (i) carried out— (A) under this Act and under the authority of a petroleum tenure, a pipeline licence or a petroleum facility licence;"
+   }
+  },
+  {
+   "source": "regime-energy-markets",
+   "target": "law-sa-electricity-act-1996",
+   "relation": "principal-law",
+   "jurisdiction": "SA",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Requirement sa-electricity-generation-authority"
+   }
+  },
+  {
+   "source": "law-sa-electricity-act-1996",
+   "target": "req-sa-electricity-generation-authority",
+   "relation": "imposes",
+   "jurisdiction": "SA",
+   "basis": {
+    "source": "Electricity Act 1996",
+    "locator": "s 15(1) (version of 2020-10-01)",
+    "quote": "A person must not carry on operations in the electricity supply industry for which a licence is required unless the person holds a licence under this Part authorising the relevant operations"
+   }
+  },
+  {
+   "source": "regime-energy-markets",
+   "target": "law-sa-national-energy-retail-law-south-australia-act-2011-sa-schedule-national-energy-",
+   "relation": "principal-law",
+   "jurisdiction": "SA",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Requirement sa-energy-retailer-authorisation"
+   }
+  },
+  {
+   "source": "law-sa-national-energy-retail-law-south-australia-act-2011-sa-schedule-national-energy-",
+   "target": "req-sa-energy-retailer-authorisation",
+   "relation": "imposes",
+   "jurisdiction": "SA",
+   "basis": {
+    "source": "National Energy Retail Law (South Australia) Act 2011 (SA), Schedule (National Energy Retail Law)",
+    "locator": "s 88(1) of the National Energy Retail Law (version of 2024-03-07)",
+    "quote": "A person (the seller) must not, in this jurisdiction, engage in the activity of selling energy to a person for premises unless— (a) the seller is the holder of a current retailer authorisation; or (b) the seller is an exempt seller"
+   }
+  },
+  {
+   "source": "regime-energy-markets",
+   "target": "law-sa-gas-act-1997",
+   "relation": "principal-law",
+   "jurisdiction": "SA",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Requirement sa-gas-reticulation-authorisation"
+   }
+  },
+  {
+   "source": "law-sa-gas-act-1997",
+   "target": "req-sa-gas-reticulation-authorisation",
+   "relation": "imposes",
+   "jurisdiction": "SA",
+   "basis": {
+    "source": "Gas Act 1997",
+    "locator": "s 19 (version of 2024-03-07)",
+    "quote": "A person must not carry on— (a) the operation of a distribution system; or (b) the retailing of gas; or (c) any other operation for which a licence is required by the regulations, unless the person holds a licence under this Part authorising the relevant operation"
+   }
+  },
+  {
+   "source": "regime-energy-markets",
+   "target": "law-sa-national-electricity-south-australia-act-1996-sa-schedule-national-electricity-l",
+   "relation": "principal-law",
+   "jurisdiction": "SA",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Requirement sa-nem-registered-participant"
+   }
+  },
+  {
+   "source": "law-sa-national-electricity-south-australia-act-1996-sa-schedule-national-electricity-l",
+   "target": "req-sa-nem-registered-participant",
+   "relation": "imposes",
+   "jurisdiction": "SA",
+   "basis": {
+    "source": "National Electricity (South Australia) Act 1996 (SA), Schedule (National Electricity Law)",
+    "locator": "s 11(1) of the National Electricity Law (version of 2025-02-13)",
+    "quote": "A person must not engage in the activity of owning, controlling or operating, in this jurisdiction, a generating system connected to the interconnected national electricity system or directly or indirectly connected to a regulated stand‑alone power system unless— (a) the person is a Registered…"
+   }
+  },
+  {
+   "source": "regime-energy-markets",
+   "target": "law-sa-energy-resources-act-2000",
+   "relation": "principal-law",
+   "jurisdiction": "SA",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Requirement sa-pipeline-licence"
+   }
+  },
+  {
+   "source": "law-sa-energy-resources-act-2000",
+   "target": "req-sa-pipeline-licence",
+   "relation": "imposes",
+   "jurisdiction": "SA",
+   "basis": {
+    "source": "Energy Resources Act 2000",
+    "locator": "s 11 (version of 2024-07-11)",
+    "quote": "A person must not engage in a regulated activity unless the activity is authorised under this Act."
+   }
+  },
+  {
+   "source": "regime-energy-markets",
+   "target": "law-tas-electricity-supply-industry-act-1995",
+   "relation": "principal-law",
+   "jurisdiction": "TAS",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Requirement tas-electricity-generation-authority"
+   }
+  },
+  {
+   "source": "law-tas-electricity-supply-industry-act-1995",
+   "target": "req-tas-electricity-generation-authority",
+   "relation": "imposes",
+   "jurisdiction": "TAS",
+   "basis": {
+    "source": "Electricity Supply Industry Act 1995",
+    "locator": "s 17(1) (current)",
+    "quote": "A person must not carry on operations in the electricity supply industry for which a licence is required unless the person holds a licence under this Act authorising the relevant operations"
+   }
+  },
+  {
+   "source": "regime-energy-markets",
+   "target": "law-tas-national-energy-retail-law-tasmania-as-set-out-in-the-schedule-to-the-national-e",
+   "relation": "principal-law",
+   "jurisdiction": "TAS",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Requirement tas-energy-retailer-authorisation"
+   }
+  },
+  {
+   "source": "regime-energy-markets",
+   "target": "law-tas-national-energy-retail-law-tasmania-register-note",
+   "relation": "principal-law",
+   "jurisdiction": "TAS",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Requirement tas-energy-retailer-authorisation"
+   }
+  },
+  {
+   "source": "law-tas-national-energy-retail-law-tasmania-as-set-out-in-the-schedule-to-the-national-e",
+   "target": "req-tas-energy-retailer-authorisation",
+   "relation": "imposes",
+   "jurisdiction": "TAS",
+   "basis": {
+    "source": "National Energy Retail Law (Tasmania), as set out in the Schedule to the National Energy Retail Law (South Australia) Act 2011",
+    "locator": "s 88(1) of the National Energy Retail Law (version of 2024-03-07)",
+    "quote": "A person (the seller) must not, in this jurisdiction, engage in the activity of selling energy to a person for premises unless— (a) the seller is the holder of a current retailer authorisation; or (b) the seller is an exempt seller"
+   }
+  },
+  {
+   "source": "law-tas-national-energy-retail-law-tasmania-register-note",
+   "target": "req-tas-energy-retailer-authorisation",
+   "relation": "imposes",
+   "jurisdiction": "TAS",
+   "basis": {
+    "source": "National Energy Retail Law (Tasmania) (register note)",
+    "locator": "application note"
+   }
+  },
+  {
+   "source": "regime-energy-markets",
+   "target": "law-tas-gas-industry-act-2019",
+   "relation": "principal-law",
+   "jurisdiction": "TAS",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Requirement tas-gas-reticulation-authorisation"
+   }
+  },
+  {
+   "source": "law-tas-gas-industry-act-2019",
+   "target": "req-tas-gas-reticulation-authorisation",
+   "relation": "imposes",
+   "jurisdiction": "TAS",
+   "basis": {
+    "source": "Gas Industry Act 2019",
+    "locator": "s 20(1) (current)",
+    "quote": "A person must not carry out a gas activity except under and in accordance with a licence authorising the carrying out of the gas activity"
+   }
+  },
+  {
+   "source": "regime-energy-markets",
+   "target": "law-tas-national-electricity-tasmania-law-as-set-out-in-the-schedule-to-the-national-ele",
+   "relation": "principal-law",
+   "jurisdiction": "TAS",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Requirement tas-nem-registered-participant"
+   }
+  },
+  {
+   "source": "regime-energy-markets",
+   "target": "law-tas-national-electricity-tasmania-law-register-note",
+   "relation": "principal-law",
+   "jurisdiction": "TAS",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Requirement tas-nem-registered-participant"
+   }
+  },
+  {
+   "source": "law-tas-national-electricity-tasmania-law-as-set-out-in-the-schedule-to-the-national-ele",
+   "target": "req-tas-nem-registered-participant",
+   "relation": "imposes",
+   "jurisdiction": "TAS",
+   "basis": {
+    "source": "National Electricity (Tasmania) Law, as set out in the Schedule to the National Electricity (South Australia) Act 1996",
+    "locator": "s 11(1) of the National Electricity Law (version of 2025-02-13)",
+    "quote": "A person must not engage in the activity of owning, controlling or operating, in this jurisdiction, a generating system connected to the interconnected national electricity system or directly or indirectly connected to a regulated stand‑alone power system unless— (a) the person is a Registered…"
+   }
+  },
+  {
+   "source": "law-tas-national-electricity-tasmania-law-register-note",
+   "target": "req-tas-nem-registered-participant",
+   "relation": "imposes",
+   "jurisdiction": "TAS",
+   "basis": {
+    "source": "National Electricity (Tasmania) Law (register note)",
+    "locator": "application note"
+   }
+  },
+  {
+   "source": "regime-energy-markets",
+   "target": "law-wa-electricity-industry-act-2004",
+   "relation": "principal-law",
+   "jurisdiction": "WA",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Requirement wa-electricity-generation-authority"
+   }
+  },
+  {
+   "source": "law-wa-electricity-industry-act-2004",
+   "target": "req-wa-electricity-generation-authority",
+   "relation": "imposes",
+   "jurisdiction": "WA",
+   "basis": {
+    "source": "Electricity Industry Act 2004",
+    "locator": "s 7(1) (version of mrdoc_48279)",
+    "quote": "A person must not construct or operate generating works except under the authority of a generation licence or an integrated regional licence"
+   }
+  },
+  {
+   "source": "law-wa-electricity-industry-act-2004",
+   "target": "req-wa-energy-retailer-authorisation",
+   "relation": "imposes",
+   "jurisdiction": "WA",
+   "basis": {
+    "source": "Electricity Industry Act 2004",
+    "locator": "s 7(4) (current version)",
+    "quote": "A person must not sell electricity to customers except under the authority of a retail licence or an integrated regional licence"
+   }
+  },
+  {
+   "source": "regime-energy-markets",
+   "target": "law-wa-energy-coordination-act-1994",
+   "relation": "principal-law",
+   "jurisdiction": "WA",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Requirement wa-gas-reticulation-authorisation"
+   }
+  },
+  {
+   "source": "law-wa-energy-coordination-act-1994",
+   "target": "req-wa-gas-reticulation-authorisation",
+   "relation": "imposes",
+   "jurisdiction": "WA",
+   "basis": {
+    "source": "Energy Coordination Act 1994",
+    "locator": "s 11G(1) (current version)",
+    "quote": "A person must not in a supply area or part of a supply area — (a) construct, alter or operate a distribution system; or (b) transport gas through a distribution system, except under the authority of a distribution licence granted by the Authority that applies to that area or that part of that area"
+   }
+  },
+  {
+   "source": "regime-energy-markets",
+   "target": "law-wa-petroleum-pipelines-act-1969",
+   "relation": "principal-law",
+   "jurisdiction": "WA",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Requirement wa-pipeline-licence"
+   }
+  },
+  {
+   "source": "law-wa-petroleum-pipelines-act-1969",
+   "target": "req-wa-pipeline-licence",
+   "relation": "imposes",
+   "jurisdiction": "WA",
+   "basis": {
+    "source": "Petroleum Pipelines Act 1969",
+    "locator": "s 6(1) (current version)",
+    "quote": "A person shall not — (a) commence, or continue the construction of a pipeline; or (b) alter or reconstruct a pipeline, except under and in pursuance of a licence."
+   }
+  },
+  {
+   "source": "law-act-utilities-act-2000",
+   "target": "law-act-utilities-electricity-restrictions-regulation-2004",
+   "relation": "made-under",
+   "jurisdiction": "ACT",
+   "basis": {
+    "source": "ACT legislation catalogue",
+    "locator": "Matched by name only: the instrument's text is not in the corpus, so the Act it is made under was not read"
+   }
+  },
+  {
+   "source": "law-act-utilities-act-2000",
+   "target": "law-act-utilities-gas-restrictions-regulation-2005",
+   "relation": "made-under",
+   "jurisdiction": "ACT",
+   "basis": {
+    "source": "ACT legislation catalogue",
+    "locator": "Matched by name only: the instrument's text is not in the corpus, so the Act it is made under was not read"
+   }
+  },
+  {
+   "source": "law-act-utilities-act-2000",
+   "target": "law-act-utilities-general-regulation-2017",
+   "relation": "made-under",
+   "jurisdiction": "ACT",
+   "basis": {
+    "source": "ACT legislation catalogue",
+    "locator": "Matched by name only: the instrument's text is not in the corpus, so the Act it is made under was not read"
+   }
+  },
+  {
+   "source": "law-act-utilities-act-2000",
+   "target": "law-act-utilities-technical-regulation-light-rail-regulated-utility-service-regulation-2",
+   "relation": "made-under",
+   "jurisdiction": "ACT",
+   "basis": {
+    "source": "ACT legislation catalogue",
+    "locator": "Matched by name only: the instrument's text is not in the corpus, so the Act it is made under was not read"
+   }
+  },
+  {
+   "source": "law-act-utilities-act-2000",
+   "target": "law-act-utilities-technical-regulation-regulation-2017",
+   "relation": "made-under",
+   "jurisdiction": "ACT",
+   "basis": {
+    "source": "ACT legislation catalogue",
+    "locator": "Matched by name only: the instrument's text is not in the corpus, so the Act it is made under was not read"
+   }
+  },
+  {
+   "source": "law-act-utilities-act-2000",
+   "target": "law-act-utilities-water-conservation-regulation-2006",
+   "relation": "made-under",
+   "jurisdiction": "ACT",
+   "basis": {
+    "source": "ACT legislation catalogue",
+    "locator": "Matched by name only: the instrument's text is not in the corpus, so the Act it is made under was not read"
+   }
+  },
+  {
+   "source": "law-act-national-energy-retail-law-act-act-2012",
+   "target": "law-act-national-energy-retail-law-act-regulation-2012",
+   "relation": "made-under",
+   "jurisdiction": "ACT",
+   "basis": {
+    "source": "ACT legislation catalogue",
+    "locator": "Matched by name only: the instrument's text is not in the corpus, so the Act it is made under was not read"
+   }
+  },
+  {
+   "source": "law-nsw-electricity-supply-act-1995",
+   "target": "law-nsw-electricity-supply-corrosion-protection-regulation-2020",
+   "relation": "made-under",
+   "jurisdiction": "NSW",
+   "basis": {
+    "source": "Electricity Supply (Corrosion Protection) Regulation 2020 (NSW)",
+    "url": "https://legislation.nsw.gov.au/view/whole/html/inforce/2020-08-28/sl-2020-0507",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "the Act means the Electricity Supply Act 1995"
+   }
+  },
+  {
+   "source": "law-nsw-electricity-supply-act-1995",
+   "target": "law-nsw-electricity-supply-general-regulation-2014",
+   "relation": "made-under",
+   "jurisdiction": "NSW",
+   "basis": {
+    "source": "Electricity Supply (General) Regulation 2014 (NSW)",
+    "url": "https://legislation.nsw.gov.au/view/whole/html/inforce/2024-12-13/sl-2014-0523",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "the Act means the Electricity Supply Act 1995"
+   }
+  },
+  {
+   "source": "law-nsw-electricity-supply-act-1995",
+   "target": "law-nsw-electricity-supply-safety-and-network-management-regulation-2014",
+   "relation": "made-under",
+   "jurisdiction": "NSW",
+   "basis": {
+    "source": "Electricity Supply (Safety and Network Management) Regulation 2014 (NSW)",
+    "url": "https://legislation.nsw.gov.au/view/whole/html/inforce/2018-09-01/sl-2014-0524",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "the Act means the Electricity Supply Act 1995"
+   }
+  },
+  {
+   "source": "law-nsw-gas-supply-act-1996",
+   "target": "law-nsw-gas-supply-natural-gas-retail-regulation-2023",
+   "relation": "made-under",
+   "jurisdiction": "NSW",
+   "basis": {
+    "source": "Gas Supply (Natural Gas Retail) Regulation 2023 (NSW)",
+    "url": "https://legislation.nsw.gov.au/view/whole/html/inforce/2023-08-18/sl-2023-0449",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "the Act means the Gas Supply Act 1996"
+   }
+  },
+  {
+   "source": "law-nsw-gas-supply-act-1996",
+   "target": "law-nsw-gas-supply-safety-and-network-management-regulation-2022",
+   "relation": "made-under",
+   "jurisdiction": "NSW",
+   "basis": {
+    "source": "Gas Supply (Safety and Network Management) Regulation 2022 (NSW)",
+    "url": "https://legislation.nsw.gov.au/view/whole/html/inforce/2022-08-26/sl-2022-0494",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "the Act means the Gas Supply Act 1996"
+   }
+  },
+  {
+   "source": "law-nsw-pipelines-act-1967",
+   "target": "law-nsw-pipelines-regulation-2023",
+   "relation": "made-under",
+   "jurisdiction": "NSW",
+   "basis": {
+    "source": "Pipelines Regulation 2023 (NSW)",
+    "url": "https://legislation.nsw.gov.au/view/whole/html/inforce/2024-08-02/sl-2023-0450",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "the Act means the Pipelines Act 1967"
+   }
+  },
+  {
+   "source": "law-sa-electricity-act-1996",
+   "target": "law-sa-electricity-general-regulations-2012",
+   "relation": "made-under",
+   "jurisdiction": "SA",
+   "basis": {
+    "source": "Electricity (General) Regulations 2012 (SA)",
+    "url": "https://www.legislation.sa.gov.au/__legislation/lz/c/r/electricity%20(general)%20regulations%202012/current/2012.199.un.rtf",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Electricity Act 1996"
+   }
+  },
+  {
+   "source": "law-sa-electricity-act-1996",
+   "target": "law-sa-electricity-principles-of-vegetation-clearance-regulations-2021",
+   "relation": "made-under",
+   "jurisdiction": "SA",
+   "basis": {
+    "source": "Electricity (Principles of Vegetation Clearance) Regulations 2021 (SA)",
+    "url": "https://www.legislation.sa.gov.au/__legislation/lz/c/r/electricity%20(principles%20of%20vegetation%20clearance)%20regulations%202021/current/2021.114.un.rtf",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Electricity Act 1996"
+   }
+  },
+  {
+   "source": "law-sa-energy-resources-act-2000",
+   "target": "law-sa-energy-resources-regulations-2013",
+   "relation": "made-under",
+   "jurisdiction": "SA",
+   "basis": {
+    "source": "Energy Resources Regulations 2013 (SA)",
+    "url": "https://www.legislation.sa.gov.au/__legislation/lz/c/r/energy%20resources%20regulations%202013/current/2013.25.un.rtf",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Energy Resources Act 2000"
+   }
+  },
+  {
+   "source": "law-tas-electricity-supply-industry-act-1995",
+   "target": "law-tas-electricity-supply-industry-network-planning-requirements-regulations-2018",
+   "relation": "made-under",
+   "jurisdiction": "TAS",
+   "basis": {
+    "source": "Electricity Supply Industry (Network Planning Requirements) Regulations 2018 (TAS)",
+    "url": "https://www.legislation.tas.gov.au/view/whole/html/inforce/current/sr-2018-002",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "of the Executive Council, make the following regulations under the Electricity Supply Industry Act 1995"
+   }
+  },
+  {
+   "source": "law-tas-electricity-supply-industry-act-1995",
+   "target": "law-tas-electricity-supply-industry-pricing-and-related-matters-regulations-2023",
+   "relation": "made-under",
+   "jurisdiction": "TAS",
+   "basis": {
+    "source": "Electricity Supply Industry (Pricing and Related Matters) Regulations 2023 (TAS)",
+    "url": "https://www.legislation.tas.gov.au/view/whole/html/inforce/current/sr-2023-016",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Electricity Supply Industry Act 1995"
+   }
+  },
+  {
+   "source": "law-tas-electricity-supply-industry-act-1995",
+   "target": "law-tas-electricity-supply-industry-regulations-2018",
+   "relation": "made-under",
+   "jurisdiction": "TAS",
+   "basis": {
+    "source": "Electricity Supply Industry Regulations 2018 (TAS)",
+    "url": "https://www.legislation.tas.gov.au/view/whole/html/inforce/current/sr-2018-080",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Electricity Supply Industry Act 1995"
+   }
+  },
+  {
+   "source": "law-tas-gas-industry-act-2019",
+   "target": "law-tas-gas-industry-planning-permit-exemption-regulations-2024",
+   "relation": "made-under",
+   "jurisdiction": "TAS",
+   "basis": {
+    "source": "Gas Industry (Planning Permit Exemption) Regulations 2024 (TAS)",
+    "url": "https://www.legislation.tas.gov.au/view/whole/html/inforce/current/sr-2024-018",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Gas Industry Act 2019"
+   }
+  },
+  {
+   "source": "law-tas-gas-industry-act-2019",
+   "target": "law-tas-gas-industry-regulations-2024",
+   "relation": "made-under",
+   "jurisdiction": "TAS",
+   "basis": {
+    "source": "Gas Industry Regulations 2024 (TAS)",
+    "url": "https://www.legislation.tas.gov.au/view/whole/html/inforce/current/sr-2024-004",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Gas Industry Act 2019"
+   }
+  },
+  {
+   "source": "law-vic-electricity-industry-act-2000",
+   "target": "law-vic-electricity-industry-penalty-regime-regulations-2022",
+   "relation": "made-under",
+   "jurisdiction": "VIC",
+   "basis": {
+    "source": "VIC legislation catalogue",
+    "locator": "Matched by name only: the instrument's text is not in the corpus, so the Act it is made under was not read"
+   }
+  },
+  {
+   "source": "law-cth-offshore-electricity-infrastructure-act-2021",
+   "target": "law-cth-offshore-electricity-infrastructure-declared-area-oei-01-2022-declaration-2022",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Offshore Electricity Infrastructure (Declared Area OEI-01-2022) Declaration 2022 (CTH)",
+    "url": "https://www.legislation.gov.au/F2022L01736/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Offshore Electricity Infrastructure Act 2021"
+   }
+  },
+  {
+   "source": "law-cth-offshore-electricity-infrastructure-act-2021",
+   "target": "law-cth-offshore-electricity-infrastructure-declared-area-oei-01-2023-declaration-2023",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Offshore Electricity Infrastructure (Declared Area OEI-01-2023) Declaration 2023 (CTH)",
+    "url": "https://www.legislation.gov.au/F2023L01005/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Offshore Electricity Infrastructure Act 2021"
+   }
+  },
+  {
+   "source": "law-cth-offshore-electricity-infrastructure-act-2021",
+   "target": "law-cth-offshore-electricity-infrastructure-declared-area-oei-01-2024-declaration-2024",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Offshore Electricity Infrastructure (Declared Area OEI-01-2024) Declaration 2024 (CTH)",
+    "url": "https://www.legislation.gov.au/F2024L00287/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Offshore Electricity Infrastructure Act 2021"
+   }
+  },
+  {
+   "source": "law-cth-offshore-electricity-infrastructure-act-2021",
+   "target": "law-cth-offshore-electricity-infrastructure-declared-area-oei-02-2024-declaration-2024",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Offshore Electricity Infrastructure (Declared Area OEI-02-2024) Declaration 2024 (CTH)",
+    "url": "https://www.legislation.gov.au/F2024L00685/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Offshore Electricity Infrastructure Act 2021"
+   }
+  },
+  {
+   "source": "law-cth-offshore-electricity-infrastructure-act-2021",
+   "target": "law-cth-offshore-electricity-infrastructure-declared-area-oei-03-2024-declaration-2024",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Offshore Electricity Infrastructure (Declared Area OEI-03-2024) Declaration 2024 (CTH)",
+    "url": "https://www.legislation.gov.au/F2024L01108/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Offshore Electricity Infrastructure Act 2021"
+   }
+  },
+  {
+   "source": "law-cth-offshore-electricity-infrastructure-act-2021",
+   "target": "law-cth-offshore-electricity-infrastructure-declared-area-oei-04-2024-declaration-2024",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Offshore Electricity Infrastructure (Declared Area OEI-04-2024) Declaration 2024 (CTH)",
+    "url": "https://www.legislation.gov.au/F2024L01647/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Offshore Electricity Infrastructure Act 2021"
+   }
+  },
+  {
+   "source": "law-cth-offshore-electricity-infrastructure-act-2021",
+   "target": "law-cth-offshore-electricity-infrastructure-regulations-2022",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Offshore Electricity Infrastructure Regulations 2022 (CTH)",
+    "url": "https://www.legislation.gov.au/F2022L01422/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Offshore Electricity Infrastructure Act 2021"
+   }
+  },
+  {
+   "source": "law-cth-renewable-energy-electricity-act-2000",
+   "target": "law-cth-renewable-energy-electricity-regulations-2001",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Renewable Energy (Electricity) Regulations 2001 (CTH)",
+    "url": "https://www.legislation.gov.au/F2001B00053/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Renewable Energy (Electricity) Act 2000"
+   }
+  },
+  {
+   "source": "law-nt-electricity-reform-act-2000",
+   "target": "law-nt-electricity-reform-administration-regulations-2000",
+   "relation": "made-under",
+   "jurisdiction": "NT",
+   "basis": {
+    "source": "NT legislation catalogue",
+    "locator": "Matched by name only: the instrument's text is not in the corpus, so the Act it is made under was not read"
+   }
+  },
+  {
+   "source": "law-nt-electricity-reform-act-2000",
+   "target": "law-nt-electricity-reform-system-control-and-market-operator-functions-code-regulations",
+   "relation": "made-under",
+   "jurisdiction": "NT",
+   "basis": {
+    "source": "NT legislation catalogue",
+    "locator": "Matched by name only: the instrument's text is not in the corpus, so the Act it is made under was not read"
+   }
+  },
+  {
+   "source": "law-nt-energy-pipelines-act-1981",
+   "target": "law-nt-energy-pipelines-regulations-2001",
+   "relation": "made-under",
+   "jurisdiction": "NT",
+   "basis": {
+    "source": "NT legislation catalogue",
+    "locator": "Matched by name only: the instrument's text is not in the corpus, so the Act it is made under was not read"
+   }
+  },
+  {
+   "source": "law-wa-electricity-industry-act-2004",
+   "target": "law-wa-electricity-industry-solar-power-purchase-agreements-exemption-order-2016",
+   "relation": "made-under",
+   "jurisdiction": "WA",
+   "basis": {
+    "source": "Electricity Industry (Solar Power Purchase Agreements) Exemption Order 2016 (WA)",
+    "url": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/RedirectURL?OpenAgent&query=mrdoc_45973.docx",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "a retail licence or an integrated regional licence under the Electricity Industry Act 2004"
+   }
+  },
+  {
+   "source": "law-wa-electricity-industry-act-2004",
+   "target": "law-wa-electricity-industry-tariff-equalisation-regulations-2006",
+   "relation": "made-under",
+   "jurisdiction": "WA",
+   "basis": {
+    "source": "Electricity Industry (Tariff Equalisation) Regulations 2006 (WA)",
+    "url": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/RedirectURL?OpenAgent&query=mrdoc_3002.docx",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Payment of tariff equalisation contributions under section 129F 2 Notes Compilation table 3 Defined terms Western Australia Electricity Industry Act 2004"
+   }
+  },
+  {
+   "source": "law-wa-electricity-industry-act-2004",
+   "target": "law-wa-electricity-industry-exemption-order-2005",
+   "relation": "made-under",
+   "jurisdiction": "WA",
+   "basis": {
+    "source": "Electricity Industry Exemption Order 2005 (WA)",
+    "url": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/RedirectURL?OpenAgent&query=mrdoc_47697.docx",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "the generating works concerned are constructed or operated pursuant to the PEP Agreement. (3) A person is exempt from the Electricity Industry Act 2004"
+   }
+  },
+  {
+   "source": "law-wa-energy-coordination-act-1994",
+   "target": "law-wa-energy-coordination-designation-of-inspectors-regulations-1995",
+   "relation": "made-under",
+   "jurisdiction": "WA",
+   "basis": {
+    "source": "Energy Coordination (Designation of Inspectors) Regulations 1995 (WA)",
+    "url": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/RedirectURL?OpenAgent&query=mrdoc_43254.docx",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "the Act means the Energy Coordination Act 1994"
+   }
+  },
+  {
+   "source": "law-wa-energy-coordination-act-1994",
+   "target": "law-wa-energy-coordination-ombudsman-scheme-regulations-2004",
+   "relation": "made-under",
+   "jurisdiction": "WA",
+   "basis": {
+    "source": "Energy Coordination (Ombudsman Scheme) Regulations 2004 (WA)",
+    "url": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/RedirectURL?OpenAgent&query=mrdoc_21631.docx",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "the Act means the Energy Coordination Act 1994"
+   }
+  },
+  {
+   "source": "law-wa-petroleum-pipelines-act-1969",
+   "target": "law-wa-petroleum-pipelines-regulations-1970",
+   "relation": "made-under",
+   "jurisdiction": "WA",
+   "basis": {
+    "source": "Petroleum Pipelines Regulations 1970 (WA)",
+    "url": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/RedirectURL?OpenAgent&query=mrdoc_47401.docx",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "1970 Form of Instrument of Transfer of Licence under section 44 of Petroleum Pipelines Act 1969"
+   }
+  }
+ ]
+}

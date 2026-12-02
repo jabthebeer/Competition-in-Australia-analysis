@@ -124,6 +124,10 @@ Adoption, state variations, other legislation and referenced standards for the N
 | NCC 2022 state and territory adoption dates | Australian Building Codes Board | <https://www.abcb.gov.au/ncc-2022-state-and-territory-adoption-dates> | 27 Nov 2026 (page correct as at 22 Sep 2023) | Public web page; ABCB material is mostly CC BY 4.0 | 8 jurisdictions × 5 provision areas | Housing, apartment and commercial energy efficiency, condensation management, livable housing design | Built |
 | NCC 2025 state and territory adoption information | Australian Building Codes Board | <https://ncc.abcb.gov.au/ncc-2025/ncc-2025-state-and-territory-adoption-information> | 27 Nov 2026 | Public web page | 8 jurisdictions | Adoption date, transition period (SA: separate building and plumbing dates) | Built |
 
+### Built for the regulatory maps of register regimes (`data/processed/<regime>/regulatory_map.json`)
+
+Five maps (work health and safety, employment law, energy markets, health practitioners and facilities, financial services) built by `alicia/scripts/regime_maps.py` from sources already listed here: the register (`regulation-register/`), the state and Commonwealth legislation catalogues (`data/processed/legislation/<state>_catalogue.csv`) and the Open Australian Legal Corpus v7.1.0 (CC BY 4.0; legislation "Sourced from the <register> at 10 March 2025"), read from `data/raw/oalc/` (not committed). Quotes are at most 300 characters and none come from Victorian or ACT legislation. Built 2 December 2026 (DECISIONS E-601; methods in [`docs/regime_maps.md`](../docs/regime_maps.md)).
+
 ## Controls (macroeconomic conditions)
 
 Series that evaluations net out rather than outcomes (`alicia/src/alicia/pipeline/controls.py`, forward plan Phase 1). Panels are in `data/processed/controls/` (`state_quarter`, `state_month`, `industry_quarter`, `national_month`) and are left out of the outcome coverage catalogue. ABS Data API queries are recorded in `data/manifests/abs_api.json`.

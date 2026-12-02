@@ -1,0 +1,3112 @@
+{
+ "note": "Regulatory map for health practitioner registration and facility licensing (beta). The Health Practitioner Regulation National Law, adopted or applied by each state and territory, with the regulations and facility licensing laws under it. Nodes are the regime, the principal laws the ALICIA register cites for it in each jurisdiction, the instruments made under them (regulations, rules, codes of practice and modern awards) and the register requirements they impose; links run from parent to child and are typed. Built by alicia/scripts/regime_maps.py from the register, the state and Commonwealth legislation catalogues and the Open Australian Legal Corpus (v7.1.0, CC BY 4.0; legislation sourced from each register at 10 March 2025). Victorian, ACT and NT instruments are matched by name only. Methods: docs/regime_maps.md.",
+ "built_on": "2026-12-02",
+ "node_types": [
+  "code-of-practice",
+  "instrument",
+  "principal-law",
+  "regime",
+  "requirement"
+ ],
+ "relations": [
+  "cited-with",
+  "covers",
+  "imposes",
+  "made-under",
+  "principal-law"
+ ],
+ "nodes": [
+  {
+   "id": "regime-health-practitioners-and-facilities",
+   "type": "regime",
+   "label": "Health practitioner registration and facility licensing",
+   "jurisdiction": "national",
+   "what": "Register practitioners under the national scheme, license private hospitals and day procedure centres with the state, and meet Medicare and private health insurance conditions.",
+   "consistency": "Practitioner registration is national; facility licensing differs by state.",
+   "source": {
+    "publisher": "Open Australian Legal Corpus v7.1.0 (Isaacus)",
+    "url": "https://huggingface.co/datasets/isaacus/open-australian-legal-corpus",
+    "licence": "CC BY 4.0",
+    "as_at": "2025-03-10"
+   }
+  },
+  {
+   "id": "law-act-health-practitioner-regulation-national-law-as-applied-in-the-act-application-ac",
+   "type": "principal-law",
+   "label": "Health Practitioner Regulation National Law as applied in the ACT (application Act not checked)",
+   "jurisdiction": "ACT",
+   "register_records": [
+    "act-health-practitioner-national-law-2010"
+   ]
+  },
+  {
+   "id": "law-act-act-participation-in-the-nsw-pharmacy-trial",
+   "type": "instrument",
+   "label": "ACT participation in the NSW pharmacy trial",
+   "jurisdiction": "ACT",
+   "register_records": [
+    "act-pharmacist-uti-2023"
+   ],
+   "matched": "register"
+  },
+  {
+   "id": "law-nsw-health-practitioner-regulation-national-law-as-applied-in-new-south-wales-applic",
+   "type": "principal-law",
+   "label": "Health Practitioner Regulation National Law as applied in New South Wales (application Act not checked)",
+   "jurisdiction": "NSW",
+   "register_records": [
+    "nsw-health-practitioner-national-law-2010"
+   ]
+  },
+  {
+   "id": "law-nsw-nsw-pharmacy-trial-urinary-tract-infections",
+   "type": "instrument",
+   "label": "NSW Pharmacy Trial (urinary tract infections)",
+   "jurisdiction": "NSW",
+   "register_records": [
+    "nsw-pharmacist-uti-2023"
+   ],
+   "matched": "register"
+  },
+  {
+   "id": "law-nt-health-practitioner-regulation-national-law-as-applied-in-the-northern-territory",
+   "type": "principal-law",
+   "label": "Health Practitioner Regulation National Law as applied in the Northern Territory (application Act not checked)",
+   "jurisdiction": "NT",
+   "register_records": [
+    "nt-health-practitioner-national-law-2010"
+   ]
+  },
+  {
+   "id": "law-nt-scheduled-substance-treatment-protocol-for-pharmacist-uti-services-22-october-20",
+   "type": "instrument",
+   "label": "Scheduled Substance Treatment Protocol for pharmacist UTI services (22 October 2024)",
+   "jurisdiction": "NT",
+   "register_records": [
+    "nt-pharmacist-uti-2024"
+   ],
+   "matched": "register"
+  },
+  {
+   "id": "law-qld-health-practitioner-regulation-national-law-as-applied-in-queensland-application",
+   "type": "principal-law",
+   "label": "Health Practitioner Regulation National Law as applied in Queensland (application Act not checked)",
+   "jurisdiction": "QLD",
+   "register_records": [
+    "qld-health-practitioner-national-law-2010"
+   ]
+  },
+  {
+   "id": "law-qld-medicines-and-poisons-medicines-amendment-regulation-no-2-2022",
+   "type": "instrument",
+   "label": "Medicines and Poisons (Medicines) Amendment Regulation (No. 2) 2022",
+   "jurisdiction": "QLD",
+   "register_id": "SL 2022 No 129",
+   "url": "https://legislation.qld.gov.au/view/whole/html/asmade/sl-2022-0129",
+   "register_records": [
+    "qld-pharmacist-uti-2020"
+   ],
+   "matched": "register"
+  },
+  {
+   "id": "law-sa-health-practitioner-regulation-national-law-as-applied-in-south-australia-applic",
+   "type": "principal-law",
+   "label": "Health Practitioner Regulation National Law as applied in South Australia (application Act not checked)",
+   "jurisdiction": "SA",
+   "register_records": [
+    "sa-health-practitioner-national-law-2010"
+   ]
+  },
+  {
+   "id": "law-sa-sa-community-pharmacy-uti-services-scheme-government-gazette-notice",
+   "type": "instrument",
+   "label": "SA Community Pharmacy UTI Services scheme (Government Gazette notice)",
+   "jurisdiction": "SA",
+   "url": "https://www.governmentgazette.sa.gov.au/2024/February/2024_006.pdf",
+   "register_records": [
+    "sa-pharmacist-uti-2024"
+   ],
+   "matched": "register"
+  },
+  {
+   "id": "law-tas-health-practitioner-regulation-national-law-as-applied-in-tasmania-application-a",
+   "type": "principal-law",
+   "label": "Health Practitioner Regulation National Law as applied in Tasmania (application Act not checked)",
+   "jurisdiction": "TAS",
+   "register_records": [
+    "tas-health-practitioner-national-law-2010"
+   ]
+  },
+  {
+   "id": "law-tas-tasmanian-community-pharmacy-uti-pilot",
+   "type": "instrument",
+   "label": "Tasmanian community pharmacy UTI pilot",
+   "jurisdiction": "TAS",
+   "register_records": [
+    "tas-pharmacist-uti-2024"
+   ],
+   "matched": "register"
+  },
+  {
+   "id": "law-vic-health-practitioner-regulation-national-law-as-applied-in-victoria-application-a",
+   "type": "principal-law",
+   "label": "Health Practitioner Regulation National Law as applied in Victoria (application Act not checked)",
+   "jurisdiction": "VIC",
+   "register_records": [
+    "vic-health-practitioner-national-law-2010"
+   ]
+  },
+  {
+   "id": "law-vic-victorian-community-pharmacist-statewide-pilot",
+   "type": "instrument",
+   "label": "Victorian Community Pharmacist Statewide Pilot",
+   "jurisdiction": "VIC",
+   "register_records": [
+    "vic-pharmacist-uti-2023"
+   ],
+   "matched": "register"
+  },
+  {
+   "id": "law-wa-health-practitioner-regulation-national-law-as-applied-in-western-australia-appl",
+   "type": "principal-law",
+   "label": "Health Practitioner Regulation National Law as applied in Western Australia (application Act not checked)",
+   "jurisdiction": "WA",
+   "register_records": [
+    "wa-health-practitioner-national-law-2010"
+   ]
+  },
+  {
+   "id": "law-wa-pharmacist-initiated-treatment-of-uncomplicated-urinary-tract-infection-sasa",
+   "type": "instrument",
+   "label": "Pharmacist Initiated Treatment of Uncomplicated Urinary Tract Infection SASA",
+   "jurisdiction": "WA",
+   "register_records": [
+    "wa-pharmacist-uti-2023"
+   ],
+   "matched": "register"
+  },
+  {
+   "id": "law-act-assisted-reproductive-technology-act-2024",
+   "type": "principal-law",
+   "label": "Assisted Reproductive Technology Act 2024",
+   "jurisdiction": "ACT",
+   "register_id": "2024-7",
+   "url": "https://www.legislation.act.gov.au/DownloadFile/a/2024-7/current/PDF/2024-7.PDF",
+   "register_records": [
+    "act-art-provider-registration"
+   ]
+  },
+  {
+   "id": "req-act-art-provider-registration",
+   "type": "requirement",
+   "label": "Register as an ART provider",
+   "jurisdiction": "ACT",
+   "register_records": [
+    "act-art-provider-registration"
+   ],
+   "kind": "registration"
+  },
+  {
+   "id": "law-act-health-practitioner-regulation-national-law-act-act-2010",
+   "type": "principal-law",
+   "label": "Health Practitioner Regulation National Law (ACT) Act 2010",
+   "jurisdiction": "ACT",
+   "register_id": "A2010-10",
+   "url": "https://www.legislation.act.gov.au/a/2010-10/",
+   "register_records": [
+    "act-health-practitioner-registration"
+   ]
+  },
+  {
+   "id": "law-qld-health-practitioner-regulation-national-law-queensland",
+   "type": "principal-law",
+   "label": "Health Practitioner Regulation National Law (Queensland)",
+   "jurisdiction": "QLD",
+   "register_id": "act-2009-hprnlq",
+   "url": "https://www.legislation.qld.gov.au/view/whole/html/inforce/current/act-2009-hprnlq",
+   "register_records": [
+    "act-health-practitioner-registration",
+    "nt-health-practitioner-registration",
+    "qld-health-practitioner-registration",
+    "sa-health-practitioner-registration",
+    "tas-health-practitioner-registration",
+    "vic-health-practitioner-registration"
+   ]
+  },
+  {
+   "id": "req-act-health-practitioner-registration",
+   "type": "requirement",
+   "label": "Use only registered health practitioners",
+   "jurisdiction": "ACT",
+   "register_records": [
+    "act-health-practitioner-registration"
+   ],
+   "kind": "licence"
+  },
+  {
+   "id": "law-act-mental-health-act-2015",
+   "type": "principal-law",
+   "label": "Mental Health Act 2015",
+   "jurisdiction": "ACT",
+   "register_id": "2015-38",
+   "url": "https://www.legislation.act.gov.au/DownloadFile/a/2015-38/current/PDF/2015-38.PDF",
+   "register_records": [
+    "act-private-health-facility-licence"
+   ]
+  },
+  {
+   "id": "req-act-private-health-facility-licence",
+   "type": "requirement",
+   "label": "License a private psychiatric facility",
+   "jurisdiction": "ACT",
+   "register_records": [
+    "act-private-health-facility-licence"
+   ],
+   "kind": "licence"
+  },
+  {
+   "id": "law-cth-research-involving-human-embryos-act-2002",
+   "type": "principal-law",
+   "label": "Research Involving Human Embryos Act 2002",
+   "jurisdiction": "CTH",
+   "register_id": "C2004A01082",
+   "url": "https://www.legislation.gov.au/C2004A01082/latest/text",
+   "register_records": [
+    "cth-human-embryo-research-licence"
+   ]
+  },
+  {
+   "id": "req-cth-human-embryo-research-licence",
+   "type": "requirement",
+   "label": "Hold a licence to use excess ART embryos in research",
+   "jurisdiction": "CTH",
+   "register_records": [
+    "cth-human-embryo-research-licence"
+   ],
+   "kind": "licence"
+  },
+  {
+   "id": "law-cth-australian-immunisation-register-act-2015",
+   "type": "principal-law",
+   "label": "Australian Immunisation Register Act 2015",
+   "jurisdiction": "CTH",
+   "register_id": "C2015A00138",
+   "url": "https://www.legislation.gov.au/C2015A00138/latest/text",
+   "register_records": [
+    "cth-immunisation-register-reporting"
+   ]
+  },
+  {
+   "id": "req-cth-immunisation-register-reporting",
+   "type": "requirement",
+   "label": "Report vaccinations to the Australian Immunisation Register",
+   "jurisdiction": "CTH",
+   "register_records": [
+    "cth-immunisation-register-reporting"
+   ],
+   "kind": "reporting"
+  },
+  {
+   "id": "law-cth-health-insurance-act-1973",
+   "type": "principal-law",
+   "label": "Health Insurance Act 1973",
+   "jurisdiction": "CTH",
+   "register_id": "C2004A00101",
+   "url": "https://www.legislation.gov.au/C2004A00101/latest/text",
+   "register_records": [
+    "cth-medicare-billing-restriction"
+   ]
+  },
+  {
+   "id": "req-cth-medicare-billing-restriction",
+   "type": "requirement",
+   "label": "Bill Medicare only if s 19AA allows it (doctors first registered after a set date)",
+   "jurisdiction": "CTH",
+   "register_records": [
+    "cth-medicare-billing-restriction"
+   ],
+   "kind": "approval"
+  },
+  {
+   "id": "law-cth-my-health-record-share-by-default-rules-2025",
+   "type": "instrument",
+   "label": "My Health Record (Share by Default) Rules 2025",
+   "jurisdiction": "CTH",
+   "register_id": "F2025L01569",
+   "url": "https://www.legislation.gov.au/F2025L01569/latest/text",
+   "register_records": [
+    "cth-my-health-record-share-by-default"
+   ]
+  },
+  {
+   "id": "req-cth-my-health-record-share-by-default",
+   "type": "requirement",
+   "label": "Upload pathology and diagnostic imaging results to My Health Record",
+   "jurisdiction": "CTH",
+   "register_records": [
+    "cth-my-health-record-share-by-default"
+   ],
+   "kind": "reporting"
+  },
+  {
+   "id": "law-cth-health-insurance-approved-pathology-specimen-collection-centres-tax-act-2000",
+   "type": "principal-law",
+   "label": "Health Insurance (Approved Pathology Specimen Collection Centres) Tax Act 2000",
+   "jurisdiction": "CTH",
+   "register_id": "C2004A00727",
+   "url": "https://www.legislation.gov.au/C2004A00727/latest/text",
+   "register_records": [
+    "cth-pathology-collection-centre-tax"
+   ]
+  },
+  {
+   "id": "req-cth-pathology-collection-centre-tax",
+   "type": "requirement",
+   "label": "Pay the tax on approval of a pathology specimen collection centre",
+   "jurisdiction": "CTH",
+   "register_records": [
+    "cth-pathology-collection-centre-tax"
+   ],
+   "kind": "tax-or-levy"
+  },
+  {
+   "id": "law-cth-national-occupational-respiratory-disease-registry-act-2023",
+   "type": "principal-law",
+   "label": "National Occupational Respiratory Disease Registry Act 2023",
+   "jurisdiction": "CTH",
+   "register_id": "C2023A00095",
+   "url": "https://www.legislation.gov.au/C2023A00095/latest/text",
+   "register_records": [
+    "cth-respiratory-disease-notification"
+   ]
+  },
+  {
+   "id": "req-cth-respiratory-disease-notification",
+   "type": "requirement",
+   "label": "Notify prescribed occupational respiratory diseases to the national registry",
+   "jurisdiction": "CTH",
+   "register_records": [
+    "cth-respiratory-disease-notification"
+   ],
+   "kind": "reporting"
+  },
+  {
+   "id": "law-cth-national-health-security-regulations-2018",
+   "type": "instrument",
+   "label": "National Health Security Regulations 2018",
+   "jurisdiction": "CTH",
+   "register_id": "F2018L01247",
+   "url": "https://www.legislation.gov.au/F2018L01247/latest/text",
+   "register_records": [
+    "cth-ssba-event-reporting"
+   ],
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-national-health-security-act-2007",
+   "type": "principal-law",
+   "label": "National Health Security Act 2007",
+   "jurisdiction": "CTH",
+   "register_id": "C2007A00174",
+   "url": "https://www.legislation.gov.au/C2007A00174/latest/text",
+   "register_records": [
+    "cth-ssba-event-reporting"
+   ]
+  },
+  {
+   "id": "req-cth-ssba-event-reporting",
+   "type": "requirement",
+   "label": "Report security-sensitive biological agent events within set times",
+   "jurisdiction": "CTH",
+   "register_records": [
+    "cth-ssba-event-reporting"
+   ],
+   "kind": "reporting"
+  },
+  {
+   "id": "law-nsw-assisted-reproductive-technology-act-2007",
+   "type": "principal-law",
+   "label": "Assisted Reproductive Technology Act 2007",
+   "jurisdiction": "NSW",
+   "register_id": "act-2007-069",
+   "url": "https://legislation.nsw.gov.au/view/whole/html/inforce/2024-05-27/act-2007-069",
+   "register_records": [
+    "nsw-art-provider-registration"
+   ]
+  },
+  {
+   "id": "req-nsw-art-provider-registration",
+   "type": "requirement",
+   "label": "Register as an ART provider",
+   "jurisdiction": "NSW",
+   "register_records": [
+    "nsw-art-provider-registration"
+   ],
+   "kind": "registration"
+  },
+  {
+   "id": "law-nsw-health-practitioner-regulation-national-law",
+   "type": "principal-law",
+   "label": "Health Practitioner Regulation National Law",
+   "jurisdiction": "NSW",
+   "register_id": "act-2009-86a",
+   "url": "https://legislation.nsw.gov.au/view/whole/html/inforce/2024-07-01/act-2009-86a",
+   "register_records": [
+    "nsw-health-practitioner-registration"
+   ]
+  },
+  {
+   "id": "req-nsw-health-practitioner-registration",
+   "type": "requirement",
+   "label": "Use only registered health practitioners",
+   "jurisdiction": "NSW",
+   "register_records": [
+    "nsw-health-practitioner-registration"
+   ],
+   "kind": "licence"
+  },
+  {
+   "id": "law-nsw-health-records-and-information-privacy-act-2002",
+   "type": "principal-law",
+   "label": "Health Records and Information Privacy Act 2002",
+   "jurisdiction": "NSW",
+   "register_id": "act-2002-071",
+   "url": "https://legislation.nsw.gov.au/view/whole/html/inforce/2024-05-27/act-2002-071",
+   "register_records": [
+    "nsw-health-records-retention"
+   ]
+  },
+  {
+   "id": "req-nsw-health-records-retention",
+   "type": "requirement",
+   "label": "Keep health records for the required period",
+   "jurisdiction": "NSW",
+   "register_records": [
+    "nsw-health-records-retention"
+   ],
+   "kind": "record-keeping"
+  },
+  {
+   "id": "law-nsw-private-health-facilities-act-2007",
+   "type": "principal-law",
+   "label": "Private Health Facilities Act 2007",
+   "jurisdiction": "NSW",
+   "register_id": "act-2007-009",
+   "url": "https://legislation.nsw.gov.au/view/whole/html/inforce/2024-05-27/act-2007-009",
+   "register_records": [
+    "nsw-private-health-facility-licence"
+   ]
+  },
+  {
+   "id": "req-nsw-private-health-facility-licence",
+   "type": "requirement",
+   "label": "License a private health facility",
+   "jurisdiction": "NSW",
+   "register_records": [
+    "nsw-private-health-facility-licence"
+   ],
+   "kind": "licence"
+  },
+  {
+   "id": "law-nt-health-practitioner-regulation-national-uniform-legislation-act-2010",
+   "type": "principal-law",
+   "label": "Health Practitioner Regulation (National Uniform Legislation) Act 2010",
+   "jurisdiction": "NT",
+   "url": "https://legislation.nt.gov.au/Legislation/HEALTH-PRACTITIONER-REGULATION-NATIONAL-UNIFORM-LEGISLATION-ACT-2010",
+   "register_records": [
+    "nt-health-practitioner-registration"
+   ]
+  },
+  {
+   "id": "req-nt-health-practitioner-registration",
+   "type": "requirement",
+   "label": "Use only registered health practitioners",
+   "jurisdiction": "NT",
+   "register_records": [
+    "nt-health-practitioner-registration"
+   ],
+   "kind": "licence"
+  },
+  {
+   "id": "law-nt-private-hospitals-act-1981",
+   "type": "principal-law",
+   "label": "Private Hospitals Act 1981",
+   "jurisdiction": "NT",
+   "register_id": "PRIVATE-HOSPITALS-ACT-1981",
+   "url": "https://legislation.nt.gov.au/api/sitecore/Act/PDF?id=12129",
+   "register_records": [
+    "nt-private-health-facility-licence"
+   ]
+  },
+  {
+   "id": "req-nt-private-health-facility-licence",
+   "type": "requirement",
+   "label": "License a private hospital",
+   "jurisdiction": "NT",
+   "register_records": [
+    "nt-private-health-facility-licence"
+   ],
+   "kind": "licence"
+  },
+  {
+   "id": "req-qld-health-practitioner-registration",
+   "type": "requirement",
+   "label": "Use only registered health practitioners",
+   "jurisdiction": "QLD",
+   "register_records": [
+    "qld-health-practitioner-registration"
+   ],
+   "kind": "licence"
+  },
+  {
+   "id": "law-qld-private-health-facilities-act-1999",
+   "type": "principal-law",
+   "label": "Private Health Facilities Act 1999",
+   "jurisdiction": "QLD",
+   "register_id": "act-1999-060",
+   "url": "https://www.legislation.qld.gov.au/view/whole/html/inforce/current/act-1999-060",
+   "register_records": [
+    "qld-private-health-facility-licence"
+   ]
+  },
+  {
+   "id": "req-qld-private-health-facility-licence",
+   "type": "requirement",
+   "label": "License a private health facility",
+   "jurisdiction": "QLD",
+   "register_records": [
+    "qld-private-health-facility-licence"
+   ],
+   "kind": "licence"
+  },
+  {
+   "id": "law-sa-assisted-reproductive-treatment-act-1988",
+   "type": "principal-law",
+   "label": "Assisted Reproductive Treatment Act 1988",
+   "jurisdiction": "SA",
+   "register_id": "1988.10.un",
+   "url": "https://www.legislation.sa.gov.au/__legislation/lz/c/a/assisted%20reproductive%20treatment%20act%201988/current/1988.10.un.rtf",
+   "register_records": [
+    "sa-art-provider-registration"
+   ]
+  },
+  {
+   "id": "req-sa-art-provider-registration",
+   "type": "requirement",
+   "label": "Register as an ART provider",
+   "jurisdiction": "SA",
+   "register_records": [
+    "sa-art-provider-registration"
+   ],
+   "kind": "registration"
+  },
+  {
+   "id": "law-sa-health-practitioner-regulation-national-law-south-australia-act-2010",
+   "type": "principal-law",
+   "label": "Health Practitioner Regulation National Law (South Australia) Act 2010",
+   "jurisdiction": "SA",
+   "register_id": "2010.5",
+   "url": "https://www.legislation.sa.gov.au/__legislation/lz/c/a/health%20practitioner%20regulation%20national%20law%20(south%20australia)%20act%202010/current/2010.5.un.rtf",
+   "register_records": [
+    "sa-health-practitioner-registration"
+   ]
+  },
+  {
+   "id": "req-sa-health-practitioner-registration",
+   "type": "requirement",
+   "label": "Use only registered health practitioners",
+   "jurisdiction": "SA",
+   "register_records": [
+    "sa-health-practitioner-registration"
+   ],
+   "kind": "licence"
+  },
+  {
+   "id": "law-sa-health-care-act-2008",
+   "type": "principal-law",
+   "label": "Health Care Act 2008",
+   "jurisdiction": "SA",
+   "register_id": "2008.3.un",
+   "url": "https://www.legislation.sa.gov.au/__legislation/lz/c/a/health%20care%20act%202008/current/2008.3.un.rtf",
+   "register_records": [
+    "sa-private-health-facility-licence"
+   ]
+  },
+  {
+   "id": "req-sa-private-health-facility-licence",
+   "type": "requirement",
+   "label": "License a private hospital",
+   "jurisdiction": "SA",
+   "register_records": [
+    "sa-private-health-facility-licence"
+   ],
+   "kind": "licence"
+  },
+  {
+   "id": "law-tas-health-practitioner-regulation-national-law-tasmania-act-2010",
+   "type": "principal-law",
+   "label": "Health Practitioner Regulation National Law (Tasmania) Act 2010",
+   "jurisdiction": "TAS",
+   "register_id": "act-2010-002",
+   "url": "https://www.legislation.tas.gov.au/view/whole/html/inforce/current/act-2010-002",
+   "register_records": [
+    "tas-health-practitioner-registration"
+   ]
+  },
+  {
+   "id": "req-tas-health-practitioner-registration",
+   "type": "requirement",
+   "label": "Use only registered health practitioners",
+   "jurisdiction": "TAS",
+   "register_records": [
+    "tas-health-practitioner-registration"
+   ],
+   "kind": "licence"
+  },
+  {
+   "id": "law-tas-health-service-establishments-act-2006",
+   "type": "principal-law",
+   "label": "Health Service Establishments Act 2006",
+   "jurisdiction": "TAS",
+   "register_id": "act-2006-017",
+   "url": "https://www.legislation.tas.gov.au/view/whole/html/inforce/current/act-2006-017",
+   "register_records": [
+    "tas-private-health-facility-licence"
+   ]
+  },
+  {
+   "id": "req-tas-private-health-facility-licence",
+   "type": "requirement",
+   "label": "License a private health facility",
+   "jurisdiction": "TAS",
+   "register_records": [
+    "tas-private-health-facility-licence"
+   ],
+   "kind": "licence"
+  },
+  {
+   "id": "law-vic-health-practitioner-regulation-national-law-victoria-act-2009",
+   "type": "principal-law",
+   "label": "Health Practitioner Regulation National Law (Victoria) Act 2009",
+   "jurisdiction": "VIC",
+   "url": "https://www.legislation.vic.gov.au/in-force/acts/health-practitioner-regulation-national-law-victoria-act-2009",
+   "register_records": [
+    "vic-health-practitioner-registration"
+   ]
+  },
+  {
+   "id": "req-vic-health-practitioner-registration",
+   "type": "requirement",
+   "label": "Use only registered health practitioners",
+   "jurisdiction": "VIC",
+   "register_records": [
+    "vic-health-practitioner-registration"
+   ],
+   "kind": "licence"
+  },
+  {
+   "id": "law-wa-human-reproductive-technology-act-1991",
+   "type": "principal-law",
+   "label": "Human Reproductive Technology Act 1991",
+   "jurisdiction": "WA",
+   "register_id": "law_a363",
+   "url": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/RedirectURL?OpenAgent&query=mrdoc_49108.docx",
+   "register_records": [
+    "wa-art-provider-registration"
+   ]
+  },
+  {
+   "id": "req-wa-art-provider-registration",
+   "type": "requirement",
+   "label": "Hold a reproductive technology licence",
+   "jurisdiction": "WA",
+   "register_records": [
+    "wa-art-provider-registration"
+   ],
+   "kind": "licence"
+  },
+  {
+   "id": "law-wa-health-practitioner-regulation-national-law-western-australia",
+   "type": "principal-law",
+   "label": "Health Practitioner Regulation National Law (Western Australia)",
+   "jurisdiction": "WA",
+   "register_id": "law_a147443",
+   "url": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/RedirectURL?OpenAgent&query=mrdoc_49311.docx",
+   "register_records": [
+    "wa-health-practitioner-registration"
+   ]
+  },
+  {
+   "id": "req-wa-health-practitioner-registration",
+   "type": "requirement",
+   "label": "Use only registered health practitioners",
+   "jurisdiction": "WA",
+   "register_records": [
+    "wa-health-practitioner-registration"
+   ],
+   "kind": "licence"
+  },
+  {
+   "id": "law-wa-private-hospitals-and-health-services-act-1927",
+   "type": "principal-law",
+   "label": "Private Hospitals and Health Services Act 1927",
+   "jurisdiction": "WA",
+   "register_id": "law_a356",
+   "url": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/RedirectURL?OpenAgent&query=mrdoc_45881.docx",
+   "register_records": [
+    "wa-private-health-facility-licence"
+   ]
+  },
+  {
+   "id": "req-wa-private-health-facility-licence",
+   "type": "requirement",
+   "label": "License a private hospital",
+   "jurisdiction": "WA",
+   "register_records": [
+    "wa-private-health-facility-licence"
+   ],
+   "kind": "licence"
+  },
+  {
+   "id": "law-nsw-assisted-reproductive-technology-regulation-2024",
+   "type": "instrument",
+   "label": "Assisted Reproductive Technology Regulation 2024",
+   "jurisdiction": "NSW",
+   "register_id": "sl-2024-0373",
+   "url": "https://legislation.nsw.gov.au/view/whole/html/inforce/2024-08-16/sl-2024-0373",
+   "matched": "text"
+  },
+  {
+   "id": "law-nsw-health-records-and-information-privacy-code-of-practice-2005",
+   "type": "code-of-practice",
+   "label": "Health Records and Information Privacy Code of Practice 2005",
+   "jurisdiction": "NSW",
+   "register_id": "sl-2005-0327",
+   "url": "https://legislation.nsw.gov.au/view/whole/html/inforce/2010-06-04/sl-2005-0327",
+   "matched": "text"
+  },
+  {
+   "id": "law-nsw-health-records-and-information-privacy-regulation-2022",
+   "type": "instrument",
+   "label": "Health Records and Information Privacy Regulation 2022",
+   "jurisdiction": "NSW",
+   "register_id": "sl-2022-0467",
+   "url": "https://legislation.nsw.gov.au/view/whole/html/inforce/2024-10-01/sl-2022-0467",
+   "matched": "text"
+  },
+  {
+   "id": "law-nsw-private-health-facilities-regulation-2024",
+   "type": "instrument",
+   "label": "Private Health Facilities Regulation 2024",
+   "jurisdiction": "NSW",
+   "register_id": "sl-2024-0445",
+   "url": "https://legislation.nsw.gov.au/view/whole/html/inforce/2024-12-13/sl-2024-0445",
+   "matched": "text"
+  },
+  {
+   "id": "law-sa-assisted-reproductive-treatment-regulations-2024",
+   "type": "instrument",
+   "label": "Assisted Reproductive Treatment Regulations 2024",
+   "jurisdiction": "SA",
+   "register_id": "2024.101.un.rtf",
+   "url": "https://www.legislation.sa.gov.au/__legislation/lz/c/r/assisted%20reproductive%20treatment%20regulations%202024/current/2024.101.un.rtf",
+   "matched": "text"
+  },
+  {
+   "id": "law-sa-health-practitioner-regulation-national-law-south-australia-regulations-2010",
+   "type": "instrument",
+   "label": "Health Practitioner Regulation National Law (South Australia) Regulations 2010",
+   "jurisdiction": "SA",
+   "register_id": "2010.169.un.rtf",
+   "url": "https://www.legislation.sa.gov.au/__legislation/lz/c/r/health%20practitioner%20regulation%20national%20law%20(south%20australia)%20regulations%202010/current/2010.169.un.rtf",
+   "matched": "text"
+  },
+  {
+   "id": "law-sa-health-care-regulations-2023",
+   "type": "instrument",
+   "label": "Health Care Regulations 2023",
+   "jurisdiction": "SA",
+   "register_id": "2023.91.un.rtf",
+   "url": "https://www.legislation.sa.gov.au/__legislation/lz/c/r/health%20care%20regulations%202023/current/2023.91.un.rtf",
+   "matched": "text"
+  },
+  {
+   "id": "law-tas-health-service-establishments-regulations-2021",
+   "type": "instrument",
+   "label": "Health Service Establishments Regulations 2021",
+   "jurisdiction": "TAS",
+   "register_id": "sr-2021-076",
+   "url": "https://www.legislation.tas.gov.au/view/whole/html/inforce/current/sr-2021-076",
+   "matched": "text"
+  },
+  {
+   "id": "law-wa-human-reproductive-technology-licences-and-registers-regulations-1993",
+   "type": "instrument",
+   "label": "Human Reproductive Technology (Licences and Registers) Regulations 1993",
+   "jurisdiction": "WA",
+   "register_id": "mrdoc_47377.docx",
+   "url": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/RedirectURL?OpenAgent&query=mrdoc_47377.docx",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-research-involving-human-embryos-corresponding-state-law-act-declaration-2018",
+   "type": "instrument",
+   "label": "Research Involving Human Embryos (Corresponding State Law—ACT) Declaration 2018",
+   "jurisdiction": "CTH",
+   "register_id": "F2018L01402",
+   "url": "https://www.legislation.gov.au/F2018L01402/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-research-involving-human-embryos-corresponding-state-law-nsw-declaration-2018",
+   "type": "instrument",
+   "label": "Research Involving Human Embryos (Corresponding State Law—NSW) Declaration 2018",
+   "jurisdiction": "CTH",
+   "register_id": "F2018L01403",
+   "url": "https://www.legislation.gov.au/F2018L01403/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-research-involving-human-embryos-corresponding-state-law-qld-declaration-2018",
+   "type": "instrument",
+   "label": "Research Involving Human Embryos (Corresponding State Law—QLD) Declaration 2018",
+   "jurisdiction": "CTH",
+   "register_id": "F2018L01404",
+   "url": "https://www.legislation.gov.au/F2018L01404/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-research-involving-human-embryos-corresponding-state-law-tas-declaration-2018",
+   "type": "instrument",
+   "label": "Research Involving Human Embryos (Corresponding State Law—TAS) Declaration 2018",
+   "jurisdiction": "CTH",
+   "register_id": "F2018L01405",
+   "url": "https://www.legislation.gov.au/F2018L01405/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-research-involving-human-embryos-corresponding-state-law-vic-declaration-2018",
+   "type": "instrument",
+   "label": "Research Involving Human Embryos (Corresponding State Law—VIC) Declaration 2018",
+   "jurisdiction": "CTH",
+   "register_id": "F2018L01406",
+   "url": "https://www.legislation.gov.au/F2018L01406/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-research-involving-human-embryos-regulations-2017",
+   "type": "instrument",
+   "label": "Research Involving Human Embryos Regulations 2017",
+   "jurisdiction": "CTH",
+   "register_id": "F2017L01213",
+   "url": "https://www.legislation.gov.au/F2017L01213/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-health-insurance-accredited-pathology-laboratories-approval-principles-2017",
+   "type": "instrument",
+   "label": "Health Insurance (Accredited Pathology Laboratories—Approval) Principles 2017",
+   "jurisdiction": "CTH",
+   "register_id": "F2017L01291",
+   "url": "https://www.legislation.gov.au/F2017L01291/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-health-insurance-application-for-acceptance-of-approved-pathology-authority-unde",
+   "type": "instrument",
+   "label": "Health Insurance (Application for Acceptance of Approved Pathology Authority Undertaking) Determination 2018",
+   "jurisdiction": "CTH",
+   "register_id": "F2018L01381",
+   "url": "https://www.legislation.gov.au/F2018L01381/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-health-insurance-approvals-for-eligible-collection-centres-principles-2020",
+   "type": "instrument",
+   "label": "Health Insurance (Approvals for Eligible Collection Centres) Principles 2020",
+   "jurisdiction": "CTH",
+   "register_id": "F2020L01179",
+   "url": "https://www.legislation.gov.au/F2020L01179/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-health-insurance-approved-billing-agents-instrument-2017",
+   "type": "instrument",
+   "label": "Health Insurance (Approved Billing Agents) Instrument 2017",
+   "jurisdiction": "CTH",
+   "register_id": "F2017L01201",
+   "url": "https://www.legislation.gov.au/F2017L01201/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-health-insurance-approved-pathology-undertakings-approval-2017",
+   "type": "instrument",
+   "label": "Health Insurance (Approved Pathology Undertakings) Approval 2017",
+   "jurisdiction": "CTH",
+   "register_id": "F2017L01293",
+   "url": "https://www.legislation.gov.au/F2017L01293/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-health-insurance-bonded-medical-program-rule-2020",
+   "type": "instrument",
+   "label": "Health Insurance (Bonded Medical Program) Rule 2020",
+   "jurisdiction": "CTH",
+   "register_id": "F2019L01513",
+   "url": "https://www.legislation.gov.au/F2019L01513/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-health-insurance-diagnostic-imaging-accreditation-approved-accreditors-instrumen",
+   "type": "instrument",
+   "label": "Health Insurance (Diagnostic Imaging Accreditation – Approved Accreditors) Instrument 2020",
+   "jurisdiction": "CTH",
+   "register_id": "F2020L00370",
+   "url": "https://www.legislation.gov.au/F2020L00370/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-health-insurance-diagnostic-imaging-accreditation-instrument-2020",
+   "type": "instrument",
+   "label": "Health Insurance (Diagnostic Imaging Accreditation) Instrument 2020",
+   "jurisdiction": "CTH",
+   "register_id": "F2020L00351",
+   "url": "https://www.legislation.gov.au/F2020L00351/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-health-insurance-diagnostic-imaging-services-table-regulations-no-2-2020",
+   "type": "instrument",
+   "label": "Health Insurance (Diagnostic Imaging Services Table) Regulations (No. 2) 2020",
+   "jurisdiction": "CTH",
+   "register_id": "F2020L00713",
+   "url": "https://www.legislation.gov.au/F2020L00713/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-health-insurance-extended-medicare-safety-net-determination-2017",
+   "type": "instrument",
+   "label": "Health Insurance (Extended Medicare Safety Net) Determination 2017",
+   "jurisdiction": "CTH",
+   "register_id": "F2017L01082",
+   "url": "https://www.legislation.gov.au/F2017L01082/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-health-insurance-ftb-a-family-determination-2017",
+   "type": "instrument",
+   "label": "Health Insurance (FTB(A) Family Determination 2017",
+   "jurisdiction": "CTH",
+   "register_id": "F2017L01081",
+   "url": "https://www.legislation.gov.au/F2017L01081/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-health-insurance-general-medical-services-table-regulations-2021",
+   "type": "instrument",
+   "label": "Health Insurance (General Medical Services Table) Regulations 2021",
+   "jurisdiction": "CTH",
+   "register_id": "F2021L00678",
+   "url": "https://www.legislation.gov.au/F2021L00678/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-health-insurance-medicare-compliance-shared-debt-instrument-2019",
+   "type": "instrument",
+   "label": "Health Insurance (Medicare Compliance Shared Debt) Instrument 2019",
+   "jurisdiction": "CTH",
+   "register_id": "F2019L00503",
+   "url": "https://www.legislation.gov.au/F2019L00503/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-health-insurance-medicare-participation-review-committee-guidelines-2020",
+   "type": "instrument",
+   "label": "Health Insurance (Medicare Participation Review Committee) Guidelines 2020",
+   "jurisdiction": "CTH",
+   "register_id": "F2020L01035",
+   "url": "https://www.legislation.gov.au/F2020L01035/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-health-insurance-pathology-services-table-regulations-2020",
+   "type": "instrument",
+   "label": "Health Insurance (Pathology Services Table) Regulations 2020",
+   "jurisdiction": "CTH",
+   "register_id": "F2020L00460",
+   "url": "https://www.legislation.gov.au/F2020L00460/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-health-insurance-permitted-benefits-pathology-services-determination-2018",
+   "type": "instrument",
+   "label": "Health Insurance (Permitted Benefits – Pathology Services) Determination 2018",
+   "jurisdiction": "CTH",
+   "register_id": "F2018L00377",
+   "url": "https://www.legislation.gov.au/F2018L00377/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-health-insurance-permitted-benefits-diagnostic-imaging-services-determination-20",
+   "type": "instrument",
+   "label": "Health Insurance (Permitted benefits — diagnostic imaging services) Determination 2018",
+   "jurisdiction": "CTH",
+   "register_id": "F2018L00257",
+   "url": "https://www.legislation.gov.au/F2018L00257/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-health-insurance-prescribed-pathology-services-determination-2021",
+   "type": "instrument",
+   "label": "Health Insurance (Prescribed Pathology Services) Determination 2021",
+   "jurisdiction": "CTH",
+   "register_id": "F2021L01269",
+   "url": "https://www.legislation.gov.au/F2021L01269/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-health-insurance-professional-services-review-scheme-regulations-2019",
+   "type": "instrument",
+   "label": "Health Insurance (Professional Services Review Scheme) Regulations 2019",
+   "jurisdiction": "CTH",
+   "register_id": "F2019L00180",
+   "url": "https://www.legislation.gov.au/F2019L00180/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-health-insurance-professional-services-review-allied-health-primary-health-care-",
+   "type": "instrument",
+   "label": "Health Insurance (Professional Services Review – Allied Health, Primary Health Care and Others) Determination 2023",
+   "jurisdiction": "CTH",
+   "register_id": "F2023L00350",
+   "url": "https://www.legislation.gov.au/F2023L00350/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-health-insurance-professional-services-review-sampling-methodology-determination",
+   "type": "instrument",
+   "label": "Health Insurance (Professional Services Review – Sampling Methodology) Determination 2017",
+   "jurisdiction": "CTH",
+   "register_id": "F2017L00274",
+   "url": "https://www.legislation.gov.au/F2017L00274/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-health-insurance-quality-assurance-activity-australasian-vascular-audit-declarat",
+   "type": "instrument",
+   "label": "Health Insurance (Quality Assurance Activity – Australasian Vascular Audit) Declaration 2023",
+   "jurisdiction": "CTH",
+   "register_id": "F2023L00444",
+   "url": "https://www.legislation.gov.au/F2023L00444/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-health-insurance-quality-assurance-activity-australian-breast-device-registry-de",
+   "type": "instrument",
+   "label": "Health Insurance (Quality Assurance Activity – Australian Breast Device Registry) Declaration 2024",
+   "jurisdiction": "CTH",
+   "register_id": "F2024L00439",
+   "url": "https://www.legislation.gov.au/F2024L00439/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-health-insurance-quality-assurance-activity-australian-orthopaedic-association-n",
+   "type": "instrument",
+   "label": "Health Insurance (Quality Assurance Activity – Australian Orthopaedic Association National Joint Replacement Registry) Declaration 2022",
+   "jurisdiction": "CTH",
+   "register_id": "F2022L00986",
+   "url": "https://www.legislation.gov.au/F2022L00986/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-health-insurance-quality-assurance-activity-australian-vigilance-and-surveillanc",
+   "type": "instrument",
+   "label": "Health Insurance (Quality Assurance Activity – Australian Vigilance and Surveillance System for Organ Donation for Transplantation) Declaration 2021",
+   "jurisdiction": "CTH",
+   "register_id": "F2021L01783",
+   "url": "https://www.legislation.gov.au/F2021L01783/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-health-insurance-quality-assurance-activity-australian-and-new-zealand-audit-of-",
+   "type": "instrument",
+   "label": "Health Insurance (Quality Assurance Activity – Australian and New Zealand Audit of Surgical Mortality) Declaration 2022",
+   "jurisdiction": "CTH",
+   "register_id": "F2022L00633",
+   "url": "https://www.legislation.gov.au/F2022L00633/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-health-insurance-quality-assurance-activity-australian-and-new-zealand-intensive",
+   "type": "instrument",
+   "label": "Health Insurance (Quality Assurance Activity – Australian and New Zealand Intensive Care Society Centre for Outcome and Resource Evaluation Intensive Care Registries) Declaration 2023",
+   "jurisdiction": "CTH",
+   "register_id": "F2023L00944",
+   "url": "https://www.legislation.gov.au/F2023L00944/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-health-insurance-quality-assurance-activity-australian-and-new-zealand-temporoma",
+   "type": "instrument",
+   "label": "Health Insurance (Quality Assurance Activity – Australian and New Zealand Temporomandibular Joint Replacement Registry) Declaration 2023",
+   "jurisdiction": "CTH",
+   "register_id": "F2023L01089",
+   "url": "https://www.legislation.gov.au/F2023L01089/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-health-insurance-quality-assurance-activity-northern-territory-department-of-hea",
+   "type": "instrument",
+   "label": "Health Insurance (Quality Assurance Activity – Northern Territory Department of Health Perinatal and Maternal Mortality Committee) Declaration 2023",
+   "jurisdiction": "CTH",
+   "register_id": "F2023L00567",
+   "url": "https://www.legislation.gov.au/F2023L00567/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-health-insurance-quality-assurance-activity-the-australian-and-new-zealand-tripa",
+   "type": "instrument",
+   "label": "Health Insurance (Quality Assurance Activity – The Australian and New Zealand Tripartite Anaesthetic Data Committee (ANZTADC) Incident Recording and Reporting Program web based anaesthetic incident reporting system – webAIRS) Declaration 2023",
+   "jurisdiction": "CTH",
+   "register_id": "F2023L00429",
+   "url": "https://www.legislation.gov.au/F2023L00429/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-health-insurance-section-19ab-exemptions-guidelines-determination-2019",
+   "type": "instrument",
+   "label": "Health Insurance (Section 19AB Exemptions Guidelines) Determination 2019",
+   "jurisdiction": "CTH",
+   "register_id": "F2019L00941",
+   "url": "https://www.legislation.gov.au/F2019L00941/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-health-insurance-section-3c-co-dependent-pathology-services-determination-2018",
+   "type": "instrument",
+   "label": "Health Insurance (Section 3C Co-Dependent Pathology Services) Determination 2018",
+   "jurisdiction": "CTH",
+   "register_id": "F2018L00810",
+   "url": "https://www.legislation.gov.au/F2018L00810/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-health-insurance-section-3c-diagnostic-imaging-services-cardiac-mri-for-myocardi",
+   "type": "instrument",
+   "label": "Health Insurance (Section 3C Diagnostic Imaging Services – Cardiac MRI for Myocarditis) Determination 2024",
+   "jurisdiction": "CTH",
+   "register_id": "F2024L01517",
+   "url": "https://www.legislation.gov.au/F2024L01517/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-health-insurance-section-3c-diagnostic-imaging-services-pet-and-gallium-67-servi",
+   "type": "instrument",
+   "label": "Health Insurance (Section 3C Diagnostic Imaging Services – PET and Gallium-67 Services) Determination 2022",
+   "jurisdiction": "CTH",
+   "register_id": "F2022L01003",
+   "url": "https://www.legislation.gov.au/F2022L01003/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-health-insurance-section-3c-diagnostic-imaging-services-whole-body-magnetic-reso",
+   "type": "instrument",
+   "label": "Health Insurance (Section 3C Diagnostic Imaging Services – Whole Body Magnetic Resonance Imaging Scan) Determination 2022",
+   "jurisdiction": "CTH",
+   "register_id": "F2022L01472",
+   "url": "https://www.legislation.gov.au/F2022L01472/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-health-insurance-section-3c-diagnostic-imaging-additional-nuclear-medicine-servi",
+   "type": "instrument",
+   "label": "Health Insurance (Section 3C Diagnostic Imaging – Additional Nuclear Medicine Services) Determination 2022",
+   "jurisdiction": "CTH",
+   "register_id": "F2022L00461",
+   "url": "https://www.legislation.gov.au/F2022L00461/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-health-insurance-section-3c-diagnostic-imaging-nuclear-medicine-services-determi",
+   "type": "instrument",
+   "label": "Health Insurance (Section 3C Diagnostic Imaging – Nuclear Medicine Services) Determination 2019",
+   "jurisdiction": "CTH",
+   "register_id": "F2019L01195",
+   "url": "https://www.legislation.gov.au/F2019L01195/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-health-insurance-section-3c-general-medical-services-optometric-services-determi",
+   "type": "instrument",
+   "label": "Health Insurance (Section 3C General Medical Services - Optometric Services) Determination 2020",
+   "jurisdiction": "CTH",
+   "register_id": "F2020L00741",
+   "url": "https://www.legislation.gov.au/F2020L00741/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-health-insurance-section-3c-general-medical-services-allied-health-and-other-pri",
+   "type": "instrument",
+   "label": "Health Insurance (Section 3C General Medical Services – Allied Health and other Primary Health Care Services) Determination 2024",
+   "jurisdiction": "CTH",
+   "register_id": "F2024L00111",
+   "url": "https://www.legislation.gov.au/F2024L00111/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-health-insurance-section-3c-general-medical-services-botox-injection-determinati",
+   "type": "instrument",
+   "label": "Health Insurance (Section 3C General Medical Services – Botox Injection) Determination 2020",
+   "jurisdiction": "CTH",
+   "register_id": "F2020L01302",
+   "url": "https://www.legislation.gov.au/F2020L01302/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-health-insurance-section-3c-general-medical-services-botox-dysport-or-xeomin-inj",
+   "type": "instrument",
+   "label": "Health Insurance (Section 3C General Medical Services – Botox, Dysport or Xeomin Injection) Determination 2020",
+   "jurisdiction": "CTH",
+   "register_id": "F2020L00511",
+   "url": "https://www.legislation.gov.au/F2020L00511/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-health-insurance-section-3c-general-medical-services-cleft-and-craniofacial-serv",
+   "type": "instrument",
+   "label": "Health Insurance (Section 3C General Medical Services – Cleft and Craniofacial Services) Determination 2024",
+   "jurisdiction": "CTH",
+   "register_id": "F2024L00110",
+   "url": "https://www.legislation.gov.au/F2024L00110/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-health-insurance-section-3c-general-medical-services-extracorporeal-photopheresi",
+   "type": "instrument",
+   "label": "Health Insurance (Section 3C General Medical Services – Extracorporeal Photopheresis for Chronic Graft Versus Host Disease) Determination 2022",
+   "jurisdiction": "CTH",
+   "register_id": "F2022L00174",
+   "url": "https://www.legislation.gov.au/F2022L00174/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-health-insurance-section-3c-general-medical-services-heart-health-assessment-no-",
+   "type": "instrument",
+   "label": "Health Insurance (Section 3C General Medical Services – Heart Health Assessment No.2) Determination 2019",
+   "jurisdiction": "CTH",
+   "register_id": "F2019L00361",
+   "url": "https://www.legislation.gov.au/F2019L00361/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-health-insurance-section-3c-general-medical-services-other-medical-practitioner-",
+   "type": "instrument",
+   "label": "Health Insurance (Section 3C General Medical Services – Other Medical Practitioner) Determination 2018",
+   "jurisdiction": "CTH",
+   "register_id": "F2018L00874",
+   "url": "https://www.legislation.gov.au/F2018L00874/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-health-insurance-section-3c-general-medical-services-telehealth-attendances-dete",
+   "type": "instrument",
+   "label": "Health Insurance (Section 3C General Medical Services – Telehealth Attendances) Determination 2021",
+   "jurisdiction": "CTH",
+   "register_id": "F2021L01805",
+   "url": "https://www.legislation.gov.au/F2021L01805/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-health-insurance-section-3c-general-medical-services-transcatheter-aortic-valve-",
+   "type": "instrument",
+   "label": "Health Insurance (Section 3C General Medical Services –Transcatheter Aortic Valve Implantation) Determination 2018",
+   "jurisdiction": "CTH",
+   "register_id": "F2018L01670",
+   "url": "https://www.legislation.gov.au/F2018L01670/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-health-insurance-section-3c-general-medical-services-artificial-bowel-sphincter-",
+   "type": "instrument",
+   "label": "Health Insurance (Section 3C General Medical Services — Artificial Bowel Sphincter Services) Determination 2023",
+   "jurisdiction": "CTH",
+   "register_id": "F2023L00660",
+   "url": "https://www.legislation.gov.au/F2023L00660/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-health-insurance-section-3c-general-medical-services-transcatheter-mitral-valve-",
+   "type": "instrument",
+   "label": "Health Insurance (Section 3C General Medical Services—Transcatheter Mitral Valve Repair) Determination 2021",
+   "jurisdiction": "CTH",
+   "register_id": "F2021L00800",
+   "url": "https://www.legislation.gov.au/F2021L00800/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-health-insurance-section-3c-midwife-and-nurse-practitioner-services-determinatio",
+   "type": "instrument",
+   "label": "Health Insurance (Section 3C Midwife and Nurse Practitioner Services) Determination 2020",
+   "jurisdiction": "CTH",
+   "register_id": "F2020L00732",
+   "url": "https://www.legislation.gov.au/F2020L00732/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-health-insurance-section-3c-pathology-services-point-of-care-testing-services-de",
+   "type": "instrument",
+   "label": "Health Insurance (Section 3C Pathology Services – Point-of-Care Testing Services) Determination 2024",
+   "jurisdiction": "CTH",
+   "register_id": "F2024L01221",
+   "url": "https://www.legislation.gov.au/F2024L01221/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-health-insurance-section-3c-pathology-17p-chromosomal-deletion-testing-determina",
+   "type": "instrument",
+   "label": "Health Insurance (Section 3C Pathology –17p chromosomal deletion testing) Determination 2023",
+   "jurisdiction": "CTH",
+   "register_id": "F2023L00741",
+   "url": "https://www.legislation.gov.au/F2023L00741/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-health-insurance-subsection-3-5-general-practitioner-post-operative-treatment-di",
+   "type": "instrument",
+   "label": "Health Insurance (Subsection 3(5) General Practitioner Post-Operative Treatment) Direction 2017",
+   "jurisdiction": "CTH",
+   "register_id": "F2017L01377",
+   "url": "https://www.legislation.gov.au/F2017L01377/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-health-insurance-regulations-2018",
+   "type": "instrument",
+   "label": "Health Insurance Regulations 2018",
+   "jurisdiction": "CTH",
+   "register_id": "F2018L01365",
+   "url": "https://www.legislation.gov.au/F2018L01365/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-national-occupational-respiratory-disease-registry-determination-2024",
+   "type": "instrument",
+   "label": "National Occupational Respiratory Disease Registry Determination 2024",
+   "jurisdiction": "CTH",
+   "register_id": "F2024L00288",
+   "url": "https://www.legislation.gov.au/F2024L00288/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-national-occupational-respiratory-disease-registry-rules-2024",
+   "type": "instrument",
+   "label": "National Occupational Respiratory Disease Registry Rules 2024",
+   "jurisdiction": "CTH",
+   "register_id": "F2024L00148",
+   "url": "https://www.legislation.gov.au/F2024L00148/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-national-health-security-national-notifiable-disease-list-instrument-2018",
+   "type": "instrument",
+   "label": "National Health Security (National Notifiable Disease List) Instrument 2018",
+   "jurisdiction": "CTH",
+   "register_id": "F2018L00450",
+   "url": "https://www.legislation.gov.au/F2018L00450/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-national-health-security-responsible-bodies-determination-2008",
+   "type": "instrument",
+   "label": "National Health Security (Responsible Bodies) Determination 2008",
+   "jurisdiction": "CTH",
+   "register_id": "F2008L00804",
+   "url": "https://www.legislation.gov.au/F2008L00804/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-national-health-security-ssba-standards-determination-2023",
+   "type": "instrument",
+   "label": "National Health Security (SSBA Standards) Determination 2023",
+   "jurisdiction": "CTH",
+   "register_id": "F2023L01218",
+   "url": "https://www.legislation.gov.au/F2023L01218/latest/text",
+   "matched": "text"
+  }
+ ],
+ "links": [
+  {
+   "source": "regime-health-practitioners-and-facilities",
+   "target": "law-act-health-practitioner-regulation-national-law-as-applied-in-the-act-application-ac",
+   "relation": "principal-law",
+   "jurisdiction": "ACT",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Register item act-health-practitioner-national-law-2010"
+   }
+  },
+  {
+   "source": "law-act-health-practitioner-regulation-national-law-as-applied-in-the-act-application-ac",
+   "target": "law-act-act-participation-in-the-nsw-pharmacy-trial",
+   "relation": "cited-with",
+   "jurisdiction": "ACT",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Register item act-pharmacist-uti-2023 lists both"
+   }
+  },
+  {
+   "source": "regime-health-practitioners-and-facilities",
+   "target": "law-nsw-health-practitioner-regulation-national-law-as-applied-in-new-south-wales-applic",
+   "relation": "principal-law",
+   "jurisdiction": "NSW",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Register item nsw-health-practitioner-national-law-2010"
+   }
+  },
+  {
+   "source": "law-nsw-health-practitioner-regulation-national-law-as-applied-in-new-south-wales-applic",
+   "target": "law-nsw-nsw-pharmacy-trial-urinary-tract-infections",
+   "relation": "cited-with",
+   "jurisdiction": "NSW",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Register item nsw-pharmacist-uti-2023 lists both"
+   }
+  },
+  {
+   "source": "regime-health-practitioners-and-facilities",
+   "target": "law-nt-health-practitioner-regulation-national-law-as-applied-in-the-northern-territory",
+   "relation": "principal-law",
+   "jurisdiction": "NT",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Register item nt-health-practitioner-national-law-2010"
+   }
+  },
+  {
+   "source": "law-nt-health-practitioner-regulation-national-law-as-applied-in-the-northern-territory",
+   "target": "law-nt-scheduled-substance-treatment-protocol-for-pharmacist-uti-services-22-october-20",
+   "relation": "cited-with",
+   "jurisdiction": "NT",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Register item nt-pharmacist-uti-2024 lists both"
+   }
+  },
+  {
+   "source": "regime-health-practitioners-and-facilities",
+   "target": "law-qld-health-practitioner-regulation-national-law-as-applied-in-queensland-application",
+   "relation": "principal-law",
+   "jurisdiction": "QLD",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Register item qld-health-practitioner-national-law-2010"
+   }
+  },
+  {
+   "source": "law-qld-health-practitioner-regulation-national-law-as-applied-in-queensland-application",
+   "target": "law-qld-medicines-and-poisons-medicines-amendment-regulation-no-2-2022",
+   "relation": "cited-with",
+   "jurisdiction": "QLD",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Register item qld-pharmacist-uti-2020 lists both"
+   }
+  },
+  {
+   "source": "regime-health-practitioners-and-facilities",
+   "target": "law-sa-health-practitioner-regulation-national-law-as-applied-in-south-australia-applic",
+   "relation": "principal-law",
+   "jurisdiction": "SA",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Register item sa-health-practitioner-national-law-2010"
+   }
+  },
+  {
+   "source": "law-sa-health-practitioner-regulation-national-law-as-applied-in-south-australia-applic",
+   "target": "law-sa-sa-community-pharmacy-uti-services-scheme-government-gazette-notice",
+   "relation": "cited-with",
+   "jurisdiction": "SA",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Register item sa-pharmacist-uti-2024 lists both"
+   }
+  },
+  {
+   "source": "regime-health-practitioners-and-facilities",
+   "target": "law-tas-health-practitioner-regulation-national-law-as-applied-in-tasmania-application-a",
+   "relation": "principal-law",
+   "jurisdiction": "TAS",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Register item tas-health-practitioner-national-law-2010"
+   }
+  },
+  {
+   "source": "law-tas-health-practitioner-regulation-national-law-as-applied-in-tasmania-application-a",
+   "target": "law-tas-tasmanian-community-pharmacy-uti-pilot",
+   "relation": "cited-with",
+   "jurisdiction": "TAS",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Register item tas-pharmacist-uti-2024 lists both"
+   }
+  },
+  {
+   "source": "regime-health-practitioners-and-facilities",
+   "target": "law-vic-health-practitioner-regulation-national-law-as-applied-in-victoria-application-a",
+   "relation": "principal-law",
+   "jurisdiction": "VIC",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Register item vic-health-practitioner-national-law-2010"
+   }
+  },
+  {
+   "source": "law-vic-health-practitioner-regulation-national-law-as-applied-in-victoria-application-a",
+   "target": "law-vic-victorian-community-pharmacist-statewide-pilot",
+   "relation": "cited-with",
+   "jurisdiction": "VIC",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Register item vic-pharmacist-uti-2023 lists both"
+   }
+  },
+  {
+   "source": "regime-health-practitioners-and-facilities",
+   "target": "law-wa-health-practitioner-regulation-national-law-as-applied-in-western-australia-appl",
+   "relation": "principal-law",
+   "jurisdiction": "WA",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Register item wa-health-practitioner-national-law-2010"
+   }
+  },
+  {
+   "source": "law-wa-health-practitioner-regulation-national-law-as-applied-in-western-australia-appl",
+   "target": "law-wa-pharmacist-initiated-treatment-of-uncomplicated-urinary-tract-infection-sasa",
+   "relation": "cited-with",
+   "jurisdiction": "WA",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Register item wa-pharmacist-uti-2023 lists both"
+   }
+  },
+  {
+   "source": "regime-health-practitioners-and-facilities",
+   "target": "law-act-assisted-reproductive-technology-act-2024",
+   "relation": "principal-law",
+   "jurisdiction": "ACT",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Requirement act-art-provider-registration"
+   }
+  },
+  {
+   "source": "law-act-assisted-reproductive-technology-act-2024",
+   "target": "req-act-art-provider-registration",
+   "relation": "imposes",
+   "jurisdiction": "ACT",
+   "basis": {
+    "source": "Assisted Reproductive Technology Act 2024",
+    "locator": "s 21(1)"
+   }
+  },
+  {
+   "source": "regime-health-practitioners-and-facilities",
+   "target": "law-act-health-practitioner-regulation-national-law-act-act-2010",
+   "relation": "principal-law",
+   "jurisdiction": "ACT",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Requirement act-health-practitioner-registration"
+   }
+  },
+  {
+   "source": "regime-health-practitioners-and-facilities",
+   "target": "law-qld-health-practitioner-regulation-national-law-queensland",
+   "relation": "principal-law",
+   "jurisdiction": "QLD",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Requirement act-health-practitioner-registration"
+   }
+  },
+  {
+   "source": "law-act-health-practitioner-regulation-national-law-act-act-2010",
+   "target": "req-act-health-practitioner-registration",
+   "relation": "imposes",
+   "jurisdiction": "ACT",
+   "basis": {
+    "source": "Health Practitioner Regulation National Law (ACT) Act 2010",
+    "locator": "application of the National Law"
+   }
+  },
+  {
+   "source": "law-qld-health-practitioner-regulation-national-law-queensland",
+   "target": "req-act-health-practitioner-registration",
+   "relation": "imposes",
+   "jurisdiction": "ACT",
+   "basis": {
+    "source": "Health Practitioner Regulation National Law (Queensland)",
+    "locator": "s 113"
+   }
+  },
+  {
+   "source": "regime-health-practitioners-and-facilities",
+   "target": "law-act-mental-health-act-2015",
+   "relation": "principal-law",
+   "jurisdiction": "ACT",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Requirement act-private-health-facility-licence"
+   }
+  },
+  {
+   "source": "law-act-mental-health-act-2015",
+   "target": "req-act-private-health-facility-licence",
+   "relation": "imposes",
+   "jurisdiction": "ACT",
+   "basis": {
+    "source": "Mental Health Act 2015",
+    "locator": "s 224(1)"
+   }
+  },
+  {
+   "source": "regime-health-practitioners-and-facilities",
+   "target": "law-cth-research-involving-human-embryos-act-2002",
+   "relation": "principal-law",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Requirement cth-human-embryo-research-licence"
+   }
+  },
+  {
+   "source": "law-cth-research-involving-human-embryos-act-2002",
+   "target": "req-cth-human-embryo-research-licence",
+   "relation": "imposes",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Research Involving Human Embryos Act 2002",
+    "locator": "s 10(1) (compilation C2024C00449 from 2024-10-14)",
+    "quote": "10 Offence—use of excess ART embryo (1) A person commits an offence if the person intentionally uses an excess ART embryo, unless: (a) the excess ART embryo is created other than by using a mitochondrial donation technique and the use of the embryo by the person is authorised by a general licence;…"
+   }
+  },
+  {
+   "source": "regime-health-practitioners-and-facilities",
+   "target": "law-cth-australian-immunisation-register-act-2015",
+   "relation": "principal-law",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Requirement cth-immunisation-register-reporting"
+   }
+  },
+  {
+   "source": "law-cth-australian-immunisation-register-act-2015",
+   "target": "req-cth-immunisation-register-reporting",
+   "relation": "imposes",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Australian Immunisation Register Act 2015",
+    "locator": "s 10A (compilation C2026C00485 from 2026-11-04)",
+    "quote": "10A Requirement to report information relating to certain relevant vaccinations Relevant vaccination administered in Australia (1) If: (a) a recognised vaccination provider administers a relevant vaccination in Australia; and (b) the relevant vaccination: (i) is of a kind prescribed by the rules;…"
+   }
+  },
+  {
+   "source": "regime-health-practitioners-and-facilities",
+   "target": "law-cth-health-insurance-act-1973",
+   "relation": "principal-law",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Requirement cth-medicare-billing-restriction"
+   }
+  },
+  {
+   "source": "law-cth-health-insurance-act-1973",
+   "target": "req-cth-medicare-billing-restriction",
+   "relation": "imposes",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Health Insurance Act 1973",
+    "locator": "s 19AA(1) (compilation C2026C00480 from 2026-10-17)",
+    "quote": "19AA Medicare benefits not payable in respect of services rendered by certain medical practitioners (1) A medicare benefit is not payable in respect of a professional service, rendered after the commencement of this section, if the person who rendered the service: (a) first became a registered…"
+   }
+  },
+  {
+   "source": "regime-health-practitioners-and-facilities",
+   "target": "law-cth-my-health-record-share-by-default-rules-2025",
+   "relation": "covers",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Requirement cth-my-health-record-share-by-default"
+   }
+  },
+  {
+   "source": "law-cth-my-health-record-share-by-default-rules-2025",
+   "target": "req-cth-my-health-record-share-by-default",
+   "relation": "imposes",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "My Health Record (Share by Default) Rules 2025",
+    "locator": "s 13(1)–(2) (compilation F2026C00702 from 2026-07-01)",
+    "quote": "13 Pathology services—period for sharing information with the My Health Record system (1) For the purposes of subsection 78A(1) of the Act, this section specifies the period within which information specified in section 12 of this instrument must be shared with the My Health Record system. (2) The…"
+   }
+  },
+  {
+   "source": "regime-health-practitioners-and-facilities",
+   "target": "law-cth-health-insurance-approved-pathology-specimen-collection-centres-tax-act-2000",
+   "relation": "principal-law",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Requirement cth-pathology-collection-centre-tax"
+   }
+  },
+  {
+   "source": "law-cth-health-insurance-approved-pathology-specimen-collection-centres-tax-act-2000",
+   "target": "req-cth-pathology-collection-centre-tax",
+   "relation": "imposes",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Health Insurance (Approved Pathology Specimen Collection Centres) Tax Act 2000",
+    "locator": "s 5(1) (compilation C2018C00480 from 2018-12-01)",
+    "quote": "5 Imposition of tax (1) A tax is imposed on the grant of an approval."
+   }
+  },
+  {
+   "source": "regime-health-practitioners-and-facilities",
+   "target": "law-cth-national-occupational-respiratory-disease-registry-act-2023",
+   "relation": "principal-law",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Requirement cth-respiratory-disease-notification"
+   }
+  },
+  {
+   "source": "law-cth-national-occupational-respiratory-disease-registry-act-2023",
+   "target": "req-cth-respiratory-disease-notification",
+   "relation": "imposes",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "National Occupational Respiratory Disease Registry Act 2023",
+    "locator": "s 14 (compilation C2026C00030 from 2026-01-01)",
+    "quote": "14 Notifying information about prescribed occupational respiratory diseases—diagnosing prescribed medical practitioner Minimum notification information must be notified (1) If: (a) a prescribed medical practitioner diagnoses an individual with an occupational respiratory disease at or after the…"
+   }
+  },
+  {
+   "source": "regime-health-practitioners-and-facilities",
+   "target": "law-cth-national-health-security-act-2007",
+   "relation": "principal-law",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Requirement cth-ssba-event-reporting"
+   }
+  },
+  {
+   "source": "law-cth-national-health-security-act-2007",
+   "target": "law-cth-national-health-security-regulations-2018",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "National Health Security Regulations 2018 (CTH)",
+    "url": "https://www.legislation.gov.au/F2018L01247/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the National Health Security Act 2007"
+   }
+  },
+  {
+   "source": "law-cth-national-health-security-regulations-2018",
+   "target": "req-cth-ssba-event-reporting",
+   "relation": "imposes",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "National Health Security Regulations 2018",
+    "locator": "s 20 (compilation F2024C00295 from 2024-03-20)",
+    "quote": "20 When reports must be given For the purposes of subsection 48(3) of the Act, a registered entity that must give a report about a reportable event mentioned in column 1 of an item of the following table must give the report within the period mentioned in column 2 of the item."
+   }
+  },
+  {
+   "source": "regime-health-practitioners-and-facilities",
+   "target": "law-nsw-assisted-reproductive-technology-act-2007",
+   "relation": "principal-law",
+   "jurisdiction": "NSW",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Requirement nsw-art-provider-registration"
+   }
+  },
+  {
+   "source": "law-nsw-assisted-reproductive-technology-act-2007",
+   "target": "req-nsw-art-provider-registration",
+   "relation": "imposes",
+   "jurisdiction": "NSW",
+   "basis": {
+    "source": "Assisted Reproductive Technology Act 2007",
+    "locator": "s 6(1) (version of 2024-05-27)",
+    "quote": "(1) An ART provider must not provide ART services unless the ART provider is a registered ART provider."
+   }
+  },
+  {
+   "source": "regime-health-practitioners-and-facilities",
+   "target": "law-nsw-health-practitioner-regulation-national-law",
+   "relation": "principal-law",
+   "jurisdiction": "NSW",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Requirement nsw-health-practitioner-registration"
+   }
+  },
+  {
+   "source": "law-nsw-health-practitioner-regulation-national-law",
+   "target": "req-nsw-health-practitioner-registration",
+   "relation": "imposes",
+   "jurisdiction": "NSW",
+   "basis": {
+    "source": "Health Practitioner Regulation National Law",
+    "locator": "s 113(1)(a) (version of 2024-07-01)",
+    "quote": "(1) A person must not knowingly or recklessly— (a) take or use a title in the Table to this section, in a way that could be reasonably expected to induce a belief the person is registered under this Law in the health profession listed beside the title in the Table, unless the person is registered…"
+   }
+  },
+  {
+   "source": "regime-health-practitioners-and-facilities",
+   "target": "law-nsw-health-records-and-information-privacy-act-2002",
+   "relation": "principal-law",
+   "jurisdiction": "NSW",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Requirement nsw-health-records-retention"
+   }
+  },
+  {
+   "source": "law-nsw-health-records-and-information-privacy-act-2002",
+   "target": "req-nsw-health-records-retention",
+   "relation": "imposes",
+   "jurisdiction": "NSW",
+   "basis": {
+    "source": "Health Records and Information Privacy Act 2002",
+    "locator": "s 25(1) (version of 2024-05-27)",
+    "quote": "A private sector person who is a health service provider must retain health information relating to an individual as follows— (a) in the case of health information collected while the individual was an adult—for 7 years from the last occasion on which a health service was provided to the…"
+   }
+  },
+  {
+   "source": "regime-health-practitioners-and-facilities",
+   "target": "law-nsw-private-health-facilities-act-2007",
+   "relation": "principal-law",
+   "jurisdiction": "NSW",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Requirement nsw-private-health-facility-licence"
+   }
+  },
+  {
+   "source": "law-nsw-private-health-facilities-act-2007",
+   "target": "req-nsw-private-health-facility-licence",
+   "relation": "imposes",
+   "jurisdiction": "NSW",
+   "basis": {
+    "source": "Private Health Facilities Act 2007",
+    "locator": "s 33 (version of 2024-05-27)",
+    "quote": "A person must not conduct a private health facility unless— (a) the private health facility is licensed, and (b) the person is the licensee."
+   }
+  },
+  {
+   "source": "regime-health-practitioners-and-facilities",
+   "target": "law-nt-health-practitioner-regulation-national-uniform-legislation-act-2010",
+   "relation": "principal-law",
+   "jurisdiction": "NT",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Requirement nt-health-practitioner-registration"
+   }
+  },
+  {
+   "source": "law-nt-health-practitioner-regulation-national-uniform-legislation-act-2010",
+   "target": "req-nt-health-practitioner-registration",
+   "relation": "imposes",
+   "jurisdiction": "NT",
+   "basis": {
+    "source": "Health Practitioner Regulation (National Uniform Legislation) Act 2010",
+    "locator": "application of the National Law"
+   }
+  },
+  {
+   "source": "law-qld-health-practitioner-regulation-national-law-queensland",
+   "target": "req-nt-health-practitioner-registration",
+   "relation": "imposes",
+   "jurisdiction": "NT",
+   "basis": {
+    "source": "Health Practitioner Regulation National Law (Queensland)",
+    "locator": "s 113(1)(a) (current)",
+    "quote": "(1) A person must not knowingly or recklessly— (a) take or use a title in the Table to this section, in a way that could be reasonably expected to induce a belief the person is registered under this Law in the health profession listed beside the title in the Table, unless the person is registered…"
+   }
+  },
+  {
+   "source": "regime-health-practitioners-and-facilities",
+   "target": "law-nt-private-hospitals-act-1981",
+   "relation": "principal-law",
+   "jurisdiction": "NT",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Requirement nt-private-health-facility-licence"
+   }
+  },
+  {
+   "source": "law-nt-private-hospitals-act-1981",
+   "target": "req-nt-private-health-facility-licence",
+   "relation": "imposes",
+   "jurisdiction": "NT",
+   "basis": {
+    "source": "Private Hospitals Act 1981",
+    "locator": "s 6(1) (current reprint)",
+    "quote": "A person must not conduct a private hospital unless the person is a licensee for the hospital."
+   }
+  },
+  {
+   "source": "law-qld-health-practitioner-regulation-national-law-queensland",
+   "target": "req-qld-health-practitioner-registration",
+   "relation": "imposes",
+   "jurisdiction": "QLD",
+   "basis": {
+    "source": "Health Practitioner Regulation National Law (Queensland)",
+    "locator": "s 113(1)(a) (current)",
+    "quote": "(1) A person must not knowingly or recklessly— (a) take or use a title in the Table to this section, in a way that could be reasonably expected to induce a belief the person is registered under this Law in the health profession listed beside the title in the Table, unless the person is registered…"
+   }
+  },
+  {
+   "source": "regime-health-practitioners-and-facilities",
+   "target": "law-qld-private-health-facilities-act-1999",
+   "relation": "principal-law",
+   "jurisdiction": "QLD",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Requirement qld-private-health-facility-licence"
+   }
+  },
+  {
+   "source": "law-qld-private-health-facilities-act-1999",
+   "target": "req-qld-private-health-facility-licence",
+   "relation": "imposes",
+   "jurisdiction": "QLD",
+   "basis": {
+    "source": "Private Health Facilities Act 1999",
+    "locator": "s 39 (current)",
+    "quote": "A person must not operate a private health facility unless the person holds a licence for the facility."
+   }
+  },
+  {
+   "source": "regime-health-practitioners-and-facilities",
+   "target": "law-sa-assisted-reproductive-treatment-act-1988",
+   "relation": "principal-law",
+   "jurisdiction": "SA",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Requirement sa-art-provider-registration"
+   }
+  },
+  {
+   "source": "law-sa-assisted-reproductive-treatment-act-1988",
+   "target": "req-sa-art-provider-registration",
+   "relation": "imposes",
+   "jurisdiction": "SA",
+   "basis": {
+    "source": "Assisted Reproductive Treatment Act 1988",
+    "locator": "s 5(1) (version of 2025-02-26)",
+    "quote": "A person must not provide assisted reproductive treatment unless the person is authorised to do so in accordance with the regulations and registered under this Part."
+   }
+  },
+  {
+   "source": "regime-health-practitioners-and-facilities",
+   "target": "law-sa-health-practitioner-regulation-national-law-south-australia-act-2010",
+   "relation": "principal-law",
+   "jurisdiction": "SA",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Requirement sa-health-practitioner-registration"
+   }
+  },
+  {
+   "source": "law-sa-health-practitioner-regulation-national-law-south-australia-act-2010",
+   "target": "req-sa-health-practitioner-registration",
+   "relation": "imposes",
+   "jurisdiction": "SA",
+   "basis": {
+    "source": "Health Practitioner Regulation National Law (South Australia) Act 2010",
+    "locator": "application of the National Law"
+   }
+  },
+  {
+   "source": "law-qld-health-practitioner-regulation-national-law-queensland",
+   "target": "req-sa-health-practitioner-registration",
+   "relation": "imposes",
+   "jurisdiction": "SA",
+   "basis": {
+    "source": "Health Practitioner Regulation National Law (Queensland)",
+    "locator": "s 113(1)(a) (current)",
+    "quote": "(1) A person must not knowingly or recklessly— (a) take or use a title in the Table to this section, in a way that could be reasonably expected to induce a belief the person is registered under this Law in the health profession listed beside the title in the Table, unless the person is registered…"
+   }
+  },
+  {
+   "source": "regime-health-practitioners-and-facilities",
+   "target": "law-sa-health-care-act-2008",
+   "relation": "principal-law",
+   "jurisdiction": "SA",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Requirement sa-private-health-facility-licence"
+   }
+  },
+  {
+   "source": "law-sa-health-care-act-2008",
+   "target": "req-sa-private-health-facility-licence",
+   "relation": "imposes",
+   "jurisdiction": "SA",
+   "basis": {
+    "source": "Health Care Act 2008",
+    "locator": "s 79(1) (version of 2022-12-08)",
+    "quote": "Health services must not be provided by a private hospital except at premises in respect of which a licence is in force under this Part."
+   }
+  },
+  {
+   "source": "regime-health-practitioners-and-facilities",
+   "target": "law-tas-health-practitioner-regulation-national-law-tasmania-act-2010",
+   "relation": "principal-law",
+   "jurisdiction": "TAS",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Requirement tas-health-practitioner-registration"
+   }
+  },
+  {
+   "source": "law-tas-health-practitioner-regulation-national-law-tasmania-act-2010",
+   "target": "req-tas-health-practitioner-registration",
+   "relation": "imposes",
+   "jurisdiction": "TAS",
+   "basis": {
+    "source": "Health Practitioner Regulation National Law (Tasmania) Act 2010",
+    "locator": "application of the National Law"
+   }
+  },
+  {
+   "source": "law-qld-health-practitioner-regulation-national-law-queensland",
+   "target": "req-tas-health-practitioner-registration",
+   "relation": "imposes",
+   "jurisdiction": "TAS",
+   "basis": {
+    "source": "Health Practitioner Regulation National Law (Queensland)",
+    "locator": "s 113(1)(a) (current)",
+    "quote": "(1) A person must not knowingly or recklessly— (a) take or use a title in the Table to this section, in a way that could be reasonably expected to induce a belief the person is registered under this Law in the health profession listed beside the title in the Table, unless the person is registered…"
+   }
+  },
+  {
+   "source": "regime-health-practitioners-and-facilities",
+   "target": "law-tas-health-service-establishments-act-2006",
+   "relation": "principal-law",
+   "jurisdiction": "TAS",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Requirement tas-private-health-facility-licence"
+   }
+  },
+  {
+   "source": "law-tas-health-service-establishments-act-2006",
+   "target": "req-tas-private-health-facility-licence",
+   "relation": "imposes",
+   "jurisdiction": "TAS",
+   "basis": {
+    "source": "Health Service Establishments Act 2006",
+    "locator": "s 33(1) (current)",
+    "quote": "A person must not conduct a private hospital unless – (a) the private hospital is licensed; and (b) the person is the licensee."
+   }
+  },
+  {
+   "source": "regime-health-practitioners-and-facilities",
+   "target": "law-vic-health-practitioner-regulation-national-law-victoria-act-2009",
+   "relation": "principal-law",
+   "jurisdiction": "VIC",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Requirement vic-health-practitioner-registration"
+   }
+  },
+  {
+   "source": "law-vic-health-practitioner-regulation-national-law-victoria-act-2009",
+   "target": "req-vic-health-practitioner-registration",
+   "relation": "imposes",
+   "jurisdiction": "VIC",
+   "basis": {
+    "source": "Health Practitioner Regulation National Law (Victoria) Act 2009",
+    "locator": "application of the National Law"
+   }
+  },
+  {
+   "source": "law-qld-health-practitioner-regulation-national-law-queensland",
+   "target": "req-vic-health-practitioner-registration",
+   "relation": "imposes",
+   "jurisdiction": "VIC",
+   "basis": {
+    "source": "Health Practitioner Regulation National Law (Queensland)",
+    "locator": "s 113"
+   }
+  },
+  {
+   "source": "regime-health-practitioners-and-facilities",
+   "target": "law-wa-human-reproductive-technology-act-1991",
+   "relation": "principal-law",
+   "jurisdiction": "WA",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Requirement wa-art-provider-registration"
+   }
+  },
+  {
+   "source": "law-wa-human-reproductive-technology-act-1991",
+   "target": "req-wa-art-provider-registration",
+   "relation": "imposes",
+   "jurisdiction": "WA",
+   "basis": {
+    "source": "Human Reproductive Technology Act 1991",
+    "locator": "s 6(1) (current version)",
+    "quote": "No person shall cause or permit — (a) any procedure to be carried out related to the storage of — (i) a human egg intended for use in an in vitro fertilisation procedure; or (ii) a human egg undergoing fertilisation; or (iii) a human embryo; or (b) human sperm, having been obtained from different…"
+   }
+  },
+  {
+   "source": "regime-health-practitioners-and-facilities",
+   "target": "law-wa-health-practitioner-regulation-national-law-western-australia",
+   "relation": "principal-law",
+   "jurisdiction": "WA",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Requirement wa-health-practitioner-registration"
+   }
+  },
+  {
+   "source": "law-wa-health-practitioner-regulation-national-law-western-australia",
+   "target": "req-wa-health-practitioner-registration",
+   "relation": "imposes",
+   "jurisdiction": "WA",
+   "basis": {
+    "source": "Health Practitioner Regulation National Law (Western Australia)",
+    "locator": "s 113(1)(a) (current version)",
+    "quote": "(1) A person must not knowingly or recklessly — (a) take or use a title in the Table to this section, in a way that could be reasonably expected to induce a belief the person is registered under this Law in the health profession listed beside the title in the Table, unless the person is registered…"
+   }
+  },
+  {
+   "source": "regime-health-practitioners-and-facilities",
+   "target": "law-wa-private-hospitals-and-health-services-act-1927",
+   "relation": "principal-law",
+   "jurisdiction": "WA",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Requirement wa-private-health-facility-licence"
+   }
+  },
+  {
+   "source": "law-wa-private-hospitals-and-health-services-act-1927",
+   "target": "req-wa-private-health-facility-licence",
+   "relation": "imposes",
+   "jurisdiction": "WA",
+   "basis": {
+    "source": "Private Hospitals and Health Services Act 1927",
+    "locator": "s 26K(a) (current version)",
+    "quote": "A person must not — (a) conduct or manage, or by any means hold out that the person conducts or manages, a private hospital unless — (i) the person is the holder of a licence;"
+   }
+  },
+  {
+   "source": "law-nsw-assisted-reproductive-technology-act-2007",
+   "target": "law-nsw-assisted-reproductive-technology-regulation-2024",
+   "relation": "made-under",
+   "jurisdiction": "NSW",
+   "basis": {
+    "source": "Assisted Reproductive Technology Regulation 2024 (NSW)",
+    "url": "https://legislation.nsw.gov.au/view/whole/html/inforce/2024-08-16/sl-2024-0373",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "the Act means the Assisted Reproductive Technology Act 2007"
+   }
+  },
+  {
+   "source": "law-nsw-health-records-and-information-privacy-act-2002",
+   "target": "law-nsw-health-records-and-information-privacy-code-of-practice-2005",
+   "relation": "made-under",
+   "jurisdiction": "NSW",
+   "basis": {
+    "source": "Health Records and Information Privacy Code of Practice 2005 (NSW)",
+    "url": "https://legislation.nsw.gov.au/view/whole/html/inforce/2010-06-04/sl-2005-0327",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "the Act means the Health Records and Information Privacy Act 2002"
+   }
+  },
+  {
+   "source": "law-nsw-health-records-and-information-privacy-act-2002",
+   "target": "law-nsw-health-records-and-information-privacy-regulation-2022",
+   "relation": "made-under",
+   "jurisdiction": "NSW",
+   "basis": {
+    "source": "Health Records and Information Privacy Regulation 2022 (NSW)",
+    "url": "https://legislation.nsw.gov.au/view/whole/html/inforce/2024-10-01/sl-2022-0467",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "the Act means the Health Records and Information Privacy Act 2002"
+   }
+  },
+  {
+   "source": "law-nsw-private-health-facilities-act-2007",
+   "target": "law-nsw-private-health-facilities-regulation-2024",
+   "relation": "made-under",
+   "jurisdiction": "NSW",
+   "basis": {
+    "source": "Private Health Facilities Regulation 2024 (NSW)",
+    "url": "https://legislation.nsw.gov.au/view/whole/html/inforce/2024-12-13/sl-2024-0445",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "the Act means the Private Health Facilities Act 2007"
+   }
+  },
+  {
+   "source": "law-sa-assisted-reproductive-treatment-act-1988",
+   "target": "law-sa-assisted-reproductive-treatment-regulations-2024",
+   "relation": "made-under",
+   "jurisdiction": "SA",
+   "basis": {
+    "source": "Assisted Reproductive Treatment Regulations 2024 (SA)",
+    "url": "https://www.legislation.sa.gov.au/__legislation/lz/c/r/assisted%20reproductive%20treatment%20regulations%202024/current/2024.101.un.rtf",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Assisted Reproductive Treatment Act 1988"
+   }
+  },
+  {
+   "source": "law-sa-health-practitioner-regulation-national-law-south-australia-act-2010",
+   "target": "law-sa-health-practitioner-regulation-national-law-south-australia-regulations-2010",
+   "relation": "made-under",
+   "jurisdiction": "SA",
+   "basis": {
+    "source": "Health Practitioner Regulation National Law (South Australia) Regulations 2010 (SA)",
+    "url": "https://www.legislation.sa.gov.au/__legislation/lz/c/r/health%20practitioner%20regulation%20national%20law%20(south%20australia)%20regulations%202010/current/2010.169.un.rtf",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Health Practitioner Regulation National Law (South Australia) Act 2010"
+   }
+  },
+  {
+   "source": "law-sa-health-care-act-2008",
+   "target": "law-sa-health-care-regulations-2023",
+   "relation": "made-under",
+   "jurisdiction": "SA",
+   "basis": {
+    "source": "Health Care Regulations 2023 (SA)",
+    "url": "https://www.legislation.sa.gov.au/__legislation/lz/c/r/health%20care%20regulations%202023/current/2023.91.un.rtf",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Health Care Act 2008"
+   }
+  },
+  {
+   "source": "law-tas-health-service-establishments-act-2006",
+   "target": "law-tas-health-service-establishments-regulations-2021",
+   "relation": "made-under",
+   "jurisdiction": "TAS",
+   "basis": {
+    "source": "Health Service Establishments Regulations 2021 (TAS)",
+    "url": "https://www.legislation.tas.gov.au/view/whole/html/inforce/current/sr-2021-076",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Health Service Establishments Act 2006"
+   }
+  },
+  {
+   "source": "law-wa-human-reproductive-technology-act-1991",
+   "target": "law-wa-human-reproductive-technology-licences-and-registers-regulations-1993",
+   "relation": "made-under",
+   "jurisdiction": "WA",
+   "basis": {
+    "source": "Human Reproductive Technology (Licences and Registers) Regulations 1993 (WA)",
+    "url": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/RedirectURL?OpenAgent&query=mrdoc_47377.docx",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "to premises To Application The applicant has applied under the Human Reproductive Technology Act 1991"
+   }
+  },
+  {
+   "source": "law-cth-research-involving-human-embryos-act-2002",
+   "target": "law-cth-research-involving-human-embryos-corresponding-state-law-act-declaration-2018",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Research Involving Human Embryos (Corresponding State Law—ACT) Declaration 2018 (CTH)",
+    "url": "https://www.legislation.gov.au/F2018L01402/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Declaration 2018 I, Greg Hunt, Minister for Health, under subsection 7(1) of the Research Involving Human Embryos Act 2002"
+   }
+  },
+  {
+   "source": "law-cth-research-involving-human-embryos-act-2002",
+   "target": "law-cth-research-involving-human-embryos-corresponding-state-law-nsw-declaration-2018",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Research Involving Human Embryos (Corresponding State Law—NSW) Declaration 2018 (CTH)",
+    "url": "https://www.legislation.gov.au/F2018L01403/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Declaration 2018 I, Greg Hunt, Minister for Health, under subsection 7(1) of the Research Involving Human Embryos Act 2002"
+   }
+  },
+  {
+   "source": "law-cth-research-involving-human-embryos-act-2002",
+   "target": "law-cth-research-involving-human-embryos-corresponding-state-law-qld-declaration-2018",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Research Involving Human Embryos (Corresponding State Law—QLD) Declaration 2018 (CTH)",
+    "url": "https://www.legislation.gov.au/F2018L01404/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Declaration 2018 I, Greg Hunt, Minister for Health, under subsection 7(1) of the Research Involving Human Embryos Act 2002"
+   }
+  },
+  {
+   "source": "law-cth-research-involving-human-embryos-act-2002",
+   "target": "law-cth-research-involving-human-embryos-corresponding-state-law-tas-declaration-2018",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Research Involving Human Embryos (Corresponding State Law—TAS) Declaration 2018 (CTH)",
+    "url": "https://www.legislation.gov.au/F2018L01405/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Declaration 2018 I, Greg Hunt, Minister for Health, under subsection 7(1) of the Research Involving Human Embryos Act 2002"
+   }
+  },
+  {
+   "source": "law-cth-research-involving-human-embryos-act-2002",
+   "target": "law-cth-research-involving-human-embryos-corresponding-state-law-vic-declaration-2018",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Research Involving Human Embryos (Corresponding State Law—VIC) Declaration 2018 (CTH)",
+    "url": "https://www.legislation.gov.au/F2018L01406/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Declaration 2018 I, Greg Hunt, Minister for Health, under subsection 7(1) of the Research Involving Human Embryos Act 2002"
+   }
+  },
+  {
+   "source": "law-cth-research-involving-human-embryos-act-2002",
+   "target": "law-cth-research-involving-human-embryos-regulations-2017",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Research Involving Human Embryos Regulations 2017 (CTH)",
+    "url": "https://www.legislation.gov.au/F2017L01213/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Research Involving Human Embryos Act 2002"
+   }
+  },
+  {
+   "source": "law-cth-health-insurance-act-1973",
+   "target": "law-cth-health-insurance-accredited-pathology-laboratories-approval-principles-2017",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Health Insurance (Accredited Pathology Laboratories—Approval) Principles 2017 (CTH)",
+    "url": "https://www.legislation.gov.au/F2017L01291/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Health Insurance Act 1973"
+   }
+  },
+  {
+   "source": "law-cth-health-insurance-act-1973",
+   "target": "law-cth-health-insurance-application-for-acceptance-of-approved-pathology-authority-unde",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Health Insurance (Application for Acceptance of Approved Pathology Authority Undertaking) Determination 2018 (CTH)",
+    "url": "https://www.legislation.gov.au/F2018L01381/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "the Minister for Health, make the following determination under subsection 23DF(13) of the Health Insurance Act 1973"
+   }
+  },
+  {
+   "source": "law-cth-health-insurance-act-1973",
+   "target": "law-cth-health-insurance-approvals-for-eligible-collection-centres-principles-2020",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Health Insurance (Approvals for Eligible Collection Centres) Principles 2020 (CTH)",
+    "url": "https://www.legislation.gov.au/F2020L01179/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Health Insurance Act 1973"
+   }
+  },
+  {
+   "source": "law-cth-health-insurance-act-1973",
+   "target": "law-cth-health-insurance-approved-billing-agents-instrument-2017",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Health Insurance (Approved Billing Agents) Instrument 2017 (CTH)",
+    "url": "https://www.legislation.gov.au/F2017L01201/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Health Insurance Act 1973"
+   }
+  },
+  {
+   "source": "law-cth-health-insurance-act-1973",
+   "target": "law-cth-health-insurance-approved-pathology-undertakings-approval-2017",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Health Insurance (Approved Pathology Undertakings) Approval 2017 (CTH)",
+    "url": "https://www.legislation.gov.au/F2017L01293/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Health Insurance Act 1973"
+   }
+  },
+  {
+   "source": "law-cth-health-insurance-act-1973",
+   "target": "law-cth-health-insurance-bonded-medical-program-rule-2020",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Health Insurance (Bonded Medical Program) Rule 2020 (CTH)",
+    "url": "https://www.legislation.gov.au/F2019L01513/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Health Insurance Act 1973"
+   }
+  },
+  {
+   "source": "law-cth-health-insurance-act-1973",
+   "target": "law-cth-health-insurance-diagnostic-imaging-accreditation-approved-accreditors-instrumen",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Health Insurance (Diagnostic Imaging Accreditation – Approved Accreditors) Instrument 2020 (CTH)",
+    "url": "https://www.legislation.gov.au/F2020L00370/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Health Insurance Act 1973"
+   }
+  },
+  {
+   "source": "law-cth-health-insurance-act-1973",
+   "target": "law-cth-health-insurance-diagnostic-imaging-accreditation-instrument-2020",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Health Insurance (Diagnostic Imaging Accreditation) Instrument 2020 (CTH)",
+    "url": "https://www.legislation.gov.au/F2020L00351/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Health Insurance Act 1973"
+   }
+  },
+  {
+   "source": "law-cth-health-insurance-act-1973",
+   "target": "law-cth-health-insurance-diagnostic-imaging-services-table-regulations-no-2-2020",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Health Insurance (Diagnostic Imaging Services Table) Regulations (No. 2) 2020 (CTH)",
+    "url": "https://www.legislation.gov.au/F2020L00713/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Health Insurance Act 1973"
+   }
+  },
+  {
+   "source": "law-cth-health-insurance-act-1973",
+   "target": "law-cth-health-insurance-extended-medicare-safety-net-determination-2017",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Health Insurance (Extended Medicare Safety Net) Determination 2017 (CTH)",
+    "url": "https://www.legislation.gov.au/F2017L01082/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Health Insurance Act 1973"
+   }
+  },
+  {
+   "source": "law-cth-health-insurance-act-1973",
+   "target": "law-cth-health-insurance-ftb-a-family-determination-2017",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Health Insurance (FTB(A) Family Determination 2017 (CTH)",
+    "url": "https://www.legislation.gov.au/F2017L01081/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Health Insurance Act 1973"
+   }
+  },
+  {
+   "source": "law-cth-health-insurance-act-1973",
+   "target": "law-cth-health-insurance-general-medical-services-table-regulations-2021",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Health Insurance (General Medical Services Table) Regulations 2021 (CTH)",
+    "url": "https://www.legislation.gov.au/F2021L00678/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Health Insurance Act 1973"
+   }
+  },
+  {
+   "source": "law-cth-health-insurance-act-1973",
+   "target": "law-cth-health-insurance-medicare-compliance-shared-debt-instrument-2019",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Health Insurance (Medicare Compliance Shared Debt) Instrument 2019 (CTH)",
+    "url": "https://www.legislation.gov.au/F2019L00503/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Health Insurance Act 1973"
+   }
+  },
+  {
+   "source": "law-cth-health-insurance-act-1973",
+   "target": "law-cth-health-insurance-medicare-participation-review-committee-guidelines-2020",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Health Insurance (Medicare Participation Review Committee) Guidelines 2020 (CTH)",
+    "url": "https://www.legislation.gov.au/F2020L01035/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Health Insurance Act 1973"
+   }
+  },
+  {
+   "source": "law-cth-health-insurance-act-1973",
+   "target": "law-cth-health-insurance-pathology-services-table-regulations-2020",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Health Insurance (Pathology Services Table) Regulations 2020 (CTH)",
+    "url": "https://www.legislation.gov.au/F2020L00460/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Health Insurance Act 1973"
+   }
+  },
+  {
+   "source": "law-cth-health-insurance-act-1973",
+   "target": "law-cth-health-insurance-permitted-benefits-pathology-services-determination-2018",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Health Insurance (Permitted Benefits – Pathology Services) Determination 2018 (CTH)",
+    "url": "https://www.legislation.gov.au/F2018L00377/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Health Insurance Act 1973"
+   }
+  },
+  {
+   "source": "law-cth-health-insurance-act-1973",
+   "target": "law-cth-health-insurance-permitted-benefits-diagnostic-imaging-services-determination-20",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Health Insurance (Permitted benefits — diagnostic imaging services) Determination 2018 (CTH)",
+    "url": "https://www.legislation.gov.au/F2018L00257/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Health Insurance Act 1973"
+   }
+  },
+  {
+   "source": "law-cth-health-insurance-act-1973",
+   "target": "law-cth-health-insurance-prescribed-pathology-services-determination-2021",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Health Insurance (Prescribed Pathology Services) Determination 2021 (CTH)",
+    "url": "https://www.legislation.gov.au/F2021L01269/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Health Insurance Act 1973"
+   }
+  },
+  {
+   "source": "law-cth-health-insurance-act-1973",
+   "target": "law-cth-health-insurance-professional-services-review-scheme-regulations-2019",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Health Insurance (Professional Services Review Scheme) Regulations 2019 (CTH)",
+    "url": "https://www.legislation.gov.au/F2019L00180/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Health Insurance Act 1973"
+   }
+  },
+  {
+   "source": "law-cth-health-insurance-act-1973",
+   "target": "law-cth-health-insurance-professional-services-review-allied-health-primary-health-care-",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Health Insurance (Professional Services Review – Allied Health, Primary Health Care and Others) Determination 2023 (CTH)",
+    "url": "https://www.legislation.gov.au/F2023L00350/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Health Insurance Act 1973"
+   }
+  },
+  {
+   "source": "law-cth-health-insurance-act-1973",
+   "target": "law-cth-health-insurance-professional-services-review-sampling-methodology-determination",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Health Insurance (Professional Services Review – Sampling Methodology) Determination 2017 (CTH)",
+    "url": "https://www.legislation.gov.au/F2017L00274/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Health Insurance Act 1973"
+   }
+  },
+  {
+   "source": "law-cth-health-insurance-act-1973",
+   "target": "law-cth-health-insurance-quality-assurance-activity-australasian-vascular-audit-declarat",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Health Insurance (Quality Assurance Activity – Australasian Vascular Audit) Declaration 2023 (CTH)",
+    "url": "https://www.legislation.gov.au/F2023L00444/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Health and Aged Care, make the following declaration under section 124X of the Health Insurance Act 1973"
+   }
+  },
+  {
+   "source": "law-cth-health-insurance-act-1973",
+   "target": "law-cth-health-insurance-quality-assurance-activity-australian-breast-device-registry-de",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Health Insurance (Quality Assurance Activity – Australian Breast Device Registry) Declaration 2024 (CTH)",
+    "url": "https://www.legislation.gov.au/F2024L00439/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Health and Aged Care, make the following declaration under section 124X of the Health Insurance Act 1973"
+   }
+  },
+  {
+   "source": "law-cth-health-insurance-act-1973",
+   "target": "law-cth-health-insurance-quality-assurance-activity-australian-orthopaedic-association-n",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Health Insurance (Quality Assurance Activity – Australian Orthopaedic Association National Joint Replacement Registry) Declaration 2022 (CTH)",
+    "url": "https://www.legislation.gov.au/F2022L00986/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Health and Aged Care, make the following declaration under section 124X of the Health Insurance Act 1973"
+   }
+  },
+  {
+   "source": "law-cth-health-insurance-act-1973",
+   "target": "law-cth-health-insurance-quality-assurance-activity-australian-vigilance-and-surveillanc",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Health Insurance (Quality Assurance Activity – Australian Vigilance and Surveillance System for Organ Donation for Transplantation) Declaration 2021 (CTH)",
+    "url": "https://www.legislation.gov.au/F2021L01783/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "System for Organ Donation for Transplantation) Declaration 2021 made under section 124X of the Health Insurance Act 1973"
+   }
+  },
+  {
+   "source": "law-cth-health-insurance-act-1973",
+   "target": "law-cth-health-insurance-quality-assurance-activity-australian-and-new-zealand-audit-of-",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Health Insurance (Quality Assurance Activity – Australian and New Zealand Audit of Surgical Mortality) Declaration 2022 (CTH)",
+    "url": "https://www.legislation.gov.au/F2022L00633/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Health and Aged Care, make the following declaration under section 124X of the Health Insurance Act 1973"
+   }
+  },
+  {
+   "source": "law-cth-health-insurance-act-1973",
+   "target": "law-cth-health-insurance-quality-assurance-activity-australian-and-new-zealand-intensive",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Health Insurance (Quality Assurance Activity – Australian and New Zealand Intensive Care Society Centre for Outcome and Resource Evaluation Intensive Care Registries) Declaration 2023 (CTH)",
+    "url": "https://www.legislation.gov.au/F2023L00944/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Health and Aged Care, make the following declaration under section 124X of the Health Insurance Act 1973"
+   }
+  },
+  {
+   "source": "law-cth-health-insurance-act-1973",
+   "target": "law-cth-health-insurance-quality-assurance-activity-australian-and-new-zealand-temporoma",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Health Insurance (Quality Assurance Activity – Australian and New Zealand Temporomandibular Joint Replacement Registry) Declaration 2023 (CTH)",
+    "url": "https://www.legislation.gov.au/F2023L01089/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Health and Aged Care, make the following declaration under section 124X of the Health Insurance Act 1973"
+   }
+  },
+  {
+   "source": "law-cth-health-insurance-act-1973",
+   "target": "law-cth-health-insurance-quality-assurance-activity-northern-territory-department-of-hea",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Health Insurance (Quality Assurance Activity – Northern Territory Department of Health Perinatal and Maternal Mortality Committee) Declaration 2023 (CTH)",
+    "url": "https://www.legislation.gov.au/F2023L00567/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Health and Aged Care, make the following declaration under section 124X of the Health Insurance Act 1973"
+   }
+  },
+  {
+   "source": "law-cth-health-insurance-act-1973",
+   "target": "law-cth-health-insurance-quality-assurance-activity-the-australian-and-new-zealand-tripa",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Health Insurance (Quality Assurance Activity – The Australian and New Zealand Tripartite Anaesthetic Data Committee (ANZTADC) Incident Recording and Reporting Program web based anaesthetic incident reporting system – webAIRS) Declaration 2023 (CTH)",
+    "url": "https://www.legislation.gov.au/F2023L00429/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Health and Aged Care, make the following declaration under section 124X of the Health Insurance Act 1973"
+   }
+  },
+  {
+   "source": "law-cth-health-insurance-act-1973",
+   "target": "law-cth-health-insurance-section-19ab-exemptions-guidelines-determination-2019",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Health Insurance (Section 19AB Exemptions Guidelines) Determination 2019 (CTH)",
+    "url": "https://www.legislation.gov.au/F2019L00941/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Health Insurance Act 1973"
+   }
+  },
+  {
+   "source": "law-cth-health-insurance-act-1973",
+   "target": "law-cth-health-insurance-section-3c-co-dependent-pathology-services-determination-2018",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Health Insurance (Section 3C Co-Dependent Pathology Services) Determination 2018 (CTH)",
+    "url": "https://www.legislation.gov.au/F2018L00810/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Health Insurance Act 1973"
+   }
+  },
+  {
+   "source": "law-cth-health-insurance-act-1973",
+   "target": "law-cth-health-insurance-section-3c-diagnostic-imaging-services-cardiac-mri-for-myocardi",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Health Insurance (Section 3C Diagnostic Imaging Services – Cardiac MRI for Myocarditis) Determination 2024 (CTH)",
+    "url": "https://www.legislation.gov.au/F2024L01517/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Health Insurance Act 1973"
+   }
+  },
+  {
+   "source": "law-cth-health-insurance-act-1973",
+   "target": "law-cth-health-insurance-section-3c-diagnostic-imaging-services-pet-and-gallium-67-servi",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Health Insurance (Section 3C Diagnostic Imaging Services – PET and Gallium-67 Services) Determination 2022 (CTH)",
+    "url": "https://www.legislation.gov.au/F2022L01003/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Health Insurance Act 1973"
+   }
+  },
+  {
+   "source": "law-cth-health-insurance-act-1973",
+   "target": "law-cth-health-insurance-section-3c-diagnostic-imaging-services-whole-body-magnetic-reso",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Health Insurance (Section 3C Diagnostic Imaging Services – Whole Body Magnetic Resonance Imaging Scan) Determination 2022 (CTH)",
+    "url": "https://www.legislation.gov.au/F2022L01472/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Health Insurance Act 1973"
+   }
+  },
+  {
+   "source": "law-cth-health-insurance-act-1973",
+   "target": "law-cth-health-insurance-section-3c-diagnostic-imaging-additional-nuclear-medicine-servi",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Health Insurance (Section 3C Diagnostic Imaging – Additional Nuclear Medicine Services) Determination 2022 (CTH)",
+    "url": "https://www.legislation.gov.au/F2022L00461/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Health Insurance Act 1973"
+   }
+  },
+  {
+   "source": "law-cth-health-insurance-act-1973",
+   "target": "law-cth-health-insurance-section-3c-diagnostic-imaging-nuclear-medicine-services-determi",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Health Insurance (Section 3C Diagnostic Imaging – Nuclear Medicine Services) Determination 2019 (CTH)",
+    "url": "https://www.legislation.gov.au/F2019L01195/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Health Insurance Act 1973"
+   }
+  },
+  {
+   "source": "law-cth-health-insurance-act-1973",
+   "target": "law-cth-health-insurance-section-3c-general-medical-services-optometric-services-determi",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Health Insurance (Section 3C General Medical Services - Optometric Services) Determination 2020 (CTH)",
+    "url": "https://www.legislation.gov.au/F2020L00741/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Health Insurance Act 1973"
+   }
+  },
+  {
+   "source": "law-cth-health-insurance-act-1973",
+   "target": "law-cth-health-insurance-section-3c-general-medical-services-allied-health-and-other-pri",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Health Insurance (Section 3C General Medical Services – Allied Health and other Primary Health Care Services) Determination 2024 (CTH)",
+    "url": "https://www.legislation.gov.au/F2024L00111/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Health Insurance Act 1973"
+   }
+  },
+  {
+   "source": "law-cth-health-insurance-act-1973",
+   "target": "law-cth-health-insurance-section-3c-general-medical-services-botox-injection-determinati",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Health Insurance (Section 3C General Medical Services – Botox Injection) Determination 2020 (CTH)",
+    "url": "https://www.legislation.gov.au/F2020L01302/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Health Insurance Act 1973"
+   }
+  },
+  {
+   "source": "law-cth-health-insurance-act-1973",
+   "target": "law-cth-health-insurance-section-3c-general-medical-services-botox-dysport-or-xeomin-inj",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Health Insurance (Section 3C General Medical Services – Botox, Dysport or Xeomin Injection) Determination 2020 (CTH)",
+    "url": "https://www.legislation.gov.au/F2020L00511/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Health Insurance Act 1973"
+   }
+  },
+  {
+   "source": "law-cth-health-insurance-act-1973",
+   "target": "law-cth-health-insurance-section-3c-general-medical-services-cleft-and-craniofacial-serv",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Health Insurance (Section 3C General Medical Services – Cleft and Craniofacial Services) Determination 2024 (CTH)",
+    "url": "https://www.legislation.gov.au/F2024L00110/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Health Insurance Act 1973"
+   }
+  },
+  {
+   "source": "law-cth-health-insurance-act-1973",
+   "target": "law-cth-health-insurance-section-3c-general-medical-services-extracorporeal-photopheresi",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Health Insurance (Section 3C General Medical Services – Extracorporeal Photopheresis for Chronic Graft Versus Host Disease) Determination 2022 (CTH)",
+    "url": "https://www.legislation.gov.au/F2022L00174/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Health Insurance Act 1973"
+   }
+  },
+  {
+   "source": "law-cth-health-insurance-act-1973",
+   "target": "law-cth-health-insurance-section-3c-general-medical-services-heart-health-assessment-no-",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Health Insurance (Section 3C General Medical Services – Heart Health Assessment No.2) Determination 2019 (CTH)",
+    "url": "https://www.legislation.gov.au/F2019L00361/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Health Insurance Act 1973"
+   }
+  },
+  {
+   "source": "law-cth-health-insurance-act-1973",
+   "target": "law-cth-health-insurance-section-3c-general-medical-services-other-medical-practitioner-",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Health Insurance (Section 3C General Medical Services – Other Medical Practitioner) Determination 2018 (CTH)",
+    "url": "https://www.legislation.gov.au/F2018L00874/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Health Insurance Act 1973"
+   }
+  },
+  {
+   "source": "law-cth-health-insurance-act-1973",
+   "target": "law-cth-health-insurance-section-3c-general-medical-services-telehealth-attendances-dete",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Health Insurance (Section 3C General Medical Services – Telehealth Attendances) Determination 2021 (CTH)",
+    "url": "https://www.legislation.gov.au/F2021L01805/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Health Insurance Act 1973"
+   }
+  },
+  {
+   "source": "law-cth-health-insurance-act-1973",
+   "target": "law-cth-health-insurance-section-3c-general-medical-services-transcatheter-aortic-valve-",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Health Insurance (Section 3C General Medical Services –Transcatheter Aortic Valve Implantation) Determination 2018 (CTH)",
+    "url": "https://www.legislation.gov.au/F2018L01670/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Health Insurance Act 1973"
+   }
+  },
+  {
+   "source": "law-cth-health-insurance-act-1973",
+   "target": "law-cth-health-insurance-section-3c-general-medical-services-artificial-bowel-sphincter-",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Health Insurance (Section 3C General Medical Services — Artificial Bowel Sphincter Services) Determination 2023 (CTH)",
+    "url": "https://www.legislation.gov.au/F2023L00660/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Health Insurance Act 1973"
+   }
+  },
+  {
+   "source": "law-cth-health-insurance-act-1973",
+   "target": "law-cth-health-insurance-section-3c-general-medical-services-transcatheter-mitral-valve-",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Health Insurance (Section 3C General Medical Services—Transcatheter Mitral Valve Repair) Determination 2021 (CTH)",
+    "url": "https://www.legislation.gov.au/F2021L00800/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Health Insurance Act 1973"
+   }
+  },
+  {
+   "source": "law-cth-health-insurance-act-1973",
+   "target": "law-cth-health-insurance-section-3c-midwife-and-nurse-practitioner-services-determinatio",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Health Insurance (Section 3C Midwife and Nurse Practitioner Services) Determination 2020 (CTH)",
+    "url": "https://www.legislation.gov.au/F2020L00732/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Health Insurance Act 1973"
+   }
+  },
+  {
+   "source": "law-cth-health-insurance-act-1973",
+   "target": "law-cth-health-insurance-section-3c-pathology-services-point-of-care-testing-services-de",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Health Insurance (Section 3C Pathology Services – Point-of-Care Testing Services) Determination 2024 (CTH)",
+    "url": "https://www.legislation.gov.au/F2024L01221/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Health Insurance Act 1973"
+   }
+  },
+  {
+   "source": "law-cth-health-insurance-act-1973",
+   "target": "law-cth-health-insurance-section-3c-pathology-17p-chromosomal-deletion-testing-determina",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Health Insurance (Section 3C Pathology –17p chromosomal deletion testing) Determination 2023 (CTH)",
+    "url": "https://www.legislation.gov.au/F2023L00741/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Health Insurance Act 1973"
+   }
+  },
+  {
+   "source": "law-cth-health-insurance-act-1973",
+   "target": "law-cth-health-insurance-subsection-3-5-general-practitioner-post-operative-treatment-di",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Health Insurance (Subsection 3(5) General Practitioner Post-Operative Treatment) Direction 2017 (CTH)",
+    "url": "https://www.legislation.gov.au/F2017L01377/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "of the Minister for Health, make this Direction under subsection 3(5) of the Health Insurance Act 1973"
+   }
+  },
+  {
+   "source": "law-cth-health-insurance-act-1973",
+   "target": "law-cth-health-insurance-regulations-2018",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Health Insurance Regulations 2018 (CTH)",
+    "url": "https://www.legislation.gov.au/F2018L01365/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Health Insurance Act 1973"
+   }
+  },
+  {
+   "source": "law-cth-national-occupational-respiratory-disease-registry-act-2023",
+   "target": "law-cth-national-occupational-respiratory-disease-registry-determination-2024",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "National Occupational Respiratory Disease Registry Determination 2024 (CTH)",
+    "url": "https://www.legislation.gov.au/F2024L00288/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the National Occupational Respiratory Disease Registry Act 2023"
+   }
+  },
+  {
+   "source": "law-cth-national-occupational-respiratory-disease-registry-act-2023",
+   "target": "law-cth-national-occupational-respiratory-disease-registry-rules-2024",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "National Occupational Respiratory Disease Registry Rules 2024 (CTH)",
+    "url": "https://www.legislation.gov.au/F2024L00148/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the National Occupational Respiratory Disease Registry Act 2023"
+   }
+  },
+  {
+   "source": "law-cth-national-health-security-act-2007",
+   "target": "law-cth-national-health-security-national-notifiable-disease-list-instrument-2018",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "National Health Security (National Notifiable Disease List) Instrument 2018 (CTH)",
+    "url": "https://www.legislation.gov.au/F2018L00450/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the National Health Security Act 2007"
+   }
+  },
+  {
+   "source": "law-cth-national-health-security-act-2007",
+   "target": "law-cth-national-health-security-responsible-bodies-determination-2008",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "National Health Security (Responsible Bodies) Determination 2008 (CTH)",
+    "url": "https://www.legislation.gov.au/F2008L00804/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the National Health Security Act 2007"
+   }
+  },
+  {
+   "source": "law-cth-national-health-security-act-2007",
+   "target": "law-cth-national-health-security-ssba-standards-determination-2023",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "National Health Security (SSBA Standards) Determination 2023 (CTH)",
+    "url": "https://www.legislation.gov.au/F2023L01218/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the National Health Security Act 2007"
+   }
+  }
+ ]
+}

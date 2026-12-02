@@ -9,11 +9,12 @@
    node's details beside it (below it on a phone), then the variations and adoption dates by jurisdiction. The graph
    is laid out once for each change and then rests: nothing moves on its own. */
 .rm { display: grid; grid-template-columns: minmax(0, 1fr); gap: 28px; }
-.rm-tools { display: grid; gap: 10px; margin-bottom: 12px; }
+.rm-tools { display: grid; grid-template-columns: minmax(0, 1fr); gap: 10px; margin-bottom: 12px; }
 .rm-tools .row { display: flex; flex-wrap: wrap; gap: 8px 14px; align-items: center; }
 .rm-tools .row > .lab { font-size: var(--step--1); color: var(--ink-3); }
 .rm-tools input[type="search"] { min-height: 36px; min-width: min(100%, 16rem); }
-.rm-tools select { min-height: 36px; }
+.rm-tools select { min-height: 36px; min-width: 0; max-width: 100%; }
+#f-map { flex: 1 1 12rem; max-width: 28rem; }
 .rm-tools .btn { min-height: 36px; padding: 0 12px; font-size: var(--step--1); }
 .rm-tools .key { display: inline-block; width: 10px; height: 10px; border-radius: 50%; }
 .rm-body { display: grid; grid-template-columns: minmax(0, 1fr) minmax(16rem, 22rem); gap: 14px; align-items: start; }
@@ -71,19 +72,19 @@ table.rm-adopt td { white-space: normal; min-width: 9rem; }
     <!--__NAV__-->
     <p class="kicker">ALICIA · Top down</p>
     <h1>Regulatory map <!--__BETA__--></h1>
-    <p class="lede">See how a principal law links to the instruments that sit within it, and how each state and territory adopts, varies and adds to a national code. The National Construction Code is the first map.</p>
+    <p class="lede">See how a principal law links to the instruments that sit within it, and how each state and territory adopts, varies and adds to it. Maps cover the National Construction Code and five areas of the register, from work health and safety to financial services.</p>
     <div class="meta-line" id="metaLine"></div>
   </header>
 
   <main class="rm">
-    <p class="notice"><strong>An early version.</strong> The map shows the structure the code itself describes, as read from its published data by AI-assisted desk research. It is a draft until a person has checked it. Choose a node to see what it is and how it links; choose a state or territory to see only its part.</p>
+    <p class="notice"><strong>An early version.</strong> Each map shows the structure read, by AI-assisted desk research, from the code’s published data or from the ALICIA register and the legislation it cites. It is a draft until a person has checked it. Choose a node to see what it is and how it links; choose a state or territory to see only its part.</p>
 
     <section class="block" aria-labelledby="h-map">
       <div class="block-head">
         <div class="title-row"><h2 id="h-map">How the parts fit together</h2><button type="button" class="info" data-for="mapHint" aria-describedby="mapHint" aria-label="About this map">i</button></div>
         <p class="sub" id="mapSub"></p>
       </div>
-      <p id="mapHint" hidden>Each dot is a law, part of the code, a state’s adoption or variations, or a standard the code calls up. Lines run from a part to the parts within it. Colour shows the jurisdiction; shape shows the kind of part.</p>
+      <p id="mapHint" hidden>Each dot is a law, an instrument made under a law, part of a code, a state’s adoption or variations, a standard a code calls up, or a requirement in the register. Lines run from a part to the parts within it. Colour shows the jurisdiction; shape shows the kind of part.</p>
       <div class="panel">
         <div class="rm-tools">
           <div class="row" id="mapRow"><label class="lab" for="f-map">Map</label><select id="f-map"></select></div>
@@ -104,25 +105,26 @@ table.rm-adopt td { white-space: normal; min-width: 9rem; }
         </div>
         <p class="source" id="mapSrc"></p>
         <details class="more"><summary>About this map</summary><p id="mapNote"></p>
-          <p>Choose a dot to see its details, and double-click it (or use “Show its links”) to open the parts linked to it. Drag a dot to move it; drag the background to move the map; scroll or use the buttons to zoom. Choosing a state or territory hides the others’ adoptions, variations and laws, and opens that jurisdiction’s adoptions and variations. Standards and other laws start hidden because there are many of them.</p>
-          <p>The map does not show councils’ rules, or rules a state sets outside the code (such as Queensland’s own development code or New South Wales’s BASIX), except where a state’s appendix to the code names them. A law that could not be matched to a state register has no register id yet.</p></details>
+          <p>Choose a dot to see its details, and double-click it (or use “Show its links”) to open the parts linked to it. Drag a dot to move it; drag the background to move the map; scroll or use the buttons to zoom. Choosing a state or territory hides the others’ adoptions, variations and laws, and opens that jurisdiction’s adoptions and variations. Standards, other laws, modern awards and register requirements start hidden because there are many of them.</p>
+          <p data-for-kind="code">The map does not show councils’ rules, or rules a state sets outside the code (such as Queensland’s own development code or New South Wales’s BASIX), except where a state’s appendix to the code names them. A law that could not be matched to a state register has no register id yet.</p>
+          <p data-for-kind="regime">The map starts from the laws the ALICIA register cites for this area, so a law the register does not yet cite is missing. Instruments come from each government’s legislation catalogue and are linked to an Act only where the instrument’s own text, in the Open Australian Legal Corpus, says it is made under that Act. Victorian, ACT and Northern Territory instruments are not in the corpus, so they are matched by name alone; Victorian and ACT text is not quoted.</p></details>
       </div>
     </section>
 
     <section class="block" aria-labelledby="h-var">
       <div class="block-head">
         <div class="title-row"><h2 id="h-var">How much each state and territory varies the code</h2><button type="button" class="info" data-for="varHint" aria-describedby="varHint" aria-label="About this table">i</button></div>
-        <p class="sub">Provisions varied, by volume. Darker cells vary more provisions. Choose a jurisdiction to see its part of the map.</p>
+        <p class="sub" id="varSub">Provisions varied, by volume. Darker cells vary more provisions. Choose a jurisdiction to see its part of the map.</p>
       </div>
       <p id="varHint" hidden>A provision is varied when a state or territory inserts, replaces or deletes it in its appendix to the code. Laws giving effect: the state laws that adopt the code. Other laws listed: the other legislation the state’s appendix says a builder must also meet.</p>
       <div class="panel">
         <div class="tscroll"><table class="rm-heat" id="heat"></table></div>
         <p class="source" id="varSrc"></p>
-        <details class="more"><summary>About these figures</summary><p>Each count is the number of provisions a jurisdiction’s variations insert, replace or delete in that volume, summed over the code’s areas. A count says how much of the code a state changes, not how much each change costs. A jurisdiction with no variations in the data shows 0. Variation counts are for the latest edition in the data.</p></details>
+        <details class="more"><summary>About these figures</summary><p id="varAbout">Each count is the number of provisions a jurisdiction’s variations insert, replace or delete in that volume, summed over the code’s areas. A count says how much of the code a state changes, not how much each change costs. A jurisdiction with no variations in the data shows 0. Variation counts are for the latest edition in the data.</p></details>
       </div>
     </section>
 
-    <section class="block" aria-labelledby="h-adopt">
+    <section class="block" aria-labelledby="h-adopt" id="adoptBlock">
       <div class="block-head">
         <div class="title-row"><h2 id="h-adopt">When each edition takes effect</h2></div>
         <p class="sub">Adoption dates and transition periods, as the code’s publisher lists them. Choose a jurisdiction to see its part of the map.</p>
@@ -156,6 +158,13 @@ table.rm-adopt td { white-space: normal; min-width: 9rem; }
   const jColour = (j) => (ST[j] ? `var(--s-${j})` : "var(--ink-3)");
   // What each kind of node is called, its shape and size, and whether it shows from the start.
   const TYPES = {
+    regime: { label: "Area of regulation", shape: "circle", r: 15, base: true },
+    "principal-law": { label: "Principal law", shape: "diamond", r: 8, base: true },
+    instrument: { label: "Instrument made under a law", shape: "square", r: 4 },
+    "code-of-practice": { label: "Code of practice", shape: "triangle", r: 4 },
+    "amending-law": { label: "Amending law", shape: "diamond", r: 4 },
+    award: { label: "Modern award", shape: "triangle", r: 3, toggle: "Modern awards" },
+    requirement: { label: "Requirement in the register", shape: "dot", r: 3, toggle: "Register requirements" },
     code: { label: "Code", shape: "circle", r: 15, base: true },
     edition: { label: "Edition", shape: "circle", r: 11, base: true },
     volume: { label: "Volume", shape: "circle", r: 8 },
@@ -178,9 +187,15 @@ table.rm-adopt td { white-space: normal; min-width: 9rem; }
     "varies-area": ["Varies", "Varied by"],
     "read-with": ["Other laws to meet", "Listed by"],
     references: ["Standards called up", "Called up by"],
+    "principal-law": ["Principal laws", "Principal law for"],
+    "made-under": ["Made under it", "Made under"],
+    "cited-with": ["Cited with it", "Cited with"],
+    "amended-by": ["Amended by", "Amends"],
+    imposes: ["Requirements it imposes", "Imposed by"],
+    covers: ["Other instruments in this area", "Part of"],
   };
   const WEIGHT = { varies: "provisions", "varies-area": "provisions", references: "clauses" };
-  const LEN = { contains: 55, references: 34, "read-with": 46, varies: 42, "varies-area": 70, edition: 90, "adopted-as": 80, "gives-effect-to": 50, "consolidated-into": 50 };
+  const LEN = { contains: 55, references: 34, "read-with": 46, varies: 42, "varies-area": 70, edition: 90, "adopted-as": 80, "gives-effect-to": 50, "consolidated-into": 50, "principal-law": 120, "made-under": 40, "cited-with": 45, "amended-by": 40, imposes: 34, covers: 110 };
 
   const state = { m: null, j: "", show: new Set(), expanded: new Set(), found: new Set(), sel: null, pos: new Map(), view: { x: 0, y: 0, k: 1 } };
   let M, N, ADJ;
@@ -194,7 +209,7 @@ table.rm-adopt td { white-space: normal; min-width: 9rem; }
     ADJ = new Map(M.nodes.map((n) => [n.id, []]));
     M.links.forEach((l) => { if (N.has(l.source) && N.has(l.target)) { ADJ.get(l.source).push({ l, o: l.target, out: true }); ADJ.get(l.target).push({ l, o: l.source, out: false }); } });
     state.m = i; state.sel = null; state.pos = new Map(); state.found = new Set();
-    state.expanded = new Set(M.nodes.filter((n) => n.type === "edition").map((n) => n.id));
+    state.expanded = new Set(M.nodes.filter((n) => n.type === "edition" || n.type === "regime").map((n) => n.id));
     const counts = {};
     M.nodes.forEach((n) => { counts[n.type] = (counts[n.type] || 0) + 1; });
     $("tChips").innerHTML = Object.entries(TYPES).filter(([k, t]) => t.toggle && counts[k]).map(([k, t]) => `<button type="button" class="chip" data-t="${k}" aria-pressed="${state.show.has(k)}">${esc(t.toggle)} <span class="num">${nf(counts[k])}</span></button>`).join("");
@@ -208,6 +223,9 @@ table.rm-adopt td { white-space: normal; min-width: 9rem; }
     $("qList").innerHTML = M.nodes.map((n) => `<option value="${esc(n.label)}">${esc(`${tOf(n).label}, ${jShort(n.jurisdiction)}`)}</option>`).join("");
     $("mapSub").textContent = `${M.title}: ${nf(M.nodes.length)} parts and ${nf(M.links.length)} links. Choose a jurisdiction, or choose a dot to see what it is.`;
     $("mapNote").textContent = M.note;
+    const kind = M.summary.kind || "code";
+    document.querySelectorAll("[data-for-kind]").forEach((el) => { el.hidden = el.dataset.forKind !== kind; });
+    $("legend").innerHTML = Object.entries(TYPES).filter(([k]) => counts[k]).map(([k, t]) => `<span><svg viewBox="-8 -8 16 16" aria-hidden="true">${shape({ type: k }, t.shape === "dot" ? 3 : 5.5, "")}</svg>${esc(t.label)}</span>`).join("") + `<span><svg viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5.5" style="fill:var(--ink-3)"/></svg>National, in grey</span>`;
     const srcs = new Map();
     M.nodes.forEach((n) => { if (n.source && n.source.url && !srcs.has(n.source.url)) srcs.set(n.source.url, n.source); });
     const file = `${DATA.repo || ""}${M.file}`;
@@ -311,7 +329,7 @@ table.rm-adopt td { white-space: normal; min-width: 9rem; }
     if (n.type === "variation-set") return n.label.replace(/ variations:/, ":");
     return n.label.length > 42 ? `${n.label.slice(0, 40)}…` : n.label;
   };
-  const MAJOR = new Set(["code", "edition", "volume", "adoption", "law"]);
+  const MAJOR = new Set(["code", "edition", "volume", "adoption", "law", "regime", "principal-law"]);
 
   let VIS = new Set();
   function update(keepView) {
@@ -322,7 +340,7 @@ table.rm-adopt td { white-space: normal; min-width: 9rem; }
     if (!keepView) fit();
     const byType = {};
     ids.forEach((id) => { const t = N.get(id).type; byType[t] = (byType[t] || 0) + 1; });
-    $("count").textContent = `Showing ${nf(ids.length)} of ${nf(M.nodes.length)} parts${state.j ? ` for ${ST[state.j]} and the national code` : ""}. ` + Object.entries(TYPES).filter(([k]) => byType[k]).map(([k, t]) => `${t.label}: ${nf(byType[k])}`).join("; ") + ".";
+    $("count").textContent = `Showing ${nf(ids.length)} of ${nf(M.nodes.length)} parts${state.j ? ` for ${ST[state.j]} and the national parts` : ""}. ` + Object.entries(TYPES).filter(([k]) => byType[k]).map(([k, t]) => `${t.label}: ${nf(byType[k])}`).join("; ") + ".";
     if (state.sel && !VIS.has(state.sel)) state.sel = null;
     side();
   }
@@ -408,7 +426,7 @@ table.rm-adopt td { white-space: normal; min-width: 9rem; }
   function setJ(j, quiet) {
     state.j = j;
     state.pos = new Map();
-    if (j) M.nodes.forEach((n) => { if (n.jurisdiction === j && (n.type === "adoption" || n.type === "variation-set")) state.expanded.add(n.id); });
+    if (j) M.nodes.forEach((n) => { if (n.jurisdiction === j && ["adoption", "variation-set", "principal-law"].includes(n.type)) state.expanded.add(n.id); });
     syncChips();
     if (!quiet) { update(); history.replaceState(null, "", j ? `#j=${j}` : location.pathname + location.search); }
   }
@@ -423,6 +441,9 @@ table.rm-adopt td { white-space: normal; min-width: 9rem; }
     const n = N.get(state.sel), t = tOf(n);
     const f = [];
     if (n.title && n.title !== n.label) f.push(["Title", esc(n.title)]);
+    if (n.what) f.push(["What it covers", esc(n.what)]);
+    if (n.consistency) f.push(["Across jurisdictions", esc(n.consistency)]);
+    if (n.matched === "title") f.push(["How it was linked", "By its name only: its text was not read"]);
     if (n.code) f.push(["Clause or part", esc(n.code)]);
     if (n.industry) f.push(["Buildings", esc(n.industry)]);
     if (n.adoption) f.push(["Adoption", esc(n.adoption)]);
@@ -433,7 +454,7 @@ table.rm-adopt td { white-space: normal; min-width: 9rem; }
     if (n.register_id) f.push(["Register id", n.url ? `<a href="${esc(n.url)}" target="_blank" rel="noopener">${esc(n.register_id)}</a>` : esc(n.register_id)]);
     else if (n.url) f.push(["Official text", `<a href="${esc(n.url)}" target="_blank" rel="noopener">${esc(n.url.replace(/^https?:\/\//, "").slice(0, 48))}</a>`]);
     if (n.alicia) f.push(["In the register", n.alicia.map((a) => `<a href="menu.html#${encodeURIComponent(a.id)}">${esc(a.title)}</a>`).join("<br>")]);
-    else if (["law", "other-law"].includes(n.type)) f.push(["In the register", n.register_id ? "No ALICIA item cites this law yet" : "Not matched to a state register yet"]);
+    else if (["law", "other-law", "principal-law", "instrument", "code-of-practice", "award"].includes(n.type)) f.push(["In the register", n.register_id ? "No ALICIA item cites this law yet" : "Not matched to a state register yet"]);
     if (n.source && n.source.url) f.push(["Source", `<a href="${esc(n.source.url)}" target="_blank" rel="noopener">${esc(n.source.publisher || "Source")}</a>`]);
     // The links, grouped by what they are, as buttons that move to the other end.
     const groups = new Map();
@@ -469,7 +490,21 @@ table.rm-adopt td { white-space: normal; min-width: 9rem; }
   function tables() {
     const S = M.summary;
     const heat = $("heat"), adopt = $("adopt");
+    const regime = S.kind === "regime";
+    $("adoptBlock").hidden = regime;
+    $("h-var").textContent = regime ? "What each jurisdiction has on this map" : "How much each state and territory varies the code";
+    $("varSub").textContent = regime ? "Principal laws, the instruments made under them and the register’s requirements, by jurisdiction. Choose a jurisdiction to see its part of the map." : "Provisions varied, by volume. Darker cells vary more provisions. Choose a jurisdiction to see its part of the map.";
+    $("varHint").textContent = regime ? "Principal laws: the Acts the register cites for this area. Instruments: regulations, rules and other instruments made under them. Codes of practice and modern awards are counted on their own. Requirements: the register’s requirements in this area." : "A provision is varied when a state or territory inserts, replaces or deletes it in its appendix to the code. Laws giving effect: the state laws that adopt the code. Other laws listed: the other legislation the state’s appendix says a builder must also meet.";
+    $("varAbout").textContent = regime ? "Each count is the number of parts of that kind on the map for the jurisdiction. A count shows how much of the area’s law is mapped, not how heavy it is: one regulation can hold more rules than ten notices. Counts depend on what the register cites so far and on what each catalogue lists." : "Each count is the number of provisions a jurisdiction’s variations insert, replace or delete in that volume, summed over the code’s areas. A count says how much of the code a state changes, not how much each change costs. A jurisdiction with no variations in the data shows 0. Variation counts are for the latest edition in the data.";
     if (!S.rows.length) { heat.innerHTML = adopt.innerHTML = ""; return; }
+    if (regime) {
+      const cols = [["principal", "Principal laws"], ["instruments", "Instruments"], ["codes", "Codes of practice"], ["awards", "Modern awards"], ["requirements", "Register requirements"]].filter(([k]) => S.rows.some((r) => r[k]));
+      const mx = Object.fromEntries(cols.map(([k]) => [k, Math.max(1, ...S.rows.map((r) => r[k] || 0))]));
+      heat.innerHTML = `<thead><tr><th class="row" scope="col">Jurisdiction</th>${cols.map(([, l]) => `<th scope="col">${esc(l)}</th>`).join("")}</tr></thead><tbody>`
+        + S.rows.map((r) => `<tr><th class="row" scope="row">${ST[r.j] ? `<button type="button" class="lnk" data-j="${r.j}">${esc(ST[r.j])}</button>` : esc(r.j === "CTH" ? "Commonwealth" : r.j)}</th>${cols.map(([k]) => `<td style="background:${heatColor(r[k] || 0, mx[k], "seq")}">${nf(r[k] || 0)}</td>`).join("")}</tr>`).join("") + "</tbody>";
+      heat.querySelectorAll("[data-j]").forEach((b) => b.addEventListener("click", () => { setJ(b.dataset.j); $("h-map").scrollIntoView({ block: "start" }); }));
+      return;
+    }
     const vols = S.volumes;
     const max = Math.max(1, ...S.rows.flatMap((r) => vols.map((v) => r.byVolume[v.id] || 0)));
     const maxT = Math.max(1, ...S.rows.map((r) => r.provisions));
@@ -482,8 +517,6 @@ table.rm-adopt td { white-space: normal; min-width: 9rem; }
     adopt.querySelectorAll("[data-j]").forEach((b) => b.addEventListener("click", () => { setJ(b.dataset.j); $("h-map").scrollIntoView({ block: "start" }); }));
   }
 
-  // Legend: colour by jurisdiction is on the chips; shapes by kind of part here.
-  $("legend").innerHTML = Object.entries(TYPES).map(([k, t]) => `<span><svg viewBox="-8 -8 16 16" aria-hidden="true">${shape({ type: k }, t.shape === "dot" ? 3 : 5.5, "")}</svg>${esc(t.label)}</span>`).join("") + `<span><svg viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5.5" style="fill:var(--ink-3)"/></svg>National, in grey</span>`;
 
   // Pointer: drag a node to move it (it stays where it is put), drag the background to pan, wheel to zoom, click to
   // select, double-click to open or close.
