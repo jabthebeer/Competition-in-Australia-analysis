@@ -6,7 +6,7 @@ This note shows how the requirements that councils make for businesses differ be
 
 ## What the register holds
 
-The register holds 43 council requirements in 8 families for 11 of the 18 councils. Each family was searched for in all 18 councils. The register also holds 3 City of Melbourne permits, which wait for the Victorian batch and are not counted here.
+The register holds 46 council requirements in 8 families for 11 of the 18 councils. 3 of them, for Perth, Busselton and Victoria Plains, came from the WA pilot below. Each family was searched for in all 18 councils. The register also holds 3 City of Melbourne permits, which wait for the Victorian batch and are not counted here.
 
 The table is `data/processed/legislation/council_variation.csv`, with one row for each family and council. A summary for each family is in `council_variation_summary.csv`. Both are written by `alicia/scripts/council_variation.py`, which also checks that the families are drafted consistently.
 
@@ -16,9 +16,9 @@ The table is `data/processed/legislation/council_variation.csv`, with one row fo
 | Filming | 5 | 0 | 2 | 4 | 1 | 6 |
 | Outdoor dining | 8 | 2 | 2 | 0 | 1 | 5 |
 | Street trading and stalls | 8 | 0 | 3 | 0 | 0 | 7 |
-| Markets | 2 | 1 | 0 | 0 | 8 | 7 |
-| Advertising signs | 6 | 0 | 0 | 0 | 5 | 7 |
-| Temporary events | 4 | 0 | 0 | 1 | 6 | 7 |
+| Markets | 3 | 1 | 0 | 0 | 7 | 7 |
+| Advertising signs | 7 | 0 | 0 | 0 | 4 | 7 |
+| Temporary events | 5 | 0 | 0 | 1 | 5 | 7 |
 | Caravan parks | 2 | 0 | 6 | 2 | 1 | 7 |
 
 "Laws could not be read" covers 7 councils:
@@ -65,28 +65,28 @@ On 28 November 2026 the owner chose to pilot full coverage in one state (decisio
 
 | Family | Councils with it | Laws read, none found | Clause found, not yet filed | No local law found |
 |---|---|---|---|---|
-| Busking | 61 | 56 | 0 | 20 |
-| Filming | 12 | 105 | 0 | 20 |
-| Outdoor dining | 24 | 93 | 0 | 20 |
-| Street trading and stalls | 103 | 9 | 5 | 20 |
-| Markets | 23 | 89 | 5 | 20 |
-| Advertising signs | 106 | 9 | 2 | 20 |
-| Temporary events | 96 | 19 | 2 | 20 |
+| Busking | 62 | 59 | 0 | 16 |
+| Filming | 12 | 109 | 0 | 16 |
+| Outdoor dining | 26 | 95 | 0 | 16 |
+| Street trading and stalls | 110 | 11 | 0 | 16 |
+| Markets | 29 | 92 | 0 | 16 |
+| Advertising signs | 109 | 12 | 0 | 16 |
+| Temporary events | 99 | 22 | 0 | 16 |
 
 Caravan parks are licensed under a state Act in WA, so no council has that family. The table covers all 137 WA councils.
 
 **What the whole state shows that the sample could not:**
 - **Most WA councils need the same 3 approvals.** 7 to 8 in every 10 councils need a permit or licence to trade in a public place, to put up an advertising sign, and to hold a function on council property. These come from 2 model local laws that most councils copied: one on activities in thoroughfares and public places, and one on council property.
-- **Busking, dining, markets and filming are less common.** Busking permits are found in 61 councils, outdoor dining in 24, markets in 23 and filming in 12.
+- **Busking, dining, markets and filming are less common.** Busking permits are found in 62 councils, outdoor dining in 26, markets in 29 and filming in 12.
 - **No size threshold in WA.** Every WA event clause found applies to any function on council property, whatever its size. In Queensland the threshold runs from 50 to 2,000 people.
-- **Many councils adopt another council's law.** 34 laws were adopted from another council with changes, mostly from the Shires of Kojonup, Exmouth and Moora. 71 requirements rest on such a law.
-- **Wording differs, not substance.** 359 requirements say "permit" and 55 say "licence" for the same kind of approval.
+- **Many councils adopt another council's law.** 34 laws in force were adopted from another council with changes, mostly from the Shires of Kojonup, Exmouth and Moora. 75 requirements rest on such a law.
+- **Wording differs, not substance.** 372 requirements say "permit" and 64 say "licence" for the same kind of approval.
 
 **Limits of the WA count:**
-- **As made.** Every WA requirement quotes the law as made. 176 of the 414 new requirements rest on a law that was amended later, and the amendments were not read.
-- **In force.** A law is taken as in force when no later Gazette names it in a repeal clause. A repeal worded another way would be missed.
-- **Pattern search.** Clauses were found by pattern. All 1,121 quotes in the new requirements were found word for word in their Gazettes. A check of 30 drafts by hand found 2 problems, both fixed: a sign clause matched as filming, and a quote that was not part of the requirement.
-- **No local law found.** For 20 councils, no local law on these topics was found since 1996. Some of them may still rely on by-laws made before 1996, or their notices may have used headings the parser missed.
+- **As made, amendments read.** Every WA requirement quotes the law as made. 187 of the 436 new requirements rest on a law that was amended later. Those amendments were read on 2 December 2026 (E-11). In 46 requirements they change the wording of the quoted clause in places; none removes the need for the permit or licence. Each requirement's note says which applies.
+- **In force.** A law is taken as in force when no later Gazette names it in a repeal clause. A repeal worded another way would be missed. A check against the websites of 25 councils chosen at random found one miss: Capel's 2001 thoroughfares law, repealed in 2016, had a title broken across 2 lines. The parser was fixed, and the requirement now quotes the 2016 law. No other requirement rests on a repealed law. Of the 35 laws checked, 26 were listed on the council's site by name and 3 under a shorter name. 4 sites list no local laws a script can read, 4 were not found at the expected address, and Meekatharra's could not be confirmed either way.
+- **Pattern search.** Clauses were found by pattern. All 1,161 quotes in the new requirements were found word for word in their Gazettes. A check of 30 drafts by hand found 2 problems, both fixed: a sign clause matched as filming, and a quote that was not part of the requirement. On 2 December 2026 the 10 drafts held back for their quotes were fixed and filed, with 4 market licence clauses that the drafting step had skipped by mistake.
+- **No local law found.** For 16 councils, no local law on these topics was found since 1996. A second look on 2 December 2026 found laws for 4 of the first 20: Belmont, Cockburn and Murray publish consolidated laws under headings the parser missed, and a partial repeal in Narrogin had been read as a full one. Both faults were fixed, and 8 requirements were added. The other 16 are mostly small shires. Some may still rely on by-laws made before 1996.
 
 ## What this means for decision D4
 

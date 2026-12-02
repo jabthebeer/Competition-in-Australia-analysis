@@ -42,11 +42,8 @@ Queensland was the other option. Its local laws database refuses automated searc
 ## Progress
 
 - **E-8 to E-10 done 28 Nov 2026 (E-368).** All 6,968 Gazettes from 1996 to 2026 read. 4,279 local laws listed for 134 councils, 328 taken as in force, and 811 permit clauses found in 109 councils. 414 requirements filed, all medium confidence. Results in [`council_variation.md`](council_variation.md).
-- **E-11 still to do:**
-  - check a sample against the councils' own consolidated copies, where their websites can be reached;
-  - read the amendments behind 176 requirements;
-  - look again at the 20 councils with no local law found, and the 10 drafts held back.
+- **E-11 done 2 Dec 2026 (E-369).** The amendments behind 187 requirements were read: none removes a permit, and 46 change the quoted wording in places. A check of 25 councils' own websites found one law that had been repealed (Capel, 2001), which is fixed. Laws were found for 4 of the 20 councils first listed as having none. 22 more requirements were filed, so WA has 436 from the pilot and the register 482 local requirements. The pilot is complete.
 
 ## Decision numbers
 
-E-367 records D4 and this plan. Batches E-8 to E-11 take E-368 to E-371.
+E-367 records D4 and this plan. Batches E-8 to E-11 took E-368 and E-369; E-370 and E-371 are not used.
