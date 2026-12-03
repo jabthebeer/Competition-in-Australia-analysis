@@ -72,6 +72,10 @@ This is a rough guide only, from the Winton and Toowoomba schedules. A council t
 | Q3 | Add each approval's fee from the council's fee register, as a later step? | Yes, after Q-5. Fees change each year, so each would carry its date |
 | Q4 | Widen WA to the same scope (Q-6)? | Yes. The text is already cached, so it is cheap |
 
+## Progress
+
+- **Q-1 done 2 Dec 2026 (E-374).** 1,241 local laws and subordinate local laws listed for 59 of the 77 councils, in `data/processed/legislation/qld_local_laws.csv`. 57 councils have a Local Law No. 1 (Administration) on the state model. 18 councils are left for Q-4: 6 sites refuse automated requests, 3 were not found and 9 link no local law the crawl could find.
+
 ## Decision numbers
 
 E-372 records D5 and this plan, and E-373 the Sydney fix. Steps Q-1 to Q-6 take E-374 to E-379.
