@@ -1,0 +1,97 @@
+{
+  "id": "wa-synergy-small-customer-franchise",
+  "kind": "setting",
+  "family": null,
+  "title": "Synergy's monopoly on small electricity customers (Western Australia)",
+  "jurisdiction": "WA",
+  "summary": "The Electricity Corporations Act 2005 (WA) s 54 bars Western Power from carrying electricity to prescribed customers for any retailer other than Synergy; the 2023 order prescribes residential customers and those using less than 50 MWh a year on the South West Interconnected System.",
+  "instruments": [
+    {
+      "title": "Electricity Corporations Act 2005 (WA)",
+      "register_url": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/RedirectURL?OpenAgent&query=mrdoc_48278.docx",
+      "register_id": "law_a9387",
+      "role": "principal",
+      "provisions": "s 54(2)-(5)"
+    }
+  ],
+  "dates": {
+    "announced": {
+      "date": null,
+      "source": null
+    },
+    "assent_or_made": {
+      "date": null,
+      "source": null
+    },
+    "commenced": []
+  },
+  "direction": "weakening",
+  "direction_rationale": "A legal retail monopoly for households and small businesses on WA's main grid.",
+  "direction_sources": [
+    "https://www.legislation.wa.gov.au/legislation/statutes.nsf/RedirectURL?OpenAgent&query=mrdoc_48278.docx"
+  ],
+  "channels": [
+    "barriers",
+    "consumer-choice",
+    "prices-market-share"
+  ],
+  "industries": [
+    {
+      "anzsic": "2640",
+      "name": "On Selling Electricity and Electricity Market Operation",
+      "exposure": "direct"
+    }
+  ],
+  "comparison": null,
+  "confounders": [],
+  "price_series": null,
+  "notes": "Pairs with wa-synergy-regulated-tariffs (batch 3), which records the tariffs Synergy charges.",
+  "verified": {
+    "dates": false,
+    "notes": "An existing setting: no dates. The provision is read from the current law's text."
+  },
+  "review": {
+    "status": "draft",
+    "by": null,
+    "on": null,
+    "notes": "Drafted by AI-assisted desk research on 4 December 2026 (phase 6 of the levers re-evaluation, batch 4) from the law quoted. Not yet checked: verify the description, industries and assessment before use."
+  },
+  "assessment": {
+    "summary": "In Perth and the south-west, only Synergy may sell electricity to households and to businesses using less than 50 MWh a year, because the network may not carry electricity to them for any other retailer. A legal retail monopoly for small customers; together with Synergy's regulated tariffs, it rules out retail competition for them.",
+    "marks": [
+      {
+        "driver": "entry-exit",
+        "mark": -2,
+        "reason": "No retailer other than Synergy may serve households and small businesses on the main grid."
+      },
+      {
+        "driver": "competition",
+        "mark": -2,
+        "reason": "Small customers have no choice of retailer."
+      },
+      {
+        "driver": "prices-taxes",
+        "mark": -1,
+        "reason": "Without rivals, small customers' prices are set by the Government's tariffs."
+      }
+    ],
+    "main_driver": "entry-exit",
+    "reach": "sector",
+    "confidence": "high",
+    "confidence_note": "The bar on other retailers and the 50 MWh threshold are quoted from the current Act and order.",
+    "evidence": [
+      "https://www.legislation.wa.gov.au/legislation/statutes.nsf/RedirectURL?OpenAgent&query=mrdoc_48278.docx"
+    ],
+    "framework": "1.0",
+    "assessed_on": "2026-12-04"
+  },
+  "responsible": [
+    {
+      "body": "wa-deed",
+      "role": "policy",
+      "source": "https://www.wa.gov.au/government/wa-domestic-gas-policy",
+      "note": "The Department of Energy and Economic Diversification leads energy policy."
+    }
+  ],
+  "history": []
+}

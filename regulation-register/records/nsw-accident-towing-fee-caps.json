@@ -1,0 +1,85 @@
+{
+  "id": "nsw-accident-towing-fee-caps",
+  "kind": "setting",
+  "family": null,
+  "title": "Maximum fees for accident towing (New South Wales)",
+  "jurisdiction": "NSW",
+  "summary": "The Tow Truck Industry Regulation 2020 (NSW) sets maximum fees for accident towing work, and the Tow Truck Industry Act 1998 (NSW) bars licensees from charging fees that contravene the regulations.",
+  "instruments": [
+    {
+      "title": "Tow Truck Industry Regulation 2020 (NSW)",
+      "register_url": "https://legislation.nsw.gov.au/view/whole/html/inforce/2024-05-31/sl-2020-0288",
+      "register_id": "sl-2020-0288",
+      "role": "principal",
+      "provisions": "cll 44-47"
+    }
+  ],
+  "dates": {
+    "announced": {
+      "date": null,
+      "source": null
+    },
+    "assent_or_made": {
+      "date": null,
+      "source": null
+    },
+    "commenced": []
+  },
+  "direction": "mixed",
+  "direction_rationale": "A cap on towing fees where the vehicle's owner does not choose the operator; it guards against overcharging but fixes prices.",
+  "direction_sources": [
+    "https://legislation.nsw.gov.au/view/whole/html/inforce/2024-05-31/sl-2020-0288"
+  ],
+  "channels": [
+    "prices-market-share"
+  ],
+  "industries": [
+    {
+      "anzsic": "4610",
+      "name": "Road Freight Transport",
+      "exposure": "direct"
+    }
+  ],
+  "comparison": null,
+  "confounders": [],
+  "price_series": null,
+  "notes": null,
+  "verified": {
+    "dates": false,
+    "notes": "An existing setting: no dates. The provision is read from the current law's text."
+  },
+  "review": {
+    "status": "draft",
+    "by": null,
+    "on": null,
+    "notes": "Drafted by AI-assisted desk research on 4 December 2026 (phase 6 of the levers re-evaluation, batch 4) from the law quoted. Not yet checked: verify the description, industries and assessment before use."
+  },
+  "assessment": {
+    "summary": "New South Wales caps what tow truck operators may charge for towing a vehicle after an accident. The owner of the vehicle does not choose the operator and cannot compare prices, so a cap guards against overcharging, but it also stops operators setting their own prices.",
+    "marks": [
+      {
+        "driver": "prices-taxes",
+        "mark": -1,
+        "reason": "Caps what towing operators may charge, in place of prices they set."
+      }
+    ],
+    "main_driver": "prices-taxes",
+    "reach": "narrow",
+    "confidence": "high",
+    "confidence_note": "The cap and the duty to keep to it are quoted from the law. Whether the capped fees sit above or below cost is not assessed.",
+    "evidence": [
+      "https://legislation.nsw.gov.au/view/whole/html/inforce/2024-05-31/sl-2020-0288"
+    ],
+    "framework": "1.0",
+    "assessed_on": "2026-12-04"
+  },
+  "responsible": [
+    {
+      "body": "nsw-dcs",
+      "role": "administers",
+      "source": "https://legislation.nsw.gov.au/view/whole/html/inforce/2024-08-20/act-1998-111",
+      "note": "The Act's definition of 'Department' names the Department of Customer Service (corpus copy of August 2024)."
+    }
+  ],
+  "history": []
+}

@@ -1,0 +1,85 @@
+{
+  "id": "qld-towing-fee-caps",
+  "kind": "setting",
+  "family": null,
+  "title": "Regulated towing charges (Queensland)",
+  "jurisdiction": "QLD",
+  "summary": "The Tow Truck Regulation 2024 (Qld) limits the charges for incident, seizure and private property towing in regulated areas, and caps the towing charge at the amounts in schedule 2.",
+  "instruments": [
+    {
+      "title": "Tow Truck Regulation 2024 (Qld)",
+      "register_url": "https://www.legislation.qld.gov.au/view/whole/html/inforce/current/sl-2024-0134",
+      "register_id": "sl-2024-0134",
+      "role": "principal",
+      "provisions": "ss 69-75, sch 2"
+    }
+  ],
+  "dates": {
+    "announced": {
+      "date": null,
+      "source": null
+    },
+    "assent_or_made": {
+      "date": null,
+      "source": null
+    },
+    "commenced": []
+  },
+  "direction": "mixed",
+  "direction_rationale": "A cap on towing fees where the vehicle's owner does not choose the operator; it guards against overcharging but fixes prices.",
+  "direction_sources": [
+    "https://www.legislation.qld.gov.au/view/whole/html/inforce/current/sl-2024-0134"
+  ],
+  "channels": [
+    "prices-market-share"
+  ],
+  "industries": [
+    {
+      "anzsic": "4610",
+      "name": "Road Freight Transport",
+      "exposure": "direct"
+    }
+  ],
+  "comparison": null,
+  "confounders": [],
+  "price_series": null,
+  "notes": null,
+  "verified": {
+    "dates": false,
+    "notes": "An existing setting: no dates. The provision is read from the current law's text."
+  },
+  "review": {
+    "status": "draft",
+    "by": null,
+    "on": null,
+    "notes": "Drafted by AI-assisted desk research on 4 December 2026 (phase 6 of the levers re-evaluation, batch 4) from the law quoted. Not yet checked: verify the description, industries and assessment before use."
+  },
+  "assessment": {
+    "summary": "Queensland caps what tow truck operators may charge for towing after an incident or from private property without the owner's request. The owner of the vehicle does not choose the operator and cannot compare prices, so a cap guards against overcharging, but it also stops operators setting their own prices.",
+    "marks": [
+      {
+        "driver": "prices-taxes",
+        "mark": -1,
+        "reason": "Caps what towing operators may charge, in place of prices they set."
+      }
+    ],
+    "main_driver": "prices-taxes",
+    "reach": "narrow",
+    "confidence": "high",
+    "confidence_note": "The cap and the duty to keep to it are quoted from the law. Whether the capped fees sit above or below cost is not assessed.",
+    "evidence": [
+      "https://www.legislation.qld.gov.au/view/whole/html/inforce/current/sl-2024-0134"
+    ],
+    "framework": "1.0",
+    "assessed_on": "2026-12-04"
+  },
+  "responsible": [
+    {
+      "body": "qld-tmr",
+      "role": "administers",
+      "source": "https://www.qld.gov.au/__data/assets/pdf_file/0023/908411/administrative-arrangements-order-no.-1-2026.pdf",
+      "note": null
+    }
+  ],
+  "history": []
+}

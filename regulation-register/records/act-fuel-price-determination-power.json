@@ -1,0 +1,90 @@
+{
+  "id": "act-fuel-price-determination-power",
+  "kind": "setting",
+  "family": null,
+  "title": "Power to determine maximum fuel prices (ACT)",
+  "jurisdiction": "ACT",
+  "summary": "The Fair Trading (Fuel Prices) Act 1993 (ACT) lets the Minister determine maximum base wholesale prices, retail prices and retail margins for a specified fuel (s 4), and makes selling above them an offence (s 5).",
+  "instruments": [
+    {
+      "title": "Fair Trading (Fuel Prices) Act 1993 (ACT)",
+      "register_url": "https://www.legislation.act.gov.au/DownloadFile/a/1993-40/current/PDF/1993-40.PDF",
+      "register_id": "A1993-40",
+      "role": "principal",
+      "provisions": "ss 4, 5"
+    }
+  ],
+  "dates": {
+    "announced": {
+      "date": null,
+      "source": null
+    },
+    "assent_or_made": {
+      "date": null,
+      "source": null
+    },
+    "commenced": []
+  },
+  "direction": "weakening",
+  "direction_rationale": "A reserve power to fix maximum fuel prices.",
+  "direction_sources": [
+    "https://www.legislation.act.gov.au/DownloadFile/a/1993-40/current/PDF/1993-40.PDF"
+  ],
+  "channels": [
+    "prices-market-share"
+  ],
+  "industries": [
+    {
+      "anzsic": "4000",
+      "name": "Fuel Retailing",
+      "exposure": "direct"
+    },
+    {
+      "anzsic": "3321",
+      "name": "Petroleum Product Wholesaling",
+      "exposure": "direct"
+    }
+  ],
+  "comparison": null,
+  "confounders": [],
+  "price_series": null,
+  "notes": null,
+  "verified": {
+    "dates": false,
+    "notes": "An existing setting: no dates. The provisions are read from the current republication (R9, 16 May 2026)."
+  },
+  "review": {
+    "status": "draft",
+    "by": null,
+    "on": null,
+    "notes": "Drafted by AI-assisted desk research on 4 December 2026 (phase 6 of the levers re-evaluation, batch 4) from the law quoted. Not yet checked: verify the description, industries and assessment before use."
+  },
+  "assessment": {
+    "summary": "The ACT Minister may determine maximum wholesale and retail fuel prices and margins, and selling above a determined maximum is an offence. A reserve power over fuel prices.",
+    "marks": [
+      {
+        "driver": "prices-taxes",
+        "mark": -1,
+        "reason": "A standing power to fix maximum prices, with an offence for charging more once it is used."
+      }
+    ],
+    "main_driver": "prices-taxes",
+    "reach": "narrow",
+    "confidence": "low",
+    "confidence_note": "The power and the offence are read from the law. Whether any price is fixed under it today was not checked; if none is, its effect is only the possibility of use.",
+    "evidence": [
+      "https://www.legislation.act.gov.au/DownloadFile/a/1993-40/current/PDF/1993-40.PDF"
+    ],
+    "framework": "1.0",
+    "assessed_on": "2026-12-04"
+  },
+  "responsible": [
+    {
+      "body": "act-cmtedd",
+      "role": "administers",
+      "source": "https://www.legislation.act.gov.au/ni/2026-407/",
+      "note": "Fair trading sits with Access Canberra in this directorate; not re-checked against the 2026 arrangements."
+    }
+  ],
+  "history": []
+}
