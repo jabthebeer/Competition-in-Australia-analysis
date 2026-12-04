@@ -37,7 +37,7 @@ In a steady state every entrant pays the start-up hours once, so this is the fra
 | Kind | Requirements | Costed | Task costed | Hours to start | Hours each year | Basis |
 |---|---:|---:|---|---|---|---|
 | Register | 136 | 128 | Register, then keep the details up to date | 1 (0.5 to 3) | 0.5 (0.25 to 1) | Assumed: most registrations are a short online form; updating details is occasional. |
-| Hold a licence, permit or accreditation | 976 | 433 | Apply for the licence, then renew it | 4 (2 to 8) | 1 (0.5 to 2) | Assumed, as for the licence costs (E-175): an application means gathering identity, qualification and insurance documents and completing the form; a renewal, taken as yearly, is mostly an online payment. |
+| Hold a licence, permit or accreditation | 978 | 435 | Apply for the licence, then renew it | 4 (2 to 8) | 1 (0.5 to 2) | Assumed, as for the licence costs (E-175): an application means gathering identity, qualification and insurance documents and completing the form; a renewal, taken as yearly, is mostly an online payment. |
 | Get an approval for premises, a project or a product | 356 | 47 | Prepare and lodge an application for approval | 0 (0 to 0) | 10 (4 to 40) | Assumed: an approval is sought for each project, premises or product, so it is counted as one application a year for each business bound. Plans, reports and fees paid to consultants are not counted. |
 | Notify a regulator | 22 | 9 | Notify the regulator | 0 (0 to 0) | 0.5 (0.25 to 2) | Assumed: one notice a year, mostly a short form. |
 | Pay a tax, levy or fee | 90 | 69 | Work out and pay the tax, levy or fee (the time, not the amount) | 0 (0 to 0) | 4 (1 to 12) | Assumed: from one yearly payment to a monthly or quarterly return. The amount paid is a transfer to government and is left out (Regulatory Burden Measurement Framework, p. 4). |
@@ -231,7 +231,7 @@ The laws behind the 40 largest exact costs (as ranked on 29 November 2026) were 
 
 ## Totals
 
-Of 1,988 requirements, 998 are costed: 389 exactly and 609 as upper bounds. 175 are not counted because their upper bound covers a quarter or more of their jurisdiction's businesses, and 815 are councils' rules or of kind other.
+Of 1,990 requirements, 1,000 are costed: 389 exactly and 611 as upper bounds. 175 are not counted because their upper bound covers a quarter or more of their jurisdiction's businesses, and 815 are councils' rules or of kind other.
 
 | | Low | Central | High |
 |---|---|---|---|
@@ -283,25 +283,25 @@ The total is a sum of assumed paperwork time, not an estimate of the burden of r
 | Requirement | Hours from | Businesses bound | Working (central) | Upper bound? |
 |---|---|---|---|---|
 | `act-gas-reticulation-authorisation`: Hold a utility licence | kind | 0 (every business) | 4 hours × $91.54 × 0 new businesses a year + 1 hour × $91.54 × 0 businesses = $0 | up to: it binds only the businesses doing some activity, and the whole industry is counted |
-| `cth-airport-ownership-limits`: Keep airline and foreign ownership within the Airports Act limits | kind | 850 (every business) | 8 hours × $91.54 × 850 businesses = $620,000 | up to: it binds only the businesses doing some activity, and the whole industry is counted |
-| `cth-award-ma000055`: Employ staff under the Cement, Lime and Quarrying Award 2020 | kind | 676 (employing businesses) | 8 hours × $91.54 × 676 businesses = $500,000 | no |
-| `cth-award-ma000071`: Employ staff under the Timber Industry Award 2020 | kind | 1,874 (employing businesses) | 8 hours × $91.54 × 1,874 businesses = $1.4 million | no |
-| `cth-award-ma000076`: Employ staff under the Educational Services (Schools) General Staff Award 2020 | kind | 2,679 (employing businesses) | 8 hours × $91.54 × 2,679 businesses = $2 million | no |
-| `cth-electricity-retail-code`: Follow the Electricity Retail Code's rules on advertising prices | kind | 295 (every business) | 8 hours × $91.54 × 295 businesses = $220,000 | up to: it binds only the businesses doing some activity, and the whole industry is counted |
-| `cth-imported-food-standards`: Import only food that meets Australian food standards | kind | 10,039 (every business) | 8 hours × $91.54 × 10,039 businesses = $7.4 million | up to: it binds only the businesses doing some activity, and the whole industry is counted |
-| `cth-labour-hire-protected-rate`: Pay labour hire workers at least the host's rate when an order applies | kind | 22,869 (every business) | 8 hours × $91.54 × 22,869 businesses = $17 million | up to: it binds only the businesses doing some activity, and the whole industry is counted |
-| `cth-multi-employer-bargaining`: Bargain for a multi-enterprise agreement when an authorisation covers the employer | kind | 256,164 (every business) | 8 hours × $91.54 × 256,164 businesses = $190 million | up to: it binds only the businesses doing some activity, and the whole industry is counted |
-| `cth-phi-community-rating`: Follow community rating in private health insurance | kind | 114 (every business) | 8 hours × $91.54 × 114 businesses = $83,000 | no |
-| `nsw-energy-retailer-authorisation`: Hold a retailer authorisation to sell electricity or gas | kind | 131 (every business) | 4 hours × $91.54 × 22 new businesses a year + 1 hour × $91.54 × 131 businesses = $20,000 | up to: it binds only the businesses doing some activity, and the whole industry is counted |
-| `nsw-stock-route-travel-permit`: Walk or graze stock on public roads only under authority | kind | 31,838 (every business) | 4 hours × $91.54 × 2,104 new businesses a year + 1 hour × $91.54 × 31,838 businesses = $3.7 million | up to: it binds only the businesses doing some activity, and the whole industry is counted |
-| `nt-rail-operator-accreditation`: Be an accredited rail transport operator | kind | 0 (every business) | 4 hours × $91.54 × 0 new businesses a year + 1 hour × $91.54 × 0 businesses = $0 | no |
-| `qld-exclusive-wagering-licence`: Conduct race or sports wagering only under UBET's exclusive licences | kind | 94 (every business) | 4 hours × $91.54 × 10 new businesses a year + 1 hour × $91.54 × 94 businesses = $12,000 | up to: it binds only the businesses doing some activity, and the whole industry is counted |
-| `tas-emergency-services-insurance-contribution`: Pay the fire service contribution on insurance premiums | tasks | 6 (every business) | 12 hours × $91.54 × 6 businesses = $6,600 | up to: it binds only the businesses doing some activity, and the whole industry is counted |
-| `tas-long-service-leave`: Give employees long service leave | kind | 17,131 (employing businesses) | 8 hours × $91.54 × 17,131 businesses = $13 million | no |
-| `tas-racecourse-licence`: Hold race meetings only on a registered racecourse | kind | 0 (every business) | 1 hour × $91.54 × 0 new businesses a year + 0.5 hours × $91.54 × 0 businesses = $0 | no |
-| `wa-land-surveyor-registration`: Hold a surveyor's licence | kind | 751 (every business) | 4 hours × $91.54 × 93 new businesses a year + 1 hour × $91.54 × 751 businesses = $100,000 | up to: it binds only the businesses doing some activity, and the whole industry is counted |
-| `wa-pipeline-licence`: Hold a pipeline licence | kind | 9 (every business) | 4 hours × $91.54 × 0 new businesses a year + 1 hour × $91.54 × 9 businesses = $820 | no |
-| `wa-recreation-area-commercial-permit`: Carry on business on conservation land only with authority | kind | 813 (every business) | 4 hours × $91.54 × 128 new businesses a year + 1 hour × $91.54 × 813 businesses = $120,000 | up to: it binds only the businesses doing some activity, and the whole industry is counted |
+| `cth-air-operator-certificate`: Hold an air operator's certificate (AOC) | kind | 1,470 (every business) | 4 hours × $91.54 × 178 new businesses a year + 1 hour × $91.54 × 1,470 businesses = $200,000 | up to: it binds only the businesses doing some activity, and the whole industry is counted |
+| `cth-award-ma000054`: Employ staff under the Asphalt Industry Award 2020 | kind | 79 (employing businesses) | 8 hours × $91.54 × 79 businesses = $58,000 | no |
+| `cth-award-ma000070`: Employ staff under the Cemetery Industry Award 2020 | kind | 546 (employing businesses) | 8 hours × $91.54 × 546 businesses = $400,000 | up to: it binds only the businesses doing some activity, and the whole industry is counted |
+| `cth-award-ma000075`: Employ staff under the Educational Services (Post-Secondary Education) Award 2020 | kind | 4,539 (employing businesses) | 8 hours × $91.54 × 4,539 businesses = $3.3 million | no |
+| `cth-dumping-duty`: Pay dumping duty on imports the Minister has declared dumped | kind | 463,962 (every business) | 4 hours × $91.54 × 463,962 businesses = $170 million | up to: it binds only the businesses doing some activity, and the whole industry is counted |
+| `cth-immunisation-register-reporting`: Report vaccinations to the Australian Immunisation Register | kind | 64,470 (every business) | 8 hours × $91.54 × 64,470 businesses = $47 million | up to: it binds only the businesses doing some activity, and the whole industry is counted |
+| `cth-international-airline-licence`: Hold an international airline licence | kind | 1,470 (every business) | 4 hours × $91.54 × 178 new businesses a year + 1 hour × $91.54 × 1,470 businesses = $200,000 | up to: it binds only the businesses doing some activity, and the whole industry is counted |
+| `cth-modern-slavery-statement`: Give a modern slavery statement | tasks | 3,237 (mandatory modern slavery statements a year (reporting periods starting 1 July 2023 to 30 June 2024)) | 8 hours × $91.54 × 3,237 businesses = $2.4 million | no |
+| `cth-petroleum-resource-rent-tax`: Pay petroleum resource rent tax by instalments | kind | 300 (every business) | 4 hours × $91.54 × 300 businesses = $110,000 | up to: it binds only the businesses doing some activity, and the whole industry is counted |
+| `nsw-emergency-services-insurance-contribution`: Pay the emergency services insurance contribution | tasks | 114 (every business) | 4 hours × $91.54 × 114 businesses = $42,000 | up to: it binds only the businesses doing some activity, and the whole industry is counted |
+| `nsw-skin-penetration-beauty-registration`: Notify or register skin penetration and beauty services | kind | 19,370 (every business) | 1 hour × $91.54 × 3,796 new businesses a year + 0.5 hours × $91.54 × 19,370 businesses = $1.2 million | up to: it binds only the businesses doing some activity, and the whole industry is counted |
+| `nt-racecourse-licence`: License a racecourse | kind | 0 (every business) | 4 hours × $91.54 × 0 new businesses a year + 1 hour × $91.54 × 0 businesses = $0 | up to: it binds only the businesses doing some activity, and the whole industry is counted |
+| `qld-exclusive-lottery-licence`: Run lotteries only under the exclusive lottery licence | kind | 32 (every business) | 4 hours × $91.54 × 9 new businesses a year + 1 hour × $91.54 × 32 businesses = $6,200 | no |
+| `tas-electricity-generation-authority`: Hold an authority to generate or transmit electricity | kind | 26 (every business) | 4 hours × $91.54 × 3 new businesses a year + 1 hour × $91.54 × 26 businesses = $3,500 | up to: it binds only the businesses doing some activity, and the whole industry is counted |
+| `tas-livestock-property-identification`: Register the property for livestock (PIC) | kind | 3,065 (every business) | 1 hour × $91.54 × 148 new businesses a year + 0.5 hours × $91.54 × 3,065 businesses = $150,000 | no |
+| `tas-property-agent-licence`: Register as a real estate agent | kind | 361 (every business) | 1 hour × $91.54 × 28 new businesses a year + 0.5 hours × $91.54 × 361 businesses = $19,000 | no |
+| `wa-insurance-duty-payment`: Pay insurance duty on premiums (insurers) | kind | 524 (every business) | 4 hours × $91.54 × 524 businesses = $190,000 | no |
+| `wa-petroleum-title-onshore`: Hold a petroleum exploration permit | kind | 284 (every business) | 4 hours × $91.54 × 17 new businesses a year + 1 hour × $91.54 × 284 businesses = $32,000 | no |
+| `wa-racecourse-licence`: Race only at a licensed racecourse | kind | 3 (every business) | 4 hours × $91.54 × 0 new businesses a year + 1 hour × $91.54 × 3 businesses = $270 | up to: it binds only the businesses doing some activity, and the whole industry is counted |
 
 ## Rules not counted because their upper bound is too wide
 
