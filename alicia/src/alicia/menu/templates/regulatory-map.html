@@ -72,7 +72,7 @@ table.rm-adopt td { white-space: normal; min-width: 9rem; }
     <!--__NAV__-->
     <p class="kicker">ALICIA · Top down</p>
     <h1>Regulatory map <!--__BETA__--></h1>
-    <p class="lede">See how a principal law links to the instruments that sit within it, and how each state and territory adopts, varies and adds to it. Maps cover the National Construction Code and five areas of the register, from work health and safety to financial services.</p>
+    <p class="lede">See how a principal law links to the instruments that sit within it, and how each state and territory adopts, varies and adds to it. Maps cover the National Construction Code and areas of the register from work health and safety to fisheries.</p>
     <div class="meta-line" id="metaLine"></div>
   </header>
 
@@ -443,7 +443,7 @@ table.rm-adopt td { white-space: normal; min-width: 9rem; }
     if (n.title && n.title !== n.label) f.push(["Title", esc(n.title)]);
     if (n.what) f.push(["What it covers", esc(n.what)]);
     if (n.consistency) f.push(["Across jurisdictions", esc(n.consistency)]);
-    if (n.matched === "title") f.push(["How it was linked", "By its name only: its text was not read"]);
+    if (n.matched === "title" && ["instrument", "code-of-practice"].includes(n.type)) f.push(["How it was linked", "By its name only: its text was not read"]);
     if (n.code) f.push(["Clause or part", esc(n.code)]);
     if (n.industry) f.push(["Buildings", esc(n.industry)]);
     if (n.adoption) f.push(["Adoption", esc(n.adoption)]);
@@ -455,6 +455,7 @@ table.rm-adopt td { white-space: normal; min-width: 9rem; }
     else if (n.url) f.push(["Official text", `<a href="${esc(n.url)}" target="_blank" rel="noopener">${esc(n.url.replace(/^https?:\/\//, "").slice(0, 48))}</a>`]);
     if (n.alicia) f.push(["In the register", n.alicia.map((a) => `<a href="menu.html#${encodeURIComponent(a.id)}">${esc(a.title)}</a>`).join("<br>")]);
     else if (["law", "other-law", "principal-law", "instrument", "code-of-practice", "award"].includes(n.type)) f.push(["In the register", n.register_id ? "No ALICIA item cites this law yet" : "Not matched to a state register yet"]);
+    if (n.alsoOn) f.push(["Also on", n.alsoOn.map((o) => `<button type="button" class="lnk" data-map="${esc(o.map)}" data-node="${esc(o.node)}">${esc(o.title)} map</button>`).join("<br>")]);
     if (n.source && n.source.url) f.push(["Source", `<a href="${esc(n.source.url)}" target="_blank" rel="noopener">${esc(n.source.publisher || "Source")}</a>`]);
     // The links, grouped by what they are, as buttons that move to the other end.
     const groups = new Map();
@@ -485,6 +486,7 @@ table.rm-adopt td { white-space: normal; min-width: 9rem; }
       + grp;
     $("sExp").addEventListener("click", () => toggleExpand(n.id));
     el.querySelectorAll("[data-go]").forEach((b) => b.addEventListener("click", () => select(b.dataset.go, !VIS.has(b.dataset.go))));
+    el.querySelectorAll("[data-map]").forEach((b) => b.addEventListener("click", () => openOn(b.dataset.map, b.dataset.node)));
   }
 
   function tables() {
@@ -568,6 +570,16 @@ table.rm-adopt td { white-space: normal; min-width: 9rem; }
   $("qGo").addEventListener("click", find);
   $("q").addEventListener("keydown", (e) => { if (e.key === "Enter") { e.preventDefault(); find(); } });
   $("q").addEventListener("change", () => { if (M.nodes.some((n) => n.label === $("q").value)) find(); });
+  // Move to the same law on another map (DECISIONS E-602).
+  function openOn(mapId, nodeId) {
+    const i = DATA.maps.findIndex((m) => m.id === mapId);
+    if (i < 0) return;
+    $("f-map").value = String(i);
+    state.j = ""; state.show = new Set();
+    loadMap(i); syncChips(); update();
+    select(nodeId, true);
+    history.replaceState(null, "", `#map=${encodeURIComponent(mapId)}&node=${encodeURIComponent(nodeId)}`);
+  }
   function loadMapKeep() { const j = state.j; loadMap(state.m); state.show = new Set(); syncChips(); setJ(j); }
 
   $("f-map").innerHTML = DATA.maps.map((m, i) => `<option value="${i}">${esc(m.title)}</option>`).join("");
@@ -579,9 +591,11 @@ table.rm-adopt td { white-space: normal; min-width: 9rem; }
     return;
   }
   $("metaLine").textContent = `${DATA.maps.length} map${DATA.maps.length === 1 ? "" : "s"}${DATA.maps[0].builtOn ? ` · data built ${new Date(DATA.maps[0].builtOn + "T00:00:00").toLocaleDateString("en-AU", { day: "numeric", month: "short", year: "numeric" })}` : ""}`;
-  loadMap(0);
-  // #j=<state> opens a jurisdiction; #node=<id> opens a part.
+  // #map=<id> opens a map; #j=<state> opens a jurisdiction; #node=<id> opens a part.
   const h = new URLSearchParams(location.hash.slice(1));
+  const start = Math.max(0, DATA.maps.findIndex((m) => m.id === h.get("map")));
+  $("f-map").value = String(start);
+  loadMap(start);
   if (h.get("j") && ST[h.get("j")]) setJ(h.get("j"), true);
   update();
   if (h.get("node") && N.has(h.get("node"))) select(h.get("node"), true);

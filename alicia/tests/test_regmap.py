@@ -80,3 +80,22 @@ def test_regime_map_quotes_and_counts(path):
     for row in m["summary"]["rows"]:
         laws = [n for n in raw["nodes"] if n["type"] == "principal-law" and n["jurisdiction"] == row["j"]]
         assert row.get("principal", 0) == len(laws)
+
+
+def test_cross_link_matches_jurisdiction_and_id():
+    # E-602: the same law on two maps is linked both ways; a law with the same id in another state is not.
+    maps = [
+        {"id": "a", "title": "A", "nodes": [{"id": "x", "type": "law", "jurisdiction": "NSW", "register_id": "act-1"}]},
+        {
+            "id": "b",
+            "title": "B",
+            "nodes": [
+                {"id": "y", "type": "principal-law", "jurisdiction": "NSW", "register_id": "act-1"},
+                {"id": "z", "type": "principal-law", "jurisdiction": "TAS", "register_id": "act-1"},
+            ],
+        },
+    ]
+    regmap.cross_link(maps)
+    assert maps[0]["nodes"][0]["alsoOn"] == [{"map": "b", "title": "B", "node": "y"}]
+    assert maps[1]["nodes"][0]["alsoOn"] == [{"map": "a", "title": "A", "node": "x"}]
+    assert "alsoOn" not in maps[1]["nodes"][1]

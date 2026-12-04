@@ -1,0 +1,2549 @@
+{
+ "note": "Regulatory map for therapeutic goods and poisons (beta). The Commonwealth's therapeutic goods law and each state's medicines and poisons laws, with the instruments made under them. Nodes are the regime, the principal laws the ALICIA register cites for it in each jurisdiction, the instruments made under them (regulations, rules, codes of practice and modern awards) and the register requirements they impose; links run from parent to child and are typed. Built by alicia/scripts/regime_maps.py from the register, the state and Commonwealth legislation catalogues and the Open Australian Legal Corpus (v7.1.0, CC BY 4.0; legislation sourced from each register at 10 March 2025). Victorian, ACT and NT instruments are matched by name only. Methods: docs/regime_maps.md.",
+ "built_on": "2026-12-04",
+ "node_types": [
+  "instrument",
+  "principal-law",
+  "regime",
+  "requirement"
+ ],
+ "relations": [
+  "imposes",
+  "made-under",
+  "principal-law"
+ ],
+ "nodes": [
+  {
+   "id": "regime-therapeutic-goods-and-poisons",
+   "type": "regime",
+   "label": "Therapeutic goods and poisons",
+   "jurisdiction": "national",
+   "what": "Hold a Commonwealth licence to manufacture medicines and list or register products, and state licences to wholesale, store or supply scheduled medicines and poisons.",
+   "consistency": "varies",
+   "source": {
+    "publisher": "Open Australian Legal Corpus v7.1.0 (Isaacus)",
+    "url": "https://huggingface.co/datasets/isaacus/open-australian-legal-corpus",
+    "licence": "CC BY 4.0",
+    "as_at": "2025-03-10"
+   }
+  },
+  {
+   "id": "law-act-medicines-poisons-and-therapeutic-goods-act-2008",
+   "type": "principal-law",
+   "label": "Medicines, Poisons and Therapeutic Goods Act 2008",
+   "jurisdiction": "ACT",
+   "register_id": "2008-26",
+   "url": "https://www.legislation.act.gov.au/DownloadFile/a/2008-26/current/PDF/2008-26.PDF",
+   "register_records": [
+    "act-poisons-wholesale-authority"
+   ]
+  },
+  {
+   "id": "req-act-poisons-wholesale-authority",
+   "type": "requirement",
+   "label": "Be authorised to supply medicines and poisons",
+   "jurisdiction": "ACT",
+   "register_records": [
+    "act-poisons-wholesale-authority"
+   ],
+   "kind": "licence"
+  },
+  {
+   "id": "law-cth-private-health-insurance-medical-devices-and-human-tissue-products-levy-act-2007",
+   "type": "principal-law",
+   "label": "Private Health Insurance (Medical Devices and Human Tissue Products Levy) Act 2007",
+   "jurisdiction": "CTH",
+   "register_id": "C2007A00033",
+   "url": "https://www.legislation.gov.au/C2007A00033/latest/text",
+   "register_records": [
+    "cth-medical-devices-listing-levy"
+   ]
+  },
+  {
+   "id": "req-cth-medical-devices-listing-levy",
+   "type": "requirement",
+   "label": "Pay the levy on listed medical devices and human tissue products",
+   "jurisdiction": "CTH",
+   "register_records": [
+    "cth-medical-devices-listing-levy"
+   ],
+   "kind": "tax-or-levy"
+  },
+  {
+   "id": "law-cth-narcotic-drugs-act-1967",
+   "type": "principal-law",
+   "label": "Narcotic Drugs Act 1967",
+   "jurisdiction": "CTH",
+   "register_id": "C1967A00053",
+   "url": "https://www.legislation.gov.au/C1967A00053/latest/text",
+   "register_records": [
+    "cth-medicinal-cannabis-licence"
+   ]
+  },
+  {
+   "id": "req-cth-medicinal-cannabis-licence",
+   "type": "requirement",
+   "label": "Cultivate and produce cannabis only as a medicinal cannabis licence authorises",
+   "jurisdiction": "CTH",
+   "register_records": [
+    "cth-medicinal-cannabis-licence"
+   ],
+   "kind": "licence"
+  },
+  {
+   "id": "law-cth-therapeutic-goods-act-1989",
+   "type": "principal-law",
+   "label": "Therapeutic Goods Act 1989",
+   "jurisdiction": "CTH",
+   "register_id": "C2004A03952",
+   "url": "https://www.legislation.gov.au/C2004A03952/latest/text",
+   "register_records": [
+    "cth-tga-artg-inclusion",
+    "cth-tga-manufacturing-licence"
+   ]
+  },
+  {
+   "id": "req-cth-tga-artg-inclusion",
+   "type": "requirement",
+   "label": "Enter therapeutic goods in the ARTG before supplying them",
+   "jurisdiction": "CTH",
+   "register_records": [
+    "cth-tga-artg-inclusion"
+   ],
+   "kind": "approval"
+  },
+  {
+   "id": "req-cth-tga-manufacturing-licence",
+   "type": "requirement",
+   "label": "Hold a TGA licence to manufacture medicines",
+   "jurisdiction": "CTH",
+   "register_records": [
+    "cth-tga-manufacturing-licence"
+   ],
+   "kind": "licence"
+  },
+  {
+   "id": "law-nsw-medicines-poisons-and-therapeutic-goods-act-2022",
+   "type": "principal-law",
+   "label": "Medicines, Poisons and Therapeutic Goods Act 2022",
+   "jurisdiction": "NSW",
+   "register_id": "act-2022-073",
+   "url": "https://legislation.nsw.gov.au/view/whole/html/inforce/2024-12-02/act-2022-073",
+   "register_records": [
+    "nsw-poisons-wholesale-authority"
+   ]
+  },
+  {
+   "id": "req-nsw-poisons-wholesale-authority",
+   "type": "requirement",
+   "label": "Be authorised to wholesale medicines and poisons",
+   "jurisdiction": "NSW",
+   "register_records": [
+    "nsw-poisons-wholesale-authority"
+   ],
+   "kind": "licence"
+  },
+  {
+   "id": "law-nt-medicines-poisons-and-therapeutic-goods-act-2012",
+   "type": "principal-law",
+   "label": "Medicines, Poisons and Therapeutic Goods Act 2012",
+   "jurisdiction": "NT",
+   "register_id": "MEDICINES-POISONS-AND-THERAPEUTIC-GOODS-ACT-2012",
+   "url": "https://legislation.nt.gov.au/api/sitecore/Act/PDF?id=11995",
+   "register_records": [
+    "nt-poisons-wholesale-authority"
+   ]
+  },
+  {
+   "id": "req-nt-poisons-wholesale-authority",
+   "type": "requirement",
+   "label": "Register as a wholesaler of Scheduled substances",
+   "jurisdiction": "NT",
+   "register_records": [
+    "nt-poisons-wholesale-authority"
+   ],
+   "kind": "registration"
+  },
+  {
+   "id": "law-qld-medicines-and-poisons-act-2019",
+   "type": "principal-law",
+   "label": "Medicines and Poisons Act 2019",
+   "jurisdiction": "QLD",
+   "register_id": "act-2019-026",
+   "url": "https://www.legislation.qld.gov.au/view/whole/html/inforce/current/act-2019-026",
+   "register_records": [
+    "qld-poisons-wholesale-authority"
+   ]
+  },
+  {
+   "id": "req-qld-poisons-wholesale-authority",
+   "type": "requirement",
+   "label": "Supply medicines and poisons only as authorised",
+   "jurisdiction": "QLD",
+   "register_records": [
+    "qld-poisons-wholesale-authority"
+   ],
+   "kind": "licence"
+  },
+  {
+   "id": "law-sa-controlled-substances-act-1984",
+   "type": "principal-law",
+   "label": "Controlled Substances Act 1984",
+   "jurisdiction": "SA",
+   "register_id": "1984.52.un",
+   "url": "https://www.legislation.sa.gov.au/__legislation/lz/c/a/controlled%20substances%20act%201984/current/1984.52.un.rtf",
+   "register_records": [
+    "sa-poisons-wholesale-authority"
+   ]
+  },
+  {
+   "id": "req-sa-poisons-wholesale-authority",
+   "type": "requirement",
+   "label": "Hold a licence to sell by wholesale",
+   "jurisdiction": "SA",
+   "register_records": [
+    "sa-poisons-wholesale-authority"
+   ],
+   "kind": "licence"
+  },
+  {
+   "id": "law-tas-poisons-act-1971",
+   "type": "principal-law",
+   "label": "Poisons Act 1971",
+   "jurisdiction": "TAS",
+   "register_id": "act-1971-081",
+   "url": "https://www.legislation.tas.gov.au/view/whole/html/inforce/current/act-1971-081",
+   "register_records": [
+    "tas-poisons-wholesale-authority"
+   ]
+  },
+  {
+   "id": "req-tas-poisons-wholesale-authority",
+   "type": "requirement",
+   "label": "Be authorised to wholesale medicines and poisons",
+   "jurisdiction": "TAS",
+   "register_records": [
+    "tas-poisons-wholesale-authority"
+   ],
+   "kind": "licence"
+  },
+  {
+   "id": "law-wa-medicines-and-poisons-act-2014",
+   "type": "principal-law",
+   "label": "Medicines and Poisons Act 2014",
+   "jurisdiction": "WA",
+   "register_id": "law_a147008",
+   "url": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/RedirectURL?OpenAgent&query=mrdoc_47622.docx",
+   "register_records": [
+    "wa-poisons-wholesale-authority"
+   ]
+  },
+  {
+   "id": "req-wa-poisons-wholesale-authority",
+   "type": "requirement",
+   "label": "Hold a licence to manufacture or supply medicines and poisons",
+   "jurisdiction": "WA",
+   "register_records": [
+    "wa-poisons-wholesale-authority"
+   ],
+   "kind": "licence"
+  },
+  {
+   "id": "law-act-medicines-poisons-and-therapeutic-goods-regulation-2008",
+   "type": "instrument",
+   "label": "Medicines, Poisons and Therapeutic Goods Regulation 2008",
+   "jurisdiction": "ACT",
+   "register_id": "SL2008-42",
+   "url": "https://www.legislation.act.gov.au/sl/2008-42/",
+   "matched": "title"
+  },
+  {
+   "id": "law-cth-private-health-insurance-medical-devices-and-human-tissue-products-levy-regulati",
+   "type": "instrument",
+   "label": "Private Health Insurance (Medical Devices and Human Tissue Products Levy) Regulations 2025",
+   "jurisdiction": "CTH",
+   "register_id": "F2025L00081",
+   "url": "https://www.legislation.gov.au/F2025L00081/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-private-health-insurance-medical-devices-and-human-tissue-products-levy-rules-20",
+   "type": "instrument",
+   "label": "Private Health Insurance (Medical Devices and Human Tissue Products Levy) Rules 2025",
+   "jurisdiction": "CTH",
+   "register_id": "F2025L00284",
+   "url": "https://www.legislation.gov.au/F2025L00284/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-narcotic-drugs-licence-charges-regulation-2016",
+   "type": "instrument",
+   "label": "Narcotic Drugs (Licence Charges) Regulation 2016",
+   "jurisdiction": "CTH",
+   "register_id": "F2016L01893",
+   "url": "https://www.legislation.gov.au/F2016L01893/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-narcotic-drugs-regulation-2016",
+   "type": "instrument",
+   "label": "Narcotic Drugs Regulation 2016",
+   "jurisdiction": "CTH",
+   "register_id": "F2016L01613",
+   "url": "https://www.legislation.gov.au/F2016L01613/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-therapeutic-goods-adverse-event-management-system-sponsors-information-specifica",
+   "type": "instrument",
+   "label": "Therapeutic Goods (Adverse Event Management System—Sponsors) (Information) Specification 2023",
+   "jurisdiction": "CTH",
+   "register_id": "F2023L00531",
+   "url": "https://www.legislation.gov.au/F2023L00531/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-therapeutic-goods-adverse-events-following-immunisation-information-specificatio",
+   "type": "instrument",
+   "label": "Therapeutic Goods (Adverse Events Following Immunisation) (Information) Specification 2021",
+   "jurisdiction": "CTH",
+   "register_id": "F2021L00234",
+   "url": "https://www.legislation.gov.au/F2021L00234/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-therapeutic-goods-advertising-complaints-and-investigations-information-specific",
+   "type": "instrument",
+   "label": "Therapeutic Goods (Advertising Complaints and Investigations Information) Specification 2019",
+   "jurisdiction": "CTH",
+   "register_id": "F2019L00050",
+   "url": "https://www.legislation.gov.au/F2019L00050/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-therapeutic-goods-advisory-committee-meetings-information-specification-2022",
+   "type": "instrument",
+   "label": "Therapeutic Goods (Advisory Committee Meetings) (Information) Specification 2022",
+   "jurisdiction": "CTH",
+   "register_id": "F2022L00100",
+   "url": "https://www.legislation.gov.au/F2022L00100/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-therapeutic-goods-advisory-committees-information-sharing-information-specificat",
+   "type": "instrument",
+   "label": "Therapeutic Goods (Advisory Committees—Information Sharing) (Information) Specification 2023",
+   "jurisdiction": "CTH",
+   "register_id": "F2023L00742",
+   "url": "https://www.legislation.gov.au/F2023L00742/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-therapeutic-goods-analysis-of-adverse-events-following-immunisation-information-",
+   "type": "instrument",
+   "label": "Therapeutic Goods (Analysis of Adverse Events Following Immunisation) (Information) Specification 2022",
+   "jurisdiction": "CTH",
+   "register_id": "F2022L00189",
+   "url": "https://www.legislation.gov.au/F2022L00189/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-therapeutic-goods-articles-that-are-not-medical-devices-declaration-2023",
+   "type": "instrument",
+   "label": "Therapeutic Goods (Articles that are Not Medical Devices) Declaration 2023",
+   "jurisdiction": "CTH",
+   "register_id": "F2023L01088",
+   "url": "https://www.legislation.gov.au/F2023L01088/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-therapeutic-goods-australian-breast-device-registry-specification-2019",
+   "type": "instrument",
+   "label": "Therapeutic Goods (Australian Breast Device Registry) Specification 2019",
+   "jurisdiction": "CTH",
+   "register_id": "F2019L01034",
+   "url": "https://www.legislation.gov.au/F2019L01034/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-therapeutic-goods-biologicals-information-that-must-accompany-application-for-in",
+   "type": "instrument",
+   "label": "Therapeutic Goods (Biologicals— Information that Must Accompany Application for Inclusion in Register) Determination July 2018",
+   "jurisdiction": "CTH",
+   "register_id": "F2018L01078",
+   "url": "https://www.legislation.gov.au/F2018L01078/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-therapeutic-goods-biologicals-authorised-supply-rules-2022",
+   "type": "instrument",
+   "label": "Therapeutic Goods (Biologicals—Authorised Supply) Rules 2022",
+   "jurisdiction": "CTH",
+   "register_id": "F2022L01673",
+   "url": "https://www.legislation.gov.au/F2022L01673/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-therapeutic-goods-biologicals-conditions-of-inclusion-in-register-determination-",
+   "type": "instrument",
+   "label": "Therapeutic Goods (Biologicals—Conditions of Inclusion in Register) Determination 2018",
+   "jurisdiction": "CTH",
+   "register_id": "F2018L00510",
+   "url": "https://www.legislation.gov.au/F2018L00510/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-therapeutic-goods-biologicals-specified-things-instrument-2021",
+   "type": "instrument",
+   "label": "Therapeutic Goods (Biologicals—Specified Things) Instrument 2021",
+   "jurisdiction": "CTH",
+   "register_id": "F2021L01329",
+   "url": "https://www.legislation.gov.au/F2021L01329/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-therapeutic-goods-breast-implants-information-specification-2019",
+   "type": "instrument",
+   "label": "Therapeutic Goods (Breast Implants Information) Specification 2019",
+   "jurisdiction": "CTH",
+   "register_id": "F2019L00972",
+   "url": "https://www.legislation.gov.au/F2019L00972/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-therapeutic-goods-clinical-trial-inspections-specification-no-2-2020",
+   "type": "instrument",
+   "label": "Therapeutic Goods (Clinical Trial Inspections) Specification (No. 2) 2020",
+   "jurisdiction": "CTH",
+   "register_id": "F2020L01017",
+   "url": "https://www.legislation.gov.au/F2020L01017/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-therapeutic-goods-complementary-medicines-information-that-must-accompany-applic",
+   "type": "instrument",
+   "label": "Therapeutic Goods (Complementary Medicines—Information that Must Accompany Application for Registration) Determination 2022",
+   "jurisdiction": "CTH",
+   "register_id": "F2022L01601",
+   "url": "https://www.legislation.gov.au/F2022L01601/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-therapeutic-goods-conformity-assessment-standard-for-quality-management-systems-",
+   "type": "instrument",
+   "label": "Therapeutic Goods (Conformity Assessment Standard for Quality Management Systems) Order 2019",
+   "jurisdiction": "CTH",
+   "register_id": "F2019L00426",
+   "url": "https://www.legislation.gov.au/F2019L00426/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-therapeutic-goods-declared-goods-order-2019",
+   "type": "instrument",
+   "label": "Therapeutic Goods (Declared Goods) Order 2019",
+   "jurisdiction": "CTH",
+   "register_id": "F2019L01352",
+   "url": "https://www.legislation.gov.au/F2019L01352/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-therapeutic-goods-determined-goods-determination-2024",
+   "type": "instrument",
+   "label": "Therapeutic Goods (Determined Goods) Determination 2024",
+   "jurisdiction": "CTH",
+   "register_id": "F2024L00845",
+   "url": "https://www.legislation.gov.au/F2024L00845/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-therapeutic-goods-excluded-goods-determination-2018",
+   "type": "instrument",
+   "label": "Therapeutic Goods (Excluded Goods) Determination 2018",
+   "jurisdiction": "CTH",
+   "register_id": "F2018L01350",
+   "url": "https://www.legislation.gov.au/F2018L01350/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-therapeutic-goods-excluded-goods-hand-sanitisers-determination-2020",
+   "type": "instrument",
+   "label": "Therapeutic Goods (Excluded Goods—Hand Sanitisers) Determination 2020",
+   "jurisdiction": "CTH",
+   "register_id": "F2020L00340",
+   "url": "https://www.legislation.gov.au/F2020L00340/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-therapeutic-goods-exempt-monographs-determination-2021",
+   "type": "instrument",
+   "label": "Therapeutic Goods (Exempt Monographs) Determination 2021",
+   "jurisdiction": "CTH",
+   "register_id": "F2021L00594",
+   "url": "https://www.legislation.gov.au/F2021L00594/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-therapeutic-goods-guidelines-for-multi-site-licences-instrument-2020",
+   "type": "instrument",
+   "label": "Therapeutic Goods (Guidelines for Multi-Site Licences) Instrument 2020",
+   "jurisdiction": "CTH",
+   "register_id": "F2020L00369",
+   "url": "https://www.legislation.gov.au/F2020L00369/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-therapeutic-goods-information-specification-database-of-adverse-event-notificati",
+   "type": "instrument",
+   "label": "Therapeutic Goods (Information Specification—Database of Adverse Event Notifications) Instrument 2023",
+   "jurisdiction": "CTH",
+   "register_id": "F2023L01291",
+   "url": "https://www.legislation.gov.au/F2023L01291/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-therapeutic-goods-information-specification-database-of-recalls-product-alerts-a",
+   "type": "instrument",
+   "label": "Therapeutic Goods (Information Specification—Database of Recalls, Product Alerts and Product Corrections) Instrument 2025",
+   "jurisdiction": "CTH",
+   "register_id": "F2025L00267",
+   "url": "https://www.legislation.gov.au/F2025L00267/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-therapeutic-goods-information-specification-medicine-shortages-and-availability-",
+   "type": "instrument",
+   "label": "Therapeutic Goods (Information Specification—Medicine Shortages and Availability Data) Instrument 2024",
+   "jurisdiction": "CTH",
+   "register_id": "F2024L00675",
+   "url": "https://www.legislation.gov.au/F2024L00675/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-therapeutic-goods-information-specification-therapeutic-vaping-goods-and-vaping-",
+   "type": "instrument",
+   "label": "Therapeutic Goods (Information Specification—Therapeutic Vaping Goods and Vaping Goods) Instrument 2024",
+   "jurisdiction": "CTH",
+   "register_id": "F2024L00846",
+   "url": "https://www.legislation.gov.au/F2024L00846/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-therapeutic-goods-information-relating-to-shortages-and-discontinuations-of-supp",
+   "type": "instrument",
+   "label": "Therapeutic Goods (Information relating to Shortages and Discontinuations of Supply of Medicines) Specification 2018",
+   "jurisdiction": "CTH",
+   "register_id": "F2018L01746",
+   "url": "https://www.legislation.gov.au/F2018L01746/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-therapeutic-goods-listed-medicines-compliance-reviews-specification-2019",
+   "type": "instrument",
+   "label": "Therapeutic Goods (Listed Medicines—Compliance Reviews) Specification 2019",
+   "jurisdiction": "CTH",
+   "register_id": "F2019L01493",
+   "url": "https://www.legislation.gov.au/F2019L01493/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-therapeutic-goods-listed-medicines-conditions-of-listing-determination-2022",
+   "type": "instrument",
+   "label": "Therapeutic Goods (Listed Medicines—Conditions of Listing) Determination 2022",
+   "jurisdiction": "CTH",
+   "register_id": "F2022L01758",
+   "url": "https://www.legislation.gov.au/F2022L01758/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-therapeutic-goods-manufacturing-principles-determination-2020",
+   "type": "instrument",
+   "label": "Therapeutic Goods (Manufacturing Principles) Determination 2020",
+   "jurisdiction": "CTH",
+   "register_id": "F2020L00864",
+   "url": "https://www.legislation.gov.au/F2020L00864/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-therapeutic-goods-medical-device-standard-therapeutic-vaping-devices-order-2023",
+   "type": "instrument",
+   "label": "Therapeutic Goods (Medical Device Standard—Therapeutic Vaping Devices) Order 2023",
+   "jurisdiction": "CTH",
+   "register_id": "F2023L01686",
+   "url": "https://www.legislation.gov.au/F2023L01686/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-therapeutic-goods-medical-devices-regulations-2002",
+   "type": "instrument",
+   "label": "Therapeutic Goods (Medical Devices) Regulations 2002",
+   "jurisdiction": "CTH",
+   "register_id": "F2002B00237",
+   "url": "https://www.legislation.gov.au/F2002B00237/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-therapeutic-goods-medical-devices-authorised-supply-rules-2022",
+   "type": "instrument",
+   "label": "Therapeutic Goods (Medical Devices—Authorised Supply) Rules 2022",
+   "jurisdiction": "CTH",
+   "register_id": "F2022L01711",
+   "url": "https://www.legislation.gov.au/F2022L01711/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-therapeutic-goods-medical-devices-excluded-purposes-specification-2020",
+   "type": "instrument",
+   "label": "Therapeutic Goods (Medical Devices—Excluded Purposes) Specification 2020",
+   "jurisdiction": "CTH",
+   "register_id": "F2020L01150",
+   "url": "https://www.legislation.gov.au/F2020L01150/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-therapeutic-goods-medical-devices-information-that-must-accompany-application-fo",
+   "type": "instrument",
+   "label": "Therapeutic Goods (Medical Devices—Information that Must Accompany Application for Inclusion) Determination 2018",
+   "jurisdiction": "CTH",
+   "register_id": "F2018L01410",
+   "url": "https://www.legislation.gov.au/F2018L01410/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-therapeutic-goods-medical-devices-specified-articles-instrument-2020",
+   "type": "instrument",
+   "label": "Therapeutic Goods (Medical Devices—Specified Articles) Instrument 2020",
+   "jurisdiction": "CTH",
+   "register_id": "F2020L00463",
+   "url": "https://www.legislation.gov.au/F2020L00463/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-therapeutic-goods-medicinal-cannabis-products-information-specification-2021",
+   "type": "instrument",
+   "label": "Therapeutic Goods (Medicinal Cannabis Products) (Information) Specification 2021",
+   "jurisdiction": "CTH",
+   "register_id": "F2021L01087",
+   "url": "https://www.legislation.gov.au/F2021L01087/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-therapeutic-goods-medicinal-cannabis-products-approvals-and-authorities-informat",
+   "type": "instrument",
+   "label": "Therapeutic Goods (Medicinal Cannabis Products—Approvals and Authorities) (Information) Specification 2021",
+   "jurisdiction": "CTH",
+   "register_id": "F2021L01582",
+   "url": "https://www.legislation.gov.au/F2021L01582/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-therapeutic-goods-medicines-advisory-statements-specification-2021",
+   "type": "instrument",
+   "label": "Therapeutic Goods (Medicines Advisory Statements) Specification 2021",
+   "jurisdiction": "CTH",
+   "register_id": "F2021L01888",
+   "url": "https://www.legislation.gov.au/F2021L01888/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-therapeutic-goods-medicines-watch-list-determination-2018",
+   "type": "instrument",
+   "label": "Therapeutic Goods (Medicines Watch List) Determination 2018",
+   "jurisdiction": "CTH",
+   "register_id": "F2018L01679",
+   "url": "https://www.legislation.gov.au/F2018L01679/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-therapeutic-goods-medicines-and-biologicals-ingredients-and-components-informati",
+   "type": "instrument",
+   "label": "Therapeutic Goods (Medicines and Biologicals—Ingredients and Components Information) Specification 2020",
+   "jurisdiction": "CTH",
+   "register_id": "F2020L00106",
+   "url": "https://www.legislation.gov.au/F2020L00106/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-therapeutic-goods-medicines-and-otg-authorised-supply-rules-2022",
+   "type": "instrument",
+   "label": "Therapeutic Goods (Medicines and OTG—Authorised Supply) Rules 2022",
+   "jurisdiction": "CTH",
+   "register_id": "F2022L01766",
+   "url": "https://www.legislation.gov.au/F2022L01766/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-therapeutic-goods-medicines-standard-for-serialisation-and-data-matrix-codes-tgo",
+   "type": "instrument",
+   "label": "Therapeutic Goods (Medicines—Standard for Serialisation and Data Matrix Codes) (TGO 106) Order 2021",
+   "jurisdiction": "CTH",
+   "register_id": "F2021L00333",
+   "url": "https://www.legislation.gov.au/F2021L00333/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-therapeutic-goods-microbiological-standards-for-medicines-tgo-100-order-2018",
+   "type": "instrument",
+   "label": "Therapeutic Goods (Microbiological Standards for Medicines) (TGO 100) Order 2018",
+   "jurisdiction": "CTH",
+   "register_id": "F2018L01685",
+   "url": "https://www.legislation.gov.au/F2018L01685/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-therapeutic-goods-minamata-convention-information-specification-2022",
+   "type": "instrument",
+   "label": "Therapeutic Goods (Minamata Convention) (Information) Specification 2022",
+   "jurisdiction": "CTH",
+   "register_id": "F2022L00694",
+   "url": "https://www.legislation.gov.au/F2022L00694/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-therapeutic-goods-otc-medicines-information-that-must-accompany-application-for-",
+   "type": "instrument",
+   "label": "Therapeutic Goods (OTC Medicines—Information that Must Accompany Application for Registration) Determination August 2018",
+   "jurisdiction": "CTH",
+   "register_id": "F2018L01154",
+   "url": "https://www.legislation.gov.au/F2018L01154/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-therapeutic-goods-permissible-ingredients-information-that-must-accompany-applic",
+   "type": "instrument",
+   "label": "Therapeutic Goods (Permissible Ingredients—Information that Must Accompany Application for Variation) Determination 2023",
+   "jurisdiction": "CTH",
+   "register_id": "F2023L00054",
+   "url": "https://www.legislation.gov.au/F2023L00054/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-therapeutic-goods-prescription-medicines-information-accompanying-applications-f",
+   "type": "instrument",
+   "label": "Therapeutic Goods (Prescription Medicines—Information Accompanying Applications for Registration) Determination 2021",
+   "jurisdiction": "CTH",
+   "register_id": "F2021L01466",
+   "url": "https://www.legislation.gov.au/F2021L01466/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-therapeutic-goods-prescription-medicines-kind-of-information-that-must-accompany",
+   "type": "instrument",
+   "label": "Therapeutic Goods (Prescription Medicines—Kind of Information that Must Accompany Application for Registration) Determination 2022",
+   "jurisdiction": "CTH",
+   "register_id": "F2022L00758",
+   "url": "https://www.legislation.gov.au/F2022L00758/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-therapeutic-goods-prescription-medicines-sharing-of-auspars-information-specific",
+   "type": "instrument",
+   "label": "Therapeutic Goods (Prescription Medicines—Sharing of AusPARs) (Information) Specification 2023",
+   "jurisdiction": "CTH",
+   "register_id": "F2023L01025",
+   "url": "https://www.legislation.gov.au/F2023L01025/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-therapeutic-goods-prescription-medicines-transparency-measures-specification-202",
+   "type": "instrument",
+   "label": "Therapeutic Goods (Prescription Medicines—Transparency Measures) Specification 2020",
+   "jurisdiction": "CTH",
+   "register_id": "F2020L01649",
+   "url": "https://www.legislation.gov.au/F2020L01649/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-therapeutic-goods-reportable-medicines-determination-2025",
+   "type": "instrument",
+   "label": "Therapeutic Goods (Reportable Medicines) Determination 2025",
+   "jurisdiction": "CTH",
+   "register_id": "F2025L00295",
+   "url": "https://www.legislation.gov.au/F2025L00295/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-therapeutic-goods-restricted-medicines-specification-2021",
+   "type": "instrument",
+   "label": "Therapeutic Goods (Restricted Medicines) Specification 2021",
+   "jurisdiction": "CTH",
+   "register_id": "F2021L01324",
+   "url": "https://www.legislation.gov.au/F2021L01324/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-therapeutic-goods-serious-scarcity-and-substitutable-medicine-estradiol-instrume",
+   "type": "instrument",
+   "label": "Therapeutic Goods (Serious Scarcity and Substitutable Medicine) (Estradiol) Instrument 2024",
+   "jurisdiction": "CTH",
+   "register_id": "F2024L01453",
+   "url": "https://www.legislation.gov.au/F2024L01453/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-therapeutic-goods-standard-for-biologicals-labelling-requirements-tgo-107-order-",
+   "type": "instrument",
+   "label": "Therapeutic Goods (Standard for Biologicals—Labelling Requirements) (TGO 107) Order 2021",
+   "jurisdiction": "CTH",
+   "register_id": "F2021L01325",
+   "url": "https://www.legislation.gov.au/F2021L01325/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-therapeutic-goods-standard-for-blood-and-blood-components-tgo-102-order-2019",
+   "type": "instrument",
+   "label": "Therapeutic Goods (Standard for Blood and Blood Components) (TGO 102) Order 2019",
+   "jurisdiction": "CTH",
+   "register_id": "F2019L00389",
+   "url": "https://www.legislation.gov.au/F2019L00389/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-therapeutic-goods-standard-for-disinfectants-and-sanitary-products-tgo-104-order",
+   "type": "instrument",
+   "label": "Therapeutic Goods (Standard for Disinfectants and Sanitary Products) (TGO 104) Order 2019",
+   "jurisdiction": "CTH",
+   "register_id": "F2019L00482",
+   "url": "https://www.legislation.gov.au/F2019L00482/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-therapeutic-goods-standard-for-export-only-medicines-tgo-114-order-2024",
+   "type": "instrument",
+   "label": "Therapeutic Goods (Standard for Export Only Medicines) (TGO 114) Order 2024",
+   "jurisdiction": "CTH",
+   "register_id": "F2024L01211",
+   "url": "https://www.legislation.gov.au/F2024L01211/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-therapeutic-goods-standard-for-faecal-microbiota-transplant-products-tgo-105-ord",
+   "type": "instrument",
+   "label": "Therapeutic Goods (Standard for Faecal Microbiota Transplant Products) (TGO 105) Order 2020",
+   "jurisdiction": "CTH",
+   "register_id": "F2020L01011",
+   "url": "https://www.legislation.gov.au/F2020L01011/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-therapeutic-goods-standard-for-human-albumin-tgo-111-order-2022",
+   "type": "instrument",
+   "label": "Therapeutic Goods (Standard for Human Albumin) (TGO 111) Order 2022",
+   "jurisdiction": "CTH",
+   "register_id": "F2022L00400",
+   "url": "https://www.legislation.gov.au/F2022L00400/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-therapeutic-goods-standard-for-human-cell-and-tissue-products-donor-screening-re",
+   "type": "instrument",
+   "label": "Therapeutic Goods (Standard for Human Cell and Tissue Products—Donor Screening Requirements) (TGO 108) Order 2021",
+   "jurisdiction": "CTH",
+   "register_id": "F2021L01326",
+   "url": "https://www.legislation.gov.au/F2021L01326/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-therapeutic-goods-standard-for-mdma-tgo-112-order-2024",
+   "type": "instrument",
+   "label": "Therapeutic Goods (Standard for MDMA) (TGO 112) Order 2024",
+   "jurisdiction": "CTH",
+   "register_id": "F2024L01036",
+   "url": "https://www.legislation.gov.au/F2024L01036/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-therapeutic-goods-standard-for-medicinal-cannabis-tgo-93-order-2017",
+   "type": "instrument",
+   "label": "Therapeutic Goods (Standard for Medicinal Cannabis) (TGO 93) Order 2017",
+   "jurisdiction": "CTH",
+   "register_id": "F2017L00286",
+   "url": "https://www.legislation.gov.au/F2017L00286/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-therapeutic-goods-standard-for-menstrual-cups-tgo-99-order-2018",
+   "type": "instrument",
+   "label": "Therapeutic Goods (Standard for Menstrual Cups) (TGO 99) Order 2018",
+   "jurisdiction": "CTH",
+   "register_id": "F2018L01546",
+   "url": "https://www.legislation.gov.au/F2018L01546/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-therapeutic-goods-standard-for-psilocybine-tgo-113-order-2024",
+   "type": "instrument",
+   "label": "Therapeutic Goods (Standard for Psilocybine) (TGO 113) Order 2024",
+   "jurisdiction": "CTH",
+   "register_id": "F2024L01037",
+   "url": "https://www.legislation.gov.au/F2024L01037/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-therapeutic-goods-standard-for-tablets-capsules-and-pills-tgo-101-order-2019",
+   "type": "instrument",
+   "label": "Therapeutic Goods (Standard for Tablets, Capsules and Pills) (TGO 101) Order 2019",
+   "jurisdiction": "CTH",
+   "register_id": "F2019L00369",
+   "url": "https://www.legislation.gov.au/F2019L00369/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-therapeutic-goods-standard-for-tampons-tgo-103-order-2019",
+   "type": "instrument",
+   "label": "Therapeutic Goods (Standard for Tampons) (TGO 103) Order 2019",
+   "jurisdiction": "CTH",
+   "register_id": "F2019L00428",
+   "url": "https://www.legislation.gov.au/F2019L00428/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-therapeutic-goods-standard-for-therapeutic-vaping-goods-tgo-110-order-2021",
+   "type": "instrument",
+   "label": "Therapeutic Goods (Standard for Therapeutic Vaping Goods) (TGO 110) Order 2021",
+   "jurisdiction": "CTH",
+   "register_id": "F2021L00595",
+   "url": "https://www.legislation.gov.au/F2021L00595/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-therapeutic-goods-standards-for-biologicals-general-and-specific-requirements-tg",
+   "type": "instrument",
+   "label": "Therapeutic Goods (Standards for Biologicals—General and Specific Requirements) (TGO 109) Order 2021",
+   "jurisdiction": "CTH",
+   "register_id": "F2021L01332",
+   "url": "https://www.legislation.gov.au/F2021L01332/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-therapeutic-goods-therapeutic-goods-advertising-code-instrument-2021",
+   "type": "instrument",
+   "label": "Therapeutic Goods (Therapeutic Goods Advertising Code) Instrument 2021",
+   "jurisdiction": "CTH",
+   "register_id": "F2021L01661",
+   "url": "https://www.legislation.gov.au/F2021L01661/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-therapeutic-goods-transition-to-eu-medical-devices-regulation-information-specif",
+   "type": "instrument",
+   "label": "Therapeutic Goods (Transition to EU Medical Devices Regulation) (Information) Specification 2022",
+   "jurisdiction": "CTH",
+   "register_id": "F2022L01534",
+   "url": "https://www.legislation.gov.au/F2022L01534/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-therapeutic-goods-vaping-goods-determination-2024",
+   "type": "instrument",
+   "label": "Therapeutic Goods (Vaping Goods) Determination 2024",
+   "jurisdiction": "CTH",
+   "register_id": "F2024L00841",
+   "url": "https://www.legislation.gov.au/F2024L00841/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-therapeutic-goods-vaping-goods-advertising-authorisation-2024",
+   "type": "instrument",
+   "label": "Therapeutic Goods (Vaping Goods—Advertising) Authorisation 2024",
+   "jurisdiction": "CTH",
+   "register_id": "F2024L00844",
+   "url": "https://www.legislation.gov.au/F2024L00844/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-therapeutic-goods-vaping-goods-other-indications-determination-2024",
+   "type": "instrument",
+   "label": "Therapeutic Goods (Vaping Goods—Other Indications) Determination 2024",
+   "jurisdiction": "CTH",
+   "register_id": "F2024L00842",
+   "url": "https://www.legislation.gov.au/F2024L00842/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-therapeutic-goods-vaping-goods-possession-and-supply-determination-2024",
+   "type": "instrument",
+   "label": "Therapeutic Goods (Vaping Goods—Possession and Supply) Determination 2024",
+   "jurisdiction": "CTH",
+   "register_id": "F2024L00847",
+   "url": "https://www.legislation.gov.au/F2024L00847/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-therapeutic-goods-order-no-94-standard-for-haematopoietic-progenitor-cells-deriv",
+   "type": "instrument",
+   "label": "Therapeutic Goods Order No. 94 (Standard for Haematopoietic Progenitor Cells derived from Cord Blood) 2017",
+   "jurisdiction": "CTH",
+   "register_id": "F2017L01288",
+   "url": "https://www.legislation.gov.au/F2017L01288/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-therapeutic-goods-order-no-95-child-resistant-packaging-requirements-for-medicin",
+   "type": "instrument",
+   "label": "Therapeutic Goods Order No. 95 - Child-resistant packaging requirements for medicines 2017 (TGO 95)",
+   "jurisdiction": "CTH",
+   "register_id": "F2017L01577",
+   "url": "https://www.legislation.gov.au/F2017L01577/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-therapeutic-goods-regulations-1990",
+   "type": "instrument",
+   "label": "Therapeutic Goods Regulations 1990",
+   "jurisdiction": "CTH",
+   "register_id": "F1996B00406",
+   "url": "https://www.legislation.gov.au/F1996B00406/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-nt-medicines-poisons-and-therapeutic-goods-regulations-2014",
+   "type": "instrument",
+   "label": "Medicines, Poisons and Therapeutic Goods Regulations 2014",
+   "jurisdiction": "NT",
+   "register_id": "MEDICINES-POISONS-AND-THERAPEUTIC-GOODS-REGULATIONS-2014",
+   "url": "https://legislation.nt.gov.au/en/Legislation/MEDICINES-POISONS-AND-THERAPEUTIC-GOODS-REGULATIONS-2014",
+   "matched": "title"
+  },
+  {
+   "id": "law-sa-controlled-substances-controlled-drugs-precursors-and-plants-regulations-2014",
+   "type": "instrument",
+   "label": "Controlled Substances (Controlled Drugs, Precursors and Plants) Regulations 2014",
+   "jurisdiction": "SA",
+   "register_id": "2014.236.un.rtf",
+   "url": "https://www.legislation.sa.gov.au/__legislation/lz/c/r/controlled%20substances%20(controlled%20drugs%20precursors%20and%20plants)%20regulations%202014/current/2014.236.un.rtf",
+   "matched": "text"
+  },
+  {
+   "id": "law-sa-controlled-substances-pesticides-regulations-2017",
+   "type": "instrument",
+   "label": "Controlled Substances (Pesticides) Regulations 2017",
+   "jurisdiction": "SA",
+   "register_id": "2017.251.un.rtf",
+   "url": "https://www.legislation.sa.gov.au/__legislation/lz/c/r/controlled%20substances%20(pesticides)%20regulations%202017/current/2017.251.un.rtf",
+   "matched": "text"
+  },
+  {
+   "id": "law-sa-controlled-substances-poisons-regulations-2011",
+   "type": "instrument",
+   "label": "Controlled Substances (Poisons) Regulations 2011",
+   "jurisdiction": "SA",
+   "register_id": "2011.140.un.rtf",
+   "url": "https://www.legislation.sa.gov.au/__legislation/lz/c/r/controlled%20substances%20(poisons)%20regulations%202011/current/2011.140.un.rtf",
+   "matched": "text"
+  },
+  {
+   "id": "law-sa-controlled-substances-poppy-cultivation-regulations-2016",
+   "type": "instrument",
+   "label": "Controlled Substances (Poppy Cultivation) Regulations 2016",
+   "jurisdiction": "SA",
+   "register_id": "2016.215.un.rtf",
+   "url": "https://www.legislation.sa.gov.au/__legislation/lz/c/r/controlled%20substances%20(poppy%20cultivation)%20regulations%202016/current/2016.215.un.rtf",
+   "matched": "text"
+  },
+  {
+   "id": "law-sa-controlled-substances-youth-treatment-orders-regulations-2021",
+   "type": "instrument",
+   "label": "Controlled Substances (Youth Treatment Orders) Regulations 2021",
+   "jurisdiction": "SA",
+   "register_id": "2021.174.un.rtf",
+   "url": "https://www.legislation.sa.gov.au/__legislation/lz/c/r/controlled%20substances%20(youth%20treatment%20orders)%20regulations%202021/current/2021.174.un.rtf",
+   "matched": "text"
+  },
+  {
+   "id": "law-tas-poisons-adoption-of-uniform-standard-order-2012",
+   "type": "instrument",
+   "label": "Poisons (Adoption of Uniform Standard) Order 2012",
+   "jurisdiction": "TAS",
+   "register_id": "sr-2012-055",
+   "url": "https://www.legislation.tas.gov.au/view/whole/html/inforce/current/sr-2012-055",
+   "matched": "text"
+  },
+  {
+   "id": "law-tas-poisons-application-of-uniform-standard-order-2021",
+   "type": "instrument",
+   "label": "Poisons (Application of Uniform Standard) Order 2021",
+   "jurisdiction": "TAS",
+   "register_id": "sr-2021-059",
+   "url": "https://www.legislation.tas.gov.au/view/whole/html/inforce/current/sr-2021-059",
+   "matched": "text"
+  },
+  {
+   "id": "law-tas-poisons-declared-restricted-substances-order-2017",
+   "type": "instrument",
+   "label": "Poisons (Declared Restricted Substances) Order 2017",
+   "jurisdiction": "TAS",
+   "register_id": "sr-2017-119",
+   "url": "https://www.legislation.tas.gov.au/view/whole/html/inforce/current/sr-2017-119",
+   "matched": "text"
+  },
+  {
+   "id": "law-tas-poisons-drugs-of-dependence-order-2009",
+   "type": "instrument",
+   "label": "Poisons (Drugs of Dependence) Order 2009",
+   "jurisdiction": "TAS",
+   "register_id": "sr-2009-085",
+   "url": "https://www.legislation.tas.gov.au/view/whole/html/inforce/current/sr-2009-085",
+   "matched": "text"
+  },
+  {
+   "id": "law-tas-poisons-exempted-public-institutions-order-2020",
+   "type": "instrument",
+   "label": "Poisons (Exempted Public Institutions) Order 2020",
+   "jurisdiction": "TAS",
+   "register_id": "sr-2020-032",
+   "url": "https://www.legislation.tas.gov.au/view/whole/html/inforce/current/sr-2020-032",
+   "matched": "text"
+  },
+  {
+   "id": "law-tas-poisons-interim-authorisation-order-no-2-2024",
+   "type": "instrument",
+   "label": "Poisons (Interim Authorisation) Order (No. 2) 2024",
+   "jurisdiction": "TAS",
+   "register_id": "sr-2024-080",
+   "url": "https://www.legislation.tas.gov.au/view/whole/html/inforce/current/sr-2024-080",
+   "matched": "text"
+  },
+  {
+   "id": "law-tas-poisons-midwifery-substances-order-2011",
+   "type": "instrument",
+   "label": "Poisons (Midwifery Substances) Order 2011",
+   "jurisdiction": "TAS",
+   "register_id": "sr-2011-001",
+   "url": "https://www.legislation.tas.gov.au/view/whole/html/inforce/current/sr-2011-001",
+   "matched": "text"
+  },
+  {
+   "id": "law-tas-poisons-notifiable-restricted-substances-order-2009",
+   "type": "instrument",
+   "label": "Poisons (Notifiable Restricted Substances) Order 2009",
+   "jurisdiction": "TAS",
+   "register_id": "sr-2009-086",
+   "url": "https://www.legislation.tas.gov.au/view/whole/html/inforce/current/sr-2009-086",
+   "matched": "text"
+  },
+  {
+   "id": "law-tas-poisons-prescribed-periods-order-2009",
+   "type": "instrument",
+   "label": "Poisons (Prescribed Periods) Order 2009",
+   "jurisdiction": "TAS",
+   "register_id": "sr-2009-087",
+   "url": "https://www.legislation.tas.gov.au/view/whole/html/inforce/current/sr-2009-087",
+   "matched": "text"
+  },
+  {
+   "id": "law-tas-poisons-regulations-2018",
+   "type": "instrument",
+   "label": "Poisons Regulations 2018",
+   "jurisdiction": "TAS",
+   "register_id": "sr-2018-079",
+   "url": "https://www.legislation.tas.gov.au/view/whole/html/inforce/current/sr-2018-079",
+   "matched": "text"
+  }
+ ],
+ "links": [
+  {
+   "source": "regime-therapeutic-goods-and-poisons",
+   "target": "law-act-medicines-poisons-and-therapeutic-goods-act-2008",
+   "relation": "principal-law",
+   "jurisdiction": "ACT",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Requirement act-poisons-wholesale-authority"
+   }
+  },
+  {
+   "source": "law-act-medicines-poisons-and-therapeutic-goods-act-2008",
+   "target": "req-act-poisons-wholesale-authority",
+   "relation": "imposes",
+   "jurisdiction": "ACT",
+   "basis": {
+    "source": "Medicines, Poisons and Therapeutic Goods Act 2008",
+    "locator": "s 26(1)"
+   }
+  },
+  {
+   "source": "regime-therapeutic-goods-and-poisons",
+   "target": "law-cth-private-health-insurance-medical-devices-and-human-tissue-products-levy-act-2007",
+   "relation": "principal-law",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Requirement cth-medical-devices-listing-levy"
+   }
+  },
+  {
+   "source": "law-cth-private-health-insurance-medical-devices-and-human-tissue-products-levy-act-2007",
+   "target": "req-cth-medical-devices-listing-levy",
+   "relation": "imposes",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Private Health Insurance (Medical Devices and Human Tissue Products Levy) Act 2007",
+    "locator": "s 4(1) (compilation C2023C00167 from 2023-07-01)",
+    "quote": "4 Imposition of levy (1) Levy is imposed for a financial year in respect of the ongoing listing of each listed item."
+   }
+  },
+  {
+   "source": "regime-therapeutic-goods-and-poisons",
+   "target": "law-cth-narcotic-drugs-act-1967",
+   "relation": "principal-law",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Requirement cth-medicinal-cannabis-licence"
+   }
+  },
+  {
+   "source": "law-cth-narcotic-drugs-act-1967",
+   "target": "req-cth-medicinal-cannabis-licence",
+   "relation": "imposes",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Narcotic Drugs Act 1967",
+    "locator": "s 11B(1) (compilation C2024C00536 from 2024-10-14)",
+    "quote": "11B Unauthorised cultivation of cannabis plants etc. (1) A person who is a licence holder contravenes this subsection if: (a) the person obtains or cultivates a cannabis plant for the production of cannabis or cannabis resin, or does a thing in connection with such obtaining or cultivation; and…"
+   }
+  },
+  {
+   "source": "regime-therapeutic-goods-and-poisons",
+   "target": "law-cth-therapeutic-goods-act-1989",
+   "relation": "principal-law",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Requirement cth-tga-artg-inclusion"
+   }
+  },
+  {
+   "source": "law-cth-therapeutic-goods-act-1989",
+   "target": "req-cth-tga-artg-inclusion",
+   "relation": "imposes",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Therapeutic Goods Act 1989",
+    "locator": "s 19B(1) (compilation C2025C00525 from 2025-09-05)",
+    "quote": "(1) A person commits an offence if: (a) the person: (i) imports into Australia therapeutic goods for use in humans; or (ii) exports from Australia therapeutic goods for use in humans; or (iii) manufactures in Australia therapeutic goods for use in humans; or (iv) supplies in Australia therapeutic…"
+   }
+  },
+  {
+   "source": "law-cth-therapeutic-goods-act-1989",
+   "target": "req-cth-tga-manufacturing-licence",
+   "relation": "imposes",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Therapeutic Goods Act 1989",
+    "locator": "s 35(1) (compilation C2025C00525 from 2025-09-05)",
+    "quote": "(1) A person commits an offence if: (a) the person, at premises in Australia, carries out a step in the manufacture of therapeutic goods (other than goods exempt under section 18A or 32CB); and (b) the goods are for supply for use in humans;"
+   }
+  },
+  {
+   "source": "regime-therapeutic-goods-and-poisons",
+   "target": "law-nsw-medicines-poisons-and-therapeutic-goods-act-2022",
+   "relation": "principal-law",
+   "jurisdiction": "NSW",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Requirement nsw-poisons-wholesale-authority"
+   }
+  },
+  {
+   "source": "law-nsw-medicines-poisons-and-therapeutic-goods-act-2022",
+   "target": "req-nsw-poisons-wholesale-authority",
+   "relation": "imposes",
+   "jurisdiction": "NSW",
+   "basis": {
+    "source": "Medicines, Poisons and Therapeutic Goods Act 2022",
+    "locator": "s 14 (version of 2024-12-02)",
+    "quote": "A person must not wholesale supply, or cause or permit wholesale supply of, scheduled substances or other prescribed therapeutic goods unless— (a) the wholesale supply is authorised under this Act,"
+   }
+  },
+  {
+   "source": "regime-therapeutic-goods-and-poisons",
+   "target": "law-nt-medicines-poisons-and-therapeutic-goods-act-2012",
+   "relation": "principal-law",
+   "jurisdiction": "NT",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Requirement nt-poisons-wholesale-authority"
+   }
+  },
+  {
+   "source": "law-nt-medicines-poisons-and-therapeutic-goods-act-2012",
+   "target": "req-nt-poisons-wholesale-authority",
+   "relation": "imposes",
+   "jurisdiction": "NT",
+   "basis": {
+    "source": "Medicines, Poisons and Therapeutic Goods Act 2012",
+    "locator": "s 35(1) (current reprint)",
+    "quote": "A person commits an offence if the person: (a) sells by wholesale a Scheduled substance, other than a Schedule 5 or 6 substance, from a place; and (b) the sale is not authorised under a wholesaler certificate of registration"
+   }
+  },
+  {
+   "source": "regime-therapeutic-goods-and-poisons",
+   "target": "law-qld-medicines-and-poisons-act-2019",
+   "relation": "principal-law",
+   "jurisdiction": "QLD",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Requirement qld-poisons-wholesale-authority"
+   }
+  },
+  {
+   "source": "law-qld-medicines-and-poisons-act-2019",
+   "target": "req-qld-poisons-wholesale-authority",
+   "relation": "imposes",
+   "jurisdiction": "QLD",
+   "basis": {
+    "source": "Medicines and Poisons Act 2019",
+    "locator": "s 35(1) (current)",
+    "quote": "must not supply a medicine or hazardous poison to someone else (the recipient ) unless the supplier— (a) lawfully possesses the medicine or poison and supplies the medicine or poison in the authorised way"
+   }
+  },
+  {
+   "source": "regime-therapeutic-goods-and-poisons",
+   "target": "law-sa-controlled-substances-act-1984",
+   "relation": "principal-law",
+   "jurisdiction": "SA",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Requirement sa-poisons-wholesale-authority"
+   }
+  },
+  {
+   "source": "law-sa-controlled-substances-act-1984",
+   "target": "req-sa-poisons-wholesale-authority",
+   "relation": "imposes",
+   "jurisdiction": "SA",
+   "basis": {
+    "source": "Controlled Substances Act 1984",
+    "locator": "s 14(1) (version of 2024-05-16)",
+    "quote": "A person must not sell by wholesale a poison, medicine or medical device to which this section applies unless the person— (a) is a pharmacist acting in the ordinary course of his or her profession; or (b) is licensed to do so by the Minister"
+   }
+  },
+  {
+   "source": "regime-therapeutic-goods-and-poisons",
+   "target": "law-tas-poisons-act-1971",
+   "relation": "principal-law",
+   "jurisdiction": "TAS",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Requirement tas-poisons-wholesale-authority"
+   }
+  },
+  {
+   "source": "law-tas-poisons-act-1971",
+   "target": "req-tas-poisons-wholesale-authority",
+   "relation": "imposes",
+   "jurisdiction": "TAS",
+   "basis": {
+    "source": "Poisons Act 1971",
+    "locator": "s 18(1)(a) (current)",
+    "quote": "A person– (a) who– (i) carries on the business of making or refining a scheduled substance for sale while not the holder of a licence under paragraph (a) of subsection (1) of section 16 ; or (ii) carries on the business of buying or selling a scheduled substance in the course of a wholesale…"
+   }
+  },
+  {
+   "source": "regime-therapeutic-goods-and-poisons",
+   "target": "law-wa-medicines-and-poisons-act-2014",
+   "relation": "principal-law",
+   "jurisdiction": "WA",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Requirement wa-poisons-wholesale-authority"
+   }
+  },
+  {
+   "source": "law-wa-medicines-and-poisons-act-2014",
+   "target": "req-wa-poisons-wholesale-authority",
+   "relation": "imposes",
+   "jurisdiction": "WA",
+   "basis": {
+    "source": "Medicines and Poisons Act 2014",
+    "locator": "s 13(1) (version of mrdoc_47622)",
+    "quote": "A person who manufactures or supplies a Schedule 2 or 3 poison commits an offence unless — (a) the person does so — (i) under and in accordance with an appropriate licence or a professional authority"
+   }
+  },
+  {
+   "source": "law-act-medicines-poisons-and-therapeutic-goods-act-2008",
+   "target": "law-act-medicines-poisons-and-therapeutic-goods-regulation-2008",
+   "relation": "made-under",
+   "jurisdiction": "ACT",
+   "basis": {
+    "source": "ACT legislation catalogue",
+    "locator": "Matched by name only: the instrument's text is not in the corpus, so the Act it is made under was not read"
+   }
+  },
+  {
+   "source": "law-cth-private-health-insurance-medical-devices-and-human-tissue-products-levy-act-2007",
+   "target": "law-cth-private-health-insurance-medical-devices-and-human-tissue-products-levy-regulati",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Private Health Insurance (Medical Devices and Human Tissue Products Levy) Regulations 2025 (CTH)",
+    "url": "https://www.legislation.gov.au/F2025L00081/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Private Health Insurance (Medical Devices and Human Tissue Products Levy) Act 2007"
+   }
+  },
+  {
+   "source": "law-cth-private-health-insurance-medical-devices-and-human-tissue-products-levy-act-2007",
+   "target": "law-cth-private-health-insurance-medical-devices-and-human-tissue-products-levy-rules-20",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Private Health Insurance (Medical Devices and Human Tissue Products Levy) Rules 2025 (CTH)",
+    "url": "https://www.legislation.gov.au/F2025L00284/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Private Health Insurance (Medical Devices and Human Tissue Products Levy) Act 2007"
+   }
+  },
+  {
+   "source": "law-cth-narcotic-drugs-act-1967",
+   "target": "law-cth-narcotic-drugs-licence-charges-regulation-2016",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Narcotic Drugs (Licence Charges) Regulation 2016 (CTH)",
+    "url": "https://www.legislation.gov.au/F2016L01893/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Regulations 2018 applies in relation to licences granted under the Narcotic Drugs Act 1967"
+   }
+  },
+  {
+   "source": "law-cth-narcotic-drugs-act-1967",
+   "target": "law-cth-narcotic-drugs-regulation-2016",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Narcotic Drugs Regulation 2016 (CTH)",
+    "url": "https://www.legislation.gov.au/F2016L01613/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Narcotic Drugs Act 1967"
+   }
+  },
+  {
+   "source": "law-cth-therapeutic-goods-act-1989",
+   "target": "law-cth-therapeutic-goods-adverse-event-management-system-sponsors-information-specifica",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Therapeutic Goods (Adverse Event Management System—Sponsors) (Information) Specification 2023 (CTH)",
+    "url": "https://www.legislation.gov.au/F2023L00531/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Therapeutic Goods Act 1989"
+   }
+  },
+  {
+   "source": "law-cth-therapeutic-goods-act-1989",
+   "target": "law-cth-therapeutic-goods-adverse-events-following-immunisation-information-specificatio",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Therapeutic Goods (Adverse Events Following Immunisation) (Information) Specification 2021 (CTH)",
+    "url": "https://www.legislation.gov.au/F2021L00234/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Therapeutic Goods Act 1989"
+   }
+  },
+  {
+   "source": "law-cth-therapeutic-goods-act-1989",
+   "target": "law-cth-therapeutic-goods-advertising-complaints-and-investigations-information-specific",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Therapeutic Goods (Advertising Complaints and Investigations Information) Specification 2019 (CTH)",
+    "url": "https://www.legislation.gov.au/F2019L00050/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Therapeutic Goods Act 1989"
+   }
+  },
+  {
+   "source": "law-cth-therapeutic-goods-act-1989",
+   "target": "law-cth-therapeutic-goods-advisory-committee-meetings-information-specification-2022",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Therapeutic Goods (Advisory Committee Meetings) (Information) Specification 2022 (CTH)",
+    "url": "https://www.legislation.gov.au/F2022L00100/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means Therapeutic Goods Act 1989"
+   }
+  },
+  {
+   "source": "law-cth-therapeutic-goods-act-1989",
+   "target": "law-cth-therapeutic-goods-advisory-committees-information-sharing-information-specificat",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Therapeutic Goods (Advisory Committees—Information Sharing) (Information) Specification 2023 (CTH)",
+    "url": "https://www.legislation.gov.au/F2023L00742/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Therapeutic Goods Act 1989"
+   }
+  },
+  {
+   "source": "law-cth-therapeutic-goods-act-1989",
+   "target": "law-cth-therapeutic-goods-analysis-of-adverse-events-following-immunisation-information-",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Therapeutic Goods (Analysis of Adverse Events Following Immunisation) (Information) Specification 2022 (CTH)",
+    "url": "https://www.legislation.gov.au/F2022L00189/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Therapeutic Goods Act 1989"
+   }
+  },
+  {
+   "source": "law-cth-therapeutic-goods-act-1989",
+   "target": "law-cth-therapeutic-goods-articles-that-are-not-medical-devices-declaration-2023",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Therapeutic Goods (Articles that are Not Medical Devices) Declaration 2023 (CTH)",
+    "url": "https://www.legislation.gov.au/F2023L01088/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Therapeutic Goods Act 1989"
+   }
+  },
+  {
+   "source": "law-cth-therapeutic-goods-act-1989",
+   "target": "law-cth-therapeutic-goods-australian-breast-device-registry-specification-2019",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Therapeutic Goods (Australian Breast Device Registry) Specification 2019 (CTH)",
+    "url": "https://www.legislation.gov.au/F2019L01034/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Therapeutic Goods Act 1989"
+   }
+  },
+  {
+   "source": "law-cth-therapeutic-goods-act-1989",
+   "target": "law-cth-therapeutic-goods-biologicals-information-that-must-accompany-application-for-in",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Therapeutic Goods (Biologicals— Information that Must Accompany Application for Inclusion in Register) Determination July 2018 (CTH)",
+    "url": "https://www.legislation.gov.au/F2018L01078/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Therapeutic Goods Act 1989"
+   }
+  },
+  {
+   "source": "law-cth-therapeutic-goods-act-1989",
+   "target": "law-cth-therapeutic-goods-biologicals-authorised-supply-rules-2022",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Therapeutic Goods (Biologicals—Authorised Supply) Rules 2022 (CTH)",
+    "url": "https://www.legislation.gov.au/F2022L01673/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Therapeutic Goods Act 1989"
+   }
+  },
+  {
+   "source": "law-cth-therapeutic-goods-act-1989",
+   "target": "law-cth-therapeutic-goods-biologicals-conditions-of-inclusion-in-register-determination-",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Therapeutic Goods (Biologicals—Conditions of Inclusion in Register) Determination 2018 (CTH)",
+    "url": "https://www.legislation.gov.au/F2018L00510/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Therapeutic Goods Act 1989"
+   }
+  },
+  {
+   "source": "law-cth-therapeutic-goods-act-1989",
+   "target": "law-cth-therapeutic-goods-biologicals-specified-things-instrument-2021",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Therapeutic Goods (Biologicals—Specified Things) Instrument 2021 (CTH)",
+    "url": "https://www.legislation.gov.au/F2021L01329/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Therapeutic Goods Act 1989"
+   }
+  },
+  {
+   "source": "law-cth-therapeutic-goods-act-1989",
+   "target": "law-cth-therapeutic-goods-breast-implants-information-specification-2019",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Therapeutic Goods (Breast Implants Information) Specification 2019 (CTH)",
+    "url": "https://www.legislation.gov.au/F2019L00972/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means Therapeutic Goods Act 1989"
+   }
+  },
+  {
+   "source": "law-cth-therapeutic-goods-act-1989",
+   "target": "law-cth-therapeutic-goods-clinical-trial-inspections-specification-no-2-2020",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Therapeutic Goods (Clinical Trial Inspections) Specification (No. 2) 2020 (CTH)",
+    "url": "https://www.legislation.gov.au/F2020L01017/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Therapeutic Goods Act 1989"
+   }
+  },
+  {
+   "source": "law-cth-therapeutic-goods-act-1989",
+   "target": "law-cth-therapeutic-goods-complementary-medicines-information-that-must-accompany-applic",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Therapeutic Goods (Complementary Medicines—Information that Must Accompany Application for Registration) Determination 2022 (CTH)",
+    "url": "https://www.legislation.gov.au/F2022L01601/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Therapeutic Goods Act 1989"
+   }
+  },
+  {
+   "source": "law-cth-therapeutic-goods-act-1989",
+   "target": "law-cth-therapeutic-goods-conformity-assessment-standard-for-quality-management-systems-",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Therapeutic Goods (Conformity Assessment Standard for Quality Management Systems) Order 2019 (CTH)",
+    "url": "https://www.legislation.gov.au/F2019L00426/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Therapeutic Goods Act 1989"
+   }
+  },
+  {
+   "source": "law-cth-therapeutic-goods-act-1989",
+   "target": "law-cth-therapeutic-goods-declared-goods-order-2019",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Therapeutic Goods (Declared Goods) Order 2019 (CTH)",
+    "url": "https://www.legislation.gov.au/F2019L01352/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Therapeutic Goods Act 1989"
+   }
+  },
+  {
+   "source": "law-cth-therapeutic-goods-act-1989",
+   "target": "law-cth-therapeutic-goods-determined-goods-determination-2024",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Therapeutic Goods (Determined Goods) Determination 2024 (CTH)",
+    "url": "https://www.legislation.gov.au/F2024L00845/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Therapeutic Goods Act 1989"
+   }
+  },
+  {
+   "source": "law-cth-therapeutic-goods-act-1989",
+   "target": "law-cth-therapeutic-goods-excluded-goods-determination-2018",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Therapeutic Goods (Excluded Goods) Determination 2018 (CTH)",
+    "url": "https://www.legislation.gov.au/F2018L01350/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Therapeutic Goods Act 1989"
+   }
+  },
+  {
+   "source": "law-cth-therapeutic-goods-act-1989",
+   "target": "law-cth-therapeutic-goods-excluded-goods-hand-sanitisers-determination-2020",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Therapeutic Goods (Excluded Goods—Hand Sanitisers) Determination 2020 (CTH)",
+    "url": "https://www.legislation.gov.au/F2020L00340/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Therapeutic Goods Act 1989"
+   }
+  },
+  {
+   "source": "law-cth-therapeutic-goods-act-1989",
+   "target": "law-cth-therapeutic-goods-exempt-monographs-determination-2021",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Therapeutic Goods (Exempt Monographs) Determination 2021 (CTH)",
+    "url": "https://www.legislation.gov.au/F2021L00594/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Therapeutic Goods Act 1989"
+   }
+  },
+  {
+   "source": "law-cth-therapeutic-goods-act-1989",
+   "target": "law-cth-therapeutic-goods-guidelines-for-multi-site-licences-instrument-2020",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Therapeutic Goods (Guidelines for Multi-Site Licences) Instrument 2020 (CTH)",
+    "url": "https://www.legislation.gov.au/F2020L00369/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Therapeutic Goods Act 1989"
+   }
+  },
+  {
+   "source": "law-cth-therapeutic-goods-act-1989",
+   "target": "law-cth-therapeutic-goods-information-specification-database-of-adverse-event-notificati",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Therapeutic Goods (Information Specification—Database of Adverse Event Notifications) Instrument 2023 (CTH)",
+    "url": "https://www.legislation.gov.au/F2023L01291/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Therapeutic Goods Act 1989"
+   }
+  },
+  {
+   "source": "law-cth-therapeutic-goods-act-1989",
+   "target": "law-cth-therapeutic-goods-information-specification-database-of-recalls-product-alerts-a",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Therapeutic Goods (Information Specification—Database of Recalls, Product Alerts and Product Corrections) Instrument 2025 (CTH)",
+    "url": "https://www.legislation.gov.au/F2025L00267/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Therapeutic Goods Act 1989"
+   }
+  },
+  {
+   "source": "law-cth-therapeutic-goods-act-1989",
+   "target": "law-cth-therapeutic-goods-information-specification-medicine-shortages-and-availability-",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Therapeutic Goods (Information Specification—Medicine Shortages and Availability Data) Instrument 2024 (CTH)",
+    "url": "https://www.legislation.gov.au/F2024L00675/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Therapeutic Goods Act 1989"
+   }
+  },
+  {
+   "source": "law-cth-therapeutic-goods-act-1989",
+   "target": "law-cth-therapeutic-goods-information-specification-therapeutic-vaping-goods-and-vaping-",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Therapeutic Goods (Information Specification—Therapeutic Vaping Goods and Vaping Goods) Instrument 2024 (CTH)",
+    "url": "https://www.legislation.gov.au/F2024L00846/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Therapeutic Goods Act 1989"
+   }
+  },
+  {
+   "source": "law-cth-therapeutic-goods-act-1989",
+   "target": "law-cth-therapeutic-goods-information-relating-to-shortages-and-discontinuations-of-supp",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Therapeutic Goods (Information relating to Shortages and Discontinuations of Supply of Medicines) Specification 2018 (CTH)",
+    "url": "https://www.legislation.gov.au/F2018L01746/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Therapeutic Goods Act 1989"
+   }
+  },
+  {
+   "source": "law-cth-therapeutic-goods-act-1989",
+   "target": "law-cth-therapeutic-goods-listed-medicines-compliance-reviews-specification-2019",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Therapeutic Goods (Listed Medicines—Compliance Reviews) Specification 2019 (CTH)",
+    "url": "https://www.legislation.gov.au/F2019L01493/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Therapeutic Goods Act 1989"
+   }
+  },
+  {
+   "source": "law-cth-therapeutic-goods-act-1989",
+   "target": "law-cth-therapeutic-goods-listed-medicines-conditions-of-listing-determination-2022",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Therapeutic Goods (Listed Medicines—Conditions of Listing) Determination 2022 (CTH)",
+    "url": "https://www.legislation.gov.au/F2022L01758/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Therapeutic Goods Act 1989"
+   }
+  },
+  {
+   "source": "law-cth-therapeutic-goods-act-1989",
+   "target": "law-cth-therapeutic-goods-manufacturing-principles-determination-2020",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Therapeutic Goods (Manufacturing Principles) Determination 2020 (CTH)",
+    "url": "https://www.legislation.gov.au/F2020L00864/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Therapeutic Goods Act 1989"
+   }
+  },
+  {
+   "source": "law-cth-therapeutic-goods-act-1989",
+   "target": "law-cth-therapeutic-goods-medical-device-standard-therapeutic-vaping-devices-order-2023",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Therapeutic Goods (Medical Device Standard—Therapeutic Vaping Devices) Order 2023 (CTH)",
+    "url": "https://www.legislation.gov.au/F2023L01686/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Therapeutic Goods Act 1989"
+   }
+  },
+  {
+   "source": "law-cth-therapeutic-goods-act-1989",
+   "target": "law-cth-therapeutic-goods-medical-devices-regulations-2002",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Therapeutic Goods (Medical Devices) Regulations 2002 (CTH)",
+    "url": "https://www.legislation.gov.au/F2002B00237/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Therapeutic Goods Act 1989"
+   }
+  },
+  {
+   "source": "law-cth-therapeutic-goods-act-1989",
+   "target": "law-cth-therapeutic-goods-medical-devices-authorised-supply-rules-2022",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Therapeutic Goods (Medical Devices—Authorised Supply) Rules 2022 (CTH)",
+    "url": "https://www.legislation.gov.au/F2022L01711/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Therapeutic Goods Act 1989"
+   }
+  },
+  {
+   "source": "law-cth-therapeutic-goods-act-1989",
+   "target": "law-cth-therapeutic-goods-medical-devices-excluded-purposes-specification-2020",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Therapeutic Goods (Medical Devices—Excluded Purposes) Specification 2020 (CTH)",
+    "url": "https://www.legislation.gov.au/F2020L01150/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Therapeutic Goods Act 1989"
+   }
+  },
+  {
+   "source": "law-cth-therapeutic-goods-act-1989",
+   "target": "law-cth-therapeutic-goods-medical-devices-information-that-must-accompany-application-fo",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Therapeutic Goods (Medical Devices—Information that Must Accompany Application for Inclusion) Determination 2018 (CTH)",
+    "url": "https://www.legislation.gov.au/F2018L01410/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Therapeutic Goods Act 1989"
+   }
+  },
+  {
+   "source": "law-cth-therapeutic-goods-act-1989",
+   "target": "law-cth-therapeutic-goods-medical-devices-specified-articles-instrument-2020",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Therapeutic Goods (Medical Devices—Specified Articles) Instrument 2020 (CTH)",
+    "url": "https://www.legislation.gov.au/F2020L00463/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Therapeutic Goods Act 1989"
+   }
+  },
+  {
+   "source": "law-cth-therapeutic-goods-act-1989",
+   "target": "law-cth-therapeutic-goods-medicinal-cannabis-products-information-specification-2021",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Therapeutic Goods (Medicinal Cannabis Products) (Information) Specification 2021 (CTH)",
+    "url": "https://www.legislation.gov.au/F2021L01087/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Therapeutic Goods Act 1989"
+   }
+  },
+  {
+   "source": "law-cth-therapeutic-goods-act-1989",
+   "target": "law-cth-therapeutic-goods-medicinal-cannabis-products-approvals-and-authorities-informat",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Therapeutic Goods (Medicinal Cannabis Products—Approvals and Authorities) (Information) Specification 2021 (CTH)",
+    "url": "https://www.legislation.gov.au/F2021L01582/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Therapeutic Goods Act 1989"
+   }
+  },
+  {
+   "source": "law-cth-therapeutic-goods-act-1989",
+   "target": "law-cth-therapeutic-goods-medicines-advisory-statements-specification-2021",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Therapeutic Goods (Medicines Advisory Statements) Specification 2021 (CTH)",
+    "url": "https://www.legislation.gov.au/F2021L01888/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Therapeutic Goods Act 1989"
+   }
+  },
+  {
+   "source": "law-cth-therapeutic-goods-act-1989",
+   "target": "law-cth-therapeutic-goods-medicines-watch-list-determination-2018",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Therapeutic Goods (Medicines Watch List) Determination 2018 (CTH)",
+    "url": "https://www.legislation.gov.au/F2018L01679/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Therapeutic Goods Act 1989"
+   }
+  },
+  {
+   "source": "law-cth-therapeutic-goods-act-1989",
+   "target": "law-cth-therapeutic-goods-medicines-and-biologicals-ingredients-and-components-informati",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Therapeutic Goods (Medicines and Biologicals—Ingredients and Components Information) Specification 2020 (CTH)",
+    "url": "https://www.legislation.gov.au/F2020L00106/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Therapeutic Goods Act 1989"
+   }
+  },
+  {
+   "source": "law-cth-therapeutic-goods-act-1989",
+   "target": "law-cth-therapeutic-goods-medicines-and-otg-authorised-supply-rules-2022",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Therapeutic Goods (Medicines and OTG—Authorised Supply) Rules 2022 (CTH)",
+    "url": "https://www.legislation.gov.au/F2022L01766/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Therapeutic Goods Act 1989"
+   }
+  },
+  {
+   "source": "law-cth-therapeutic-goods-act-1989",
+   "target": "law-cth-therapeutic-goods-medicines-standard-for-serialisation-and-data-matrix-codes-tgo",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Therapeutic Goods (Medicines—Standard for Serialisation and Data Matrix Codes) (TGO 106) Order 2021 (CTH)",
+    "url": "https://www.legislation.gov.au/F2021L00333/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Therapeutic Goods Act 1989"
+   }
+  },
+  {
+   "source": "law-cth-therapeutic-goods-act-1989",
+   "target": "law-cth-therapeutic-goods-microbiological-standards-for-medicines-tgo-100-order-2018",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Therapeutic Goods (Microbiological Standards for Medicines) (TGO 100) Order 2018 (CTH)",
+    "url": "https://www.legislation.gov.au/F2018L01685/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Therapeutic Goods Act 1989"
+   }
+  },
+  {
+   "source": "law-cth-therapeutic-goods-act-1989",
+   "target": "law-cth-therapeutic-goods-minamata-convention-information-specification-2022",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Therapeutic Goods (Minamata Convention) (Information) Specification 2022 (CTH)",
+    "url": "https://www.legislation.gov.au/F2022L00694/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Therapeutic Goods Act 1989"
+   }
+  },
+  {
+   "source": "law-cth-therapeutic-goods-act-1989",
+   "target": "law-cth-therapeutic-goods-otc-medicines-information-that-must-accompany-application-for-",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Therapeutic Goods (OTC Medicines—Information that Must Accompany Application for Registration) Determination August 2018 (CTH)",
+    "url": "https://www.legislation.gov.au/F2018L01154/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Therapeutic Goods Act 1989"
+   }
+  },
+  {
+   "source": "law-cth-therapeutic-goods-act-1989",
+   "target": "law-cth-therapeutic-goods-permissible-ingredients-information-that-must-accompany-applic",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Therapeutic Goods (Permissible Ingredients—Information that Must Accompany Application for Variation) Determination 2023 (CTH)",
+    "url": "https://www.legislation.gov.au/F2023L00054/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Therapeutic Goods Act 1989"
+   }
+  },
+  {
+   "source": "law-cth-therapeutic-goods-act-1989",
+   "target": "law-cth-therapeutic-goods-prescription-medicines-information-accompanying-applications-f",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Therapeutic Goods (Prescription Medicines—Information Accompanying Applications for Registration) Determination 2021 (CTH)",
+    "url": "https://www.legislation.gov.au/F2021L01466/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Therapeutic Goods Act 1989"
+   }
+  },
+  {
+   "source": "law-cth-therapeutic-goods-act-1989",
+   "target": "law-cth-therapeutic-goods-prescription-medicines-kind-of-information-that-must-accompany",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Therapeutic Goods (Prescription Medicines—Kind of Information that Must Accompany Application for Registration) Determination 2022 (CTH)",
+    "url": "https://www.legislation.gov.au/F2022L00758/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Therapeutic Goods Act 1989"
+   }
+  },
+  {
+   "source": "law-cth-therapeutic-goods-act-1989",
+   "target": "law-cth-therapeutic-goods-prescription-medicines-sharing-of-auspars-information-specific",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Therapeutic Goods (Prescription Medicines—Sharing of AusPARs) (Information) Specification 2023 (CTH)",
+    "url": "https://www.legislation.gov.au/F2023L01025/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Therapeutic Goods Act 1989"
+   }
+  },
+  {
+   "source": "law-cth-therapeutic-goods-act-1989",
+   "target": "law-cth-therapeutic-goods-prescription-medicines-transparency-measures-specification-202",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Therapeutic Goods (Prescription Medicines—Transparency Measures) Specification 2020 (CTH)",
+    "url": "https://www.legislation.gov.au/F2020L01649/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Therapeutic Goods Act 1989"
+   }
+  },
+  {
+   "source": "law-cth-therapeutic-goods-act-1989",
+   "target": "law-cth-therapeutic-goods-reportable-medicines-determination-2025",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Therapeutic Goods (Reportable Medicines) Determination 2025 (CTH)",
+    "url": "https://www.legislation.gov.au/F2025L00295/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Therapeutic Goods Act 1989"
+   }
+  },
+  {
+   "source": "law-cth-therapeutic-goods-act-1989",
+   "target": "law-cth-therapeutic-goods-restricted-medicines-specification-2021",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Therapeutic Goods (Restricted Medicines) Specification 2021 (CTH)",
+    "url": "https://www.legislation.gov.au/F2021L01324/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Therapeutic Goods Act 1989"
+   }
+  },
+  {
+   "source": "law-cth-therapeutic-goods-act-1989",
+   "target": "law-cth-therapeutic-goods-serious-scarcity-and-substitutable-medicine-estradiol-instrume",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Therapeutic Goods (Serious Scarcity and Substitutable Medicine) (Estradiol) Instrument 2024 (CTH)",
+    "url": "https://www.legislation.gov.au/F2024L01453/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Therapeutic Goods Act 1989"
+   }
+  },
+  {
+   "source": "law-cth-therapeutic-goods-act-1989",
+   "target": "law-cth-therapeutic-goods-standard-for-biologicals-labelling-requirements-tgo-107-order-",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Therapeutic Goods (Standard for Biologicals—Labelling Requirements) (TGO 107) Order 2021 (CTH)",
+    "url": "https://www.legislation.gov.au/F2021L01325/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Therapeutic Goods Act 1989"
+   }
+  },
+  {
+   "source": "law-cth-therapeutic-goods-act-1989",
+   "target": "law-cth-therapeutic-goods-standard-for-blood-and-blood-components-tgo-102-order-2019",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Therapeutic Goods (Standard for Blood and Blood Components) (TGO 102) Order 2019 (CTH)",
+    "url": "https://www.legislation.gov.au/F2019L00389/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Therapeutic Goods Act 1989"
+   }
+  },
+  {
+   "source": "law-cth-therapeutic-goods-act-1989",
+   "target": "law-cth-therapeutic-goods-standard-for-disinfectants-and-sanitary-products-tgo-104-order",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Therapeutic Goods (Standard for Disinfectants and Sanitary Products) (TGO 104) Order 2019 (CTH)",
+    "url": "https://www.legislation.gov.au/F2019L00482/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Therapeutic Goods Act 1989"
+   }
+  },
+  {
+   "source": "law-cth-therapeutic-goods-act-1989",
+   "target": "law-cth-therapeutic-goods-standard-for-export-only-medicines-tgo-114-order-2024",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Therapeutic Goods (Standard for Export Only Medicines) (TGO 114) Order 2024 (CTH)",
+    "url": "https://www.legislation.gov.au/F2024L01211/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Therapeutic Goods Act 1989"
+   }
+  },
+  {
+   "source": "law-cth-therapeutic-goods-act-1989",
+   "target": "law-cth-therapeutic-goods-standard-for-faecal-microbiota-transplant-products-tgo-105-ord",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Therapeutic Goods (Standard for Faecal Microbiota Transplant Products) (TGO 105) Order 2020 (CTH)",
+    "url": "https://www.legislation.gov.au/F2020L01011/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Therapeutic Goods Act 1989"
+   }
+  },
+  {
+   "source": "law-cth-therapeutic-goods-act-1989",
+   "target": "law-cth-therapeutic-goods-standard-for-human-albumin-tgo-111-order-2022",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Therapeutic Goods (Standard for Human Albumin) (TGO 111) Order 2022 (CTH)",
+    "url": "https://www.legislation.gov.au/F2022L00400/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Therapeutic Goods Act 1989"
+   }
+  },
+  {
+   "source": "law-cth-therapeutic-goods-act-1989",
+   "target": "law-cth-therapeutic-goods-standard-for-human-cell-and-tissue-products-donor-screening-re",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Therapeutic Goods (Standard for Human Cell and Tissue Products—Donor Screening Requirements) (TGO 108) Order 2021 (CTH)",
+    "url": "https://www.legislation.gov.au/F2021L01326/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Therapeutic Goods Act 1989"
+   }
+  },
+  {
+   "source": "law-cth-therapeutic-goods-act-1989",
+   "target": "law-cth-therapeutic-goods-standard-for-mdma-tgo-112-order-2024",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Therapeutic Goods (Standard for MDMA) (TGO 112) Order 2024 (CTH)",
+    "url": "https://www.legislation.gov.au/F2024L01036/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Therapeutic Goods Act 1989"
+   }
+  },
+  {
+   "source": "law-cth-therapeutic-goods-act-1989",
+   "target": "law-cth-therapeutic-goods-standard-for-medicinal-cannabis-tgo-93-order-2017",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Therapeutic Goods (Standard for Medicinal Cannabis) (TGO 93) Order 2017 (CTH)",
+    "url": "https://www.legislation.gov.au/F2017L00286/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Therapeutic Goods Act 1989"
+   }
+  },
+  {
+   "source": "law-cth-therapeutic-goods-act-1989",
+   "target": "law-cth-therapeutic-goods-standard-for-menstrual-cups-tgo-99-order-2018",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Therapeutic Goods (Standard for Menstrual Cups) (TGO 99) Order 2018 (CTH)",
+    "url": "https://www.legislation.gov.au/F2018L01546/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Therapeutic Goods Act 1989"
+   }
+  },
+  {
+   "source": "law-cth-therapeutic-goods-act-1989",
+   "target": "law-cth-therapeutic-goods-standard-for-psilocybine-tgo-113-order-2024",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Therapeutic Goods (Standard for Psilocybine) (TGO 113) Order 2024 (CTH)",
+    "url": "https://www.legislation.gov.au/F2024L01037/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Therapeutic Goods Act 1989"
+   }
+  },
+  {
+   "source": "law-cth-therapeutic-goods-act-1989",
+   "target": "law-cth-therapeutic-goods-standard-for-tablets-capsules-and-pills-tgo-101-order-2019",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Therapeutic Goods (Standard for Tablets, Capsules and Pills) (TGO 101) Order 2019 (CTH)",
+    "url": "https://www.legislation.gov.au/F2019L00369/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Therapeutic Goods Act 1989"
+   }
+  },
+  {
+   "source": "law-cth-therapeutic-goods-act-1989",
+   "target": "law-cth-therapeutic-goods-standard-for-tampons-tgo-103-order-2019",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Therapeutic Goods (Standard for Tampons) (TGO 103) Order 2019 (CTH)",
+    "url": "https://www.legislation.gov.au/F2019L00428/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Therapeutic Goods Act 1989"
+   }
+  },
+  {
+   "source": "law-cth-therapeutic-goods-act-1989",
+   "target": "law-cth-therapeutic-goods-standard-for-therapeutic-vaping-goods-tgo-110-order-2021",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Therapeutic Goods (Standard for Therapeutic Vaping Goods) (TGO 110) Order 2021 (CTH)",
+    "url": "https://www.legislation.gov.au/F2021L00595/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Therapeutic Goods Act 1989"
+   }
+  },
+  {
+   "source": "law-cth-therapeutic-goods-act-1989",
+   "target": "law-cth-therapeutic-goods-standards-for-biologicals-general-and-specific-requirements-tg",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Therapeutic Goods (Standards for Biologicals—General and Specific Requirements) (TGO 109) Order 2021 (CTH)",
+    "url": "https://www.legislation.gov.au/F2021L01332/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Therapeutic Goods Act 1989"
+   }
+  },
+  {
+   "source": "law-cth-therapeutic-goods-act-1989",
+   "target": "law-cth-therapeutic-goods-therapeutic-goods-advertising-code-instrument-2021",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Therapeutic Goods (Therapeutic Goods Advertising Code) Instrument 2021 (CTH)",
+    "url": "https://www.legislation.gov.au/F2021L01661/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Therapeutic Goods Act 1989"
+   }
+  },
+  {
+   "source": "law-cth-therapeutic-goods-act-1989",
+   "target": "law-cth-therapeutic-goods-transition-to-eu-medical-devices-regulation-information-specif",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Therapeutic Goods (Transition to EU Medical Devices Regulation) (Information) Specification 2022 (CTH)",
+    "url": "https://www.legislation.gov.au/F2022L01534/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Therapeutic Goods Act 1989"
+   }
+  },
+  {
+   "source": "law-cth-therapeutic-goods-act-1989",
+   "target": "law-cth-therapeutic-goods-vaping-goods-determination-2024",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Therapeutic Goods (Vaping Goods) Determination 2024 (CTH)",
+    "url": "https://www.legislation.gov.au/F2024L00841/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Therapeutic Goods Act 1989"
+   }
+  },
+  {
+   "source": "law-cth-therapeutic-goods-act-1989",
+   "target": "law-cth-therapeutic-goods-vaping-goods-advertising-authorisation-2024",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Therapeutic Goods (Vaping Goods—Advertising) Authorisation 2024 (CTH)",
+    "url": "https://www.legislation.gov.au/F2024L00844/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "3 Authority This instrument is made under section 42DZC of the Therapeutic Goods Act 1989"
+   }
+  },
+  {
+   "source": "law-cth-therapeutic-goods-act-1989",
+   "target": "law-cth-therapeutic-goods-vaping-goods-other-indications-determination-2024",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Therapeutic Goods (Vaping Goods—Other Indications) Determination 2024 (CTH)",
+    "url": "https://www.legislation.gov.au/F2024L00842/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Therapeutic Goods Act 1989"
+   }
+  },
+  {
+   "source": "law-cth-therapeutic-goods-act-1989",
+   "target": "law-cth-therapeutic-goods-vaping-goods-possession-and-supply-determination-2024",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Therapeutic Goods (Vaping Goods—Possession and Supply) Determination 2024 (CTH)",
+    "url": "https://www.legislation.gov.au/F2024L00847/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Therapeutic Goods Act 1989"
+   }
+  },
+  {
+   "source": "law-cth-therapeutic-goods-act-1989",
+   "target": "law-cth-therapeutic-goods-order-no-94-standard-for-haematopoietic-progenitor-cells-deriv",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Therapeutic Goods Order No. 94 (Standard for Haematopoietic Progenitor Cells derived from Cord Blood) 2017 (CTH)",
+    "url": "https://www.legislation.gov.au/F2017L01288/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Therapeutic Goods Act 1989"
+   }
+  },
+  {
+   "source": "law-cth-therapeutic-goods-act-1989",
+   "target": "law-cth-therapeutic-goods-order-no-95-child-resistant-packaging-requirements-for-medicin",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Therapeutic Goods Order No. 95 - Child-resistant packaging requirements for medicines 2017 (TGO 95) (CTH)",
+    "url": "https://www.legislation.gov.au/F2017L01577/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Therapeutic Goods Act 1989"
+   }
+  },
+  {
+   "source": "law-cth-therapeutic-goods-act-1989",
+   "target": "law-cth-therapeutic-goods-regulations-1990",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Therapeutic Goods Regulations 1990 (CTH)",
+    "url": "https://www.legislation.gov.au/F1996B00406/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "the Act means the Therapeutic Goods Act 1989"
+   }
+  },
+  {
+   "source": "law-nt-medicines-poisons-and-therapeutic-goods-act-2012",
+   "target": "law-nt-medicines-poisons-and-therapeutic-goods-regulations-2014",
+   "relation": "made-under",
+   "jurisdiction": "NT",
+   "basis": {
+    "source": "NT legislation catalogue",
+    "locator": "Matched by name only: the instrument's text is not in the corpus, so the Act it is made under was not read"
+   }
+  },
+  {
+   "source": "law-sa-controlled-substances-act-1984",
+   "target": "law-sa-controlled-substances-controlled-drugs-precursors-and-plants-regulations-2014",
+   "relation": "made-under",
+   "jurisdiction": "SA",
+   "basis": {
+    "source": "Controlled Substances (Controlled Drugs, Precursors and Plants) Regulations 2014 (SA)",
+    "url": "https://www.legislation.sa.gov.au/__legislation/lz/c/r/controlled%20substances%20(controlled%20drugs%20precursors%20and%20plants)%20regulations%202014/current/2014.236.un.rtf",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Controlled Substances Act 1984"
+   }
+  },
+  {
+   "source": "law-sa-controlled-substances-act-1984",
+   "target": "law-sa-controlled-substances-pesticides-regulations-2017",
+   "relation": "made-under",
+   "jurisdiction": "SA",
+   "basis": {
+    "source": "Controlled Substances (Pesticides) Regulations 2017 (SA)",
+    "url": "https://www.legislation.sa.gov.au/__legislation/lz/c/r/controlled%20substances%20(pesticides)%20regulations%202017/current/2017.251.un.rtf",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Controlled Substances Act 1984"
+   }
+  },
+  {
+   "source": "law-sa-controlled-substances-act-1984",
+   "target": "law-sa-controlled-substances-poisons-regulations-2011",
+   "relation": "made-under",
+   "jurisdiction": "SA",
+   "basis": {
+    "source": "Controlled Substances (Poisons) Regulations 2011 (SA)",
+    "url": "https://www.legislation.sa.gov.au/__legislation/lz/c/r/controlled%20substances%20(poisons)%20regulations%202011/current/2011.140.un.rtf",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Controlled Substances Act 1984"
+   }
+  },
+  {
+   "source": "law-sa-controlled-substances-act-1984",
+   "target": "law-sa-controlled-substances-poppy-cultivation-regulations-2016",
+   "relation": "made-under",
+   "jurisdiction": "SA",
+   "basis": {
+    "source": "Controlled Substances (Poppy Cultivation) Regulations 2016 (SA)",
+    "url": "https://www.legislation.sa.gov.au/__legislation/lz/c/r/controlled%20substances%20(poppy%20cultivation)%20regulations%202016/current/2016.215.un.rtf",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Controlled Substances Act 1984"
+   }
+  },
+  {
+   "source": "law-sa-controlled-substances-act-1984",
+   "target": "law-sa-controlled-substances-youth-treatment-orders-regulations-2021",
+   "relation": "made-under",
+   "jurisdiction": "SA",
+   "basis": {
+    "source": "Controlled Substances (Youth Treatment Orders) Regulations 2021 (SA)",
+    "url": "https://www.legislation.sa.gov.au/__legislation/lz/c/r/controlled%20substances%20(youth%20treatment%20orders)%20regulations%202021/current/2021.174.un.rtf",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Controlled Substances Act 1984"
+   }
+  },
+  {
+   "source": "law-tas-poisons-act-1971",
+   "target": "law-tas-poisons-adoption-of-uniform-standard-order-2012",
+   "relation": "made-under",
+   "jurisdiction": "TAS",
+   "basis": {
+    "source": "Poisons (Adoption of Uniform Standard) Order 2012 (TAS)",
+    "url": "https://www.legislation.tas.gov.au/view/whole/html/inforce/current/sr-2012-055",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Standard) Order 2012 I make the following order under section 14 of the Poisons Act 1971"
+   }
+  },
+  {
+   "source": "law-tas-poisons-act-1971",
+   "target": "law-tas-poisons-application-of-uniform-standard-order-2021",
+   "relation": "made-under",
+   "jurisdiction": "TAS",
+   "basis": {
+    "source": "Poisons (Application of Uniform Standard) Order 2021 (TAS)",
+    "url": "https://www.legislation.tas.gov.au/view/whole/html/inforce/current/sr-2021-059",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Standard) Order 2021 I make the following order under section 14(2) of the Poisons Act 1971"
+   }
+  },
+  {
+   "source": "law-tas-poisons-act-1971",
+   "target": "law-tas-poisons-declared-restricted-substances-order-2017",
+   "relation": "made-under",
+   "jurisdiction": "TAS",
+   "basis": {
+    "source": "Poisons (Declared Restricted Substances) Order 2017 (TAS)",
+    "url": "https://www.legislation.tas.gov.au/view/whole/html/inforce/current/sr-2017-119",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Substances) Order 2017 I make the following order under section 36 of the Poisons Act 1971"
+   }
+  },
+  {
+   "source": "law-tas-poisons-act-1971",
+   "target": "law-tas-poisons-drugs-of-dependence-order-2009",
+   "relation": "made-under",
+   "jurisdiction": "TAS",
+   "basis": {
+    "source": "Poisons (Drugs of Dependence) Order 2009 (TAS)",
+    "url": "https://www.legislation.tas.gov.au/view/whole/html/inforce/current/sr-2009-085",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "of Dependence) Order 2009 I make the following orde under the Poisons Act 1971"
+   }
+  },
+  {
+   "source": "law-tas-poisons-act-1971",
+   "target": "law-tas-poisons-exempted-public-institutions-order-2020",
+   "relation": "made-under",
+   "jurisdiction": "TAS",
+   "basis": {
+    "source": "Poisons (Exempted Public Institutions) Order 2020 (TAS)",
+    "url": "https://www.legislation.tas.gov.au/view/whole/html/inforce/current/sr-2020-032",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Poisons Act 1971"
+   }
+  },
+  {
+   "source": "law-tas-poisons-act-1971",
+   "target": "law-tas-poisons-interim-authorisation-order-no-2-2024",
+   "relation": "made-under",
+   "jurisdiction": "TAS",
+   "basis": {
+    "source": "Poisons (Interim Authorisation) Order (No. 2) 2024 (TAS)",
+    "url": "https://www.legislation.tas.gov.au/view/whole/html/inforce/current/sr-2024-080",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Poisons Act 1971"
+   }
+  },
+  {
+   "source": "law-tas-poisons-act-1971",
+   "target": "law-tas-poisons-midwifery-substances-order-2011",
+   "relation": "made-under",
+   "jurisdiction": "TAS",
+   "basis": {
+    "source": "Poisons (Midwifery Substances) Order 2011 (TAS)",
+    "url": "https://www.legislation.tas.gov.au/view/whole/html/inforce/current/sr-2011-001",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Substances) Order 2011 I make the following order under section 3 of the Poisons Act 1971"
+   }
+  },
+  {
+   "source": "law-tas-poisons-act-1971",
+   "target": "law-tas-poisons-notifiable-restricted-substances-order-2009",
+   "relation": "made-under",
+   "jurisdiction": "TAS",
+   "basis": {
+    "source": "Poisons (Notifiable Restricted Substances) Order 2009 (TAS)",
+    "url": "https://www.legislation.tas.gov.au/view/whole/html/inforce/current/sr-2009-086",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Substances) Order 2009 I make the following order under section 59A of the Poisons Act 1971"
+   }
+  },
+  {
+   "source": "law-tas-poisons-act-1971",
+   "target": "law-tas-poisons-prescribed-periods-order-2009",
+   "relation": "made-under",
+   "jurisdiction": "TAS",
+   "basis": {
+    "source": "Poisons (Prescribed Periods) Order 2009 (TAS)",
+    "url": "https://www.legislation.tas.gov.au/view/whole/html/inforce/current/sr-2009-087",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Periods) Order 2009 I make the following order under section 59A of the Poisons Act 1971"
+   }
+  },
+  {
+   "source": "law-tas-poisons-act-1971",
+   "target": "law-tas-poisons-regulations-2018",
+   "relation": "made-under",
+   "jurisdiction": "TAS",
+   "basis": {
+    "source": "Poisons Regulations 2018 (TAS)",
+    "url": "https://www.legislation.tas.gov.au/view/whole/html/inforce/current/sr-2018-079",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Poisons Act 1971"
+   }
+  }
+ ]
+}

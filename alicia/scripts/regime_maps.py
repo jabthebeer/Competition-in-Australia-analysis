@@ -62,6 +62,25 @@ MAPS = {
     "each state and territory, with the regulations and facility licensing laws under it.",
     "financial-services": "The Commonwealth's financial services, credit and payments laws, with the regulations, "
     "rules and instruments made under them.",
+    # Second batch (DECISIONS E-602): areas where each state has its own law.
+    "building-licensing-and-approvals": "Each state's building, building practitioner and home building laws, with "
+    "the regulations under them; the National Construction Code has its own map.",
+    "environment-protection": "Each jurisdiction's environment protection laws, with the regulations and other "
+    "instruments made under them.",
+    "biosecurity": "The Commonwealth's biosecurity law and each state's biosecurity or plant and animal health laws, "
+    "with the instruments made under them.",
+    "therapeutic-goods-and-poisons": "The Commonwealth's therapeutic goods law and each state's medicines and poisons "
+    "laws, with the instruments made under them.",
+    "tobacco-and-vapes": "Each state's tobacco and vaping retail laws and the Commonwealth's tobacco and vaping laws, "
+    "with the instruments made under them.",
+    "fisheries": "Each jurisdiction's fisheries and aquaculture laws, with the regulations, rules and notices made "
+    "under them.",
+}
+
+# Principal laws whose instruments belong to another map: they stay on this map, linked across, but their
+# catalogue instruments are listed only on their own map.
+EXPAND_ELSEWHERE = {
+    "tobacco-and-vapes": {("CTH", "Therapeutic Goods Act 1989")},  # on the therapeutic goods map
 }
 
 QUOTE_MAX = 300
@@ -92,7 +111,10 @@ def slug(s: str) -> str:
 
 
 def clean(title: str) -> str:
-    return SUFFIX.sub("", (title or "").strip())
+    """A law's title without a jurisdiction or number suffix: "Home Building Act 1989 (NSW)" and "Design and Building
+    Practitioners Act 2020 No 7" become the bare title."""
+    t = SUFFIX.sub("", (title or "").strip())
+    return re.sub(r"(\bAct \d{4}) No\.? \d+$", r"\1", t)
 
 
 def stem(title: str) -> str | None:
@@ -495,7 +517,7 @@ class Builder:
     def catalogue_children(self, j: str, pid: str) -> None:
         act = self.nodes[pid]
         s = stem(act["label"])
-        if not s:
+        if not s or (j, act["label"]) in EXPAND_ELSEWHERE.get(self.g["id"], set()):
             return
         for row in self.cats.get(j, []):
             if row.get("collection") == "Act":
@@ -592,6 +614,10 @@ def main(argv: list[str]) -> None:
         data = Builder(g, cats, corpus, records, reqs).build()
         out = OUT / rid / "regulatory_map.json"
         out.parent.mkdir(parents=True, exist_ok=True)
+        if out.exists():  # keep the build date when nothing else has changed, so a rebuild leaves no diff
+            old = load(out)
+            if {**old, "built_on": data["built_on"]} == data:
+                data["built_on"] = old["built_on"]
         out.write_text(json.dumps(data, indent=1, ensure_ascii=False) + "\n", "utf-8")
         by = {}
         for n in data["nodes"]:
