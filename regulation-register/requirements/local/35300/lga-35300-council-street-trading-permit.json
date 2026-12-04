@@ -1,0 +1,146 @@
+{
+  "id": "lga-35300-council-street-trading-permit",
+  "family": "council-street-trading-permit",
+  "jurisdiction": "QLD",
+  "tier": "local",
+  "lga": "35300",
+  "lga_name": "Mount Isa",
+  "regime": null,
+  "title": "Get approval to trade on council land or roads",
+  "kind": "approval",
+  "what": "Get the council's approval before selling goods, services, food or drink for profit on a road, footpath or other council-controlled area.",
+  "laws": [
+    {
+      "title": "Local Law No.1 (Administration) 2013",
+      "jurisdiction": "QLD",
+      "kind": "local-law",
+      "register_id": null,
+      "register_url": "https://www.mountisa.qld.gov.au/files/assets/public/v/1/community/documents/1_mount_isa_city_council_local_law_no.1__administration__2013.pdf",
+      "provisions": "s 6",
+      "applied": false
+    },
+    {
+      "title": "Subordinate Local Law No. 1 (Administration) 2018",
+      "jurisdiction": "QLD",
+      "kind": "local-law",
+      "register_id": null,
+      "register_url": "https://www.mountisa.qld.gov.au/files/assets/public/v/1/community/documents/micc_subordinate_local_law_no._1__administration__2018.pdf",
+      "provisions": "sch 8 s 1 (commercial use of local government controlled areas and roads)",
+      "applied": false
+    }
+  ],
+  "sources": [
+    {
+      "title": "Local Law No.1 (Administration) 2013",
+      "publisher": "Mount Isa City Council",
+      "url": "https://www.mountisa.qld.gov.au/files/assets/public/v/1/community/documents/1_mount_isa_city_council_local_law_no.1__administration__2013.pdf",
+      "locator": "s 6(2)",
+      "quote": "A person must not undertake the prescribed activity without a current approval granted by the local government.",
+      "accessed": "2026-12-02",
+      "checked": "document",
+      "corpus_version_id": null
+    },
+    {
+      "title": "Subordinate Local Law No. 1 (Administration) 2018",
+      "publisher": "Mount Isa City Council",
+      "url": "https://www.mountisa.qld.gov.au/files/assets/public/v/1/community/documents/micc_subordinate_local_law_no._1__administration__2018.pdf",
+      "locator": "sch 8 s 1, prescribed activity",
+      "quote": "Commercial use of local government controlled areas and roads",
+      "accessed": "2026-12-02",
+      "checked": "document",
+      "corpus_version_id": null
+    }
+  ],
+  "administered_by": [],
+  "administered_by_councils": false,
+  "administration": [
+    {
+      "function": "approves",
+      "who": "Mount Isa",
+      "bodies": [],
+      "tier": "local",
+      "jurisdictions": [],
+      "note": null,
+      "sources": [
+        {
+          "title": "Local Law No.1 (Administration) 2013",
+          "publisher": "Mount Isa City Council",
+          "url": "https://www.mountisa.qld.gov.au/files/assets/public/v/1/community/documents/1_mount_isa_city_council_local_law_no.1__administration__2013.pdf",
+          "locator": "s 6(2)",
+          "quote": "A person must not undertake the prescribed activity without a current approval granted by the local government.",
+          "accessed": "2026-12-02",
+          "checked": "document",
+          "corpus_version_id": null
+        }
+      ]
+    }
+  ],
+  "triggers": [
+    {
+      "type": "activity",
+      "test": null,
+      "value": null,
+      "unit": null,
+      "as_at": null,
+      "note": "sells goods or food for profit on council land or a road",
+      "sources": []
+    }
+  ],
+  "reach": [
+    {
+      "scope": "listed",
+      "classes": [
+        "4512",
+        "4310",
+        "4511"
+      ],
+      "exclude": [],
+      "activities": [],
+      "condition": "if it sells goods, food or drink on council land or a road",
+      "legal_forms": [],
+      "in_states": [],
+      "note": null,
+      "sources": [
+        {
+          "title": "Subordinate Local Law No. 1 (Administration) 2018",
+          "publisher": "Mount Isa City Council",
+          "url": "https://www.mountisa.qld.gov.au/files/assets/public/v/1/community/documents/micc_subordinate_local_law_no._1__administration__2018.pdf",
+          "locator": "sch 8 s 1, prescribed activity",
+          "quote": "Commercial use of local government controlled areas and roads",
+          "accessed": "2026-12-02",
+          "checked": "document",
+          "corpus_version_id": null
+        }
+      ]
+    }
+  ],
+  "confidence": "medium",
+  "confidence_note": "Quotes the council's own copy of the local law; the council does not mark it as a consolidated version, so later amendments may not be shown. The council's subordinate local law may exempt some activities or set conditions; those were not read. Found by reading the prescribed activities each council adopts (E-375).",
+  "records": [],
+  "ablis": [],
+  "assessment": {
+    "summary": "Trading on council land or roads needs the council's approval, with fees and conditions.",
+    "marks": [
+      {
+        "driver": "burden",
+        "mark": -1,
+        "reason": "An approval, fees and conditions to trade on council land or roads.",
+        "positions": []
+      }
+    ],
+    "main_driver": "burden",
+    "reach": "narrow",
+    "confidence": "low",
+    "confidence_note": "Economic reasoning and desk research only; no evaluation of this requirement found. Drafted 3 Dec 2026, not yet checked.",
+    "evidence": [],
+    "framework": "1.0",
+    "assessed_on": "2026-12-03"
+  },
+  "drafted_on": "2026-12-03",
+  "review": {
+    "status": "draft",
+    "by": null,
+    "on": null,
+    "notes": null
+  }
+}
