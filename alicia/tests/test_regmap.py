@@ -99,3 +99,83 @@ def test_cross_link_matches_jurisdiction_and_id():
     assert maps[0]["nodes"][0]["alsoOn"] == [{"map": "b", "title": "B", "node": "y"}]
     assert maps[1]["nodes"][0]["alsoOn"] == [{"map": "a", "title": "A", "node": "x"}]
     assert "alsoOn" not in maps[1]["nodes"][1]
+
+
+def test_law_stem_drops_jurisdiction_number_and_year():
+    # E-604: the same law in two places has the same stem.
+    assert (
+        regmap.law_stem("Work Health and Safety Regulation 2017 (2017-404) (NSW)")
+        == "work health and safety regulation"
+    )
+    assert regmap.law_stem("Work Health and Safety Regulations 2011") == "work health and safety regulation"
+    assert regmap.law_stem("Food Act 2003 (NSW)") == regmap.law_stem("Food Act 1984")
+
+
+def test_overlap_tags():
+    # E-604: a requirement held by the Commonwealth and a state is "both"; one searched for and not found elsewhere
+    # "varies"; a near-copy law "repeated"; a Commonwealth law with no state namesake "national".
+    ctx = {
+        "ov": {
+            "laws": {"model act": {"jurisdictions": "NSW QLD", "kind": "near copy", "shared_median": "0.9"}},
+            "signals": {
+                "r": [
+                    {
+                        "signal": "register-issue",
+                        "label": "Two regulators",
+                        "jurisdictions": "",
+                        "cth_and_state": "",
+                        "detail": "Several agencies",
+                        "url": "",
+                    }
+                ]
+            },
+        },
+        "fam_of": {"cth-a": "a", "nsw-a": "a", "nsw-b": "b", "qld-b": "b"},
+        "fam_js": {"a": {"CTH": "cth-a", "NSW": "nsw-a"}, "b": {"NSW": "nsw-b", "QLD": "qld-b"}},
+        "gaps": {"b": {"TAS": "not-found", "VIC": "blocked"}},
+        "issues": {},
+    }
+    nodes = [
+        {"id": "req-nsw-a", "type": "requirement", "jurisdiction": "NSW", "register_records": ["nsw-a"]},
+        {"id": "req-nsw-b", "type": "requirement", "jurisdiction": "NSW", "register_records": ["nsw-b"]},
+        {
+            "id": "law-nsw-model",
+            "type": "principal-law",
+            "jurisdiction": "NSW",
+            "label": "Model Act 2011",
+            "register_id": "x",
+        },
+        {
+            "id": "law-cth-own",
+            "type": "principal-law",
+            "jurisdiction": "CTH",
+            "label": "Own Act 1999",
+            "register_id": "y",
+        },
+        {"id": "regime-r", "type": "regime", "jurisdiction": "national", "label": "R"},
+    ]
+    out = regmap.tag_map("r", nodes, ctx)
+    cat = {k: v["cat"] for k, v in out["nodes"].items()}
+    assert cat == {
+        "req-nsw-a": "both",
+        "req-nsw-b": "varies",
+        "law-nsw-model": "repeated",
+        "law-cth-own": "national",
+        "regime-r": "repeated",
+    }
+    assert "Tas" in out["nodes"]["req-nsw-b"]["tags"][0]["text"]
+    grid = {g["family"]: g["cells"] for g in out["grid"]}
+    assert grid["b"]["TAS"] == {"s": "not-found"} and grid["b"]["VIC"] == {"s": "unknown"}
+    assert grid["a"]["CTH"]["s"] == "has"
+
+
+def test_overlap_reviews_use_known_verdicts():
+    path = regmap.REGISTER / "overlap-reviews.json"
+    pairs = json.loads(path.read_text("utf-8"))["pairs"]
+    assert pairs and {p["verdict"] for p in pairs} <= {
+        "overlap",
+        "partial overlap",
+        "split by coverage",
+        "different activity",
+    }
+    assert all(p["reason"] for p in pairs)

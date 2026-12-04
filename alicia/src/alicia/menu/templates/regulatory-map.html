@@ -65,6 +65,31 @@ table.rm-heat td.tot { font-weight: 600; }
 table.rm-heat th.row .lnk { min-height: 32px; }
 table.rm-adopt td { white-space: normal; min-width: 9rem; }
 #sources, .rm .source { overflow-wrap: anywhere; }
+/* Overlap tags (DECISIONS E-604): a swatch with a mark, so colour is never the only signal. */
+.ov-sw { display: inline-flex; align-items: center; justify-content: center; min-width: 16px; height: 16px; padding: 0 3px; border-radius: 4px; font: 600 11px/1 var(--font-mono); color: var(--surface); vertical-align: -0.2em; margin-right: 6px; }
+.rm-legend button.ovk { display: inline-flex; align-items: center; gap: 0; min-height: 44px; padding: 0 10px; border: 1px solid var(--line); border-radius: 999px; background: var(--surface); color: var(--ink-2); font: inherit; cursor: pointer; }
+.rm-legend button.ovk[aria-pressed="true"] { border-color: var(--accent); background: var(--accent-soft); color: var(--ink); font-weight: 600; }
+.rm-legend button.ovk .num { margin-left: 6px; color: var(--ink-3); font-family: var(--font-mono); }
+.rm-key { margin: 8px 0 0; font-size: var(--step--1); color: var(--ink-3); }
+.rm-key b { font-weight: 600; color: var(--ink-2); }
+.rm-svg .nd.cl .sh { stroke: var(--ink-2); stroke-width: 1.5; stroke-dasharray: 3 2; }
+.rm-svg .nd.untag .sh { fill: var(--surface); stroke: var(--line-strong); stroke-width: 1.5; }
+.rm-svg.hov .nd:not(.nb) { opacity: 0.2; }
+.rm-svg.hov .lk:not(.nb) { stroke-opacity: 0.08; }
+.rm-svg.hov .lk.nb { stroke: var(--ink-2); stroke-opacity: 1; }
+.rm-side .tags { display: grid; gap: 6px; margin: 0; padding: 0; list-style: none; font-size: var(--step--1); }
+.rm-side .tags li { display: flex; align-items: flex-start; }
+table.rm-grid { border-collapse: separate; border-spacing: 2px; font-size: var(--step--1); width: 100%; }
+table.rm-grid th { font-weight: 500; color: var(--ink-3); padding: 4px 6px; text-align: center; }
+table.rm-grid th.row { text-align: left; position: sticky; left: 0; background: var(--surface); min-width: 12rem; font-weight: 400; color: var(--ink); }
+table.rm-grid td { text-align: center; padding: 4px; border-radius: 4px; font-family: var(--font-mono); min-width: 2.75rem; }
+table.rm-grid td.has { background: var(--accent-soft); color: var(--ink); }
+table.rm-grid td.nf { color: var(--ink-2); background: var(--grid); }
+table.rm-grid td.unk { color: var(--ink-3); }
+table.rm-grid td .lnk { min-height: 32px; min-width: 32px; }
+table.data.rm-sig th, table.data.rm-sig td { text-align: left; white-space: normal; vertical-align: top; }
+table.data.rm-sig td:nth-child(2) { min-width: 16rem; }
+.rm-tools .btn.dl { margin-left: auto; }
 </style>
 
 <div class="wrap">
@@ -84,11 +109,13 @@ table.rm-adopt td { white-space: normal; min-width: 9rem; }
         <div class="title-row"><h2 id="h-map">How the parts fit together</h2><button type="button" class="info" data-for="mapHint" aria-describedby="mapHint" aria-label="About this map">i</button></div>
         <p class="sub" id="mapSub"></p>
       </div>
-      <p id="mapHint" hidden>Each dot is a law, an instrument made under a law, part of a code, a state’s adoption or variations, a standard a code calls up, or a requirement in the register. Lines run from a part to the parts within it. Colour shows the jurisdiction; shape shows the kind of part.</p>
+      <p id="mapHint" hidden>Each dot is a law, an instrument made under a law, part of a code, a state’s adoption or variations, a standard a code calls up, or a requirement in the register. Lines run from a part to the parts within it. Shape shows the kind of part. Colour shows either where the rule overlaps (the Commonwealth and a state both make it, or several states repeat it) or the jurisdiction; switch with “Colour by”. Dots are placed by jurisdiction either way: national parts in the middle, each state and territory around them.</p>
       <div class="panel">
         <div class="rm-tools">
           <div class="row" id="mapRow"><label class="lab" for="f-map">Map</label><select id="f-map"></select></div>
           <div class="row"><span class="lab" id="lab-j">Jurisdiction</span><div class="chips" id="jChips" role="group" aria-labelledby="lab-j"></div></div>
+          <div class="row"><span class="lab" id="lab-c">Colour by</span><div class="chips" id="cChips" role="group" aria-labelledby="lab-c"><button type="button" class="chip" data-c="ov" aria-pressed="true">Overlap</button><button type="button" class="chip" data-c="j" aria-pressed="false">Jurisdiction</button></div>
+            <button type="button" class="btn dl" id="xlsx">Download Excel</button></div>
           <div class="row"><span class="lab" id="lab-show">Also show</span><div class="chips" id="tChips" role="group" aria-labelledby="lab-show"></div>
             <button type="button" class="btn" id="expandAll">Show every link</button>
             <button type="button" class="btn" id="collapseAll">Start again</button></div>
@@ -99,15 +126,45 @@ table.rm-adopt td { white-space: normal; min-width: 9rem; }
             <svg class="rm-svg" id="svg" role="img" aria-labelledby="h-map mapSub" tabindex="0"><g id="vp"><g id="lks"></g><g id="nds"></g></g></svg>
             <div class="rm-zoom"><button type="button" id="zIn" aria-label="Zoom in">+</button><button type="button" id="zOut" aria-label="Zoom out">−</button><button type="button" class="fit" id="zFit" aria-label="Fit the map to the view">Fit</button></div>
             <p class="note rm-count" id="count" aria-live="polite"></p>
+            <div class="rm-legend" id="ovLegend" role="group" aria-label="Show one kind of overlap"></div>
             <div class="rm-legend" id="legend"></div>
+            <p class="rm-key" id="shortKey"></p>
           </div>
           <aside class="rm-side panel" id="side" aria-live="polite" aria-label="The selected part"></aside>
         </div>
         <p class="source" id="mapSrc"></p>
         <details class="more"><summary>About this map</summary><p id="mapNote"></p>
-          <p>Choose a dot to see its details, and double-click it (or use “Show its links”) to open the parts linked to it. Drag a dot to move it; drag the background to move the map; scroll or use the buttons to zoom. Choosing a state or territory hides the others’ adoptions, variations and laws, and opens that jurisdiction’s adoptions and variations. Standards, other laws, modern awards and register requirements start hidden because there are many of them.</p>
+          <p>Choose a dot to see its details, and double-click it (or use “Show its links”) to open the parts linked to it. Point at a dot to fade everything not linked to it. Drag a dot to move it; drag the background to move the map; scroll or use the buttons to zoom. Choosing a state or territory hides the others’ adoptions, variations and laws, and opens that jurisdiction’s adoptions and variations. Standards, other laws, modern awards and register requirements start hidden because there are many of them.</p>
+          <p>Where a part links to more than 8 parts of the same kind in one jurisdiction, they are folded into one dashed dot (for example “37 instruments”); choose it to see them, or double-click it to open them. Labels are shortened: the jurisdiction is left off (colour and position show it), a long Act name repeated across the map becomes its initials, and common words are abbreviated. The short forms are listed under the map, and the full name shows on the dot’s tooltip and in the panel beside it. Where labels would overlap, the less important ones are hidden until you zoom in.</p>
+          <p>Overlap colours come from the overlap screen (see Data sources). <b>Commonwealth and a state:</b> a law of the same name, or the same requirement, is made by both, or the register’s review found the two overlap. <b>Repeated, and varies:</b> several jurisdictions have it, but the text is written separately or partly shared, or the register searched for it in a jurisdiction and did not find it. <b>Repeated:</b> several jurisdictions have it and no difference was found (a near-copy text, or the requirement wherever it was searched for). <b>Commonwealth only</b> and <b>one state or territory only:</b> no other jurisdiction has a law of that name or that requirement in the register. Grey outlined dots have no tag: the screen holds nothing on them. A tag is a signal for review, not a finding that the rule is unnecessary.</p>
           <p data-for-kind="code">The map does not show councils’ rules, or rules a state sets outside the code (such as Queensland’s own development code or New South Wales’s BASIX), except where a state’s appendix to the code names them. A law that could not be matched to a state register has no register id yet.</p>
           <p data-for-kind="regime">The map starts from the laws the ALICIA register cites for this area, so a law the register does not yet cite is missing. Instruments come from each government’s legislation catalogue and are linked to an Act only where the instrument’s own text, in the Open Australian Legal Corpus, says it is made under that Act. Victorian, ACT and Northern Territory instruments are not in the corpus, so they are matched by name alone; Victorian and ACT text is not quoted.</p></details>
+      </div>
+    </section>
+
+    <section class="block" aria-labelledby="h-ov" id="ovBlock">
+      <div class="block-head">
+        <div class="title-row"><h2 id="h-ov">Where this area overlaps</h2><button type="button" class="info" data-for="ovHint" aria-describedby="ovHint" aria-label="About this table">i</button></div>
+        <p class="sub" id="ovSub"></p>
+      </div>
+      <p id="ovHint" hidden>Each row is a signal, from the register or the legislation catalogues, that the Commonwealth and the states, or several states, make rules for the same thing. Rows that span the Commonwealth and a state come first.</p>
+      <div class="panel">
+        <div class="tscroll"><table class="data rm-sig" id="ovSig"></table></div>
+        <p class="source" id="ovSrc"></p>
+        <details class="more"><summary>About these signals</summary><p>The signals are counted by the overlap screen. It finds a requirement drafted for several jurisdictions, a law of the same name in several jurisdictions’ catalogues (with the texts compared where the Open Australian Legal Corpus holds them), regimes where Commonwealth and state bodies do the same job, requirements enforced by both, the register’s own sourced issue tags, and pairs of Commonwealth and state requirements reviewed for overlap. A signal shows where to look; it does not show that a rule is unnecessary, and some repetition is a deliberate national scheme with one regulator. The pair review is AI-assisted desk research and a draft until a person has checked it. Victorian, ACT and Northern Territory laws are matched by name only, because the corpus holds no text for them.</p></details>
+      </div>
+    </section>
+
+    <section class="block" aria-labelledby="h-grid" id="gridBlock">
+      <div class="block-head">
+        <div class="title-row"><h2 id="h-grid">Which jurisdictions have each requirement</h2><button type="button" class="info" data-for="gridHint" aria-describedby="gridHint" aria-label="About this table">i</button></div>
+        <p class="sub" id="gridSub">The register’s requirements on this map, by jurisdiction. ● the register has it; ✕ searched for and not found; ? search blocked or not yet done; blank: not in the register or the gap log.</p>
+      </div>
+      <p id="gridHint" hidden>A requirement held by several jurisdictions is repeated; one held by some and searched for and not found in others varies in who must meet it. Choose ● to see that jurisdiction’s requirement on the map.</p>
+      <div class="panel">
+        <div class="tscroll"><table class="rm-grid" id="grid"></table></div>
+        <p class="source" id="gridSrc"></p>
+        <details class="more"><summary>About this table</summary><p>A requirement is the same in two jurisdictions when the register gives both the same family. “Not found” comes from the register’s gap log, which records each search for a requirement that did not find it; a blank means no search is recorded yet, so it does not mean the jurisdiction has no such rule. Councils’ requirements are left out.</p></details>
       </div>
     </section>
 
@@ -151,31 +208,40 @@ table.rm-adopt td { white-space: normal; min-width: 9rem; }
 (() => {
   const DATA = JSON.parse(document.getElementById("page-data").textContent);
   const $ = (id) => document.getElementById(id);
-  const SV = "http://www.w3.org/2000/svg";
   const ST = DATA.states;
   const nf = (v) => Math.round(v).toLocaleString("en-AU");
-  const jShort = (j) => (j === "national" ? "National" : ST[j] || j);
+  const jShort = (j) => (j === "national" ? "National" : j === "CTH" ? "Commonwealth" : ST[j] || j);
   const jColour = (j) => (ST[j] ? `var(--s-${j})` : "var(--ink-3)");
   // What each kind of node is called, its shape and size, and whether it shows from the start.
   const TYPES = {
     regime: { label: "Area of regulation", shape: "circle", r: 15, base: true },
     "principal-law": { label: "Principal law", shape: "diamond", r: 8, base: true },
-    instrument: { label: "Instrument made under a law", shape: "square", r: 4 },
-    "code-of-practice": { label: "Code of practice", shape: "triangle", r: 4 },
-    "amending-law": { label: "Amending law", shape: "diamond", r: 4 },
-    award: { label: "Modern award", shape: "triangle", r: 3, toggle: "Modern awards" },
-    requirement: { label: "Requirement in the register", shape: "dot", r: 3, toggle: "Register requirements" },
+    instrument: { label: "Instrument made under a law", plural: "instruments", shape: "square", r: 4 },
+    "code-of-practice": { label: "Code of practice", plural: "codes of practice", shape: "triangle", r: 4 },
+    "amending-law": { label: "Amending law", plural: "amending laws", shape: "diamond", r: 4 },
+    award: { label: "Modern award", plural: "modern awards", shape: "triangle", r: 3, toggle: "Modern awards" },
+    requirement: { label: "Requirement in the register", plural: "requirements", shape: "dot", r: 3, toggle: "Register requirements" },
     code: { label: "Code", shape: "circle", r: 15, base: true },
     edition: { label: "Edition", shape: "circle", r: 11, base: true },
-    volume: { label: "Volume", shape: "circle", r: 8 },
-    area: { label: "Technical area", shape: "circle", r: 5 },
+    volume: { label: "Volume", plural: "volumes", shape: "circle", r: 8 },
+    area: { label: "Technical area", plural: "technical areas", shape: "circle", r: 5 },
     adoption: { label: "Adoption by a state or territory", shape: "square", r: 8, base: true },
     law: { label: "Law giving effect", shape: "diamond", r: 8, base: true },
-    "variation-set": { label: "Set of variations", shape: "triangle", r: 4 },
-    "other-law": { label: "Other law to meet", shape: "diamond", r: 4, toggle: "Other laws" },
-    standard: { label: "Standard called up", shape: "dot", r: 3, toggle: "Standards" },
+    "variation-set": { label: "Set of variations", plural: "sets of variations", shape: "triangle", r: 4 },
+    "other-law": { label: "Other law to meet", plural: "other laws", shape: "diamond", r: 4, toggle: "Other laws" },
+    standard: { label: "Standard called up", plural: "standards", shape: "dot", r: 3, toggle: "Standards" },
+    cluster: { label: "Group of parts", shape: "circle", r: 8 },
   };
   const tOf = (n) => TYPES[n.type] || { label: n.type, shape: "circle", r: 5 };
+  // Overlap tags (DECISIONS E-604), strongest first, each with a mark so colour is never the only signal.
+  const OV = {
+    both: { label: "Commonwealth and a state", mark: "⇄" },
+    varies: { label: "Repeated, and varies", mark: "≠" },
+    repeated: { label: "Repeated", mark: "=" },
+    national: { label: "Commonwealth only", mark: "C" },
+    single: { label: "One state or territory only", mark: "1" },
+  };
+  const ovSw = (c) => `<span class="ov-sw" style="background:var(--ov-${c})" aria-hidden="true">${OV[c].mark}</span>`;
   // How a link reads from each end: [from the parent, from the child].
   const REL = {
     edition: ["Editions", "Edition of"],
@@ -196,19 +262,91 @@ table.rm-adopt td { white-space: normal; min-width: 9rem; }
   };
   const WEIGHT = { varies: "provisions", "varies-area": "provisions", references: "clauses" };
   const LEN = { contains: 55, references: 34, "read-with": 46, varies: 42, "varies-area": 70, edition: 90, "adopted-as": 80, "gives-effect-to": 50, "consolidated-into": 50, "principal-law": 120, "made-under": 40, "cited-with": 45, "amended-by": 40, imposes: 34, covers: 110 };
+  const SIGNAL = {
+    "both-tiers-same-function": "Both tiers do the same job",
+    "shared-administration": "Enforced by both tiers",
+    "register-issue": "Reported in a review",
+    "cth-state-pair": "Commonwealth and state requirements overlap",
+    "same-law-name": "Same law name",
+    "same-requirement": "Same requirement",
+    "source-says-duplication": "A source reports duplication",
+  };
+  const CLUSTER = 8; // more children than this of one kind, in one jurisdiction, are folded into one dot
 
-  const state = { m: null, j: "", show: new Set(), expanded: new Set(), found: new Set(), sel: null, pos: new Map(), view: { x: 0, y: 0, k: 1 } };
-  let M, N, ADJ;
+  const state = { m: null, j: "", colour: "ov", ovOnly: "", show: new Set(), expanded: new Set(), unfold: new Set(), found: new Set(), sel: null, pos: new Map(), view: { x: 0, y: 0, k: 1 } };
+  let M, N, ADJ, CLU, MEMBER, CLINKS, ABBR, KEY;
 
   // Deterministic jitter, so the same choices give the same layout.
   const hash = (s) => { let h = 2166136261; for (let i = 0; i < s.length; i++) h = Math.imul(h ^ s.charCodeAt(i), 16777619); return ((h >>> 0) % 10000) / 10000; };
+
+  // Short forms: a long Act name used 3 or more times on the map becomes its initials, and common words are shortened.
+  const SMALL = new Set(["and", "of", "the", "for", "to", "in", "on", "by", "a", "an"]);
+  const WORDS = [[/\bRegulations\b/g, "Regs", "Regulations"], [/\bRegulation\b/g, "Reg", "Regulation"], [/\bCode of Practice\b/g, "CoP", "Code of Practice"], [/\bAmendment\b/g, "Amdt", "Amendment"], [/\bNational Construction Code\b/g, "NCC", "National Construction Code"]];
+  function buildShort() {
+    ABBR = []; KEY = [];
+    const taken = new Map();
+    M.nodes.filter((n) => ["principal-law", "law"].includes(n.type)).forEach((n) => {
+      const m = n.label.match(/^(.+?) Act\b/);
+      if (!m) return;
+      const phrase = m[1], words = phrase.replace(/\([^)]*\)/g, " ").trim().split(/\s+/);
+      const sig = words.filter((w) => !SMALL.has(w.toLowerCase()));
+      if (sig.length < 2 || sig.some((w) => !/^[A-Z][a-z]/.test(w)) || phrase.length < 14) return;
+      if (M.nodes.filter((x) => x.label.startsWith(`${phrase} `)).length < 3) return;
+      const a = sig.map((w) => w[0]).join("");
+      if (taken.has(a)) return;
+      taken.set(a, phrase); ABBR.push([phrase, a]);
+    });
+    ABBR.sort((x, y) => y[0].length - x[0].length);
+    const used = new Set();
+    M.nodes.forEach((n) => { n.short = shortOf(n, used); });
+    KEY = ABBR.filter(([, a]) => used.has(a)).map(([p, a]) => [a, p]).concat(WORDS.filter(([, a]) => used.has(a)).map(([, a, w]) => [a, w]));
+  }
+  function shortOf(n, used) {
+    let s = n.label;
+    if (n.type === "adoption") return `${s.replace(/ in .*$/, "")} (${jShort(n.jurisdiction)})`;
+    if (n.type === "variation-set") s = s.replace(/ variations:/, ":");
+    s = s.replace(/\s*\((Cth|NSW|Vic|Qld|WA|SA|Tas|ACT|NT)\)$/, "");
+    for (const [p, a] of ABBR) if (s.startsWith(`${p} `)) { s = a + s.slice(p.length); used.add(a); break; }
+    for (const [re, a] of WORDS) if (re.test(s)) { re.lastIndex = 0; s = s.replace(re, a); used.add(a); }
+    return s.length > 34 ? `${s.slice(0, 32)}…` : s;
+  }
+
+  // Groups: a node's children of one kind in one jurisdiction, when there are more than CLUSTER of them.
+  function buildClusters() {
+    CLU = new Map(); MEMBER = new Map(); CLINKS = [];
+    M.nodes.forEach((p) => {
+      const g = new Map();
+      ADJ.get(p.id).forEach((a) => {
+        if (!a.out) return;
+        const o = N.get(a.o);
+        if (tOf(o).base) return;
+        const k = `${a.l.relation}|${o.type}|${o.jurisdiction || ""}`;
+        if (!g.has(k)) g.set(k, []);
+        g.get(k).push(o.id);
+      });
+      g.forEach((ids, k) => {
+        if (ids.length <= CLUSTER) return;
+        const [rel, ctype, j] = k.split("|"), id = `grp:${p.id}|${k}`;
+        const node = { id, type: "cluster", ctype, rel, parent: p.id, jurisdiction: j, members: ids, label: `${nf(ids.length)} ${(TYPES[ctype] && TYPES[ctype].plural) || ctype}` };
+        node.short = node.label;
+        CLU.set(id, node); N.set(id, node);
+        const l = { source: p.id, target: id, relation: rel, jurisdiction: j };
+        ADJ.set(id, [{ l, o: p.id, out: false }]);
+        ADJ.get(p.id).push({ l, o: id, out: true });
+        CLINKS.push(l);
+        ids.forEach((c) => MEMBER.set(`${p.id}|${c}`, id));
+      });
+    });
+  }
 
   function loadMap(i) {
     M = DATA.maps[i];
     N = new Map(M.nodes.map((n) => [n.id, n]));
     ADJ = new Map(M.nodes.map((n) => [n.id, []]));
     M.links.forEach((l) => { if (N.has(l.source) && N.has(l.target)) { ADJ.get(l.source).push({ l, o: l.target, out: true }); ADJ.get(l.target).push({ l, o: l.source, out: false }); } });
-    state.m = i; state.sel = null; state.pos = new Map(); state.found = new Set();
+    buildClusters();
+    buildShort();
+    state.m = i; state.sel = null; state.pos = new Map(); state.found = new Set(); state.unfold = new Set(); state.ovOnly = "";
     state.expanded = new Set(M.nodes.filter((n) => n.type === "edition" || n.type === "regime").map((n) => n.id));
     const counts = {};
     M.nodes.forEach((n) => { counts[n.type] = (counts[n.type] || 0) + 1; });
@@ -221,35 +359,51 @@ table.rm-adopt td { white-space: normal; min-width: 9rem; }
     $("jChips").innerHTML = [`<button type="button" class="chip" data-j="" aria-pressed="true">All</button>`].concat(js.map((j) => `<button type="button" class="chip" data-j="${j}" aria-pressed="false"><span class="key" style="background:${jColour(j)}"></span>${esc(ST[j])}</button>`)).join("");
     $("jChips").querySelectorAll(".chip").forEach((b) => b.addEventListener("click", () => setJ(b.dataset.j)));
     $("qList").innerHTML = M.nodes.map((n) => `<option value="${esc(n.label)}">${esc(`${tOf(n).label}, ${jShort(n.jurisdiction)}`)}</option>`).join("");
-    $("mapSub").textContent = `${M.title}: ${nf(M.nodes.length)} parts and ${nf(M.links.length)} links. Choose a jurisdiction, or choose a dot to see what it is.`;
+    $("mapSub").textContent = `${M.title}: ${nf(M.nodes.length)} parts and ${nf(M.links.length)} links. Colour shows ${state.colour === "ov" ? "where the rules overlap" : "the jurisdiction"}; choose a dot to see what it is.`;
     $("mapNote").textContent = M.note;
     const kind = M.summary.kind || "code";
     document.querySelectorAll("[data-for-kind]").forEach((el) => { el.hidden = el.dataset.forKind !== kind; });
-    $("legend").innerHTML = Object.entries(TYPES).filter(([k]) => counts[k]).map(([k, t]) => `<span><svg viewBox="-8 -8 16 16" aria-hidden="true">${shape({ type: k }, t.shape === "dot" ? 3 : 5.5, "")}</svg>${esc(t.label)}</span>`).join("") + `<span><svg viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5.5" style="fill:var(--ink-3)"/></svg>National, in grey</span>`;
+    $("legend").innerHTML = Object.entries(TYPES).filter(([k]) => counts[k]).map(([k, t]) => `<span><svg viewBox="-8 -8 16 16" aria-hidden="true">${shape({ type: k }, t.shape === "dot" ? 3 : 5.5, "")}</svg>${esc(t.label)}</span>`).join("")
+      + (CLU.size ? `<span><svg viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5.5" style="fill:none;stroke:var(--ink-2);stroke-width:1.5;stroke-dasharray:3 2"/></svg>A folded group</span>` : "");
+    $("shortKey").innerHTML = KEY.length ? `Short forms: ${KEY.map(([a, w]) => `<b>${esc(a)}</b> ${esc(w)}`).join("; ")}.` : "";
     const srcs = new Map();
     M.nodes.forEach((n) => { if (n.source && n.source.url && !srcs.has(n.source.url)) srcs.set(n.source.url, n.source); });
     const file = `${DATA.repo || ""}${M.file}`;
     const host = (u) => u.replace(/^https?:\/\/(www\.)?/, "").split("/")[0];
-    $("mapSrc").innerHTML = `Sources: ${[...srcs.values()].map((s) => `<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.publisher)}, ${esc(host(s.url))}</a>${s.licence ? ` (${esc(s.licence)})` : ""}`).join("; ")}. Map data: <a href="${esc(file)}" target="_blank" rel="noopener">${esc(M.file)}</a>${M.builtOn ? `, built ${esc(longDate(M.builtOn))}` : ""}.`;
+    const ovFile = "data/processed/overlap/overlap.json";
+    $("mapSrc").innerHTML = `Sources: ${[...srcs.values()].map((s) => `<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.publisher)}, ${esc(host(s.url))}</a>${s.licence ? ` (${esc(s.licence)})` : ""}`).join("; ")}. Map data: <a href="${esc(file)}" target="_blank" rel="noopener">${esc(M.file)}</a>${M.builtOn ? `, built ${esc(longDate(M.builtOn))}` : ""}. Overlap tags: <a href="${esc((DATA.repo || "") + ovFile)}" target="_blank" rel="noopener">overlap screen</a>.`;
     $("varSrc").innerHTML = $("adoptSrc").innerHTML = $("mapSrc").innerHTML;
+    $("ovSrc").innerHTML = $("gridSrc").innerHTML = `Source: ALICIA overlap screen, from the ALICIA register, the 9 legislation catalogues and the Open Australian Legal Corpus (CC BY 4.0): <a href="${esc((DATA.repo || "") + ovFile)}" target="_blank" rel="noopener">${ovFile}</a>. Method: <a href="${esc((DATA.repo || "") + "docs/overlap_screen.md")}" target="_blank" rel="noopener">docs/overlap_screen.md</a>.`;
     $("sources").innerHTML = [...srcs.values()].map((s) => `<li><a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.publisher)}: ${esc(s.url.replace(/^https?:\/\//, ""))}</a>${s.licence ? `, ${esc(s.licence)}` : ""}${s.as_at ? `, as at ${esc(longDate(s.as_at))}` : ""}</li>`).join("")
-      + `<li>Map data: <a href="${esc(file)}" target="_blank" rel="noopener">${esc(M.file)}</a>. How it is built and its limits: ${(M.methods || []).map((d) => `<a href="${esc((DATA.repo || "") + d)}" target="_blank" rel="noopener">${esc(d)}</a>`).join(" and ")}.</li>`;
+      + `<li>Map data: <a href="${esc(file)}" target="_blank" rel="noopener">${esc(M.file)}</a>. How it is built and its limits: ${(M.methods || []).map((d) => `<a href="${esc((DATA.repo || "") + d)}" target="_blank" rel="noopener">${esc(d)}</a>`).join(" and ")}.</li>`
+      + `<li>Overlap screen (DECISIONS E-604): <a href="${esc((DATA.repo || "") + ovFile)}" target="_blank" rel="noopener">${ovFile}</a>, built by alicia/scripts/overlap_screen.py from the ALICIA register (requirements, regimes, gap log and the reviews in regulation-register/overlap-reviews.json), the state, territory and Commonwealth legislation catalogues, and the Open Australian Legal Corpus v7.1.0 (Isaacus, CC BY 4.0).</li>`;
     tables();
+    overlapTables();
   }
 
   const longDate = (s) => new Date(`${s}T00:00:00`).toLocaleDateString("en-AU", { day: "numeric", month: "long", year: "numeric" });
-  const eligible = (n) => (!TYPES[n.type] || !TYPES[n.type].toggle || state.show.has(n.type)) && (!state.j || !ST[n.jurisdiction] || n.jurisdiction === state.j);
+  const eligible = (n) => {
+    const t = n.type === "cluster" ? n.ctype : n.type;
+    return (!TYPES[t] || !TYPES[t].toggle || state.show.has(t)) && (!state.j || !ST[n.jurisdiction] || n.jurisdiction === state.j);
+  };
 
   // Visible: the nodes shown from the start and any found, then every eligible neighbour of a visible node that is
-  // open, repeated until nothing more is added.
+  // open, repeated until nothing more is added. A child in a folded group shows as the group unless it was found.
   function visible() {
     const vis = new Set(M.nodes.filter((n) => (tOf(n).base || state.found.has(n.id)) && eligible(n)).map((n) => n.id));
     let grew = true;
     while (grew) {
       grew = false;
       for (const id of [...vis]) {
-        if (!state.expanded.has(id)) continue;
-        for (const a of ADJ.get(id)) { const o = N.get(a.o); if (!vis.has(o.id) && eligible(o)) { vis.add(o.id); grew = true; } }
+        if (!state.expanded.has(id) && !CLU.has(id)) continue;
+        for (const a of ADJ.get(id)) {
+          const o = N.get(a.o);
+          if (vis.has(o.id) || !eligible(o)) continue;
+          if (o.type === "cluster") { if (state.unfold.has(o.id) || !state.expanded.has(id)) continue; }
+          else if (CLU.has(id)) continue;
+          else if (a.out) { const g = MEMBER.get(`${id}|${o.id}`); if (g && !state.unfold.has(g) && !state.found.has(o.id)) continue; }
+          vis.add(o.id); grew = true;
+        }
       }
     }
     return vis;
@@ -263,9 +417,9 @@ table.rm-adopt td { white-space: normal; min-width: 9rem; }
   }
 
   function radius(n) {
-    const t = tOf(n);
     if (n.type === "variation-set") return Math.min(12, 3 + Math.sqrt(n.provisions_varied || 1) * 1.1);
-    return t.r;
+    if (n.type === "cluster") return Math.min(16, 5 + Math.sqrt(n.members.length) * 1.2);
+    return tOf(n).r;
   }
 
   // A force layout, run to rest before it is drawn: nodes push apart, links pull together, and each node is drawn
@@ -324,12 +478,8 @@ table.rm-adopt td { white-space: normal; min-width: 9rem; }
     if (s === "triangle") return `<path class="${cls}" d="M0 ${-r * 1.3}L${r * 1.15} ${r * 0.75}L${-r * 1.15} ${r * 0.75}Z"/>`;
     return `<circle class="${cls}" r="${r}"/>`;
   }
-  const short = (n) => {
-    if (n.type === "adoption") return `${n.label.replace(/ in .*$/, "")} (${jShort(n.jurisdiction)})`;
-    if (n.type === "variation-set") return n.label.replace(/ variations:/, ":");
-    return n.label.length > 42 ? `${n.label.slice(0, 40)}…` : n.label;
-  };
-  const MAJOR = new Set(["code", "edition", "volume", "adoption", "law", "regime", "principal-law"]);
+  const MAJOR = new Set(["code", "edition", "volume", "adoption", "law", "regime", "principal-law", "cluster"]);
+  const fillOf = (n) => (state.colour === "ov" ? (n.type === "cluster" ? "var(--ink-3)" : n.ov ? `var(--ov-${n.ov})` : "var(--surface)") : jColour(n.jurisdiction));
 
   let VIS = new Set();
   function update(keepView) {
@@ -340,30 +490,69 @@ table.rm-adopt td { white-space: normal; min-width: 9rem; }
     if (!keepView) fit();
     const byType = {};
     ids.forEach((id) => { const t = N.get(id).type; byType[t] = (byType[t] || 0) + 1; });
-    $("count").textContent = `Showing ${nf(ids.length)} of ${nf(M.nodes.length)} parts${state.j ? ` for ${ST[state.j]} and the national parts` : ""}. ` + Object.entries(TYPES).filter(([k]) => byType[k]).map(([k, t]) => `${t.label}: ${nf(byType[k])}`).join("; ") + ".";
+    const folded = ids.filter((id) => CLU.has(id)).reduce((a, id) => a + CLU.get(id).members.length, 0);
+    $("count").textContent = `Showing ${nf(ids.length - (byType.cluster || 0))} of ${nf(M.nodes.length)} parts${state.j ? ` for ${ST[state.j]} and the national parts` : ""}${folded ? `, and ${nf(folded)} more folded into ${nf(byType.cluster)} group${byType.cluster === 1 ? "" : "s"}` : ""}. ` + Object.entries(TYPES).filter(([k]) => byType[k] && k !== "cluster").map(([k, t]) => `${t.label}: ${nf(byType[k])}`).join("; ") + ".";
     if (state.sel && !VIS.has(state.sel)) state.sel = null;
+    ovLegend();
     side();
   }
 
+  // The overlap legend doubles as a filter: choose a kind of overlap to fade the rest.
+  function ovLegend() {
+    const el = $("ovLegend");
+    if (state.colour !== "ov") { el.innerHTML = ""; return; }
+    const c = {};
+    VIS.forEach((id) => { const n = N.get(id); if (n.ov) c[n.ov] = (c[n.ov] || 0) + 1; });
+    const untagged = [...VIS].filter((id) => !N.get(id).ov && !CLU.has(id)).length;
+    el.innerHTML = Object.entries(OV).filter(([k]) => c[k]).map(([k, o]) => `<button type="button" class="ovk" data-ov="${k}" aria-pressed="${state.ovOnly === k}">${ovSw(k)}${esc(o.label)}<span class="num">${nf(c[k])}</span></button>`).join("")
+      + (untagged ? `<span><svg viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5.5" style="fill:var(--surface);stroke:var(--line-strong);stroke-width:1.5"/></svg>No tag (${nf(untagged)})</span>` : "");
+    el.querySelectorAll("[data-ov]").forEach((b) => b.addEventListener("click", () => { state.ovOnly = state.ovOnly === b.dataset.ov ? "" : b.dataset.ov; ovLegend(); draw(); }));
+  }
+
+  // Labels: the selected part and its neighbours first, then the larger parts; a label that would overlap one
+  // already placed is left off until the map is zoomed in.
   function draw() {
     const near = new Set();
     if (state.sel) { near.add(state.sel); ADJ.get(state.sel).forEach((a) => near.add(a.o)); }
     const k = state.view.k;
     let lks = "";
-    M.links.forEach((l) => {
+    const ov = state.colour === "ov";
+    M.links.concat(CLINKS).forEach((l) => {
       if (!VIS.has(l.source) || !VIS.has(l.target)) return;
       const a = state.pos.get(l.source), b = state.pos.get(l.target);
       const on = state.sel && (l.source === state.sel || l.target === state.sel);
       const w = l.weight ? Math.min(4, 0.8 + Math.log10(1 + l.weight) * 1.4) : 1;
-      lks += `<line class="lk${on ? " hi" : state.sel ? " dim" : ""}" x1="${a.x.toFixed(1)}" y1="${a.y.toFixed(1)}" x2="${b.x.toFixed(1)}" y2="${b.y.toFixed(1)}" stroke-width="${(on ? w + 1 : w).toFixed(2)}"${l.jurisdiction && ST[l.jurisdiction] && !on ? ` style="stroke:${jColour(l.jurisdiction)}"` : ""}/>`;
+      lks += `<line class="lk${on ? " hi" : state.sel ? " dim" : ""}" data-s="${esc(l.source)}" data-t="${esc(l.target)}" x1="${a.x.toFixed(1)}" y1="${a.y.toFixed(1)}" x2="${b.x.toFixed(1)}" y2="${b.y.toFixed(1)}" stroke-width="${(on ? w + 1 : w).toFixed(2)}"${!ov && l.jurisdiction && ST[l.jurisdiction] && !on ? ` style="stroke:${jColour(l.jurisdiction)}"` : ""}/>`;
+    });
+    const order = [...VIS].map((id) => N.get(id)).sort((x, y) => {
+      const p = (n) => (n.id === state.sel ? 0 : near.has(n.id) ? 1 : state.found.has(n.id) ? 2 : MAJOR.has(n.type) ? 3 : 4);
+      return p(x) - p(y) || radius(y) - radius(x) || x.id.localeCompare(y.id);
+    });
+    const CS = 60, dots = new Map(), labels = new Map();
+    const keys = (b) => { const out = []; for (let gx = Math.floor(b[0] / CS); gx <= Math.floor(b[2] / CS); gx++) for (let gy = Math.floor(b[1] / CS); gy <= Math.floor(b[3] / CS); gy++) out.push(`${gx},${gy}`); return out; };
+    const hits = (grid, b) => keys(b).some((key) => (grid.get(key) || []).some((o) => b[0] < o[2] && b[2] > o[0] && b[1] < o[3] && b[3] > o[1]));
+    const put = (grid, b) => keys(b).forEach((key) => { if (!grid.has(key)) grid.set(key, []); grid.get(key).push(b); });
+    // Every dot reserves its own space, so the smaller parts' labels do not cover dots; the main parts' labels (and the
+    // selected part's neighbours) give way only to other labels.
+    order.forEach((n) => { const p = state.pos.get(n.id), r = radius(n) * k; put(dots, [p.x * k - r, p.y * k - r, p.x * k + r, p.y * k + r]); });
+    const show = new Set();
+    order.forEach((n) => {
+      const p = state.pos.get(n.id), r = radius(n);
+      const text = (ov && n.ov ? `${OV[n.ov].mark} ` : "") + n.short;
+      const key = n.id === state.sel || near.has(n.id) || state.found.has(n.id) || MAJOR.has(n.type);
+      if (!key && k < 1.6) return;
+      const x0 = (p.x + r + 3) * k, y0 = p.y * k - 8;
+      const box = [x0, y0, x0 + text.length * 6.6, y0 + 15];
+      if (n.id === state.sel || (!hits(labels, box) && (key || !hits(dots, box)))) { show.add(n.id); put(labels, box); }
     });
     let nds = "";
-    VIS.forEach((id) => {
-      const n = N.get(id), p = state.pos.get(id), r = radius(n);
+    order.slice().reverse().forEach((n) => {
+      const id = n.id, p = state.pos.get(id), r = radius(n);
       const major = MAJOR.has(n.type);
-      const label = major || near.has(id) || k >= 2.2 || state.found.has(id);
-      const cls = `nd${major ? " major" : ""}${state.expanded.has(id) ? " exp" : ""}${id === state.sel ? " sel" : ""}${state.sel && !near.has(id) ? " dim" : ""}`;
-      nds += `<g class="${cls}" data-id="${esc(id)}" transform="translate(${p.x.toFixed(1)},${p.y.toFixed(1)})" style="fill:${jColour(n.jurisdiction)}"><title>${esc(`${n.label} (${tOf(n).label}, ${jShort(n.jurisdiction)})`)}</title>${shape(n, r)}${label ? `<text x="${r + 4}" y="4">${esc(short(n))}</text>` : ""}</g>`;
+      const dim = (state.sel && !near.has(id)) || (ov && state.ovOnly && n.ov !== state.ovOnly);
+      const cls = `nd${major ? " major" : ""}${n.type === "cluster" ? " cl" : ""}${ov && !n.ov && n.type !== "cluster" ? " untag" : ""}${state.expanded.has(id) ? " exp" : ""}${id === state.sel ? " sel" : ""}${dim ? " dim" : ""}`;
+      const tip = n.type === "cluster" ? `${n.label} (${jShort(n.jurisdiction)}): choose to list, double-click to open` : `${n.label} (${tOf(n).label}, ${jShort(n.jurisdiction)})${n.ov ? `. ${OV[n.ov].label}` : ""}`;
+      nds += `<g class="${cls}" data-id="${esc(id)}" transform="translate(${p.x.toFixed(1)},${p.y.toFixed(1)})" style="fill:${fillOf(n)}"><title>${esc(tip)}</title>${shape(n, r)}${show.has(id) ? `<text x="${r + 4}" y="4">${esc((ov && n.ov ? `${OV[n.ov].mark} ` : "") + n.short)}</text>` : ""}</g>`;
     });
     $("lks").innerHTML = lks;
     $("nds").innerHTML = nds;
@@ -384,14 +573,15 @@ table.rm-adopt td { white-space: normal; min-width: 9rem; }
     applyView();
     draw();
   }
+  let redraw = 0;
   function zoom(f, cx, cy) {
     const svg = $("svg"), v = state.view;
     cx = cx ?? svg.clientWidth / 2; cy = cy ?? svg.clientHeight / 2;
     const k = Math.max(0.1, Math.min(6, v.k * f));
-    const labelsChange = (v.k >= 2.2) !== (k >= 2.2);
     state.view = { k, x: cx - ((cx - v.x) * k) / v.k, y: cy - ((cy - v.y) * k) / v.k };
     applyView();
-    if (labelsChange) draw();
+    // Which labels fit depends on the zoom, so redraw once the wheel settles.
+    cancelAnimationFrame(redraw); redraw = requestAnimationFrame(draw);
   }
 
   function select(id, reveal) {
@@ -414,13 +604,21 @@ table.rm-adopt td { white-space: normal; min-width: 9rem; }
     applyView();
   }
   function toggleExpand(id) {
+    if (CLU.has(id)) { unfoldGroup(id); return; }
     if (state.expanded.has(id)) state.expanded.delete(id); else state.expanded.add(id);
     state.sel = id;
+    update(true);
+  }
+  function unfoldGroup(id) {
+    const g = CLU.get(id);
+    state.unfold.add(id);
+    state.sel = g.parent;
     update(true);
   }
   function syncChips() {
     $("tChips").querySelectorAll(".chip").forEach((b) => b.setAttribute("aria-pressed", state.show.has(b.dataset.t)));
     $("jChips").querySelectorAll(".chip").forEach((b) => b.setAttribute("aria-pressed", b.dataset.j === state.j));
+    $("cChips").querySelectorAll(".chip").forEach((b) => b.setAttribute("aria-pressed", b.dataset.c === state.colour));
   }
   // Choosing a jurisdiction shows only its part, with its adoptions and variation sets open.
   function setJ(j, quiet) {
@@ -430,17 +628,26 @@ table.rm-adopt td { white-space: normal; min-width: 9rem; }
     syncChips();
     if (!quiet) { update(); history.replaceState(null, "", j ? `#j=${j}` : location.pathname + location.search); }
   }
+  function setColour(c) {
+    state.colour = c; state.ovOnly = "";
+    syncChips();
+    $("mapSub").textContent = `${M.title}: ${nf(M.nodes.length)} parts and ${nf(M.links.length)} links. Colour shows ${c === "ov" ? "where the rules overlap" : "the jurisdiction"}; choose a dot to see what it is.`;
+    ovLegend(); draw(); side();
+  }
 
+  const sw = (n) => (state.colour === "ov" && n.ov ? ovSw(n.ov) : `<span class="sw" style="background:${jColour(n.jurisdiction)}"></span>`);
   function side() {
     const el = $("side");
     if (!state.sel) {
-      el.innerHTML = `<h3>Choose a part</h3><p class="what">Choose a dot on the map, or find a part by name. Its details and the parts it links to show here.</p>`
-        + `<p class="what">A dot with a dark ring is open: the parts linked to it are shown.</p>`;
+      el.innerHTML = `<h3>Choose a part</h3><p class="what">Choose a dot on the map, or find a part by name. Its details, where it overlaps and the parts it links to show here.</p>`
+        + `<p class="what">A dot with a dark ring is open: the parts linked to it are shown. A dashed dot is a folded group.</p>`;
       return;
     }
     const n = N.get(state.sel), t = tOf(n);
+    if (n.type === "cluster") { sideGroup(el, n); return; }
     const f = [];
     if (n.title && n.title !== n.label) f.push(["Title", esc(n.title)]);
+    if (n.short && n.short !== n.label && !["adoption", "variation-set"].includes(n.type)) f.push(["Shown as", esc(n.short)]);
     if (n.what) f.push(["What it covers", esc(n.what)]);
     if (n.consistency) f.push(["Across jurisdictions", esc(n.consistency)]);
     if (n.matched === "title" && ["instrument", "code-of-practice"].includes(n.type)) f.push(["How it was linked", "By its name only: its text was not read"]);
@@ -457,9 +664,11 @@ table.rm-adopt td { white-space: normal; min-width: 9rem; }
     else if (["law", "other-law", "principal-law", "instrument", "code-of-practice", "award"].includes(n.type)) f.push(["In the register", n.register_id ? "No ALICIA item cites this law yet" : "Not matched to a state register yet"]);
     if (n.alsoOn) f.push(["Also on", n.alsoOn.map((o) => `<button type="button" class="lnk" data-map="${esc(o.map)}" data-node="${esc(o.node)}">${esc(o.title)} map</button>`).join("<br>")]);
     if (n.source && n.source.url) f.push(["Source", `<a href="${esc(n.source.url)}" target="_blank" rel="noopener">${esc(n.source.publisher || "Source")}</a>`]);
-    // The links, grouped by what they are, as buttons that move to the other end.
+    const tags = n.tags ? `<div class="grp"><h4>Where it overlaps</h4><ul class="tags">${n.tags.map((x) => `<li>${ovSw(x.cat)}<span><b>${esc(OV[x.cat].label)}.</b> ${esc(x.text)}</span></li>`).join("")}</ul></div>` : "";
+    // The links, grouped by what they are, as buttons that move to the other end. Folded groups are not listed.
     const groups = new Map();
     ADJ.get(n.id).forEach((a) => {
+      if (CLU.has(a.o)) return;
       const key = `${a.l.relation}|${a.out}`;
       if (!groups.has(key)) groups.set(key, []);
       groups.get(key).push(a);
@@ -473,20 +682,72 @@ table.rm-adopt td { white-space: normal; min-width: 9rem; }
         const o = N.get(a.o);
         const w = a.l.weight ? ` <span class="w">${nf(a.l.weight)} ${WEIGHT[a.l.relation] || ""}</span>` : "";
         const q = a.l.basis && a.l.basis.quote ? `<blockquote>“${esc(a.l.basis.quote)}”<cite>${esc(a.l.basis.locator || "")}</cite></blockquote>` : a.l.basis && a.l.basis.locator && rel !== "read-with" ? `<blockquote><cite>${esc(a.l.basis.locator)}</cite></blockquote>` : "";
-        return `<li><span class="sw" style="background:${jColour(o.jurisdiction)}"></span><button type="button" class="lnk" data-go="${esc(o.id)}">${esc(o.label)}</button>${a.l.topic ? ` <span class="w">${esc(a.l.topic)}</span>` : ""}${w}${q}</li>`;
+        return `<li>${sw(o)}<button type="button" class="lnk" data-go="${esc(o.id)}">${esc(o.label)}</button>${a.l.topic ? ` <span class="w">${esc(a.l.topic)}</span>` : ""}${w}${q}</li>`;
       };
       const first = as.slice(0, 12).map(item).join("");
       const rest = as.length > 12 ? `<li><details><summary>${nf(as.length - 12)} more</summary><ul>${as.slice(12).map(item).join("")}</ul></details></li>` : "";
       return `<div class="grp"><h4>${esc(head)} <span class="w num">${nf(as.length)}</span></h4><ul>${first}${rest}</ul></div>`;
     }).join("");
     const open = state.expanded.has(n.id);
-    el.innerHTML = `<h3>${esc(n.label)}</h3><p class="what"><span class="sw" style="display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:6px;background:${jColour(n.jurisdiction)}"></span>${esc(t.label)} · ${esc(n.jurisdiction === "national" ? "National" : ST[n.jurisdiction] || n.jurisdiction)}</p>`
+    el.innerHTML = `<h3>${esc(n.label)}</h3><p class="what"><span class="sw" style="display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:6px;background:${jColour(n.jurisdiction)}"></span>${esc(t.label)} · ${esc(jShort(n.jurisdiction))}</p>`
       + (f.length ? `<dl>${f.map(([k, v]) => `<dt>${esc(k)}</dt><dd>${v}</dd>`).join("")}</dl>` : "")
+      + tags
       + `<div class="acts"><button type="button" class="btn" id="sExp">${open ? "Hide its links" : "Show its links"}</button>${hidden ? `<span class="what">${nf(hidden)} linked part${hidden === 1 ? " is" : "s are"} not on the map now</span>` : ""}</div>`
       + grp;
     $("sExp").addEventListener("click", () => toggleExpand(n.id));
+    wireSide(el);
+  }
+  function sideGroup(el, g) {
+    const p = N.get(g.parent), ms = g.members.map((id) => N.get(id)).sort((a, b) => a.label.localeCompare(b.label));
+    const c = {};
+    ms.forEach((m) => { if (m.ov) c[m.ov] = (c[m.ov] || 0) + 1; });
+    const mix = Object.entries(OV).filter(([k]) => c[k]).map(([k, o]) => `<li>${ovSw(k)}<span>${esc(o.label)}: <span class="num">${nf(c[k])}</span></span></li>`).join("");
+    const item = (m) => `<li>${sw(m)}<button type="button" class="lnk" data-go="${esc(m.id)}">${esc(m.label)}</button></li>`;
+    el.innerHTML = `<h3>${esc(g.label)}</h3><p class="what">A folded group · ${esc(jShort(g.jurisdiction))}</p>`
+      + `<dl><dt>${esc((REL[g.rel] || [g.rel])[0])}</dt><dd><button type="button" class="lnk" data-go="${esc(p.id)}">${esc(p.label)}</button></dd></dl>`
+      + (mix ? `<div class="grp"><h4>Where they overlap</h4><ul class="tags">${mix}</ul></div>` : "")
+      + `<div class="acts"><button type="button" class="btn" id="sUnfold">Show them all on the map</button></div>`
+      + `<div class="grp"><h4>In this group <span class="w num">${nf(ms.length)}</span></h4><ul>${ms.slice(0, 15).map(item).join("")}${ms.length > 15 ? `<li><details><summary>${nf(ms.length - 15)} more</summary><ul>${ms.slice(15).map(item).join("")}</ul></details></li>` : ""}</ul></div>`;
+    $("sUnfold").addEventListener("click", () => unfoldGroup(g.id));
+    wireSide(el);
+  }
+  function wireSide(el) {
     el.querySelectorAll("[data-go]").forEach((b) => b.addEventListener("click", () => select(b.dataset.go, !VIS.has(b.dataset.go))));
     el.querySelectorAll("[data-map]").forEach((b) => b.addEventListener("click", () => openOn(b.dataset.map, b.dataset.node)));
+  }
+
+  // Overlap signals for the map's area and the requirements by jurisdiction (DECISIONS E-604).
+  const JS9 = ["CTH", ...Object.keys(ST)];
+  function rowCat(cells) {
+    const has = JS9.filter((j) => cells[j] && cells[j].s === "has");
+    const nfd = JS9.some((j) => cells[j] && cells[j].s === "not-found");
+    if (has.length >= 2) return has.includes("CTH") ? "both" : nfd ? "varies" : "repeated";
+    return has.includes("CTH") ? "national" : "single";
+  }
+  function overlapTables() {
+    const O = M.overlap || {};
+    const sig = (O.signals || []).slice().sort((a, b) => (b.cth_and_state ? 1 : 0) - (a.cth_and_state ? 1 : 0) || Object.keys(SIGNAL).indexOf(a.signal) - Object.keys(SIGNAL).indexOf(b.signal));
+    $("ovBlock").hidden = !sig.length;
+    const r = O.rank;
+    $("ovSub").textContent = r ? `${nf(sig.length)} signals for this area of the register; ${nf(r.cth_and_state_signals)} span the Commonwealth and a state, which ranks it ${nf(O.position)} of the ${nf(O.of)} areas with any signal.` : `${nf(sig.length)} signals for this area of the register.`;
+    const row = (s) => `<tr><td>${s.cth_and_state ? ovSw("both") : ""}${esc(SIGNAL[s.signal] || s.signal)}</td><td>${esc(s.label)}${s.detail ? `<br><span class="note">${esc(s.detail)}</span>` : ""}</td><td>${esc(s.jurisdictions.split(" ").filter(Boolean).map(jShort).join(", ") || "Not stated")}</td><td>${s.url ? `<a href="${esc(s.url)}" target="_blank" rel="noopener">Source</a>` : "Register and catalogues"}</td></tr>`;
+    const head = `<thead><tr><th scope="col">Kind of overlap</th><th scope="col">What</th><th scope="col">Jurisdictions</th><th scope="col">Basis</th></tr></thead>`;
+    $("ovSig").innerHTML = head + `<tbody>${sig.slice(0, 15).map(row).join("")}</tbody>` + (sig.length > 15 ? `<tbody><tr><td colspan="4"><details><summary>${nf(sig.length - 15)} more signals</summary><table class="data rm-sig">${head}<tbody>${sig.slice(15).map(row).join("")}</tbody></table></details></td></tr></tbody>` : "");
+    const grid = O.grid || [];
+    $("gridBlock").hidden = !grid.length;
+    if (!grid.length) { $("grid").innerHTML = ""; return; }
+    const cols = JS9.filter((j) => grid.some((g) => g.cells[j]));
+    $("grid").innerHTML = `<thead><tr><th class="row" scope="col">Requirement</th>${cols.map((j) => `<th scope="col">${esc(j === "CTH" ? "Cth" : ST[j])}</th>`).join("")}</tr></thead><tbody>`
+      + grid.map((g) => {
+        const c = rowCat(g.cells);
+        return `<tr><th class="row" scope="row">${ovSw(c)}${esc(g.label)}<span class="sr-only"> (${esc(OV[c].label)})</span></th>${cols.map((j) => {
+          const x = g.cells[j];
+          if (!x) return "<td></td>";
+          if (x.s === "has") return `<td class="has">${N.has(x.node) ? `<button type="button" class="lnk" data-go="${esc(x.node)}" aria-label="${esc(`${g.label}, ${jShort(j)}: show on the map`)}">●</button>` : "●"}</td>`;
+          return x.s === "not-found" ? `<td class="nf" title="Searched for and not found">✕</td>` : `<td class="unk" title="Search blocked or not yet done">?</td>`;
+        }).join("")}</tr>`;
+      }).join("") + "</tbody>";
+    $("grid").querySelectorAll("[data-go]").forEach((b) => b.addEventListener("click", () => { select(b.dataset.go, true); $("h-map").scrollIntoView({ block: "start" }); }));
   }
 
   function tables() {
@@ -519,12 +780,45 @@ table.rm-adopt td { white-space: normal; min-width: 9rem; }
     adopt.querySelectorAll("[data-j]").forEach((b) => b.addEventListener("click", () => { setJ(b.dataset.j); $("h-map").scrollIntoView({ block: "start" }); }));
   }
 
+  // Excel: every part with its tag, the overlap signals, the requirements by jurisdiction, and an About sheet.
+  function downloadExcel() {
+    const O = M.overlap || {};
+    const parts = M.nodes.map((n) => [tOf(n).label, n.label, n.short || "", jShort(n.jurisdiction), n.ov ? OV[n.ov].label : "", (n.tags || []).map((x) => x.text).join(" "), n.register_id || "", n.url || ""]);
+    const names = xlSheetNames(["Parts", "Overlap signals", "Requirements by jurisdiction"]);
+    const sheets = [xlTableSheet({ name: names[0], title: `${M.title}: every part on the map`, lines: ["Overlap tag: the strongest overlap the screen found for the part (DECISIONS E-604)."], head: ["Kind of part", "Name", "Shown as", "Jurisdiction", "Overlap tag", "Why", "Register id", "Link"], rows: parts })];
+    const sig = (O.signals || []).map((s) => [SIGNAL[s.signal] || s.signal, s.label, s.detail, s.jurisdictions.split(" ").filter(Boolean).map(jShort).join(", "), s.cth_and_state ? "Yes" : "", s.url || ""]);
+    if (sig.length) sheets.push(xlTableSheet({ name: names[1], title: `${M.title}: where this area overlaps`, head: ["Kind of overlap", "What", "Detail", "Jurisdictions", "Commonwealth and a state", "Source"], rows: sig }));
+    const grid = O.grid || [];
+    if (grid.length) {
+      const sym = (x) => (!x ? "" : x.s === "has" ? "Has it" : x.s === "not-found" ? "Not found" : "Not yet checked");
+      sheets.push(xlTableSheet({ name: names[2], title: `${M.title}: which jurisdictions have each requirement`, lines: ["Not found: the register searched for it and did not find it. Blank: no search recorded."], head: ["Requirement", "Overlap", ...JS9.map(jShort)], rows: grid.map((g) => [g.label, OV[rowCat(g.cells)].label, ...JS9.map((j) => sym(g.cells[j]))]) }));
+    }
+    sheets.push(xlAboutSheet({
+      title: `Regulatory map: ${M.title}`, page: location.href.split("#")[0], exported: new Date().toLocaleDateString("en-AU", { day: "numeric", month: "long", year: "numeric" }), built: M.builtOn ? longDate(M.builtOn) : "",
+      settings: [["Jurisdiction", state.j ? ST[state.j] : "All"], ["Colour by", state.colour === "ov" ? "Overlap" : "Jurisdiction"]],
+      sources: [{ label: "Map data", url: `${DATA.repo || ""}${M.file}` }, { label: "Overlap screen", url: `${DATA.repo || ""}data/processed/overlap/overlap.json` }, { label: "Open Australian Legal Corpus v7.1.0 (Isaacus)", url: "https://huggingface.co/datasets/isaacus/open-australian-legal-corpus", licence: "CC BY 4.0" }],
+      terms: Object.values(OV).map((o) => [o.label, ""]).slice(0, 0).concat(KEY.map(([a, w]) => [a, w])),
+      links: (M.methods || []).map((d) => [d, (DATA.repo || "") + d]),
+      caveat: "An early version, built by AI-assisted desk research; a draft until a person has checked it. An overlap tag is a signal for review, not a finding that a rule is unnecessary.",
+    }));
+    xlDownload(xlsxWorkbook({ title: M.title, sheets }), `ALICIA regulatory map ${M.id}.xlsx`);
+  }
 
   // Pointer: drag a node to move it (it stays where it is put), drag the background to pan, wheel to zoom, click to
-  // select, double-click to open or close.
+  // select, double-click to open or close. Pointing at a node fades everything not linked to it.
   const svg = $("svg");
   let drag = null;
   const pt = (e) => { const r = svg.getBoundingClientRect(); return [e.clientX - r.left, e.clientY - r.top]; };
+  const hover = (id) => {
+    svg.classList.toggle("hov", !!id);
+    svg.querySelectorAll(".nb").forEach((x) => x.classList.remove("nb"));
+    if (!id) return;
+    const near = new Set([id, ...ADJ.get(id).map((a) => a.o)]);
+    svg.querySelectorAll(".nd").forEach((g) => { if (near.has(g.dataset.id)) g.classList.add("nb"); });
+    svg.querySelectorAll(".lk").forEach((l) => { if (l.dataset.s === id || l.dataset.t === id) l.classList.add("nb"); });
+  };
+  svg.addEventListener("pointerover", (e) => { if (drag || e.pointerType === "touch") return; const g = e.target.closest(".nd"); hover(g ? g.dataset.id : null); });
+  svg.addEventListener("pointerleave", () => hover(null));
   svg.addEventListener("pointerdown", (e) => {
     const g = e.target.closest(".nd");
     const [x, y] = pt(e);
@@ -561,10 +855,12 @@ table.rm-adopt td { white-space: normal; min-width: 9rem; }
   $("zFit").addEventListener("click", fit);
   $("expandAll").addEventListener("click", () => { M.nodes.forEach((n) => state.expanded.add(n.id)); state.pos = new Map(); update(); });
   $("collapseAll").addEventListener("click", () => { loadMapKeep(); });
+  $("cChips").querySelectorAll(".chip").forEach((b) => b.addEventListener("click", () => setColour(b.dataset.c)));
+  $("xlsx").addEventListener("click", downloadExcel);
   const find = () => {
     const q = $("q").value.trim().toLowerCase();
     if (!q) return;
-    const hit = M.nodes.find((n) => n.label.toLowerCase() === q) || M.nodes.find((n) => n.label.toLowerCase().includes(q) || (n.register_id || "").toLowerCase() === q || (n.title || "").toLowerCase().includes(q));
+    const hit = M.nodes.find((n) => n.label.toLowerCase() === q) || M.nodes.find((n) => n.label.toLowerCase().includes(q) || (n.short || "").toLowerCase().includes(q) || (n.register_id || "").toLowerCase() === q || (n.title || "").toLowerCase().includes(q));
     if (hit) select(hit.id, true); else $("count").textContent = `Nothing on this map matches “${$("q").value.trim()}”.`;
   };
   $("qGo").addEventListener("click", find);
@@ -584,18 +880,20 @@ table.rm-adopt td { white-space: normal; min-width: 9rem; }
 
   $("f-map").innerHTML = DATA.maps.map((m, i) => `<option value="${i}">${esc(m.title)}</option>`).join("");
   $("mapRow").hidden = DATA.maps.length < 2;
-  $("f-map").addEventListener("change", (e) => { state.j = ""; loadMap(+e.target.value); update(); });
+  $("f-map").addEventListener("change", (e) => { state.j = ""; loadMap(+e.target.value); syncChips(); update(); });
   initTerms();
   if (!DATA.maps.length) {
     $("side").innerHTML = "<p>No regulatory map has been built yet.</p>";
     return;
   }
   $("metaLine").textContent = `${DATA.maps.length} map${DATA.maps.length === 1 ? "" : "s"}${DATA.maps[0].builtOn ? ` · data built ${new Date(DATA.maps[0].builtOn + "T00:00:00").toLocaleDateString("en-AU", { day: "numeric", month: "short", year: "numeric" })}` : ""}`;
-  // #map=<id> opens a map; #j=<state> opens a jurisdiction; #node=<id> opens a part.
+  // #map=<id> opens a map; #j=<state> opens a jurisdiction; #node=<id> opens a part; #colour=j colours by jurisdiction.
   const h = new URLSearchParams(location.hash.slice(1));
   const start = Math.max(0, DATA.maps.findIndex((m) => m.id === h.get("map")));
+  if (h.get("colour") === "j") state.colour = "j";
   $("f-map").value = String(start);
   loadMap(start);
+  syncChips();
   if (h.get("j") && ST[h.get("j")]) setJ(h.get("j"), true);
   update();
   if (h.get("node") && N.has(h.get("node"))) select(h.get("node"), true);
