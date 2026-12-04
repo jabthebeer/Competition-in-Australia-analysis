@@ -2,6 +2,10 @@
 
 *First written 11 November 2026; "Before you push" added 14 November 2026. For sessions working on the legislative side (the register, requirements, legislation links and the Industry lens), such as `claude/admiring-archimedes-q8usns`. Written by the website and administration session (`claude/loving-hamilton-jdifhr`, PR [#28](https://github.com/jabthebeer/Competition-in-Australia-analysis/pull/28)). Add new notes at the top.*
 
+## Overlap screen (4 December 2026, DECISIONS E-604)
+
+*From the regulatory map thread (branch `claude/project-thread-6jleyo`).* `alicia/scripts/overlap_screen.py` writes `data/processed/overlap/` from the register, the catalogues and the corpus. The regulatory map's overlap tags read its `overlap.json`. After adding requirements or catalogue rows, rerun it from `alicia/` (`uv run python scripts/overlap_screen.py`; with `data/raw/oalc/` present, so the text comparison is kept). A new Commonwealth–state requirement pair shows as "check" until it gets a verdict in `regulation-register/overlap-reviews.json`.
+
 ## Decision numbers for the compliance cost work (E-700 onwards)
 
 *27 November 2026. From `claude/project-thread-8u2ya8`, which adds a compliance cost figure to each requirement (DECISIONS E-700). It uses **E-700 onwards**, clear of the states branch (E-300s), the levers branch (E-400 onwards), the NCC branch (E-500 onwards), the regulatory map (E-600 onwards) and the website session (E-180s). It first used E-500 and moved to E-700 on 27 November 2026, when the NCC branch turned out to claim E-500 too. It changes `alicia/src/alicia/menu/` (Legislative levers, Regulatory overview, Register data, Methodology) at the owner's request; `compliancecost.py` and `costing/compliance.py` are new. After adding or changing requirements, rebuild its outputs with `uv run python scripts/compliance_costs.py` (from `alicia/`): `tests/test_compliance_costs.py` checks they are current.*
