@@ -45,7 +45,7 @@ In a steady state every entrant pays the start-up hours once, so this is the fra
 | Report or lodge | 36 | 27 | Prepare and lodge a report or return | 0 (0 to 0) | 8 (2 to 40) | Assumed: one report or return a year. Reports the law requires more often, or audited reports, cost more. |
 | Keep records | 4 | 3 | Keep the records the law requires | 0 (0 to 0) | 12 (5 to 26) | Assumed: about an hour a month (central), from 5 hours to half an hour a week. |
 | Meet a standard or code | 304 | 266 | Learn the standard and check the business meets it (paperwork and checking only) | 0 (0 to 0) | 8 (2 to 20) | Assumed: keeping up with the standard and checking against it. The cost of meeting it (equipment, building work, training) is not counted. |
-| Other | 48 | 0 | Not costed: the obligation varies too much to assume hours | – | – | No default: hours are assumed only where the obligation's kind says what the business does. |
+| Other | 60 | 0 | Not costed: the obligation varies too much to assume hours | – | – | No default: hours are assumed only where the obligation's kind says what the business does. |
 
 ## Costings taken from a source
 
@@ -231,7 +231,7 @@ The laws behind the 40 largest exact costs (as ranked on 29 November 2026) were 
 
 ## Totals
 
-Of 1,990 requirements, 1,000 are costed: 389 exactly and 611 as upper bounds. 175 are not counted because their upper bound covers a quarter or more of their jurisdiction's businesses, and 815 are councils' rules or of kind other.
+Of 2,002 requirements, 1,000 are costed: 389 exactly and 611 as upper bounds. 175 are not counted because their upper bound covers a quarter or more of their jurisdiction's businesses, and 827 are councils' rules or of kind other.
 
 | | Low | Central | High |
 |---|---|---|---|

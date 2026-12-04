@@ -1,0 +1,147 @@
+{
+  "id": "tas-taxi-maximum-fare",
+  "family": "taxi-maximum-fare",
+  "jurisdiction": "TAS",
+  "tier": "state",
+  "lga": null,
+  "lga_name": null,
+  "regime": "passenger-transport",
+  "title": "Charge no more than the taxi fare order allows",
+  "kind": "other",
+  "what": "The Transport Commission may make a taxi fare order setting maximum fares, or a method of calculating them. A taxi fare charged for a hiring must not exceed the maximum fare under the order.",
+  "laws": [
+    {
+      "title": "Passenger Transport Services Regulations 2023 (Tas)",
+      "jurisdiction": "TAS",
+      "kind": "regulation",
+      "register_id": "sr-2023-039",
+      "register_url": "https://www.legislation.tas.gov.au/view/whole/html/inforce/current/sr-2023-039",
+      "provisions": "reg 14(2)",
+      "applied": false
+    },
+    {
+      "title": "Taxi and Hire Vehicle Industries Act 2008 (Tas)",
+      "jurisdiction": "TAS",
+      "kind": "act",
+      "register_id": "act-2008-030",
+      "register_url": "https://www.legislation.tas.gov.au/view/whole/html/inforce/current/act-2008-030",
+      "provisions": "s 66A",
+      "applied": false
+    }
+  ],
+  "sources": [
+    {
+      "title": "Passenger Transport Services Regulations 2023 (Tas)",
+      "publisher": "Tasmanian Legislation",
+      "url": "https://www.legislation.tas.gov.au/view/whole/html/inforce/current/sr-2023-039",
+      "locator": "reg 14(2) (current)",
+      "quote": "A taxi fare that a passenger is charged for a hiring must not exceed the maximum fare calculated in accordance with a taxi fare order made and in force under section 66A of the Taxi and Hire Vehicle Industries Act 2008 .",
+      "accessed": "2026-12-04",
+      "checked": "register-text",
+      "corpus_version_id": null
+    },
+    {
+      "title": "Taxi and Hire Vehicle Industries Act 2008 (Tas)",
+      "publisher": "Tasmanian Legislation",
+      "url": "https://www.legislation.tas.gov.au/view/whole/html/inforce/current/act-2008-030",
+      "locator": "s 66A(1)(a) (current)",
+      "quote": "The Commission may make an order (a taxi fare order ) setting out – (a) the maximum fare, or a method for calculating the maximum fare, that may be charged for the provision of a taxi service to a person;",
+      "accessed": "2026-12-04",
+      "checked": "register-text",
+      "corpus_version_id": null
+    }
+  ],
+  "administered_by": [],
+  "administered_by_councils": false,
+  "administration": [
+    {
+      "function": "sets-rules",
+      "who": "Transport Commission (Tas)",
+      "bodies": [],
+      "tier": "state",
+      "jurisdictions": [],
+      "note": null,
+      "sources": [
+        {
+          "title": "Taxi and Hire Vehicle Industries Act 2008 (Tas)",
+          "publisher": "Tasmanian Legislation",
+          "url": "https://www.legislation.tas.gov.au/view/whole/html/inforce/current/act-2008-030",
+          "locator": "s 66A(1), words naming the body (found 4 Dec 2026) (current)",
+          "quote": "The Commission may make an order (a taxi fare order ) setting out – (a) the maximum fare, or a method for calculating the maximum fare, that may be charged for the provision of a taxi service to a person;",
+          "accessed": "2026-12-04",
+          "checked": "register-text",
+          "corpus_version_id": null
+        }
+      ]
+    }
+  ],
+  "triggers": [
+    {
+      "type": "ongoing",
+      "test": null,
+      "value": null,
+      "unit": null,
+      "as_at": null,
+      "note": null,
+      "sources": []
+    }
+  ],
+  "reach": [
+    {
+      "scope": "listed",
+      "classes": [
+        "4623"
+      ],
+      "exclude": [],
+      "activities": [],
+      "condition": "taxi services",
+      "legal_forms": [],
+      "in_states": [],
+      "note": null,
+      "sources": [
+        {
+          "title": "Passenger Transport Services Regulations 2023 (Tas)",
+          "publisher": "Tasmanian Legislation",
+          "url": "https://www.legislation.tas.gov.au/view/whole/html/inforce/current/sr-2023-039",
+          "locator": "reg 14(2) (current)",
+          "quote": "A taxi fare that a passenger is charged for a hiring must not exceed the maximum fare calculated in accordance with a taxi fare order made and in force under section 66A of the Taxi and Hire Vehicle Industries Act 2008 .",
+          "accessed": "2026-12-04",
+          "checked": "register-text",
+          "corpus_version_id": null
+        }
+      ]
+    }
+  ],
+  "confidence": "high",
+  "confidence_note": "Quoted from the current law.",
+  "records": [
+    "tas-taxi-fare-order"
+  ],
+  "ablis": [],
+  "assessment": {
+    "summary": "Tasmania, through a taxi fare order, caps the fares taxis may charge. A cap protects people who hail a taxi or take one from a rank and cannot compare prices, but it stops operators setting their own fares; booked rideshare trips are not capped.",
+    "marks": [
+      {
+        "driver": "prices-taxes",
+        "mark": -1,
+        "reason": "Caps the fares taxis may charge, in place of fares set by operators."
+      }
+    ],
+    "main_driver": "prices-taxes",
+    "reach": "narrow",
+    "confidence": "high",
+    "confidence_note": "The fare cap and the duty to keep to it are quoted from the current law. Whether the cap binds, or sits above what operators would charge, depends on the fares set, which are not assessed here.",
+    "evidence": [
+      "https://www.legislation.tas.gov.au/view/whole/html/inforce/current/sr-2023-039"
+    ],
+    "framework": "1.0",
+    "assessed_on": "2026-12-04"
+  },
+  "drafted_on": "2026-12-04",
+  "review": {
+    "status": "draft",
+    "by": null,
+    "on": null,
+    "notes": null
+  }
+}

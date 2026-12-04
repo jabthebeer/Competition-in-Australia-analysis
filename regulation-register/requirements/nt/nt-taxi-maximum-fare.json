@@ -1,0 +1,147 @@
+{
+  "id": "nt-taxi-maximum-fare",
+  "family": "taxi-maximum-fare",
+  "jurisdiction": "NT",
+  "tier": "state",
+  "lga": null,
+  "lga_name": null,
+  "regime": "passenger-transport",
+  "title": "Charge no more than the determined maximum taxi fare",
+  "kind": "other",
+  "what": "The Minister may, by gazette notice, determine the maximum fares and charges for hiring a taxi. Charging more is an offence, and a driver must not demand more than the maximum fare.",
+  "laws": [
+    {
+      "title": "Commercial Passenger (Road) Transport Act 1991 (NT)",
+      "jurisdiction": "NT",
+      "kind": "act",
+      "register_id": "COMMERCIAL-PASSENGER-ROAD-TRANSPORT-ACT-1991",
+      "register_url": "https://legislation.nt.gov.au/api/sitecore/Act/PDF?id=11694",
+      "provisions": "s 26",
+      "applied": false
+    },
+    {
+      "title": "Commercial Passenger (Road) Transport (Taxis) Regulations 1992 (NT)",
+      "jurisdiction": "NT",
+      "kind": "regulation",
+      "register_id": "COMMERCIAL-PASSENGER-ROAD-TRANSPORT-TAXIS-REGULATIONS-1992",
+      "register_url": "https://legislation.nt.gov.au/api/sitecore/Act/PDF?id=12198",
+      "provisions": "reg 11",
+      "applied": false
+    }
+  ],
+  "sources": [
+    {
+      "title": "Commercial Passenger (Road) Transport Act 1991 (NT)",
+      "publisher": "NT Legislation",
+      "url": "https://legislation.nt.gov.au/api/sitecore/Act/PDF?id=11694",
+      "locator": "s 26(1) (current)",
+      "quote": "The Minister may, by notice in the Gazette, determine the maximum fares and charges that may be charged for the hire or use of a taxi.",
+      "accessed": "2026-12-04",
+      "checked": "document",
+      "corpus_version_id": null
+    },
+    {
+      "title": "Commercial Passenger (Road) Transport (Taxis) Regulations 1992 (NT)",
+      "publisher": "NT Legislation",
+      "url": "https://legislation.nt.gov.au/api/sitecore/Act/PDF?id=12198",
+      "locator": "reg 11(2) (current)",
+      "quote": "Subject to these Regulations, a taxi driver must not demand a fare in relation to a hiring that is in excess of the maximum fare payable under a determination then in force.",
+      "accessed": "2026-12-04",
+      "checked": "document",
+      "corpus_version_id": null
+    }
+  ],
+  "administered_by": [],
+  "administered_by_councils": false,
+  "administration": [
+    {
+      "function": "sets-rules",
+      "who": "Minister administering the Commercial Passenger (Road) Transport Act 1991 (NT)",
+      "bodies": [],
+      "tier": "state",
+      "jurisdictions": [],
+      "note": null,
+      "sources": [
+        {
+          "title": "Commercial Passenger (Road) Transport Act 1991 (NT)",
+          "publisher": "NT Legislation",
+          "url": "https://legislation.nt.gov.au/api/sitecore/Act/PDF?id=11694",
+          "locator": "s 26(1), words naming the body (found 4 Dec 2026) (current)",
+          "quote": "The Minister may, by notice in the Gazette, determine the maximum fares and charges that may be charged for the hire or use of a taxi.",
+          "accessed": "2026-12-04",
+          "checked": "document",
+          "corpus_version_id": null
+        }
+      ]
+    }
+  ],
+  "triggers": [
+    {
+      "type": "ongoing",
+      "test": null,
+      "value": null,
+      "unit": null,
+      "as_at": null,
+      "note": null,
+      "sources": []
+    }
+  ],
+  "reach": [
+    {
+      "scope": "listed",
+      "classes": [
+        "4623"
+      ],
+      "exclude": [],
+      "activities": [],
+      "condition": "taxi services",
+      "legal_forms": [],
+      "in_states": [],
+      "note": null,
+      "sources": [
+        {
+          "title": "Commercial Passenger (Road) Transport Act 1991 (NT)",
+          "publisher": "NT Legislation",
+          "url": "https://legislation.nt.gov.au/api/sitecore/Act/PDF?id=11694",
+          "locator": "s 26(1) (current)",
+          "quote": "The Minister may, by notice in the Gazette, determine the maximum fares and charges that may be charged for the hire or use of a taxi.",
+          "accessed": "2026-12-04",
+          "checked": "document",
+          "corpus_version_id": null
+        }
+      ]
+    }
+  ],
+  "confidence": "high",
+  "confidence_note": "Quoted from the current law.",
+  "records": [
+    "nt-taxi-maximum-fares"
+  ],
+  "ablis": [],
+  "assessment": {
+    "summary": "The Northern Territory, by gazette notice, caps the fares taxis may charge. A cap protects people who hail a taxi or take one from a rank and cannot compare prices, but it stops operators setting their own fares; booked rideshare trips are not capped.",
+    "marks": [
+      {
+        "driver": "prices-taxes",
+        "mark": -1,
+        "reason": "Caps the fares taxis may charge, in place of fares set by operators."
+      }
+    ],
+    "main_driver": "prices-taxes",
+    "reach": "narrow",
+    "confidence": "high",
+    "confidence_note": "The fare cap and the duty to keep to it are quoted from the current law. Whether the cap binds, or sits above what operators would charge, depends on the fares set, which are not assessed here.",
+    "evidence": [
+      "https://legislation.nt.gov.au/api/sitecore/Act/PDF?id=11694"
+    ],
+    "framework": "1.0",
+    "assessed_on": "2026-12-04"
+  },
+  "drafted_on": "2026-12-04",
+  "review": {
+    "status": "draft",
+    "by": null,
+    "on": null,
+    "notes": null
+  }
+}

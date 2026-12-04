@@ -1,0 +1,91 @@
+{
+  "id": "tas-electricity-standing-offer-prices",
+  "kind": "setting",
+  "family": null,
+  "title": "Regulated standing offer electricity prices (Tasmania)",
+  "jurisdiction": "TAS",
+  "summary": "The Electricity Supply Industry Act 1995 (Tas) has the Regulator determine maximum standing offer prices for small customers, and bars the regulated offer retailer from charging more outside a market contract.",
+  "instruments": [
+    {
+      "title": "Electricity Supply Industry Act 1995 (Tas)",
+      "register_url": "https://www.legislation.tas.gov.au/view/whole/html/inforce/current/act-1995-058",
+      "register_id": "act-1995-058",
+      "role": "principal",
+      "provisions": "ss 40, 40AA"
+    }
+  ],
+  "dates": {
+    "announced": {
+      "date": null,
+      "source": null
+    },
+    "assent_or_made": {
+      "date": null,
+      "source": null
+    },
+    "commenced": []
+  },
+  "direction": "weakening",
+  "direction_rationale": "A regulated retail price for small customers in a market served almost entirely by one State-owned retailer.",
+  "direction_sources": [
+    "https://www.legislation.tas.gov.au/view/whole/html/inforce/current/act-1995-058"
+  ],
+  "channels": [
+    "prices-market-share",
+    "barriers"
+  ],
+  "industries": [
+    {
+      "anzsic": "2640",
+      "name": "On Selling Electricity and Electricity Market Operation",
+      "exposure": "direct"
+    }
+  ],
+  "comparison": null,
+  "confounders": [],
+  "price_series": null,
+  "notes": null,
+  "verified": {
+    "dates": false,
+    "notes": "An existing setting: no dates. The provision is read from the current law's text."
+  },
+  "review": {
+    "status": "draft",
+    "by": null,
+    "on": null,
+    "notes": "Drafted by AI-assisted desk research on 4 December 2026 (phase 6 of the levers re-evaluation, batch 3) from the law quoted. Not yet checked: verify the description, industries and assessment before use."
+  },
+  "assessment": {
+    "summary": "Tasmania's Regulator sets the maximum prices the regulated offer retailer may charge small customers on standard contracts. Where most small customers are with the State-owned retailer, the regulated price in effect sets the market price.",
+    "marks": [
+      {
+        "driver": "prices-taxes",
+        "mark": -1,
+        "reason": "The Regulator fixes the price small customers pay, in place of prices set by retailers."
+      },
+      {
+        "driver": "entry-exit",
+        "mark": -1,
+        "reason": "A regulated price set below what an entrant could match leaves little room for new retailers to win customers."
+      }
+    ],
+    "main_driver": "prices-taxes",
+    "reach": "sector",
+    "confidence": "medium",
+    "confidence_note": "The price power and the duty to charge the regulated price are quoted from the current law. How far the regulated price sits below cost, and whether retail competition is open, are not shown by the law alone.",
+    "evidence": [
+      "https://www.legislation.tas.gov.au/view/whole/html/inforce/current/act-1995-058"
+    ],
+    "framework": "1.0",
+    "assessed_on": "2026-12-04"
+  },
+  "responsible": [
+    {
+      "body": "tas-building-tasmania",
+      "role": "administers",
+      "source": "https://www.legislation.tas.gov.au/view/whole/html/inforce/current/sr-2025-039",
+      "note": "As for the register's other Tasmanian electricity items."
+    }
+  ],
+  "history": []
+}

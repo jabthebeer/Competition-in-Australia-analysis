@@ -1,0 +1,92 @@
+{
+  "id": "wa-fuel-price-commitment",
+  "kind": "setting",
+  "family": null,
+  "title": "Next-day fuel price commitment, FuelWatch (Western Australia)",
+  "jurisdiction": "WA",
+  "summary": "The Petroleum Products Pricing Regulations 2000 (WA) require fuel retailers to notify each day's prices in advance and sell at those prices for the whole day.",
+  "instruments": [
+    {
+      "title": "Petroleum Products Pricing Regulations 2000 (WA)",
+      "register_url": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/RedirectURL?OpenAgent&query=mrdoc_49332.docx",
+      "register_id": "law_s2723",
+      "role": "principal",
+      "provisions": "reg 3(1), reg 3(2)"
+    }
+  ],
+  "dates": {
+    "announced": {
+      "date": null,
+      "source": null
+    },
+    "assent_or_made": {
+      "date": null,
+      "source": null
+    },
+    "commenced": []
+  },
+  "direction": "mixed",
+  "direction_rationale": "Requiring retailers to set tomorrow's price the day before, and hold it, removes the sudden jumps that start retail price cycles; the effect on average margins is ambiguous, because a posted price is also a commitment rivals can match.",
+  "direction_sources": [
+    "https://www.legislation.wa.gov.au/legislation/statutes.nsf/RedirectURL?OpenAgent&query=mrdoc_49332.docx"
+  ],
+  "channels": [
+    "prices-market-share",
+    "consumer-choice",
+    "ability-incentive"
+  ],
+  "industries": [
+    {
+      "anzsic": "4000",
+      "name": "Fuel Retailing",
+      "exposure": "direct"
+    }
+  ],
+  "comparison": null,
+  "confounders": [],
+  "price_series": null,
+  "notes": null,
+  "verified": {
+    "dates": false,
+    "notes": "An existing setting: no dates. The provision is read from the current law's text."
+  },
+  "review": {
+    "status": "draft",
+    "by": null,
+    "on": null,
+    "notes": "Drafted by AI-assisted desk research on 4 December 2026 (phase 6 of the levers re-evaluation, batch 3) from the law quoted. Not yet checked: verify the description, industries and assessment before use."
+  },
+  "assessment": {
+    "summary": "Retailers must notify tomorrow's price the day before and hold it for the whole day, under FuelWatch. It ends sudden price jumps, but holding prices for a day and publishing them in advance can make prices easier to match; studies of Perth do not show a clear fall in average margins.",
+    "marks": [
+      {
+        "driver": "competition",
+        "mark": -1,
+        "reason": "Limits when retailers can change prices, and advance commitments make rivals' prices easy to match."
+      },
+      {
+        "driver": "burden",
+        "mark": -1,
+        "reason": "Retailers must set and report the next day's price within a daily window."
+      }
+    ],
+    "main_driver": "competition",
+    "reach": "narrow",
+    "confidence": "low",
+    "confidence_note": "The duty is quoted from the current regulations; the effect on margins is contested.",
+    "evidence": [
+      "https://www.legislation.wa.gov.au/legislation/statutes.nsf/RedirectURL?OpenAgent&query=mrdoc_49332.docx"
+    ],
+    "framework": "1.0",
+    "assessed_on": "2026-12-04"
+  },
+  "responsible": [
+    {
+      "body": "wa-lgirs",
+      "role": "administers",
+      "source": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a696.html",
+      "note": "Consumer Protection, which runs FuelWatch, sits in this department."
+    }
+  ],
+  "history": []
+}

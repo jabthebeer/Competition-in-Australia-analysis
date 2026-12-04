@@ -1,0 +1,138 @@
+{
+  "id": "nsw-taxi-maximum-fare",
+  "family": "taxi-maximum-fare",
+  "jurisdiction": "NSW",
+  "tier": "state",
+  "lga": null,
+  "lga_name": null,
+  "regime": "passenger-transport",
+  "title": "Charge no more than the fares order allows",
+  "kind": "other",
+  "what": "Transport for NSW may, by a fares order, set the maximum fares for passenger services. A person must not demand a fare that exceeds the fare set under the order.",
+  "laws": [
+    {
+      "title": "Point to Point Transport (Taxis and Hire Vehicles) Act 2016 (NSW)",
+      "jurisdiction": "NSW",
+      "kind": "act",
+      "register_id": "act-2016-034",
+      "register_url": "https://legislation.nsw.gov.au/view/whole/html/inforce/2023-08-01/act-2016-034",
+      "provisions": "s 76",
+      "applied": false
+    }
+  ],
+  "sources": [
+    {
+      "title": "Point to Point Transport (Taxis and Hire Vehicles) Act 2016 (NSW)",
+      "publisher": "NSW Legislation (via the Open Australian Legal Corpus)",
+      "url": "https://legislation.nsw.gov.au/view/whole/html/inforce/2023-08-01/act-2016-034",
+      "locator": "s 76(5)(a) (version of 2023-08-01)",
+      "quote": "(5) A person must not demand a fare for the provision of a service that— (a) exceeds the amount of the fare determined for the service under a fares order,",
+      "accessed": "2026-12-04",
+      "checked": "corpus-copy",
+      "corpus_version_id": "nsw_legislation:2023-08-01/act-2016-034"
+    },
+    {
+      "title": "Point to Point Transport (Taxis and Hire Vehicles) Act 2016 (NSW)",
+      "publisher": "NSW Legislation (via the Open Australian Legal Corpus)",
+      "url": "https://legislation.nsw.gov.au/view/whole/html/inforce/2023-08-01/act-2016-034",
+      "locator": "s 76(1)(a) (version of 2023-08-01)",
+      "quote": "(1) TfNSW may, by order published on the NSW legislation website (a fares order), determine the following for all or any of the services provided by 1 or more passenger services— (a) the maximum fares for the service or services,",
+      "accessed": "2026-12-04",
+      "checked": "corpus-copy",
+      "corpus_version_id": "nsw_legislation:2023-08-01/act-2016-034"
+    }
+  ],
+  "administered_by": [],
+  "administered_by_councils": false,
+  "administration": [
+    {
+      "function": "sets-rules",
+      "who": "Transport for NSW",
+      "bodies": [],
+      "tier": "state",
+      "jurisdictions": [],
+      "note": null,
+      "sources": [
+        {
+          "title": "Point to Point Transport (Taxis and Hire Vehicles) Act 2016 (NSW)",
+          "publisher": "NSW Legislation (via the Open Australian Legal Corpus)",
+          "url": "https://legislation.nsw.gov.au/view/whole/html/inforce/2023-08-01/act-2016-034",
+          "locator": "s 76(1), words naming the body (found 4 Dec 2026) (version of 2023-08-01)",
+          "quote": "(1) TfNSW may, by order published on the NSW legislation website (a fares order), determine the following for all or any of the services provided by 1 or more passenger services— (a) the maximum fares for the service or services,",
+          "accessed": "2026-12-04",
+          "checked": "corpus-copy",
+          "corpus_version_id": "nsw_legislation:2023-08-01/act-2016-034"
+        }
+      ]
+    }
+  ],
+  "triggers": [
+    {
+      "type": "ongoing",
+      "test": null,
+      "value": null,
+      "unit": null,
+      "as_at": null,
+      "note": null,
+      "sources": []
+    }
+  ],
+  "reach": [
+    {
+      "scope": "listed",
+      "classes": [
+        "4623"
+      ],
+      "exclude": [],
+      "activities": [],
+      "condition": "taxi and other point-to-point services covered by a fares order",
+      "legal_forms": [],
+      "in_states": [],
+      "note": null,
+      "sources": [
+        {
+          "title": "Point to Point Transport (Taxis and Hire Vehicles) Act 2016 (NSW)",
+          "publisher": "NSW Legislation (via the Open Australian Legal Corpus)",
+          "url": "https://legislation.nsw.gov.au/view/whole/html/inforce/2023-08-01/act-2016-034",
+          "locator": "s 76(5)(a) (version of 2023-08-01)",
+          "quote": "(5) A person must not demand a fare for the provision of a service that— (a) exceeds the amount of the fare determined for the service under a fares order,",
+          "accessed": "2026-12-04",
+          "checked": "corpus-copy",
+          "corpus_version_id": "nsw_legislation:2023-08-01/act-2016-034"
+        }
+      ]
+    }
+  ],
+  "confidence": "high",
+  "confidence_note": "Quoted from the current law.",
+  "records": [
+    "nsw-taxi-fares-order"
+  ],
+  "ablis": [],
+  "assessment": {
+    "summary": "New South Wales, through a Transport for NSW fares order, caps the fares taxis may charge. A cap protects people who hail a taxi or take one from a rank and cannot compare prices, but it stops operators setting their own fares; booked rideshare trips are not capped.",
+    "marks": [
+      {
+        "driver": "prices-taxes",
+        "mark": -1,
+        "reason": "Caps the fares taxis may charge, in place of fares set by operators."
+      }
+    ],
+    "main_driver": "prices-taxes",
+    "reach": "narrow",
+    "confidence": "high",
+    "confidence_note": "The fare cap and the duty to keep to it are quoted from the current law. Whether the cap binds, or sits above what operators would charge, depends on the fares set, which are not assessed here.",
+    "evidence": [
+      "https://legislation.nsw.gov.au/view/whole/html/inforce/2023-08-01/act-2016-034"
+    ],
+    "framework": "1.0",
+    "assessed_on": "2026-12-04"
+  },
+  "drafted_on": "2026-12-04",
+  "review": {
+    "status": "draft",
+    "by": null,
+    "on": null,
+    "notes": null
+  }
+}

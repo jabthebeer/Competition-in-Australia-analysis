@@ -1,0 +1,138 @@
+{
+  "id": "qld-taxi-maximum-fare",
+  "family": "taxi-maximum-fare",
+  "jurisdiction": "QLD",
+  "tier": "state",
+  "lga": null,
+  "lga_name": null,
+  "regime": "passenger-transport",
+  "title": "Charge no more than the gazetted maximum taxi fare",
+  "kind": "other",
+  "what": "The chief executive may decide maximum fares for taxi services by gazette notice. A person must not charge more than the maximum fare for a taxi service, or a booked hire service, to which it applies.",
+  "laws": [
+    {
+      "title": "Transport Operations (Passenger Transport) Act 1994 (Qld)",
+      "jurisdiction": "QLD",
+      "kind": "act",
+      "register_id": "act-1994-043",
+      "register_url": "https://www.legislation.qld.gov.au/view/whole/html/inforce/current/act-1994-043",
+      "provisions": "s 91ZR",
+      "applied": false
+    }
+  ],
+  "sources": [
+    {
+      "title": "Transport Operations (Passenger Transport) Act 1994 (Qld)",
+      "publisher": "Official legislation register",
+      "url": "https://www.legislation.qld.gov.au/view/whole/html/inforce/current/act-1994-043",
+      "locator": "s 91ZR(3) (current)",
+      "quote": "A person must not charge more than the maximum fare for a taxi service or booked hire service to which a maximum fare under subsection (1) or (2) applies.",
+      "accessed": "2026-12-04",
+      "checked": "register-text",
+      "corpus_version_id": null
+    },
+    {
+      "title": "Transport Operations (Passenger Transport) Act 1994 (Qld)",
+      "publisher": "Official legislation register",
+      "url": "https://www.legislation.qld.gov.au/view/whole/html/inforce/current/act-1994-043",
+      "locator": "s 91ZR(1) (current)",
+      "quote": "The chief executive may, by gazette notice, decide maximum fares for taxi services.",
+      "accessed": "2026-12-04",
+      "checked": "register-text",
+      "corpus_version_id": null
+    }
+  ],
+  "administered_by": [],
+  "administered_by_councils": false,
+  "administration": [
+    {
+      "function": "sets-rules",
+      "who": "Chief executive of the Department of Transport and Main Roads (Qld)",
+      "bodies": [],
+      "tier": "state",
+      "jurisdictions": [],
+      "note": null,
+      "sources": [
+        {
+          "title": "Transport Operations (Passenger Transport) Act 1994 (Qld)",
+          "publisher": "Official legislation register",
+          "url": "https://www.legislation.qld.gov.au/view/whole/html/inforce/current/act-1994-043",
+          "locator": "s 91ZR(1), words naming the body (found 4 Dec 2026) (current)",
+          "quote": "The chief executive may, by gazette notice, decide maximum fares for taxi services.",
+          "accessed": "2026-12-04",
+          "checked": "register-text",
+          "corpus_version_id": null
+        }
+      ]
+    }
+  ],
+  "triggers": [
+    {
+      "type": "ongoing",
+      "test": null,
+      "value": null,
+      "unit": null,
+      "as_at": null,
+      "note": null,
+      "sources": []
+    }
+  ],
+  "reach": [
+    {
+      "scope": "listed",
+      "classes": [
+        "4623"
+      ],
+      "exclude": [],
+      "activities": [],
+      "condition": "taxi services, and booked hire services where a maximum fare applies",
+      "legal_forms": [],
+      "in_states": [],
+      "note": null,
+      "sources": [
+        {
+          "title": "Transport Operations (Passenger Transport) Act 1994 (Qld)",
+          "publisher": "Official legislation register",
+          "url": "https://www.legislation.qld.gov.au/view/whole/html/inforce/current/act-1994-043",
+          "locator": "s 91ZR(3) (current)",
+          "quote": "A person must not charge more than the maximum fare for a taxi service or booked hire service to which a maximum fare under subsection (1) or (2) applies.",
+          "accessed": "2026-12-04",
+          "checked": "register-text",
+          "corpus_version_id": null
+        }
+      ]
+    }
+  ],
+  "confidence": "high",
+  "confidence_note": "Quoted from the current law.",
+  "records": [
+    "qld-taxi-maximum-fares"
+  ],
+  "ablis": [],
+  "assessment": {
+    "summary": "Queensland, by gazette notice, caps the fares taxis may charge. A cap protects people who hail a taxi or take one from a rank and cannot compare prices, but it stops operators setting their own fares; booked rideshare trips are not capped.",
+    "marks": [
+      {
+        "driver": "prices-taxes",
+        "mark": -1,
+        "reason": "Caps the fares taxis may charge, in place of fares set by operators."
+      }
+    ],
+    "main_driver": "prices-taxes",
+    "reach": "narrow",
+    "confidence": "high",
+    "confidence_note": "The fare cap and the duty to keep to it are quoted from the current law. Whether the cap binds, or sits above what operators would charge, depends on the fares set, which are not assessed here.",
+    "evidence": [
+      "https://www.legislation.qld.gov.au/view/whole/html/inforce/current/act-1994-043"
+    ],
+    "framework": "1.0",
+    "assessed_on": "2026-12-04"
+  },
+  "drafted_on": "2026-12-04",
+  "review": {
+    "status": "draft",
+    "by": null,
+    "on": null,
+    "notes": null
+  }
+}

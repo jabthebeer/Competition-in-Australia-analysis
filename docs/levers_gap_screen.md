@@ -124,3 +124,66 @@ A statutory monopoly and an outright ban restrict more than an exclusive licence
 - **Responsible bodies.** The SA body comes from the register's existing entry for Consumer and Business Services. South Australian government sites refuse automated requests, so it was not re-checked.
 - **Victoria** waits on the owner's uploads.
 - **Next batch:** price controls (regulated energy tariffs, taxi fares), then the statutory monopolies and bans found here.
+
+## Batch 3
+
+*4 December 2026. Draft by Claude Code, for the owner to check (DECISIONS E-401). Drafted by AI-assisted desk research; not yet checked by a person.*
+
+Batch 3 covers price controls (regulated retail electricity prices and maximum taxi fares), then the statutory monopolies and the ban that batch 2 found. Each law was read in its current text on the state's register, apart from NSW, whose register refuses automated requests, so its quotes are from the corpus copy of August 2023. The WA documents are the current versions found through the register's law pages.
+
+| Item | Law | What it does | Requirement inside |
+|---|---|---|---|
+| `qld-electricity-notified-prices` | Electricity Act 1994 (Qld) ss 89A, 90, 91A | Retailers charge standard contract customers the notified prices, set by the Minister or the QCA | `qld-regulated-retail-electricity-price` (new) |
+| `tas-electricity-standing-offer-prices` | Electricity Supply Industry Act 1995 (Tas) ss 40, 40AA | The Regulator sets maximum standing offer prices for small customers; the regulated offer retailer may not charge more outside a market contract | `tas-regulated-retail-electricity-price` (new) |
+| `nt-electricity-pricing-order` | Electricity Reform Act 2000 (NT) s 44 | The Minister may fix prices for prescribed customers by an electricity pricing order | `nt-regulated-retail-electricity-price` (new) |
+| `wa-synergy-regulated-tariffs` | Energy Operators (Electricity Generation and Retail Corporation) (Charges) By-laws 2006 (WA) by-law 4(1) | Synergy's charges for metered supply are those in Schedule 1 | `wa-regulated-retail-electricity-price` (new) |
+| `nsw-taxi-fares-order` | Point to Point Transport (Taxis and Hire Vehicles) Act 2016 (NSW) s 76 | Transport for NSW sets maximum fares by order; charging more is barred | `nsw-taxi-maximum-fare` (new) |
+| `qld-taxi-maximum-fares` | Transport Operations (Passenger Transport) Act 1994 (Qld) s 91ZR | Maximum taxi fares by gazette notice | `qld-taxi-maximum-fare` (new) |
+| `sa-taxi-maximum-fares` | Passenger Transport Act 1994 (SA) s 52D; Passenger Transport Regulations 2024 (SA) reg 67 | Maximum taxi fares by regulation | `sa-taxi-maximum-fare` (new) |
+| `wa-taxi-maximum-fares` | Transport (Road Passenger Services) Regulations 2020 (WA) reg 116, Schs 4, 5 | Rank and hail fares capped at the scheduled amounts | `wa-taxi-maximum-fare` (new) |
+| `tas-taxi-fare-order` | Taxi and Hire Vehicle Industries Act 2008 (Tas) s 66A; Passenger Transport Services Regulations 2023 (Tas) reg 14(2) | Maximum fares by taxi fare order | `tas-taxi-maximum-fare` (new) |
+| `act-taxi-fares` | Road Transport (Public Passenger Services) Act 2001 (ACT) s 60; Regulation 2002 s 144 | Fares determined by the Minister; drivers may not ask for more | `act-taxi-maximum-fare` (new) |
+| `nt-taxi-maximum-fares` | Commercial Passenger (Road) Transport Act 1991 (NT) s 26; Taxis Regulations 1992 reg 11 | Maximum fares by gazette notice | `nt-taxi-maximum-fare` (new) |
+| `wa-fuel-price-commitment` | Petroleum Products Pricing Regulations 2000 (WA) reg 3 | FuelWatch: each day's prices notified in advance and held for the day | `wa-fuel-next-day-price` (existing; it had no item) |
+| `wa-poker-machine-ban` | Gaming and Wagering Commission Act 1987 (WA) s 85(1) | Poker machines unlawful outside the licensed casino | `wa-gaming-machine-ban` (new, in the gaming machine cap family) |
+| `sa-lotteries-commission-monopoly` | State Lotteries Act 1966 (SA) s 13(1)(a); Lotteries Act 2019 (SA) ss 4, 10(1) | The Lotteries Commission conducts lotteries; others must be licensed or permitted | none (an item over a State body, with no duty on business) |
+| `wa-lotterywest-monopoly` | Lotteries Commission Act 1990 (WA) s 6(1)(a); Gaming and Wagering Commission Act 1987 (WA) s 102 | Lotterywest conducts lotteries; others are unlawful unless permitted or exempt | none |
+| `wa-rwwa-wagering-monopoly` | Racing and Wagering Western Australia Act 2003 (WA) s 54 | RWWA conducts totalisator and fixed odds wagering (the TAB) | none |
+
+**Marks.** Regulated electricity prices mark −1 on prices and taxes and −1 on entry and exit, with sector reach. Taxi fare caps mark −1 on prices and taxes only; their direction is mixed, because a cap also protects people who hail a taxi and cannot compare prices. The WA ban and the three monopolies mark −2 on entry and exit and −1 on competition, as the exclusive licences in batches 1 and 2 do. The WA FuelWatch item takes the marks of its requirement and of the NT item.
+
+**Coverage gaps logged** in `requirement-gaps.json` (the coverage checklist):
+
+- **Regulated retail electricity prices:** NSW and SA not found (deregulated; standing offers are capped by the Commonwealth default market offer, `cth-default-market-offer-cap`). Victoria blocked (the Victorian Default Offer is a register item, but its duty is not quoted). ACT not searched.
+- **Maximum taxi fares:** Victoria blocked (Commercial Passenger Vehicle Industry Act 2017).
+- **Gaming machine cap (WA):** the gap is closed by `wa-gaming-machine-ban`.
+
+**Found in the screen but not yet drafted.** Each needs a new family, so the gap file cannot hold it until a first requirement is drafted:
+
+- The WA law that keeps small electricity customers (under 50 MWh a year) with Synergy, which is not yet identified.
+- Notified or regulated gas prices in Queensland and SA.
+- Water price determinations in Tasmania and Queensland.
+- Towing fee caps and medical fee caps in workers' compensation schemes.
+- The Rice Marketing Act 1983 (NSW) vesting of rice.
+- General price-fixing powers, mostly unused: the Prices Act 1948 (SA), the Petroleum Products Pricing Act 1983 (WA) maximum price, and the fuel emergency powers in Queensland and Tasmania.
+
+**Proposed coding for the website session** (for `rule-coding.json`, in the same form as batches 1 and 2):
+
+| Item | Kind | When | Bound | Note |
+|---|---|---|---|---|
+| `qld-electricity-notified-prices` | price-control | operating | some | Notified prices for standard contract customers (s 91A) |
+| `tas-electricity-standing-offer-prices` | price-control | operating | some | Maximum standing offer prices (ss 40, 40AA) |
+| `nt-electricity-pricing-order` | price-control | operating | some | Electricity pricing order (s 44) |
+| `wa-synergy-regulated-tariffs` | price-control | operating | some | Synergy's charges set in by-laws (by-law 4) |
+| taxi fare items (7) | price-control | operating | some | Maximum fares for taxis; booked rideshare not bound |
+| `wa-fuel-price-commitment` | conduct | operating | all | Next-day price notified and held (reg 3) |
+| `wa-poker-machine-ban` | ban | entry | some | Poker machines unlawful outside the casino (s 85(1)) |
+| `sa-lotteries-commission-monopoly`, `wa-lotterywest-monopoly`, `wa-rwwa-wagering-monopoly` | cap | entry | some | Statutory monopolies held by State bodies |
+
+**Limits.**
+
+- **Prices not assessed.** The items record the power and the duty, not whether the regulated price or fare sits above or below what a market would set.
+- **NSW** quotes are from the corpus copy of August 2023, which is not itself official.
+- **Monopolies.** The three items have no requirement, because the law binds a State body rather than a business. The SA item does not cover any agreement under which a private operator runs the Commission's lotteries.
+- **Responsible bodies** come from the register's existing entries for each state; the NT electricity body comes from the NT register's page for the Act.
+- **Victoria** waits on the owner's uploads.

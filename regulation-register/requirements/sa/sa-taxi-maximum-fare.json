@@ -1,0 +1,147 @@
+{
+  "id": "sa-taxi-maximum-fare",
+  "family": "taxi-maximum-fare",
+  "jurisdiction": "SA",
+  "tier": "state",
+  "lga": null,
+  "lga_name": null,
+  "regime": "passenger-transport",
+  "title": "Charge no more than the prescribed maximum taxi fare",
+  "kind": "other",
+  "what": "The regulations may prescribe maximum taxi fares, or a method of calculating them. The Passenger Transport Regulations 2024 bar charging more for a hiring than the prescribed amount.",
+  "laws": [
+    {
+      "title": "Passenger Transport Act 1994 (SA)",
+      "jurisdiction": "SA",
+      "kind": "act",
+      "register_id": "1994.30.un",
+      "register_url": "https://www.legislation.sa.gov.au/__legislation/lz/c/a/passenger%20transport%20act%201994/current/1994.30.un.rtf",
+      "provisions": "s 52D",
+      "applied": false
+    },
+    {
+      "title": "Passenger Transport Regulations 2024 (SA)",
+      "jurisdiction": "SA",
+      "kind": "regulation",
+      "register_id": "2024.89.un",
+      "register_url": "https://www.legislation.sa.gov.au/__legislation/lz/c/r/passenger%20transport%20regulations%202024/current/2024.89.un.rtf",
+      "provisions": "reg 67",
+      "applied": false
+    }
+  ],
+  "sources": [
+    {
+      "title": "Passenger Transport Regulations 2024 (SA)",
+      "publisher": "SA Legislation",
+      "url": "https://www.legislation.sa.gov.au/__legislation/lz/c/r/passenger%20transport%20regulations%202024/current/2024.89.un.rtf",
+      "locator": "reg 67(1)(c) (current)",
+      "quote": "must not charge an amount for the hiring that exceeds the sum of",
+      "accessed": "2026-12-04",
+      "checked": "document",
+      "corpus_version_id": null
+    },
+    {
+      "title": "Passenger Transport Act 1994 (SA)",
+      "publisher": "SA Legislation",
+      "url": "https://www.legislation.sa.gov.au/__legislation/lz/c/a/passenger%20transport%20act%201994/current/1994.30.un.rtf",
+      "locator": "s 52D(1)(a) (current)",
+      "quote": "maximum fares to be charged in relation to taxi services or a method of calculating such fares; or",
+      "accessed": "2026-12-04",
+      "checked": "document",
+      "corpus_version_id": null
+    }
+  ],
+  "administered_by": [],
+  "administered_by_councils": false,
+  "administration": [
+    {
+      "function": "sets-rules",
+      "who": "Governor, by regulations under the Passenger Transport Act 1994 (SA)",
+      "bodies": [],
+      "tier": "state",
+      "jurisdictions": [],
+      "note": null,
+      "sources": [
+        {
+          "title": "Passenger Transport Act 1994 (SA)",
+          "publisher": "SA Legislation",
+          "url": "https://www.legislation.sa.gov.au/__legislation/lz/c/a/passenger%20transport%20act%201994/current/1994.30.un.rtf",
+          "locator": "s 52D(1), words naming the body (found 4 Dec 2026) (current)",
+          "quote": "The regulations may prescribe",
+          "accessed": "2026-12-04",
+          "checked": "document",
+          "corpus_version_id": null
+        }
+      ]
+    }
+  ],
+  "triggers": [
+    {
+      "type": "ongoing",
+      "test": null,
+      "value": null,
+      "unit": null,
+      "as_at": null,
+      "note": null,
+      "sources": []
+    }
+  ],
+  "reach": [
+    {
+      "scope": "listed",
+      "classes": [
+        "4623"
+      ],
+      "exclude": [],
+      "activities": [],
+      "condition": "taxi services",
+      "legal_forms": [],
+      "in_states": [],
+      "note": null,
+      "sources": [
+        {
+          "title": "Passenger Transport Regulations 2024 (SA)",
+          "publisher": "SA Legislation",
+          "url": "https://www.legislation.sa.gov.au/__legislation/lz/c/r/passenger%20transport%20regulations%202024/current/2024.89.un.rtf",
+          "locator": "reg 67(1)(c) (current)",
+          "quote": "must not charge an amount for the hiring that exceeds the sum of",
+          "accessed": "2026-12-04",
+          "checked": "document",
+          "corpus_version_id": null
+        }
+      ]
+    }
+  ],
+  "confidence": "high",
+  "confidence_note": "Quoted from the current law.",
+  "records": [
+    "sa-taxi-maximum-fares"
+  ],
+  "ablis": [],
+  "assessment": {
+    "summary": "South Australia, by regulation, caps the fares taxis may charge. A cap protects people who hail a taxi or take one from a rank and cannot compare prices, but it stops operators setting their own fares; booked rideshare trips are not capped.",
+    "marks": [
+      {
+        "driver": "prices-taxes",
+        "mark": -1,
+        "reason": "Caps the fares taxis may charge, in place of fares set by operators."
+      }
+    ],
+    "main_driver": "prices-taxes",
+    "reach": "narrow",
+    "confidence": "high",
+    "confidence_note": "The fare cap and the duty to keep to it are quoted from the current law. Whether the cap binds, or sits above what operators would charge, depends on the fares set, which are not assessed here.",
+    "evidence": [
+      "https://www.legislation.sa.gov.au/__legislation/lz/c/a/passenger%20transport%20act%201994/current/1994.30.un.rtf"
+    ],
+    "framework": "1.0",
+    "assessed_on": "2026-12-04"
+  },
+  "drafted_on": "2026-12-04",
+  "review": {
+    "status": "draft",
+    "by": null,
+    "on": null,
+    "notes": null
+  }
+}

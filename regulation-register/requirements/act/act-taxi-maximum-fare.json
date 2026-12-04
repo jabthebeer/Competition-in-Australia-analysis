@@ -1,0 +1,147 @@
+{
+  "id": "act-taxi-maximum-fare",
+  "family": "taxi-maximum-fare",
+  "jurisdiction": "ACT",
+  "tier": "state",
+  "lga": null,
+  "lga_name": null,
+  "regime": "passenger-transport",
+  "title": "Ask no more than the determined taxi fare",
+  "kind": "other",
+  "what": "The Minister may determine taxi fares, and ways of calculating them. A taxi driver must not ask a hirer for more than the fare for the hiring.",
+  "laws": [
+    {
+      "title": "Road Transport (Public Passenger Services) Act 2001 (ACT)",
+      "jurisdiction": "ACT",
+      "kind": "act",
+      "register_id": "2001-62",
+      "register_url": "https://www.legislation.act.gov.au/DownloadFile/a/2001-62/current/PDF/2001-62.PDF",
+      "provisions": "s 60",
+      "applied": false
+    },
+    {
+      "title": "Road Transport (Public Passenger Services) Regulation 2002 (ACT)",
+      "jurisdiction": "ACT",
+      "kind": "regulation",
+      "register_id": "SL2002-3",
+      "register_url": "https://www.legislation.act.gov.au/DownloadFile/sl/2002-3/current/PDF/2002-3.PDF",
+      "provisions": "s 144",
+      "applied": false
+    }
+  ],
+  "sources": [
+    {
+      "title": "Road Transport (Public Passenger Services) Regulation 2002 (ACT)",
+      "publisher": "ACT Legislation Register",
+      "url": "https://www.legislation.act.gov.au/DownloadFile/sl/2002-3/current/PDF/2002-3.PDF",
+      "locator": "s 144(1) (current)",
+      "quote": "A taxi driver must not ask a hirer for payment of more than the fare for the hiring of the taxi.",
+      "accessed": "2026-12-04",
+      "checked": "document",
+      "corpus_version_id": null
+    },
+    {
+      "title": "Road Transport (Public Passenger Services) Act 2001 (ACT)",
+      "publisher": "ACT Legislation Register",
+      "url": "https://www.legislation.act.gov.au/DownloadFile/a/2001-62/current/PDF/2001-62.PDF",
+      "locator": "s 60(1) (current)",
+      "quote": "60 Power to determine taxi fares (1) The Minister may determine fares, and ways of calculating fares, for hiring or using a taxi.",
+      "accessed": "2026-12-04",
+      "checked": "document",
+      "corpus_version_id": null
+    }
+  ],
+  "administered_by": [],
+  "administered_by_councils": false,
+  "administration": [
+    {
+      "function": "sets-rules",
+      "who": "Minister administering the Road Transport (Public Passenger Services) Act 2001 (ACT)",
+      "bodies": [],
+      "tier": "state",
+      "jurisdictions": [],
+      "note": null,
+      "sources": [
+        {
+          "title": "Road Transport (Public Passenger Services) Act 2001 (ACT)",
+          "publisher": "ACT Legislation Register",
+          "url": "https://www.legislation.act.gov.au/DownloadFile/a/2001-62/current/PDF/2001-62.PDF",
+          "locator": "s 60(1), words naming the body (found 4 Dec 2026) (current)",
+          "quote": "60 Power to determine taxi fares (1) The Minister may determine fares, and ways of calculating fares, for hiring or using a taxi.",
+          "accessed": "2026-12-04",
+          "checked": "document",
+          "corpus_version_id": null
+        }
+      ]
+    }
+  ],
+  "triggers": [
+    {
+      "type": "ongoing",
+      "test": null,
+      "value": null,
+      "unit": null,
+      "as_at": null,
+      "note": null,
+      "sources": []
+    }
+  ],
+  "reach": [
+    {
+      "scope": "listed",
+      "classes": [
+        "4623"
+      ],
+      "exclude": [],
+      "activities": [],
+      "condition": "taxi services",
+      "legal_forms": [],
+      "in_states": [],
+      "note": null,
+      "sources": [
+        {
+          "title": "Road Transport (Public Passenger Services) Regulation 2002 (ACT)",
+          "publisher": "ACT Legislation Register",
+          "url": "https://www.legislation.act.gov.au/DownloadFile/sl/2002-3/current/PDF/2002-3.PDF",
+          "locator": "s 144(1) (current)",
+          "quote": "A taxi driver must not ask a hirer for payment of more than the fare for the hiring of the taxi.",
+          "accessed": "2026-12-04",
+          "checked": "document",
+          "corpus_version_id": null
+        }
+      ]
+    }
+  ],
+  "confidence": "high",
+  "confidence_note": "Quoted from the current law.",
+  "records": [
+    "act-taxi-fares"
+  ],
+  "ablis": [],
+  "assessment": {
+    "summary": "The ACT, by ministerial determination, caps the fares taxis may charge. A cap protects people who hail a taxi or take one from a rank and cannot compare prices, but it stops operators setting their own fares; booked rideshare trips are not capped.",
+    "marks": [
+      {
+        "driver": "prices-taxes",
+        "mark": -1,
+        "reason": "Caps the fares taxis may charge, in place of fares set by operators."
+      }
+    ],
+    "main_driver": "prices-taxes",
+    "reach": "narrow",
+    "confidence": "high",
+    "confidence_note": "The fare cap and the duty to keep to it are quoted from the current law. Whether the cap binds, or sits above what operators would charge, depends on the fares set, which are not assessed here.",
+    "evidence": [
+      "https://www.legislation.act.gov.au/DownloadFile/a/2001-62/current/PDF/2001-62.PDF"
+    ],
+    "framework": "1.0",
+    "assessed_on": "2026-12-04"
+  },
+  "drafted_on": "2026-12-04",
+  "review": {
+    "status": "draft",
+    "by": null,
+    "on": null,
+    "notes": null
+  }
+}

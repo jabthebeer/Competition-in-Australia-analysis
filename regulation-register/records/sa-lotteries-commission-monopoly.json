@@ -1,0 +1,98 @@
+{
+  "id": "sa-lotteries-commission-monopoly",
+  "kind": "setting",
+  "family": null,
+  "title": "Lotteries Commission monopoly on major lotteries (South Australia)",
+  "jurisdiction": "SA",
+  "summary": "The State Lotteries Act 1966 (SA) empowers the Lotteries Commission to promote and conduct lotteries (s 13(1)(a)); the Lotteries Act 2019 (SA) makes any other lottery unlawful unless licensed or permitted (ss 4, 10(1)).",
+  "instruments": [
+    {
+      "title": "State Lotteries Act 1966 (SA)",
+      "register_url": "https://www.legislation.sa.gov.au/__legislation/lz/c/a/state%20lotteries%20act%201966/current/1966.21.un.rtf",
+      "register_id": "1966.21.un",
+      "role": "principal",
+      "provisions": "s 13(1)(a)"
+    },
+    {
+      "title": "Lotteries Act 2019 (SA)",
+      "register_url": "https://www.legislation.sa.gov.au/__legislation/lz/c/a/lotteries%20act%202019/current/2019.44.un.rtf",
+      "register_id": "2019.44.un",
+      "role": "other",
+      "provisions": "ss 4, 10(1)"
+    }
+  ],
+  "dates": {
+    "announced": {
+      "date": null,
+      "source": null
+    },
+    "assent_or_made": {
+      "date": null,
+      "source": null
+    },
+    "commenced": []
+  },
+  "direction": "weakening",
+  "direction_rationale": "A statutory body holds the right to run major lotteries; other lotteries need a licence or permit.",
+  "direction_sources": [
+    "https://www.legislation.sa.gov.au/__legislation/lz/c/a/state%20lotteries%20act%201966/current/1966.21.un.rtf"
+  ],
+  "channels": [
+    "barriers",
+    "number-or-type"
+  ],
+  "industries": [
+    {
+      "anzsic": "9202",
+      "name": "Lottery Operation",
+      "exposure": "direct"
+    }
+  ],
+  "comparison": null,
+  "confounders": [],
+  "price_series": null,
+  "notes": null,
+  "verified": {
+    "dates": false,
+    "notes": "An existing setting: no dates. The provisions are read from the current Acts (State Lotteries Act s 13(1)(a); Lotteries Act ss 4, 10(1))."
+  },
+  "review": {
+    "status": "draft",
+    "by": null,
+    "on": null,
+    "notes": "Drafted by AI-assisted desk research on 4 December 2026 (phase 6 of the levers re-evaluation, batch 3) from the law quoted. Not yet checked: verify the description, industries and assessment before use."
+  },
+  "assessment": {
+    "summary": "South Australia's Lotteries Commission conducts the State's major lotteries; any other lottery is unlawful unless licensed or permitted. A statutory monopoly.",
+    "marks": [
+      {
+        "driver": "entry-exit",
+        "mark": -2,
+        "reason": "Only the Lotteries Commission and licensed or permitted lotteries may conduct them; others are unlawful unless licensed or permitted on narrow terms."
+      },
+      {
+        "driver": "competition",
+        "mark": -1,
+        "reason": "The State body faces no local rival for its products."
+      }
+    ],
+    "main_driver": "entry-exit",
+    "reach": "narrow",
+    "confidence": "medium",
+    "confidence_note": "The Commission's power and the bar on other lotteries are explicit. Any agreement for a private operator to run the Commission's lotteries is not quoted.",
+    "evidence": [
+      "https://www.legislation.sa.gov.au/__legislation/lz/c/a/state%20lotteries%20act%201966/current/1966.21.un.rtf"
+    ],
+    "framework": "1.0",
+    "assessed_on": "2026-12-04"
+  },
+  "responsible": [
+    {
+      "body": "sa-cbs",
+      "role": "administers",
+      "source": "https://www.cbs.sa.gov.au/about-us",
+      "note": "Consumer and Business Services licenses and permits other lotteries."
+    }
+  ],
+  "history": []
+}

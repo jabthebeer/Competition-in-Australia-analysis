@@ -1,0 +1,143 @@
+{
+  "id": "qld-regulated-retail-electricity-price",
+  "family": "regulated-retail-electricity-price",
+  "jurisdiction": "QLD",
+  "tier": "state",
+  "lga": null,
+  "lga_name": null,
+  "regime": "energy-markets",
+  "title": "Charge standard contract customers the notified electricity prices",
+  "kind": "other",
+  "what": "A retailer must charge its standard contract customers the notified prices, which the Minister, or the Queensland Competition Authority by delegation, fixes for each year. Outside south-east Queensland, where retail prices were deregulated in 2016, most small customers are on notified prices.",
+  "laws": [
+    {
+      "title": "Electricity Act 1994 (Qld)",
+      "jurisdiction": "QLD",
+      "kind": "act",
+      "register_id": "act-1994-064",
+      "register_url": "https://www.legislation.qld.gov.au/view/whole/html/inforce/current/act-1994-064",
+      "provisions": "ss 89A, 90, 90AB, 91A",
+      "applied": false
+    }
+  ],
+  "sources": [
+    {
+      "title": "Electricity Act 1994 (Qld)",
+      "publisher": "Official legislation register",
+      "url": "https://www.legislation.qld.gov.au/view/whole/html/inforce/current/act-1994-064",
+      "locator": "s 91A(2) (current)",
+      "quote": "A retailer must charge standard contract customers the notified prices for providing the services.",
+      "accessed": "2026-12-04",
+      "checked": "register-text",
+      "corpus_version_id": null
+    },
+    {
+      "title": "Electricity Act 1994 (Qld)",
+      "publisher": "Official legislation register",
+      "url": "https://www.legislation.qld.gov.au/view/whole/html/inforce/current/act-1994-064",
+      "locator": "s 90(4) (current)",
+      "quote": "The prices, or prices fixed under the methodology, are, for a retailer, called the notified prices .",
+      "accessed": "2026-12-04",
+      "checked": "register-text",
+      "corpus_version_id": null
+    }
+  ],
+  "administered_by": [],
+  "administered_by_councils": false,
+  "administration": [
+    {
+      "function": "sets-rules",
+      "who": "Minister for energy (Qld), or the Queensland Competition Authority by delegation",
+      "bodies": [],
+      "tier": "state",
+      "jurisdictions": [],
+      "note": null,
+      "sources": [
+        {
+          "title": "Electricity Act 1994 (Qld)",
+          "publisher": "Official legislation register",
+          "url": "https://www.legislation.qld.gov.au/view/whole/html/inforce/current/act-1994-064",
+          "locator": "s 89A, words naming the body (found 4 Dec 2026) (current)",
+          "quote": "pricing entity means— (a) the Minister; or (b) QCA, if the Minister delegates a function of the Minister under section 90 (1) to QCA.",
+          "accessed": "2026-12-04",
+          "checked": "register-text",
+          "corpus_version_id": null
+        }
+      ]
+    }
+  ],
+  "triggers": [
+    {
+      "type": "ongoing",
+      "test": null,
+      "value": null,
+      "unit": null,
+      "as_at": null,
+      "note": null,
+      "sources": []
+    }
+  ],
+  "reach": [
+    {
+      "scope": "listed",
+      "classes": [
+        "2640"
+      ],
+      "exclude": [],
+      "activities": [],
+      "condition": "electricity retailers with standard contract customers",
+      "legal_forms": [],
+      "in_states": [],
+      "note": null,
+      "sources": [
+        {
+          "title": "Electricity Act 1994 (Qld)",
+          "publisher": "Official legislation register",
+          "url": "https://www.legislation.qld.gov.au/view/whole/html/inforce/current/act-1994-064",
+          "locator": "s 91A(2) (current)",
+          "quote": "A retailer must charge standard contract customers the notified prices for providing the services.",
+          "accessed": "2026-12-04",
+          "checked": "register-text",
+          "corpus_version_id": null
+        }
+      ]
+    }
+  ],
+  "confidence": "high",
+  "confidence_note": "Quoted from the current law.",
+  "records": [
+    "qld-electricity-notified-prices"
+  ],
+  "ablis": [],
+  "assessment": {
+    "summary": "Queensland fixes the prices retailers must charge standard contract customers, which outside south-east Queensland covers most households and small businesses. A regulated tariff for most small customers leaves entrants little room to compete on price.",
+    "marks": [
+      {
+        "driver": "prices-taxes",
+        "mark": -1,
+        "reason": "The Minister, or the Queensland Competition Authority, fixes the price small customers pay, in place of prices set by retailers."
+      },
+      {
+        "driver": "entry-exit",
+        "mark": -1,
+        "reason": "A regulated price set below what an entrant could match leaves little room for new retailers to win customers."
+      }
+    ],
+    "main_driver": "prices-taxes",
+    "reach": "sector",
+    "confidence": "medium",
+    "confidence_note": "The price power and the duty to charge the regulated price are quoted from the current law. How far the regulated price sits below cost, and whether retail competition is open, are not shown by the law alone.",
+    "evidence": [
+      "https://www.legislation.qld.gov.au/view/whole/html/inforce/current/act-1994-064"
+    ],
+    "framework": "1.0",
+    "assessed_on": "2026-12-04"
+  },
+  "drafted_on": "2026-12-04",
+  "review": {
+    "status": "draft",
+    "by": null,
+    "on": null,
+    "notes": null
+  }
+}

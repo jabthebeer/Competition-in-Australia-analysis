@@ -1,0 +1,85 @@
+{
+  "id": "nsw-taxi-fares-order",
+  "kind": "setting",
+  "family": null,
+  "title": "Maximum taxi fares under a fares order (New South Wales)",
+  "jurisdiction": "NSW",
+  "summary": "The Point to Point Transport (Taxis and Hire Vehicles) Act 2016 (NSW) lets Transport for NSW set maximum fares by order and bars charging more.",
+  "instruments": [
+    {
+      "title": "Point to Point Transport (Taxis and Hire Vehicles) Act 2016 (NSW)",
+      "register_url": "https://legislation.nsw.gov.au/view/whole/html/inforce/2023-08-01/act-2016-034",
+      "register_id": "act-2016-034",
+      "role": "principal",
+      "provisions": "s 76"
+    }
+  ],
+  "dates": {
+    "announced": {
+      "date": null,
+      "source": null
+    },
+    "assent_or_made": {
+      "date": null,
+      "source": null
+    },
+    "commenced": []
+  },
+  "direction": "mixed",
+  "direction_rationale": "A cap on taxi fares, which protects customers who cannot compare prices but stops operators setting their own fares.",
+  "direction_sources": [
+    "https://legislation.nsw.gov.au/view/whole/html/inforce/2023-08-01/act-2016-034"
+  ],
+  "channels": [
+    "prices-market-share"
+  ],
+  "industries": [
+    {
+      "anzsic": "4623",
+      "name": "Taxi and Other Road Transport",
+      "exposure": "direct"
+    }
+  ],
+  "comparison": null,
+  "confounders": [],
+  "price_series": null,
+  "notes": null,
+  "verified": {
+    "dates": false,
+    "notes": "An existing setting: no dates. The provision is read from the current law's text."
+  },
+  "review": {
+    "status": "draft",
+    "by": null,
+    "on": null,
+    "notes": "Drafted by AI-assisted desk research on 4 December 2026 (phase 6 of the levers re-evaluation, batch 3) from the law quoted. Not yet checked: verify the description, industries and assessment before use."
+  },
+  "assessment": {
+    "summary": "New South Wales, through a Transport for NSW fares order, caps the fares taxis may charge. A cap protects people who hail a taxi or take one from a rank and cannot compare prices, but it stops operators setting their own fares; booked rideshare trips are not capped.",
+    "marks": [
+      {
+        "driver": "prices-taxes",
+        "mark": -1,
+        "reason": "Caps the fares taxis may charge, in place of fares set by operators."
+      }
+    ],
+    "main_driver": "prices-taxes",
+    "reach": "narrow",
+    "confidence": "high",
+    "confidence_note": "The fare cap and the duty to keep to it are quoted from the current law. Whether the cap binds, or sits above what operators would charge, depends on the fares set, which are not assessed here.",
+    "evidence": [
+      "https://legislation.nsw.gov.au/view/whole/html/inforce/2023-08-01/act-2016-034"
+    ],
+    "framework": "1.0",
+    "assessed_on": "2026-12-04"
+  },
+  "responsible": [
+    {
+      "body": "nsw-transport",
+      "role": "administers",
+      "source": "https://www.nsw.gov.au/departments-and-agencies",
+      "note": null
+    }
+  ],
+  "history": []
+}
