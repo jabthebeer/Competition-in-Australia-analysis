@@ -1,0 +1,91 @@
+{
+  "id": "act-casino-licence-cap",
+  "kind": "setting",
+  "family": null,
+  "title": "Cap of one casino licence (ACT)",
+  "jurisdiction": "ACT",
+  "summary": "The Casino Control Act 2006 (ACT) allows only one casino licence to be in force at any time.",
+  "instruments": [
+    {
+      "title": "Casino Control Act 2006 (ACT)",
+      "register_url": "https://www.legislation.act.gov.au/DownloadFile/a/2006-2/current/PDF/2006-2.PDF",
+      "register_id": "2006-2",
+      "role": "principal",
+      "provisions": "s 20(1)"
+    }
+  ],
+  "dates": {
+    "announced": {
+      "date": null,
+      "source": null
+    },
+    "assent_or_made": {
+      "date": null,
+      "source": null
+    },
+    "commenced": []
+  },
+  "direction": "weakening",
+  "direction_rationale": "A legislated cap of one casino licence.",
+  "direction_sources": [
+    "https://www.legislation.act.gov.au/DownloadFile/a/2006-2/current/PDF/2006-2.PDF"
+  ],
+  "channels": [
+    "barriers",
+    "number-or-type"
+  ],
+  "industries": [
+    {
+      "anzsic": "9201",
+      "name": "Casino Operation",
+      "exposure": "direct"
+    }
+  ],
+  "comparison": null,
+  "confounders": [],
+  "price_series": null,
+  "notes": null,
+  "verified": {
+    "dates": false,
+    "notes": "An existing setting: no dates. The section number is read from the current Act's text."
+  },
+  "review": {
+    "status": "draft",
+    "by": null,
+    "on": null,
+    "notes": "Drafted by AI-assisted desk research on 2 December 2026 (phase 6 of the levers re-evaluation, batch 2) from the law quoted. Not yet checked: verify the description, industries and assessment before use."
+  },
+  "assessment": {
+    "summary": "Only one casino licence may be in force in the ACT. A legislated monopoly on casino operation.",
+    "marks": [
+      {
+        "driver": "entry-exit",
+        "mark": -2,
+        "reason": "A cap of one on casino licences: no other casino can enter."
+      },
+      {
+        "driver": "competition",
+        "mark": -1,
+        "reason": "The licensee faces no new casino rival."
+      }
+    ],
+    "main_driver": "entry-exit",
+    "reach": "narrow",
+    "confidence": "high",
+    "confidence_note": "The cap is explicit in the Act.",
+    "evidence": [
+      "https://www.legislation.act.gov.au/DownloadFile/a/2006-2/current/PDF/2006-2.PDF"
+    ],
+    "framework": "1.0",
+    "assessed_on": "2026-12-02"
+  },
+  "responsible": [
+    {
+      "body": "act-jacs",
+      "role": "administers",
+      "source": "https://www.legislation.act.gov.au/ni/2026-407/",
+      "note": "Listed under the Justice and Community Safety Directorate in the Administrative Arrangements 2026."
+    }
+  ],
+  "history": []
+}

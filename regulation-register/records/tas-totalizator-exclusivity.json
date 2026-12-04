@@ -1,0 +1,91 @@
+{
+  "id": "tas-totalizator-exclusivity",
+  "kind": "setting",
+  "family": null,
+  "title": "Single totalizator endorsement (Tasmania)",
+  "jurisdiction": "TAS",
+  "summary": "The Gaming Control Act 1993 (Tas) requires the Commission to ensure that no more than one totalizator endorsement is in effect at any time.",
+  "instruments": [
+    {
+      "title": "Gaming Control Act 1993 (Tas)",
+      "register_url": "https://www.legislation.tas.gov.au/view/whole/html/inforce/current/act-1993-094",
+      "register_id": "act-1993-094",
+      "role": "principal",
+      "provisions": "s 76ZEC(1)"
+    }
+  ],
+  "dates": {
+    "announced": {
+      "date": null,
+      "source": null
+    },
+    "assent_or_made": {
+      "date": null,
+      "source": null
+    },
+    "commenced": []
+  },
+  "direction": "weakening",
+  "direction_rationale": "A legislated limit of one totalizator operator.",
+  "direction_sources": [
+    "https://www.legislation.tas.gov.au/view/whole/html/inforce/current/act-1993-094"
+  ],
+  "channels": [
+    "barriers",
+    "number-or-type"
+  ],
+  "industries": [
+    {
+      "anzsic": "9209",
+      "name": "Other Gambling Activities",
+      "exposure": "direct"
+    }
+  ],
+  "comparison": null,
+  "confounders": [],
+  "price_series": null,
+  "notes": null,
+  "verified": {
+    "dates": false,
+    "notes": "An existing setting: no dates. The section number is read from the current Act's text."
+  },
+  "review": {
+    "status": "draft",
+    "by": null,
+    "on": null,
+    "notes": "Drafted by AI-assisted desk research on 2 December 2026 (phase 6 of the levers re-evaluation, batch 2) from the law quoted. Not yet checked: verify the description, industries and assessment before use."
+  },
+  "assessment": {
+    "summary": "No more than one totalizator endorsement may be in effect in Tasmania at a time. A legislated single-operator rule for pool betting; bookmakers and interstate operators compete for fixed-odds bets.",
+    "marks": [
+      {
+        "driver": "entry-exit",
+        "mark": -2,
+        "reason": "Only one totalizator endorsement may be in effect at a time."
+      },
+      {
+        "driver": "competition",
+        "mark": -1,
+        "reason": "The single totalizator operator faces no local rival in pool betting."
+      }
+    ],
+    "main_driver": "entry-exit",
+    "reach": "narrow",
+    "confidence": "high",
+    "confidence_note": "The limit of one endorsement is explicit in the Act.",
+    "evidence": [
+      "https://www.legislation.tas.gov.au/view/whole/html/inforce/current/act-1993-094"
+    ],
+    "framework": "1.0",
+    "assessed_on": "2026-12-02"
+  },
+  "responsible": [
+    {
+      "body": "tas-dtf",
+      "role": "administers",
+      "source": "https://www.legislation.tas.gov.au/view/whole/html/inforce/current/sr-2025-039",
+      "note": "The Treasurer administers the Gaming Control Act 1993."
+    }
+  ],
+  "history": []
+}

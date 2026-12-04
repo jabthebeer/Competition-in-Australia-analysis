@@ -67,3 +67,60 @@ For `rule-coding.json` (owner decision 4: the file is the website session's).
 - **Exclusivity in force.** The NSW and Queensland lottery Acts allow an exclusive licence; whether the current licence is exclusive, and to when, is in the licence, which is not quoted.
 - **Not screened:** Victoria, the ACT and the NT, which are not in the corpus. Their exclusive gambling licences, casino caps and gaming machine caps are the next batch, through their registers.
 - **Next batch:** the same families in the other states; price controls (regulated energy tariffs in Queensland, WA and Tasmania; taxi fares); limited-entry fisheries.
+
+## Batch 2
+
+*2 December 2026. Draft by Claude Code, for the owner to check (DECISIONS E-400). Drafted by AI-assisted desk research; not yet checked by a person.*
+
+Batch 1 left 16 cells unsearched: exclusive lottery and wagering licences in SA, WA, Tasmania, the ACT and the NT, and gaming machine caps in NSW, SA, WA, Tasmania, the ACT and the NT. Each was read in the current text on the state's register, apart from NSW, whose register refuses automated requests, so its quotes are from the corpus copy of January 2023. Casino caps in the same states were read at the same time.
+
+| Item | Law | What it does | Requirement inside |
+|---|---|---|---|
+| `sa-wagering-exclusivity` | Authorised Betting Operations Act 2000 (SA) ss 7(2), 12(9) | Only one comprehensive betting licence; its agreement may make specified betting operations exclusive for a set period | `sa-exclusive-wagering-licence` (new) |
+| `tas-totalizator-exclusivity` | Gaming Control Act 1993 (Tas) s 76ZEC(1) | No more than one totalizator endorsement in effect at a time | `tas-exclusive-wagering-licence` (new) |
+| `act-totalisator-exclusivity` | Totalisator Act 2014 (ACT) s 12 | Only 1 totalisator licence in force at any time | `act-exclusive-wagering-licence` (new) |
+| `nt-totalisator-exclusivity` | Totalisator Licensing and Regulation Act 2000 (NT) s 21 | A licence may exclude any other person from totalisator wagering for its term | `nt-exclusive-wagering-licence` (new) |
+| `nsw-gaming-machine-numbers-cap` | Gaming Machines Act 2001 (NSW) ss 10(1), 14, 32(1) | Entitlements capped at 99,000 in the State and at each venue's threshold | `nsw-gaming-machine-cap` (new) |
+| `sa-gaming-machine-numbers-cap` | Gaming Machines Act 1992 (SA) s 16(3) | No more than 40 machines under a gaming machine licence | `sa-gaming-machine-cap` (new) |
+| `tas-gaming-machine-numbers-cap` | Gaming Control Act 1993 (Tas) ss 101B, 101C | 40 for a club, 30 for a hotel, 2,350 on venue licences in the State | `tas-gaming-machine-cap` (new) |
+| `act-gaming-machine-numbers-cap` | Gaming Machine Act 2004 (ACT) ss 25, 104(1) | No more machines than the maximum in the venue's authorisation certificate | `act-gaming-machine-cap` (new) |
+| `nt-gaming-machine-numbers-cap` | Gaming Machine Act 1995 (NT) ss 22B, 41(5) | No more machines than the maximum prescribed for the venue's category | `nt-gaming-machine-cap` (new) |
+| `sa-casino-licence-cap` | Casino Act 1997 (SA) s 7 | No more than one casino licence | `sa-casino-licence` (existing) |
+| `act-casino-licence-cap` | Casino Control Act 2006 (ACT) s 20(1) | Only 1 casino licence | `act-casino-licence` (existing) |
+| `tas-high-roller-casino-licence-cap` | Gaming Control Act 1993 (Tas) s 13B(3) | One high-roller casino licence in each of the north and south | `tas-casino-licence` (existing) |
+
+**Marks** follow batch 1: exclusive licences and the single-casino caps mark −2 on entry and exit and −1 on competition; gaming machine caps and the Tasmanian high-roller cap mark −1 on entry and exit.
+
+**Not found (7 cells).**
+
+- **Exclusive lottery licences (SA, WA, Tas, ACT, NT):** none of the five Acts read grants one. In SA and WA the major lotteries are run by statutory bodies (the Lotteries Commission and Lotterywest).
+- **Exclusive wagering licence (WA):** none. RWWA, a statutory body, conducts off-course wagering itself.
+- **Gaming machine cap (WA):** no cap, because poker machines are unlawful outside the licensed casino (Gaming and Wagering Commission Act 1987 s 85(1)).
+
+A statutory monopoly and an outright ban restrict more than an exclusive licence or a cap, but neither fits these families. They are logged in the gap file as candidates for their own items.
+
+**Proposed coding for the website session** (for `rule-coding.json`, in the same form as batch 1):
+
+| Item | Kind | When | Bound | Note |
+|---|---|---|---|---|
+| `sa-wagering-exclusivity` | cap | entry | some | One comprehensive betting licence, exclusive by agreement (ss 7(2), 12(9)); online-only limited licences are not capped |
+| `tas-totalizator-exclusivity` | cap | entry | some | One totalizator endorsement (s 76ZEC(1)); bookmakers are not bound |
+| `act-totalisator-exclusivity` | cap | entry | some | One totalisator licence (s 12) |
+| `nt-totalisator-exclusivity` | cap | entry | some | A licence may be exclusive (s 21) |
+| `nsw-gaming-machine-numbers-cap` | cap | entry | some | State cap of 99,000 and venue thresholds (ss 10, 14, 32) |
+| `sa-gaming-machine-numbers-cap` | cap | entry | some | 40 machines a licence (s 16(3)) |
+| `tas-gaming-machine-numbers-cap` | cap | entry | some | 40 a club, 30 a hotel, 2,350 in the State (ss 101B, 101C) |
+| `act-gaming-machine-numbers-cap` | cap | entry | some | The certificate's maximum (s 25) |
+| `nt-gaming-machine-numbers-cap` | cap | entry | some | The maximum for the venue's category (s 41(5)) |
+| `sa-casino-licence-cap` | cap | entry | all | One casino licence (s 7) |
+| `act-casino-licence-cap` | cap | entry | all | One casino licence (s 20(1)) |
+| `tas-high-roller-casino-licence-cap` | cap | entry | some | One high-roller licence in each region (s 13B(3)) |
+
+**Limits.**
+
+- **NSW** quotes are from the corpus copy of January 2023, which is not itself official.
+- **Exclusivity in force.** In SA and the NT the Act allows exclusivity; whether the current agreement or licence grants it, and to when, is in that document, which is not quoted.
+- **Prescribed numbers.** The NT and ACT venue maximums are set in regulations or certificates, which are not quoted. The ACT's territory-wide cap (being reduced to 3,500) is in Part 2A and is not quoted either.
+- **Responsible bodies.** The SA body comes from the register's existing entry for Consumer and Business Services. South Australian government sites refuse automated requests, so it was not re-checked.
+- **Victoria** waits on the owner's uploads.
+- **Next batch:** price controls (regulated energy tariffs, taxi fares), then the statutory monopolies and bans found here.
