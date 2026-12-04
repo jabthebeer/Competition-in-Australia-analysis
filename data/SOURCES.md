@@ -135,7 +135,7 @@ Adoption, state variations, other legislation and referenced standards for the N
 
 ### Built for the regulatory maps of register regimes (`data/processed/<regime>/regulatory_map.json`)
 
-Five maps (work health and safety, employment law, energy markets, health practitioners and facilities, financial services) built by `alicia/scripts/regime_maps.py` from sources already listed here: the register (`regulation-register/`), the state and Commonwealth legislation catalogues (`data/processed/legislation/<state>_catalogue.csv`) and the Open Australian Legal Corpus v7.1.0 (CC BY 4.0; legislation "Sourced from the <register> at 10 March 2025"), read from `data/raw/oalc/` (not committed). Quotes are at most 300 characters and none come from Victorian or ACT legislation. Built 2 December 2026 (DECISIONS E-601; methods in [`docs/regime_maps.md`](../docs/regime_maps.md)).
+Eleven maps (work health and safety, employment law, energy markets, health practitioners and facilities, financial services; and from 4 December 2026, E-602, building licensing and approvals, environment protection, biosecurity, therapeutic goods and poisons, tobacco and vapes, fisheries) built by `alicia/scripts/regime_maps.py` from sources already listed here: the register (`regulation-register/`), the state and Commonwealth legislation catalogues (`data/processed/legislation/<state>_catalogue.csv`) and the Open Australian Legal Corpus v7.1.0 (CC BY 4.0; legislation "Sourced from the <register> at 10 March 2025"), read from `data/raw/oalc/` (not committed). Quotes are at most 300 characters and none come from Victorian or ACT legislation. Built 2 December 2026 (DECISIONS E-601; methods in [`docs/regime_maps.md`](../docs/regime_maps.md)).
 
 ## Controls (macroeconomic conditions)
 

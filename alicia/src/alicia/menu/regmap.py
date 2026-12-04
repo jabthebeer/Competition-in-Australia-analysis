@@ -13,6 +13,7 @@ the per-jurisdiction summary shown under the graph. It does not change the data.
 from __future__ import annotations
 
 import json
+import re
 from pathlib import Path
 
 from .growth import STATE_SHORT
@@ -56,6 +57,13 @@ REGIME_MAPS = (
     "energy-markets",
     "health-practitioners-and-facilities",
     "financial-services",
+    # Second batch (DECISIONS E-602).
+    "building-licensing-and-approvals",
+    "environment-protection",
+    "biosecurity",
+    "therapeutic-goods-and-poisons",
+    "tobacco-and-vapes",
+    "fisheries",
 )
 METHODS.update({m: ("docs/regime_maps.md", "docs/plan_ncc_ingestion.md") for m in REGIME_MAPS})
 # The order maps are offered in: the National Construction Code first, then the regimes as listed.
@@ -197,10 +205,45 @@ def load_map(path: Path, menu: dict | None = None) -> dict:
     }
 
 
+# Kinds of node that are a law or an instrument, and so can sit on more than one map.
+LAW_TYPES = {"law", "other-law", "principal-law", "instrument", "code-of-practice", "amending-law"}
+
+
+def _law_key(n: dict) -> tuple[str, str] | None:
+    """The same law on two maps: the same jurisdiction and register id, or the same jurisdiction and title."""
+    if n.get("type") not in LAW_TYPES or not n.get("jurisdiction"):
+        return None
+    j = str(n["jurisdiction"]).upper()
+    if n.get("register_id"):
+        return (j, f"id:{n['register_id']}")
+    return (j, "title:" + re.sub(r"\s+", " ", re.sub(r"\s*\([^)]*\)$", "", n.get("label", ""))).strip().lower())
+
+
+def cross_link(maps: list[dict]) -> None:
+    """Give each law that is on more than one map the other maps it is on (DECISIONS E-602), as ``alsoOn``."""
+    where: dict[tuple, list[tuple[str, str, str]]] = {}
+    for m in maps:
+        for n in m["nodes"]:
+            k = _law_key(n)
+            if k:
+                where.setdefault(k, []).append((m["id"], m["title"], n["id"]))
+    for m in maps:
+        for n in m["nodes"]:
+            k = _law_key(n)
+            others = (
+                [{"map": i, "title": t, "node": nid} for i, t, nid in where.get(k, []) if i != m["id"]] if k else []
+            )
+            if others:
+                n["alsoOn"] = list({o["map"]: o for o in others}.values())
+
+
 def payload(menu: dict | None = None, repo: str = "", base: Path = MAPS) -> dict:
-    """The page's data: every map found, and the short forms of the jurisdictions."""
+    """The page's data: every map found, with the laws shared between maps linked, and the short forms of the
+    jurisdictions."""
+    maps = [load_map(p, menu) for p in map_files(base)]
+    cross_link(maps)
     return {
-        "maps": [load_map(p, menu) for p in map_files(base)],
+        "maps": maps,
         "states": STATE_SHORT,
         "repo": repo,
         "generated": (menu or {}).get("generated"),

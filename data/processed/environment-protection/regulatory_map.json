@@ -1,0 +1,2418 @@
+{
+ "note": "Regulatory map for environment protection licences and approvals (beta). Each jurisdiction's environment protection laws, with the regulations and other instruments made under them. Nodes are the regime, the principal laws the ALICIA register cites for it in each jurisdiction, the instruments made under them (regulations, rules, codes of practice and modern awards) and the register requirements they impose; links run from parent to child and are typed. Built by alicia/scripts/regime_maps.py from the register, the state and Commonwealth legislation catalogues and the Open Australian Legal Corpus (v7.1.0, CC BY 4.0; legislation sourced from each register at 10 March 2025). Victorian, ACT and NT instruments are matched by name only. Methods: docs/regime_maps.md.",
+ "built_on": "2026-12-04",
+ "node_types": [
+  "instrument",
+  "principal-law",
+  "regime",
+  "requirement"
+ ],
+ "relations": [
+  "imposes",
+  "made-under",
+  "principal-law"
+ ],
+ "nodes": [
+  {
+   "id": "regime-environment-protection",
+   "type": "regime",
+   "label": "Environment protection licences and approvals",
+   "jurisdiction": "national",
+   "what": "Hold an environment protection licence for scheduled activities (such as mining, manufacturing, waste and intensive farming) and get Commonwealth approval where a project may affect matters of national environmental significance.",
+   "consistency": "varies",
+   "source": {
+    "publisher": "Open Australian Legal Corpus v7.1.0 (Isaacus)",
+    "url": "https://huggingface.co/datasets/isaacus/open-australian-legal-corpus",
+    "licence": "CC BY 4.0",
+    "as_at": "2025-03-10"
+   }
+  },
+  {
+   "id": "law-cth-environment-protection-reform-act-2025",
+   "type": "principal-law",
+   "label": "Environment Protection Reform Act 2025",
+   "jurisdiction": "CTH",
+   "register_records": [
+    "cth-epbc-reform-2025"
+   ]
+  },
+  {
+   "id": "law-act-environment-protection-act-1997",
+   "type": "principal-law",
+   "label": "Environment Protection Act 1997",
+   "jurisdiction": "ACT",
+   "register_id": "1997-92",
+   "url": "https://www.legislation.act.gov.au/DownloadFile/a/1997-92/current/PDF/1997-92.PDF",
+   "register_records": [
+    "act-contaminated-land-notification",
+    "act-environment-protection-licence"
+   ]
+  },
+  {
+   "id": "req-act-contaminated-land-notification",
+   "type": "requirement",
+   "label": "Notify the EPA of contaminated land",
+   "jurisdiction": "ACT",
+   "register_records": [
+    "act-contaminated-land-notification"
+   ],
+   "kind": "notification"
+  },
+  {
+   "id": "req-act-environment-protection-licence",
+   "type": "requirement",
+   "label": "Hold an environment protection licence for listed activities",
+   "jurisdiction": "ACT",
+   "register_records": [
+    "act-environment-protection-licence"
+   ],
+   "kind": "licence"
+  },
+  {
+   "id": "law-cth-antarctic-treaty-environment-protection-act-1980",
+   "type": "principal-law",
+   "label": "Antarctic Treaty (Environment Protection) Act 1980",
+   "jurisdiction": "CTH",
+   "register_id": "C2004A02304",
+   "url": "https://www.legislation.gov.au/C2004A02304/latest/text",
+   "register_records": [
+    "cth-antarctic-activity-authorisation"
+   ]
+  },
+  {
+   "id": "req-cth-antarctic-activity-authorisation",
+   "type": "requirement",
+   "label": "Be authorised before carrying on activities in the Antarctic",
+   "jurisdiction": "CTH",
+   "register_records": [
+    "cth-antarctic-activity-authorisation"
+   ],
+   "kind": "approval"
+  },
+  {
+   "id": "law-cth-environment-protection-and-biodiversity-conservation-act-1999",
+   "type": "principal-law",
+   "label": "Environment Protection and Biodiversity Conservation Act 1999",
+   "jurisdiction": "CTH",
+   "register_id": "C2004A00485",
+   "url": "https://www.legislation.gov.au/C2004A00485/latest/text",
+   "register_records": [
+    "cth-epbc-approval"
+   ]
+  },
+  {
+   "id": "req-cth-epbc-approval",
+   "type": "requirement",
+   "label": "Get approval for actions with a significant impact on nationally protected matters",
+   "jurisdiction": "CTH",
+   "register_records": [
+    "cth-epbc-approval"
+   ],
+   "kind": "approval"
+  },
+  {
+   "id": "law-cth-great-barrier-reef-marine-park-act-1975",
+   "type": "principal-law",
+   "label": "Great Barrier Reef Marine Park Act 1975",
+   "jurisdiction": "CTH",
+   "register_id": "C2004A01395",
+   "url": "https://www.legislation.gov.au/C2004A01395/latest/text",
+   "register_records": [
+    "cth-gbr-marine-park-permission"
+   ]
+  },
+  {
+   "id": "req-cth-gbr-marine-park-permission",
+   "type": "requirement",
+   "label": "Get permission for activities in the Great Barrier Reef Marine Park",
+   "jurisdiction": "CTH",
+   "register_records": [
+    "cth-gbr-marine-park-permission"
+   ],
+   "kind": "approval"
+  },
+  {
+   "id": "law-cth-illegal-logging-prohibition-act-2012",
+   "type": "principal-law",
+   "label": "Illegal Logging Prohibition Act 2012",
+   "jurisdiction": "CTH",
+   "register_id": "C2012A00166",
+   "url": "https://www.legislation.gov.au/C2012A00166/latest/text",
+   "register_records": [
+    "cth-illegal-logging-due-diligence"
+   ]
+  },
+  {
+   "id": "req-cth-illegal-logging-due-diligence",
+   "type": "requirement",
+   "label": "Carry out due diligence before importing regulated timber products",
+   "jurisdiction": "CTH",
+   "register_records": [
+    "cth-illegal-logging-due-diligence"
+   ],
+   "kind": "standard"
+  },
+  {
+   "id": "law-cth-new-vehicle-efficiency-standard-act-2024",
+   "type": "principal-law",
+   "label": "New Vehicle Efficiency Standard Act 2024",
+   "jurisdiction": "CTH",
+   "register_id": "C2024A00034",
+   "url": "https://www.legislation.gov.au/C2024A00034/latest/text",
+   "register_records": [
+    "cth-new-vehicle-efficiency-standard"
+   ]
+  },
+  {
+   "id": "req-cth-new-vehicle-efficiency-standard",
+   "type": "requirement",
+   "label": "Keep new vehicles' fleet emissions within the New Vehicle Efficiency Standard",
+   "jurisdiction": "CTH",
+   "register_records": [
+    "cth-new-vehicle-efficiency-standard"
+   ],
+   "kind": "standard"
+  },
+  {
+   "id": "law-cth-national-greenhouse-and-energy-reporting-act-2007",
+   "type": "principal-law",
+   "label": "National Greenhouse and Energy Reporting Act 2007",
+   "jurisdiction": "CTH",
+   "register_id": "C2007A00175",
+   "url": "https://www.legislation.gov.au/C2007A00175/latest/text",
+   "register_records": [
+    "cth-nger-reporting"
+   ]
+  },
+  {
+   "id": "req-cth-nger-reporting",
+   "type": "requirement",
+   "label": "Register and report greenhouse emissions and energy above the NGER thresholds",
+   "jurisdiction": "CTH",
+   "register_records": [
+    "cth-nger-reporting"
+   ],
+   "kind": "reporting"
+  },
+  {
+   "id": "law-cth-ozone-protection-and-synthetic-greenhouse-gas-management-act-1989",
+   "type": "principal-law",
+   "label": "Ozone Protection and Synthetic Greenhouse Gas Management Act 1989",
+   "jurisdiction": "CTH",
+   "register_id": "C2004A03755",
+   "url": "https://www.legislation.gov.au/C2004A03755/latest/text",
+   "register_records": [
+    "cth-ozone-sgg-licence"
+   ]
+  },
+  {
+   "id": "req-cth-ozone-sgg-licence",
+   "type": "requirement",
+   "label": "Hold a licence to import, export or manufacture ozone-depleting substances or SGGs",
+   "jurisdiction": "CTH",
+   "register_records": [
+    "cth-ozone-sgg-licence"
+   ],
+   "kind": "licence"
+  },
+  {
+   "id": "law-cth-product-emissions-standards-act-2017",
+   "type": "principal-law",
+   "label": "Product Emissions Standards Act 2017",
+   "jurisdiction": "CTH",
+   "register_id": "C2017A00104",
+   "url": "https://www.legislation.gov.au/C2017A00104/latest/text",
+   "register_records": [
+    "cth-product-emissions-standards"
+   ]
+  },
+  {
+   "id": "req-cth-product-emissions-standards",
+   "type": "requirement",
+   "label": "Mark imported emissions-controlled products as the rules require",
+   "jurisdiction": "CTH",
+   "register_records": [
+    "cth-product-emissions-standards"
+   ],
+   "kind": "standard"
+  },
+  {
+   "id": "law-cth-environment-protection-sea-dumping-act-1981",
+   "type": "principal-law",
+   "label": "Environment Protection (Sea Dumping) Act 1981",
+   "jurisdiction": "CTH",
+   "register_id": "C2004A02478",
+   "url": "https://www.legislation.gov.au/C2004A02478/latest/text",
+   "register_records": [
+    "cth-sea-dumping-permit"
+   ]
+  },
+  {
+   "id": "req-cth-sea-dumping-permit",
+   "type": "requirement",
+   "label": "Hold a permit to dump material at sea",
+   "jurisdiction": "CTH",
+   "register_records": [
+    "cth-sea-dumping-permit"
+   ],
+   "kind": "licence"
+  },
+  {
+   "id": "law-nsw-contaminated-land-management-act-1997",
+   "type": "principal-law",
+   "label": "Contaminated Land Management Act 1997",
+   "jurisdiction": "NSW",
+   "register_id": "act-1997-140",
+   "url": "https://legislation.nsw.gov.au/view/whole/html/inforce/2024-11-21/act-1997-140",
+   "register_records": [
+    "nsw-contaminated-land-notification"
+   ]
+  },
+  {
+   "id": "req-nsw-contaminated-land-notification",
+   "type": "requirement",
+   "label": "Notify the EPA of contaminated land",
+   "jurisdiction": "NSW",
+   "register_records": [
+    "nsw-contaminated-land-notification"
+   ],
+   "kind": "notification"
+  },
+  {
+   "id": "law-nsw-protection-of-the-environment-operations-act-1997",
+   "type": "principal-law",
+   "label": "Protection of the Environment Operations Act 1997",
+   "jurisdiction": "NSW",
+   "register_id": "act-1997-156",
+   "url": "https://legislation.nsw.gov.au/view/whole/html/inforce/2025-03-02/act-1997-156",
+   "register_records": [
+    "nsw-environment-protection-licence"
+   ]
+  },
+  {
+   "id": "req-nsw-environment-protection-licence",
+   "type": "requirement",
+   "label": "Hold an environment protection licence for listed activities",
+   "jurisdiction": "NSW",
+   "register_records": [
+    "nsw-environment-protection-licence"
+   ],
+   "kind": "licence"
+  },
+  {
+   "id": "law-nt-waste-management-and-pollution-control-act-1998",
+   "type": "principal-law",
+   "label": "Waste Management and Pollution Control Act 1998",
+   "jurisdiction": "NT",
+   "url": "https://legislation.nt.gov.au/api/sitecore/Act/PDF?id=12268",
+   "register_records": [
+    "nt-environment-protection-licence"
+   ]
+  },
+  {
+   "id": "req-nt-environment-protection-licence",
+   "type": "requirement",
+   "label": "Hold an environment protection licence for listed activities",
+   "jurisdiction": "NT",
+   "register_records": [
+    "nt-environment-protection-licence"
+   ],
+   "kind": "licence"
+  },
+  {
+   "id": "law-qld-environmental-protection-act-1994",
+   "type": "principal-law",
+   "label": "Environmental Protection Act 1994",
+   "jurisdiction": "QLD",
+   "register_id": "act-1994-062",
+   "url": "https://www.legislation.qld.gov.au/view/whole/html/inforce/current/act-1994-062",
+   "register_records": [
+    "qld-environment-protection-licence"
+   ]
+  },
+  {
+   "id": "req-qld-environment-protection-licence",
+   "type": "requirement",
+   "label": "Hold an environment protection licence for listed activities",
+   "jurisdiction": "QLD",
+   "register_records": [
+    "qld-environment-protection-licence"
+   ],
+   "kind": "licence"
+  },
+  {
+   "id": "law-sa-environment-protection-act-1993",
+   "type": "principal-law",
+   "label": "Environment Protection Act 1993",
+   "jurisdiction": "SA",
+   "register_id": "1993.76.un",
+   "url": "https://www.legislation.sa.gov.au/__legislation/lz/c/a/environment%20protection%20act%201993/current/1993.76.un.rtf",
+   "register_records": [
+    "sa-contaminated-land-notification",
+    "sa-environment-protection-licence"
+   ]
+  },
+  {
+   "id": "req-sa-contaminated-land-notification",
+   "type": "requirement",
+   "label": "Notify the EPA of contaminated land",
+   "jurisdiction": "SA",
+   "register_records": [
+    "sa-contaminated-land-notification"
+   ],
+   "kind": "notification"
+  },
+  {
+   "id": "req-sa-environment-protection-licence",
+   "type": "requirement",
+   "label": "Hold an environment protection licence for listed activities",
+   "jurisdiction": "SA",
+   "register_records": [
+    "sa-environment-protection-licence"
+   ],
+   "kind": "licence"
+  },
+  {
+   "id": "law-tas-environmental-management-and-pollution-control-act-1994",
+   "type": "principal-law",
+   "label": "Environmental Management and Pollution Control Act 1994",
+   "jurisdiction": "TAS",
+   "register_id": "act-1994-044",
+   "url": "https://www.legislation.tas.gov.au/view/whole/html/inforce/current/act-1994-044",
+   "register_records": [
+    "tas-contaminated-land-notification",
+    "tas-environment-protection-licence"
+   ]
+  },
+  {
+   "id": "req-tas-contaminated-land-notification",
+   "type": "requirement",
+   "label": "Notify the EPA of contaminated land",
+   "jurisdiction": "TAS",
+   "register_records": [
+    "tas-contaminated-land-notification"
+   ],
+   "kind": "notification"
+  },
+  {
+   "id": "req-tas-environment-protection-licence",
+   "type": "requirement",
+   "label": "Hold an environment protection licence for listed activities",
+   "jurisdiction": "TAS",
+   "register_records": [
+    "tas-environment-protection-licence"
+   ],
+   "kind": "licence"
+  },
+  {
+   "id": "law-vic-environment-protection-act-2017",
+   "type": "principal-law",
+   "label": "Environment Protection Act 2017",
+   "jurisdiction": "VIC",
+   "register_id": "17-51aa023",
+   "url": "https://www.legislation.vic.gov.au/in-force/acts/environment-protection-act-2017",
+   "register_records": [
+    "vic-contaminated-land-notification",
+    "vic-environment-protection-licence"
+   ]
+  },
+  {
+   "id": "req-vic-contaminated-land-notification",
+   "type": "requirement",
+   "label": "Notify the EPA of contaminated land",
+   "jurisdiction": "VIC",
+   "register_records": [
+    "vic-contaminated-land-notification"
+   ],
+   "kind": "notification"
+  },
+  {
+   "id": "req-vic-environment-protection-licence",
+   "type": "requirement",
+   "label": "Hold an environment protection licence for listed activities",
+   "jurisdiction": "VIC",
+   "register_records": [
+    "vic-environment-protection-licence"
+   ],
+   "kind": "licence"
+  },
+  {
+   "id": "law-wa-contaminated-sites-act-2003",
+   "type": "principal-law",
+   "label": "Contaminated Sites Act 2003",
+   "jurisdiction": "WA",
+   "register_id": "law_a6987",
+   "url": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/RedirectURL?OpenAgent&query=mrdoc_48863.docx",
+   "register_records": [
+    "wa-contaminated-land-notification"
+   ]
+  },
+  {
+   "id": "req-wa-contaminated-land-notification",
+   "type": "requirement",
+   "label": "Notify the EPA of contaminated land",
+   "jurisdiction": "WA",
+   "register_records": [
+    "wa-contaminated-land-notification"
+   ],
+   "kind": "notification"
+  },
+  {
+   "id": "law-wa-environmental-protection-act-1986",
+   "type": "principal-law",
+   "label": "Environmental Protection Act 1986",
+   "jurisdiction": "WA",
+   "register_id": "law_a252",
+   "url": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/RedirectURL?OpenAgent&query=mrdoc_47972.docx",
+   "register_records": [
+    "wa-environment-protection-licence"
+   ]
+  },
+  {
+   "id": "req-wa-environment-protection-licence",
+   "type": "requirement",
+   "label": "Hold an environment protection licence for listed activities",
+   "jurisdiction": "WA",
+   "register_records": [
+    "wa-environment-protection-licence"
+   ],
+   "kind": "licence"
+  },
+  {
+   "id": "law-cth-antarctic-treaty-environment-protection-environmental-impact-assessment-regulati",
+   "type": "instrument",
+   "label": "Antarctic Treaty (Environment Protection) (Environmental Impact Assessment) Regulations 1993",
+   "jurisdiction": "CTH",
+   "register_id": "F1996B00332",
+   "url": "https://www.legislation.gov.au/F1996B00332/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-antarctic-treaty-environment-protection-waste-management-regulations-1994",
+   "type": "instrument",
+   "label": "Antarctic Treaty (Environment Protection) (Waste Management) Regulations 1994",
+   "jurisdiction": "CTH",
+   "register_id": "F1996B00333",
+   "url": "https://www.legislation.gov.au/F1996B00333/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-antarctic-treaty-environment-protection-proclamation-2007",
+   "type": "instrument",
+   "label": "Antarctic Treaty (Environment Protection) Proclamation 2007",
+   "jurisdiction": "CTH",
+   "register_id": "F2007L02622",
+   "url": "https://www.legislation.gov.au/F2007L02622/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-environment-protection-and-biodiversity-conservation-2022-conservation-theme-for",
+   "type": "instrument",
+   "label": "Environment Protection and Biodiversity Conservation (2022 conservation theme for prioritising nominations of threatened species, threatened ecological communities and key threatening processes) Determination 2022",
+   "jurisdiction": "CTH",
+   "register_id": "F2022L00136",
+   "url": "https://www.legislation.gov.au/F2022L00136/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-environment-protection-and-biodiversity-conservation-2023-conservation-theme-for",
+   "type": "instrument",
+   "label": "Environment Protection and Biodiversity Conservation (2023 conservation theme for prioritising nominations of threatened species, threatened ecological communities and key threatening processes) Determination 2022",
+   "jurisdiction": "CTH",
+   "register_id": "F2023L00028",
+   "url": "https://www.legislation.gov.au/F2023L00028/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-environment-protection-and-biodiversity-conservation-2025-conservation-theme-for",
+   "type": "instrument",
+   "label": "Environment Protection and Biodiversity Conservation (2025 Conservation Theme for Prioritising Nominations of Threatened Species, Threatened Ecological Communities and Key Threatening Processes) Determination 2024",
+   "jurisdiction": "CTH",
+   "register_id": "F2025L00008",
+   "url": "https://www.legislation.gov.au/F2025L00008/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-environment-protection-and-biodiversity-conservation-australian-national-botanic",
+   "type": "instrument",
+   "label": "Environment Protection and Biodiversity Conservation (Australian National Botanic Gardens Management Plan) Instrument 2022",
+   "jurisdiction": "CTH",
+   "register_id": "F2022L00636",
+   "url": "https://www.legislation.gov.au/F2022L00636/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-environment-protection-and-biodiversity-conservation-christmas-island-marine-par",
+   "type": "instrument",
+   "label": "Environment Protection and Biodiversity Conservation (Christmas Island Marine Park Management Plan) Instrument 2025",
+   "jurisdiction": "CTH",
+   "register_id": "F2025L00070",
+   "url": "https://www.legislation.gov.au/F2025L00070/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-environment-protection-and-biodiversity-conservation-cocos-keeling-islands-marin",
+   "type": "instrument",
+   "label": "Environment Protection and Biodiversity Conservation (Cocos (Keeling) Islands Marine Park Management Plan) Instrument 2025",
+   "jurisdiction": "CTH",
+   "register_id": "F2025L00071",
+   "url": "https://www.legislation.gov.au/F2025L00071/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-environment-protection-and-biodiversity-conservation-commonwealth-marine-reserve",
+   "type": "instrument",
+   "label": "Environment Protection and Biodiversity Conservation (Commonwealth Marine Reserves) Proclamation 2013",
+   "jurisdiction": "CTH",
+   "register_id": "F2013L02108",
+   "url": "https://www.legislation.gov.au/F2013L02108/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-environment-protection-and-biodiversity-conservation-indian-ocean-territories-ma",
+   "type": "instrument",
+   "label": "Environment Protection and Biodiversity Conservation (Indian Ocean Territories Marine Parks) Proclamation 2022",
+   "jurisdiction": "CTH",
+   "register_id": "F2022L00427",
+   "url": "https://www.legislation.gov.au/F2022L00427/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-environment-protection-and-biodiversity-conservation-jabiru-town-plan-approval-2",
+   "type": "instrument",
+   "label": "Environment Protection and Biodiversity Conservation (Jabiru Town Plan) Approval 2019",
+   "jurisdiction": "CTH",
+   "register_id": "F2019L01386",
+   "url": "https://www.legislation.gov.au/F2019L01386/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-environment-protection-and-biodiversity-conservation-national-recovery-plan-for-",
+   "type": "instrument",
+   "label": "Environment Protection and Biodiversity Conservation (National Recovery Plan for Leadbeater’s Possum (Gymnobelideus leadbeateri)) Instrument 2024",
+   "jurisdiction": "CTH",
+   "register_id": "F2024L00270",
+   "url": "https://www.legislation.gov.au/F2024L00270/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-environment-protection-and-biodiversity-conservation-national-recovery-plan-clay",
+   "type": "instrument",
+   "label": "Environment Protection and Biodiversity Conservation (National Recovery Plan—Clay Pans of the Swan Coastal Plain Ecological Community) Adoption Instrument 2019",
+   "jurisdiction": "CTH",
+   "register_id": "F2019L00172",
+   "url": "https://www.legislation.gov.au/F2019L00172/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-environment-protection-and-biodiversity-conservation-norfolk-island-region-threa",
+   "type": "instrument",
+   "label": "Environment Protection and Biodiversity Conservation (Norfolk Island Region Threatened Species Recovery Plan) Instrument 2025",
+   "jurisdiction": "CTH",
+   "register_id": "F2025L00287",
+   "url": "https://www.legislation.gov.au/F2025L00287/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-environment-protection-and-biodiversity-conservation-old-parliament-house-and-cu",
+   "type": "instrument",
+   "label": "Environment Protection and Biodiversity Conservation (Old Parliament House and Curtilage National Heritage) Management Plan 2021",
+   "jurisdiction": "CTH",
+   "register_id": "F2021L01869",
+   "url": "https://www.legislation.gov.au/F2021L01869/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-environment-protection-and-biodiversity-conservation-recovery-plan-for-the-great",
+   "type": "instrument",
+   "label": "Environment Protection and Biodiversity Conservation (Recovery Plan for the Greater Bilby Macrotis lagotis) Instrument 2023",
+   "jurisdiction": "CTH",
+   "register_id": "F2023L00432",
+   "url": "https://www.legislation.gov.au/F2023L00432/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-environment-protection-and-biodiversity-conservation-recovery-plan-for-the-spiny",
+   "type": "instrument",
+   "label": "Environment Protection and Biodiversity Conservation (Recovery Plan for the Spiny Rice-flower (Pimelea spinescens subsp. spinescens)) Instrument 2024",
+   "jurisdiction": "CTH",
+   "register_id": "F2024L00346",
+   "url": "https://www.legislation.gov.au/F2024L00346/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-environment-protection-and-biodiversity-conservation-recovery-plan-dasyornis-bra",
+   "type": "instrument",
+   "label": "Environment Protection and Biodiversity Conservation (Recovery Plan— Dasyornis brachypterus) Instrument 2023",
+   "jurisdiction": "CTH",
+   "register_id": "F2024L00006",
+   "url": "https://www.legislation.gov.au/F2024L00006/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-environment-protection-and-biodiversity-conservation-recovery-plan-phascolarctos",
+   "type": "instrument",
+   "label": "Environment Protection and Biodiversity Conservation (Recovery Plan— Phascolarctos cinereus (combined populations of Queensland, New South Wales and the Australian Capital Territory)) Instrument 2022",
+   "jurisdiction": "CTH",
+   "register_id": "F2022L00555",
+   "url": "https://www.legislation.gov.au/F2022L00555/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-environment-protection-and-biodiversity-conservation-recovery-plan-turnix-melano",
+   "type": "instrument",
+   "label": "Environment Protection and Biodiversity Conservation (Recovery Plan— Turnix melanogaster) Instrument 2023",
+   "jurisdiction": "CTH",
+   "register_id": "F2023L00858",
+   "url": "https://www.legislation.gov.au/F2023L00858/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-environment-protection-and-biodiversity-conservation-recovery-plan-perameles-gun",
+   "type": "instrument",
+   "label": "Environment Protection and Biodiversity Conservation (Recovery Plan—(Perameles gunnii (Victorian subspecies)) Instrument 2021",
+   "jurisdiction": "CTH",
+   "register_id": "F2022L00169",
+   "url": "https://www.legislation.gov.au/F2022L00169/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-environment-protection-and-biodiversity-conservation-recovery-plan-australian-fa",
+   "type": "instrument",
+   "label": "Environment Protection and Biodiversity Conservation (Recovery Plan—Australian Fairy Tern (Sternula nereis nereis)) Instrument 2022",
+   "jurisdiction": "CTH",
+   "register_id": "F2022L00677",
+   "url": "https://www.legislation.gov.au/F2022L00677/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-environment-protection-and-biodiversity-conservation-recovery-plan-botaurus-poic",
+   "type": "instrument",
+   "label": "Environment Protection and Biodiversity Conservation (Recovery Plan—Botaurus poiciloptilus) Instrument 2023",
+   "jurisdiction": "CTH",
+   "register_id": "F2023L00138",
+   "url": "https://www.legislation.gov.au/F2023L00138/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-environment-protection-and-biodiversity-conservation-recovery-plan-conilurus-pen",
+   "type": "instrument",
+   "label": "Environment Protection and Biodiversity Conservation (Recovery Plan—Conilurus penicillatus) Adoption Instrument 2019",
+   "jurisdiction": "CTH",
+   "register_id": "F2019L00171",
+   "url": "https://www.legislation.gov.au/F2019L00171/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-environment-protection-and-biodiversity-conservation-recovery-plan-grantiella-pi",
+   "type": "instrument",
+   "label": "Environment Protection and Biodiversity Conservation (Recovery Plan—Grantiella picta) Instrument 2022",
+   "jurisdiction": "CTH",
+   "register_id": "F2022L00777",
+   "url": "https://www.legislation.gov.au/F2022L00777/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-environment-protection-and-biodiversity-conservation-recovery-plan-mahogany-glid",
+   "type": "instrument",
+   "label": "Environment Protection and Biodiversity Conservation (Recovery Plan—Mahogany Glider (Petaurus gracilis)) Instrument 2021",
+   "jurisdiction": "CTH",
+   "register_id": "F2022L00195",
+   "url": "https://www.legislation.gov.au/F2022L00195/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-environment-protection-and-biodiversity-conservation-recovery-plan-polytelis-swa",
+   "type": "instrument",
+   "label": "Environment Protection and Biodiversity Conservation (Recovery Plan—Polytelis swainsonii) Instrument 2022",
+   "jurisdiction": "CTH",
+   "register_id": "F2022L00747",
+   "url": "https://www.legislation.gov.au/F2022L00747/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-environment-protection-and-biodiversity-conservation-recovery-plan-rostratula-au",
+   "type": "instrument",
+   "label": "Environment Protection and Biodiversity Conservation (Recovery Plan—Rostratula australis) Instrument 2023",
+   "jurisdiction": "CTH",
+   "register_id": "F2023L00199",
+   "url": "https://www.legislation.gov.au/F2023L00199/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-environment-protection-and-biodiversity-conservation-recovery-plan-white-throate",
+   "type": "instrument",
+   "label": "Environment Protection and Biodiversity Conservation (Recovery Plan—White-throated Snapping Turtle (Elseya albagula)) Instrument 2021",
+   "jurisdiction": "CTH",
+   "register_id": "F2021L00476",
+   "url": "https://www.legislation.gov.au/F2021L00476/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-environment-protection-and-biodiversity-conservation-recovery-plan-zyzomys-pedun",
+   "type": "instrument",
+   "label": "Environment Protection and Biodiversity Conservation (Recovery Plan—Zyzomys pedunculatus) Adoption Instrument 2019",
+   "jurisdiction": "CTH",
+   "register_id": "F2019L00173",
+   "url": "https://www.legislation.gov.au/F2019L00173/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-environment-protection-and-biodiversity-conservation-species-erythroxylum-sp-cho",
+   "type": "instrument",
+   "label": "Environment Protection and Biodiversity Conservation (Species - Erythroxylum sp. Cholmondely Creek (J.R.Clarkson 9367) (Northern Territory population) (319)) Determination 2023",
+   "jurisdiction": "CTH",
+   "register_id": "F2023L00333",
+   "url": "https://www.legislation.gov.au/F2023L00333/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-environment-protection-and-biodiversity-conservation-stricter-domestic-measures-",
+   "type": "instrument",
+   "label": "Environment Protection and Biodiversity Conservation (Stricter Domestic Measures—Panthera Leo (African lion)) Declaration 2025",
+   "jurisdiction": "CTH",
+   "register_id": "F2025L00101",
+   "url": "https://www.legislation.gov.au/F2025L00101/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-environment-protection-and-biodiversity-conservation-threat-abatement-plan-for-p",
+   "type": "instrument",
+   "label": "Environment Protection and Biodiversity Conservation (Threat Abatement Plan for Predation by Feral Cats 2024) Instrument 2024",
+   "jurisdiction": "CTH",
+   "register_id": "F2024L01747",
+   "url": "https://www.legislation.gov.au/F2024L01747/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-environment-protection-and-biodiversity-conservation-villawood-immigration-centr",
+   "type": "instrument",
+   "label": "Environment Protection and Biodiversity Conservation (Villawood Immigration Centre—Removal of Commonwealth Heritage Value) Instrument 2022",
+   "jurisdiction": "CTH",
+   "register_id": "F2022L00551",
+   "url": "https://www.legislation.gov.au/F2022L00551/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-environment-protection-and-biodiversity-conservation-wildlife-conservation-plan-",
+   "type": "instrument",
+   "label": "Environment Protection and Biodiversity Conservation (Wildlife Conservation Plan for Seabirds) Instrument 2022",
+   "jurisdiction": "CTH",
+   "register_id": "F2022L00775",
+   "url": "https://www.legislation.gov.au/F2022L00775/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-great-barrier-reef-marine-park-regulations-2019",
+   "type": "instrument",
+   "label": "Great Barrier Reef Marine Park Regulations 2019",
+   "jurisdiction": "CTH",
+   "register_id": "F2019L00166",
+   "url": "https://www.legislation.gov.au/F2019L00166/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-illegal-logging-prohibition-rules-2024",
+   "type": "instrument",
+   "label": "Illegal Logging Prohibition Rules 2024",
+   "jurisdiction": "CTH",
+   "register_id": "F2024L01758",
+   "url": "https://www.legislation.gov.au/F2024L01758/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-new-vehicle-efficiency-standard-determination-2024",
+   "type": "instrument",
+   "label": "New Vehicle Efficiency Standard Determination 2024",
+   "jurisdiction": "CTH",
+   "register_id": "F2024L01569",
+   "url": "https://www.legislation.gov.au/F2024L01569/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-national-greenhouse-and-energy-reporting-audit-determination-2009",
+   "type": "instrument",
+   "label": "National Greenhouse and Energy Reporting (Audit) Determination 2009",
+   "jurisdiction": "CTH",
+   "register_id": "F2010L00053",
+   "url": "https://www.legislation.gov.au/F2010L00053/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-national-greenhouse-and-energy-reporting-measurement-determination-2008",
+   "type": "instrument",
+   "label": "National Greenhouse and Energy Reporting (Measurement) Determination 2008",
+   "jurisdiction": "CTH",
+   "register_id": "F2008L02309",
+   "url": "https://www.legislation.gov.au/F2008L02309/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-national-greenhouse-and-energy-reporting-safeguard-mechanism-rule-2015",
+   "type": "instrument",
+   "label": "National Greenhouse and Energy Reporting (Safeguard Mechanism) Rule 2015",
+   "jurisdiction": "CTH",
+   "register_id": "F2015L01637",
+   "url": "https://www.legislation.gov.au/F2015L01637/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-national-greenhouse-and-energy-reporting-regulations-2008",
+   "type": "instrument",
+   "label": "National Greenhouse and Energy Reporting Regulations 2008",
+   "jurisdiction": "CTH",
+   "register_id": "F2008L02230",
+   "url": "https://www.legislation.gov.au/F2008L02230/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-ozone-protection-and-synthetic-greenhouse-gas-management-non-grandfathered-quota",
+   "type": "instrument",
+   "label": "Ozone Protection and Synthetic Greenhouse Gas Management (Non-grandfathered Quota- 2022-2023) Determination 2021",
+   "jurisdiction": "CTH",
+   "register_id": "F2021L00830",
+   "url": "https://www.legislation.gov.au/F2021L00830/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-ozone-protection-and-synthetic-greenhouse-gas-management-regulations-1995",
+   "type": "instrument",
+   "label": "Ozone Protection and Synthetic Greenhouse Gas Management Regulations 1995",
+   "jurisdiction": "CTH",
+   "register_id": "F1996B02085",
+   "url": "https://www.legislation.gov.au/F1996B02085/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-product-emissions-standards-rules-2017",
+   "type": "instrument",
+   "label": "Product Emissions Standards Rules 2017",
+   "jurisdiction": "CTH",
+   "register_id": "F2018L00021",
+   "url": "https://www.legislation.gov.au/F2018L00021/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-environment-protection-sea-dumping-regulations-1983",
+   "type": "instrument",
+   "label": "Environment Protection (Sea Dumping) Regulations 1983",
+   "jurisdiction": "CTH",
+   "register_id": "F1997B02079",
+   "url": "https://www.legislation.gov.au/F1997B02079/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-act-environment-protection-regulation-2005",
+   "type": "instrument",
+   "label": "Environment Protection Regulation 2005",
+   "jurisdiction": "ACT",
+   "register_id": "SL2005-38",
+   "url": "https://www.legislation.act.gov.au/sl/2005-38/",
+   "matched": "title"
+  },
+  {
+   "id": "law-nsw-contaminated-land-management-regulation-2022",
+   "type": "instrument",
+   "label": "Contaminated Land Management Regulation 2022",
+   "jurisdiction": "NSW",
+   "register_id": "sl-2022-0482",
+   "url": "https://legislation.nsw.gov.au/view/whole/html/inforce/2022-08-26/sl-2022-0482",
+   "matched": "text"
+  },
+  {
+   "id": "law-nsw-protection-of-the-environment-operations-clean-air-regulation-2022",
+   "type": "instrument",
+   "label": "Protection of the Environment Operations (Clean Air) Regulation 2022",
+   "jurisdiction": "NSW",
+   "register_id": "sl-2022-0811",
+   "url": "https://legislation.nsw.gov.au/view/whole/html/inforce/2023-07-14/sl-2022-0811",
+   "matched": "text"
+  },
+  {
+   "id": "law-nsw-protection-of-the-environment-operations-general-regulation-2022",
+   "type": "instrument",
+   "label": "Protection of the Environment Operations (General) Regulation 2022",
+   "jurisdiction": "NSW",
+   "register_id": "sl-2022-0449",
+   "url": "https://legislation.nsw.gov.au/view/whole/html/inforce/2025-03-02/sl-2022-0449",
+   "matched": "text"
+  },
+  {
+   "id": "law-nsw-protection-of-the-environment-operations-hunter-river-salinity-trading-scheme-re",
+   "type": "instrument",
+   "label": "Protection of the Environment Operations (Hunter River Salinity Trading Scheme) Regulation 2002",
+   "jurisdiction": "NSW",
+   "register_id": "sl-2002-0856",
+   "url": "https://legislation.nsw.gov.au/view/whole/html/inforce/2017-03-16/sl-2002-0856",
+   "matched": "text"
+  },
+  {
+   "id": "law-nsw-protection-of-the-environment-operations-noise-control-regulation-2017",
+   "type": "instrument",
+   "label": "Protection of the Environment Operations (Noise Control) Regulation 2017",
+   "jurisdiction": "NSW",
+   "register_id": "sl-2017-0449",
+   "url": "https://legislation.nsw.gov.au/view/whole/html/inforce/2023-02-17/sl-2017-0449",
+   "matched": "text"
+  },
+  {
+   "id": "law-nsw-protection-of-the-environment-operations-underground-petroleum-storage-systems-r",
+   "type": "instrument",
+   "label": "Protection of the Environment Operations (Underground Petroleum Storage Systems) Regulation 2019",
+   "jurisdiction": "NSW",
+   "register_id": "sl-2019-0411",
+   "url": "https://legislation.nsw.gov.au/view/whole/html/inforce/2019-08-23/sl-2019-0411",
+   "matched": "text"
+  },
+  {
+   "id": "law-nsw-protection-of-the-environment-operations-waste-regulation-2014",
+   "type": "instrument",
+   "label": "Protection of the Environment Operations (Waste) Regulation 2014",
+   "jurisdiction": "NSW",
+   "register_id": "sl-2014-0666",
+   "url": "https://legislation.nsw.gov.au/view/whole/html/inforce/2025-03-02/sl-2014-0666",
+   "matched": "text"
+  },
+  {
+   "id": "law-nt-waste-management-and-pollution-control-administration-regulations-1998",
+   "type": "instrument",
+   "label": "Waste Management and Pollution Control (Administration) Regulations 1998",
+   "jurisdiction": "NT",
+   "register_id": "WASTE-MANAGEMENT-AND-POLLUTION-CONTROL-ADMINISTRATION-REGULATIONS-1998",
+   "url": "https://legislation.nt.gov.au/en/Legislation/WASTE-MANAGEMENT-AND-POLLUTION-CONTROL-ADMINISTRATION-REGULATIONS-1998",
+   "matched": "title"
+  },
+  {
+   "id": "law-sa-environment-protection-commercial-and-industrial-noise-policy-2023",
+   "type": "instrument",
+   "label": "Environment Protection (Commercial and Industrial Noise) Policy 2023",
+   "jurisdiction": "SA",
+   "register_id": "2023.-.un.rtf",
+   "url": "https://www.legislation.sa.gov.au/__legislation/lz/c/pol/environment%20protection%20(commercial%20and%20industrial%20noise)%20policy%202023/current/2023.-.un.rtf",
+   "matched": "text"
+  },
+  {
+   "id": "law-sa-environment-protection-movement-of-controlled-waste-policy-2014",
+   "type": "instrument",
+   "label": "Environment Protection (Movement of Controlled Waste) Policy 2014",
+   "jurisdiction": "SA",
+   "register_id": "2014.-.un.rtf",
+   "url": "https://www.legislation.sa.gov.au/__legislation/lz/c/pol/environment%20protection%20(movement%20of%20controlled%20waste)%20policy%202014/current/2014.-.un.rtf",
+   "matched": "text"
+  },
+  {
+   "id": "law-sa-environment-protection-used-packaging-materials-policy-2012",
+   "type": "instrument",
+   "label": "Environment Protection (Used Packaging Materials) Policy 2012",
+   "jurisdiction": "SA",
+   "register_id": "2012.-.un.rtf",
+   "url": "https://www.legislation.sa.gov.au/__legislation/lz/c/pol/environment%20protection%20(used%20packaging%20materials)%20policy%202012/current/2012.-.un.rtf",
+   "matched": "text"
+  },
+  {
+   "id": "law-sa-environment-protection-waste-to-resources-policy-2010",
+   "type": "instrument",
+   "label": "Environment Protection (Waste to Resources) Policy 2010",
+   "jurisdiction": "SA",
+   "register_id": "2010.-.un.rtf",
+   "url": "https://www.legislation.sa.gov.au/__legislation/lz/c/pol/environment%20protection%20(waste%20to%20resources)%20policy%202010/current/2010.-.un.rtf",
+   "matched": "text"
+  },
+  {
+   "id": "law-sa-environment-protection-regulations-2023",
+   "type": "instrument",
+   "label": "Environment Protection Regulations 2023",
+   "jurisdiction": "SA",
+   "register_id": "2023.109.un.rtf",
+   "url": "https://www.legislation.sa.gov.au/__legislation/lz/c/r/environment%20protection%20regulations%202023/current/2023.109.un.rtf",
+   "matched": "text"
+  },
+  {
+   "id": "law-tas-environmental-management-and-pollution-control-environmental-licences-regulation",
+   "type": "instrument",
+   "label": "Environmental Management and Pollution Control (Environmental Licences) Regulations 2019",
+   "jurisdiction": "TAS",
+   "register_id": "sr-2019-020",
+   "url": "https://www.legislation.tas.gov.au/view/whole/html/inforce/current/sr-2019-020",
+   "matched": "text"
+  },
+  {
+   "id": "law-tas-environmental-management-and-pollution-control-general-regulations-2017",
+   "type": "instrument",
+   "label": "Environmental Management and Pollution Control (General) Regulations 2017",
+   "jurisdiction": "TAS",
+   "register_id": "sr-2017-080",
+   "url": "https://www.legislation.tas.gov.au/view/whole/html/inforce/current/sr-2017-080",
+   "matched": "text"
+  },
+  {
+   "id": "law-tas-environmental-management-and-pollution-control-noise-regulations-2016",
+   "type": "instrument",
+   "label": "Environmental Management and Pollution Control (Noise) Regulations 2016",
+   "jurisdiction": "TAS",
+   "register_id": "sr-2016-057",
+   "url": "https://www.legislation.tas.gov.au/view/whole/html/inforce/current/sr-2016-057",
+   "matched": "text"
+  },
+  {
+   "id": "law-tas-environmental-management-and-pollution-control-rescission-regulations-2020",
+   "type": "instrument",
+   "label": "Environmental Management and Pollution Control (Rescission) Regulations 2020",
+   "jurisdiction": "TAS",
+   "register_id": "sr-2020-046",
+   "url": "https://www.legislation.tas.gov.au/view/whole/html/inforce/current/sr-2020-046",
+   "matched": "text"
+  },
+  {
+   "id": "law-tas-environmental-management-and-pollution-control-smoke-regulations-2019",
+   "type": "instrument",
+   "label": "Environmental Management and Pollution Control (Smoke) Regulations 2019",
+   "jurisdiction": "TAS",
+   "register_id": "sr-2019-034",
+   "url": "https://www.legislation.tas.gov.au/view/whole/html/inforce/current/sr-2019-034",
+   "matched": "text"
+  },
+  {
+   "id": "law-tas-environmental-management-and-pollution-control-underground-petroleum-storage-sys",
+   "type": "instrument",
+   "label": "Environmental Management and Pollution Control (Underground Petroleum Storage Systems) Regulations 2020",
+   "jurisdiction": "TAS",
+   "register_id": "sr-2020-004",
+   "url": "https://www.legislation.tas.gov.au/view/whole/html/inforce/current/sr-2020-004",
+   "matched": "text"
+  },
+  {
+   "id": "law-tas-environmental-management-and-pollution-control-waste-management-regulations-2020",
+   "type": "instrument",
+   "label": "Environmental Management and Pollution Control (Waste Management) Regulations 2020",
+   "jurisdiction": "TAS",
+   "register_id": "sr-2020-015",
+   "url": "https://www.legislation.tas.gov.au/view/whole/html/inforce/current/sr-2020-015",
+   "matched": "text"
+  },
+  {
+   "id": "law-tas-environmental-management-and-pollution-control-order-2010",
+   "type": "instrument",
+   "label": "Environmental Management and Pollution Control Order 2010",
+   "jurisdiction": "TAS",
+   "register_id": "sr-2010-015",
+   "url": "https://www.legislation.tas.gov.au/view/whole/html/inforce/current/sr-2010-015",
+   "matched": "text"
+  },
+  {
+   "id": "law-tas-environmental-management-and-pollution-control-order-2019",
+   "type": "instrument",
+   "label": "Environmental Management and Pollution Control Order 2019",
+   "jurisdiction": "TAS",
+   "register_id": "sr-2019-012",
+   "url": "https://www.legislation.tas.gov.au/view/whole/html/inforce/current/sr-2019-012",
+   "matched": "text"
+  },
+  {
+   "id": "law-vic-environment-protection-regulations-2021",
+   "type": "instrument",
+   "label": "Environment Protection Regulations 2021",
+   "jurisdiction": "VIC",
+   "register_id": "environment-protection-regulations-2021",
+   "url": "https://www.legislation.vic.gov.au/in-force/statutory-rules/environment-protection-regulations-2021",
+   "matched": "title"
+  }
+ ],
+ "links": [
+  {
+   "source": "regime-environment-protection",
+   "target": "law-cth-environment-protection-reform-act-2025",
+   "relation": "principal-law",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Register item cth-epbc-reform-2025"
+   }
+  },
+  {
+   "source": "regime-environment-protection",
+   "target": "law-act-environment-protection-act-1997",
+   "relation": "principal-law",
+   "jurisdiction": "ACT",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Requirement act-contaminated-land-notification"
+   }
+  },
+  {
+   "source": "law-act-environment-protection-act-1997",
+   "target": "req-act-contaminated-land-notification",
+   "relation": "imposes",
+   "jurisdiction": "ACT",
+   "basis": {
+    "source": "Environment Protection Act 1997",
+    "locator": "s 23A(1)"
+   }
+  },
+  {
+   "source": "law-act-environment-protection-act-1997",
+   "target": "req-act-environment-protection-licence",
+   "relation": "imposes",
+   "jurisdiction": "ACT",
+   "basis": {
+    "source": "Environment Protection Act 1997",
+    "locator": "s 42"
+   }
+  },
+  {
+   "source": "regime-environment-protection",
+   "target": "law-cth-antarctic-treaty-environment-protection-act-1980",
+   "relation": "principal-law",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Requirement cth-antarctic-activity-authorisation"
+   }
+  },
+  {
+   "source": "law-cth-antarctic-treaty-environment-protection-act-1980",
+   "target": "req-cth-antarctic-activity-authorisation",
+   "relation": "imposes",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Antarctic Treaty (Environment Protection) Act 1980",
+    "locator": "s 21A(2) (compilation C2024C00551 from 2024-10-14)",
+    "quote": "21A Unauthorised activities (1) In this section: activity means an activity to which Part 3 applies. (2) A person commits an offence if: (a) the person carries on an activity; and (b) the person does so in the Antarctic; and (c) the person is not authorised by the Minister under Part 3 to carry on…"
+   }
+  },
+  {
+   "source": "regime-environment-protection",
+   "target": "law-cth-environment-protection-and-biodiversity-conservation-act-1999",
+   "relation": "principal-law",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Requirement cth-epbc-approval"
+   }
+  },
+  {
+   "source": "law-cth-environment-protection-and-biodiversity-conservation-act-1999",
+   "target": "req-cth-epbc-approval",
+   "relation": "imposes",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Environment Protection and Biodiversity Conservation Act 1999",
+    "locator": "s 12(1) (compilation C2026C00369, in force from 2026-08-24)",
+    "quote": "A person must not take an action that: (a) has or will have a significant impact on the world heritage values of a declared World Heritage property;"
+   }
+  },
+  {
+   "source": "regime-environment-protection",
+   "target": "law-cth-great-barrier-reef-marine-park-act-1975",
+   "relation": "principal-law",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Requirement cth-gbr-marine-park-permission"
+   }
+  },
+  {
+   "source": "law-cth-great-barrier-reef-marine-park-act-1975",
+   "target": "req-cth-gbr-marine-park-permission",
+   "relation": "imposes",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Great Barrier Reef Marine Park Act 1975",
+    "locator": "s 38BA (compilation C2025C00131 from 2025-02-21)",
+    "quote": "38BA Conduct in zone: offence Conduct prohibited or done without required permission (1) A person commits an offence if: (a) the person engages in conduct; and (b) the conduct is engaged in in a zone; and (c) under the zoning plan for the zone, the conduct: (i) is prohibited; or (ii) requires…"
+   }
+  },
+  {
+   "source": "regime-environment-protection",
+   "target": "law-cth-illegal-logging-prohibition-act-2012",
+   "relation": "principal-law",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Requirement cth-illegal-logging-due-diligence"
+   }
+  },
+  {
+   "source": "law-cth-illegal-logging-prohibition-act-2012",
+   "target": "req-cth-illegal-logging-due-diligence",
+   "relation": "imposes",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Illegal Logging Prohibition Act 2012",
+    "locator": "s 9(1) (compilation C2025C00211 from 2025-03-03)",
+    "quote": "9 Importing illegally logged timber in regulated timber products Fault-based offence (1) A person commits an offence if: (a) the person imports a thing; and (b) the thing is, is made from, or includes, illegally logged timber; and (c) the thing is a regulated timber product; and (d) the thing is…"
+   }
+  },
+  {
+   "source": "regime-environment-protection",
+   "target": "law-cth-new-vehicle-efficiency-standard-act-2024",
+   "relation": "principal-law",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Requirement cth-new-vehicle-efficiency-standard"
+   }
+  },
+  {
+   "source": "law-cth-new-vehicle-efficiency-standard-act-2024",
+   "target": "req-cth-new-vehicle-efficiency-standard",
+   "relation": "imposes",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "New Vehicle Efficiency Standard Act 2024",
+    "locator": "s 17 (compilation C2025C00178 from 2025-02-21)",
+    "quote": "17 Duty to ensure that final emissions value is zero or less (1) If there is a covered vehicle for a person for a year beginning on or after 1 January 2025, the person must ensure that, at the start of the final reconciliation day for the year, the person’s final emissions value for the year is…"
+   }
+  },
+  {
+   "source": "regime-environment-protection",
+   "target": "law-cth-national-greenhouse-and-energy-reporting-act-2007",
+   "relation": "principal-law",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Requirement cth-nger-reporting"
+   }
+  },
+  {
+   "source": "law-cth-national-greenhouse-and-energy-reporting-act-2007",
+   "target": "req-cth-nger-reporting",
+   "relation": "imposes",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "National Greenhouse and Energy Reporting Act 2007",
+    "locator": "s 12(1) (compilation C2025C00621 from 2025-11-03)",
+    "quote": "(1) A controlling corporation must apply, in accordance with this section, to be registered under Division 3 if the corporation’s group meets one or more of the thresholds under section 13 for a financial year (the trigger year) ending on or after 30 June 2009."
+   }
+  },
+  {
+   "source": "regime-environment-protection",
+   "target": "law-cth-ozone-protection-and-synthetic-greenhouse-gas-management-act-1989",
+   "relation": "principal-law",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Requirement cth-ozone-sgg-licence"
+   }
+  },
+  {
+   "source": "law-cth-ozone-protection-and-synthetic-greenhouse-gas-management-act-1989",
+   "target": "req-cth-ozone-sgg-licence",
+   "relation": "imposes",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Ozone Protection and Synthetic Greenhouse Gas Management Act 1989",
+    "locator": "s 13(1) (compilation C2026C00241 from 2026-07-01)",
+    "quote": "A person contravenes this subsection if: (a) the person manufactures a substance; and (b) the substance is a scheduled substance; and (c) the person does not hold a licence that allows the manufacture."
+   }
+  },
+  {
+   "source": "regime-environment-protection",
+   "target": "law-cth-product-emissions-standards-act-2017",
+   "relation": "principal-law",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Requirement cth-product-emissions-standards"
+   }
+  },
+  {
+   "source": "law-cth-product-emissions-standards-act-2017",
+   "target": "req-cth-product-emissions-standards",
+   "relation": "imposes",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Product Emissions Standards Act 2017",
+    "locator": "s 14 (compilation C2026C00251 from 2026-07-01)",
+    "quote": "14 Import of product that is not marked as required (1) A person contravenes this subsection if: (a) the person imports a product; and (b) the product is an emissions-controlled product that is certified for the purposes of this Act; and (c) the rules impose requirements for marking the product;…"
+   }
+  },
+  {
+   "source": "regime-environment-protection",
+   "target": "law-cth-environment-protection-sea-dumping-act-1981",
+   "relation": "principal-law",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Requirement cth-sea-dumping-permit"
+   }
+  },
+  {
+   "source": "law-cth-environment-protection-sea-dumping-act-1981",
+   "target": "req-cth-sea-dumping-permit",
+   "relation": "imposes",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Environment Protection (Sea Dumping) Act 1981",
+    "locator": "s 10A(1) (compilation C2026C00316 from 2026-07-01)",
+    "quote": "10A Dumping of controlled material (1) A person commits an offence against this section if, otherwise than in accordance with a permit, the person: (a) dumps controlled material into Australian waters from any vessel, aircraft or platform;"
+   }
+  },
+  {
+   "source": "regime-environment-protection",
+   "target": "law-nsw-contaminated-land-management-act-1997",
+   "relation": "principal-law",
+   "jurisdiction": "NSW",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Requirement nsw-contaminated-land-notification"
+   }
+  },
+  {
+   "source": "law-nsw-contaminated-land-management-act-1997",
+   "target": "req-nsw-contaminated-land-notification",
+   "relation": "imposes",
+   "jurisdiction": "NSW",
+   "basis": {
+    "source": "Contaminated Land Management Act 1997",
+    "locator": "s 60(1) (version of 2024-11-21)",
+    "quote": "A person whose activities have contaminated land must notify the EPA in writing in accordance with this section that the land has been so contaminated"
+   }
+  },
+  {
+   "source": "regime-environment-protection",
+   "target": "law-nsw-protection-of-the-environment-operations-act-1997",
+   "relation": "principal-law",
+   "jurisdiction": "NSW",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Requirement nsw-environment-protection-licence"
+   }
+  },
+  {
+   "source": "law-nsw-protection-of-the-environment-operations-act-1997",
+   "target": "req-nsw-environment-protection-licence",
+   "relation": "imposes",
+   "jurisdiction": "NSW",
+   "basis": {
+    "source": "Protection of the Environment Operations Act 1997",
+    "locator": "s 48(2) (version of 2025-03-02)",
+    "quote": "(2) Offence A person who is the occupier of any premises at which any such scheduled activity is carried on is guilty of an offence, unless the person is, at the time that activity is carried on, the holder of a licence that authorises that activity to be carried on at those premises."
+   }
+  },
+  {
+   "source": "regime-environment-protection",
+   "target": "law-nt-waste-management-and-pollution-control-act-1998",
+   "relation": "principal-law",
+   "jurisdiction": "NT",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Requirement nt-environment-protection-licence"
+   }
+  },
+  {
+   "source": "law-nt-waste-management-and-pollution-control-act-1998",
+   "target": "req-nt-environment-protection-licence",
+   "relation": "imposes",
+   "jurisdiction": "NT",
+   "basis": {
+    "source": "Waste Management and Pollution Control Act 1998",
+    "locator": "s 30(3) (current reprint)",
+    "quote": "(3) A person must not, except under an environment protection licence, a best practice licence or an emergency authorisation, conduct an activity specified in Part 2 of Schedule 2."
+   }
+  },
+  {
+   "source": "regime-environment-protection",
+   "target": "law-qld-environmental-protection-act-1994",
+   "relation": "principal-law",
+   "jurisdiction": "QLD",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Requirement qld-environment-protection-licence"
+   }
+  },
+  {
+   "source": "law-qld-environmental-protection-act-1994",
+   "target": "req-qld-environment-protection-licence",
+   "relation": "imposes",
+   "jurisdiction": "QLD",
+   "basis": {
+    "source": "Environmental Protection Act 1994",
+    "locator": "s 426(1) (current)",
+    "quote": "(1) A person must not carry out an environmentally relevant activity unless the person holds, or is acting under, an environmental authority for the activity."
+   }
+  },
+  {
+   "source": "regime-environment-protection",
+   "target": "law-sa-environment-protection-act-1993",
+   "relation": "principal-law",
+   "jurisdiction": "SA",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Requirement sa-contaminated-land-notification"
+   }
+  },
+  {
+   "source": "law-sa-environment-protection-act-1993",
+   "target": "req-sa-contaminated-land-notification",
+   "relation": "imposes",
+   "jurisdiction": "SA",
+   "basis": {
+    "source": "Environment Protection Act 1993",
+    "locator": "s 83A(2) (version of 2024-03-01)",
+    "quote": "A person to whom this section applies must notify the Authority in writing as soon as reasonably practicable after becoming aware of the existence of site contamination at the site or in the vicinity of the site (whether arising before or after the commencement of this section) that affects or…"
+   }
+  },
+  {
+   "source": "law-sa-environment-protection-act-1993",
+   "target": "req-sa-environment-protection-licence",
+   "relation": "imposes",
+   "jurisdiction": "SA",
+   "basis": {
+    "source": "Environment Protection Act 1993",
+    "locator": "s 36(1) (version of 2024-03-01)",
+    "quote": "(1) A person must not undertake a prescribed activity of environmental significance except as authorised by an environmental authorisation in the form of a licence under this Part."
+   }
+  },
+  {
+   "source": "regime-environment-protection",
+   "target": "law-tas-environmental-management-and-pollution-control-act-1994",
+   "relation": "principal-law",
+   "jurisdiction": "TAS",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Requirement tas-contaminated-land-notification"
+   }
+  },
+  {
+   "source": "law-tas-environmental-management-and-pollution-control-act-1994",
+   "target": "req-tas-contaminated-land-notification",
+   "relation": "imposes",
+   "jurisdiction": "TAS",
+   "basis": {
+    "source": "Environmental Management and Pollution Control Act 1994",
+    "locator": "s 74B(1) (current)",
+    "quote": "If the owner or occupier of any area of land knows, reasonably believes or should in the circumstances reasonably believe that the area of land is or is likely to be a contaminated site, the owner or occupier – (a) must not commence or continue any activity"
+   }
+  },
+  {
+   "source": "law-tas-environmental-management-and-pollution-control-act-1994",
+   "target": "req-tas-environment-protection-licence",
+   "relation": "imposes",
+   "jurisdiction": "TAS",
+   "basis": {
+    "source": "Environmental Management and Pollution Control Act 1994",
+    "locator": "s 42C(1) (current)",
+    "quote": "(1) A person must not carry out an EL activity unless the person is authorised under an environmental licence to do so."
+   }
+  },
+  {
+   "source": "regime-environment-protection",
+   "target": "law-vic-environment-protection-act-2017",
+   "relation": "principal-law",
+   "jurisdiction": "VIC",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Requirement vic-contaminated-land-notification"
+   }
+  },
+  {
+   "source": "law-vic-environment-protection-act-2017",
+   "target": "req-vic-contaminated-land-notification",
+   "relation": "imposes",
+   "jurisdiction": "VIC",
+   "basis": {
+    "source": "Environment Protection Act 2017",
+    "locator": "s 40(1)"
+   }
+  },
+  {
+   "source": "law-vic-environment-protection-act-2017",
+   "target": "req-vic-environment-protection-licence",
+   "relation": "imposes",
+   "jurisdiction": "VIC",
+   "basis": {
+    "source": "Environment Protection Act 2017",
+    "locator": "s 45"
+   }
+  },
+  {
+   "source": "regime-environment-protection",
+   "target": "law-wa-contaminated-sites-act-2003",
+   "relation": "principal-law",
+   "jurisdiction": "WA",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Requirement wa-contaminated-land-notification"
+   }
+  },
+  {
+   "source": "law-wa-contaminated-sites-act-2003",
+   "target": "req-wa-contaminated-land-notification",
+   "relation": "imposes",
+   "jurisdiction": "WA",
+   "basis": {
+    "source": "Contaminated Sites Act 2003",
+    "locator": "s 11(3) (current version)",
+    "quote": "Except as provided in subsection (5), a person referred to in subsection (4) must report to the CEO any site that the person — (a) knows is contaminated, within 21 days after the day on which the person first knew that the site was contaminated"
+   }
+  },
+  {
+   "source": "regime-environment-protection",
+   "target": "law-wa-environmental-protection-act-1986",
+   "relation": "principal-law",
+   "jurisdiction": "WA",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Requirement wa-environment-protection-licence"
+   }
+  },
+  {
+   "source": "law-wa-environmental-protection-act-1986",
+   "target": "req-wa-environment-protection-licence",
+   "relation": "imposes",
+   "jurisdiction": "WA",
+   "basis": {
+    "source": "Environmental Protection Act 1986",
+    "locator": "s 56(1) (version of mrdoc_47972)",
+    "quote": "Subject to this Act, the occupier of any prescribed premises who — (a) causes or increases, or permits to be caused or increased, an emission; or (b) alters or permits to be altered the nature of the waste, noise, odour or electromagnetic radiation emitted, from the prescribed premises commits an…"
+   }
+  },
+  {
+   "source": "law-cth-antarctic-treaty-environment-protection-act-1980",
+   "target": "law-cth-antarctic-treaty-environment-protection-environmental-impact-assessment-regulati",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Antarctic Treaty (Environment Protection) (Environmental Impact Assessment) Regulations 1993 (CTH)",
+    "url": "https://www.legislation.gov.au/F1996B00332/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Antarctic Treaty (Environment Protection) Act 1980"
+   }
+  },
+  {
+   "source": "law-cth-antarctic-treaty-environment-protection-act-1980",
+   "target": "law-cth-antarctic-treaty-environment-protection-waste-management-regulations-1994",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Antarctic Treaty (Environment Protection) (Waste Management) Regulations 1994 (CTH)",
+    "url": "https://www.legislation.gov.au/F1996B00333/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Antarctic Treaty (Environment Protection) Act 1980"
+   }
+  },
+  {
+   "source": "law-cth-antarctic-treaty-environment-protection-act-1980",
+   "target": "law-cth-antarctic-treaty-environment-protection-proclamation-2007",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Antarctic Treaty (Environment Protection) Proclamation 2007 (CTH)",
+    "url": "https://www.legislation.gov.au/F2007L02622/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Antarctic Treaty (Environment Protection) Act 1980"
+   }
+  },
+  {
+   "source": "law-cth-environment-protection-and-biodiversity-conservation-act-1999",
+   "target": "law-cth-environment-protection-and-biodiversity-conservation-2022-conservation-theme-for",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Environment Protection and Biodiversity Conservation (2022 conservation theme for prioritising nominations of threatened species, threatened ecological communities and key threatening processes) Determination 2022 (CTH)",
+    "url": "https://www.legislation.gov.au/F2022L00136/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "2022 I, SUSSAN LEY, Minister for the Environment, under section 194D of the Environment Protection and Biodiversity Conservation Act 1999"
+   }
+  },
+  {
+   "source": "law-cth-environment-protection-and-biodiversity-conservation-act-1999",
+   "target": "law-cth-environment-protection-and-biodiversity-conservation-2023-conservation-theme-for",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Environment Protection and Biodiversity Conservation (2023 conservation theme for prioritising nominations of threatened species, threatened ecological communities and key threatening processes) Determination 2022 (CTH)",
+    "url": "https://www.legislation.gov.au/F2023L00028/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "3 Authority This instrument is made under section 194D of the Environment Protection and Biodiversity Conservation Act 1999"
+   }
+  },
+  {
+   "source": "law-cth-environment-protection-and-biodiversity-conservation-act-1999",
+   "target": "law-cth-environment-protection-and-biodiversity-conservation-2025-conservation-theme-for",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Environment Protection and Biodiversity Conservation (2025 Conservation Theme for Prioritising Nominations of Threatened Species, Threatened Ecological Communities and Key Threatening Processes) Determination 2024 (CTH)",
+    "url": "https://www.legislation.gov.au/F2025L00008/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "3 Authority This instrument is made under section 194D of the Environment Protection and Biodiversity Conservation Act 1999"
+   }
+  },
+  {
+   "source": "law-cth-environment-protection-and-biodiversity-conservation-act-1999",
+   "target": "law-cth-environment-protection-and-biodiversity-conservation-australian-national-botanic",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Environment Protection and Biodiversity Conservation (Australian National Botanic Gardens Management Plan) Instrument 2022 (CTH)",
+    "url": "https://www.legislation.gov.au/F2022L00636/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Environment Protection and Biodiversity Conservation Act 1999"
+   }
+  },
+  {
+   "source": "law-cth-environment-protection-and-biodiversity-conservation-act-1999",
+   "target": "law-cth-environment-protection-and-biodiversity-conservation-christmas-island-marine-par",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Environment Protection and Biodiversity Conservation (Christmas Island Marine Park Management Plan) Instrument 2025 (CTH)",
+    "url": "https://www.legislation.gov.au/F2025L00070/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "is prepared by the Director of National Parks under sections 366 and 368 of the Environment Protection and Biodiversity Conservation Act 1999"
+   }
+  },
+  {
+   "source": "law-cth-environment-protection-and-biodiversity-conservation-act-1999",
+   "target": "law-cth-environment-protection-and-biodiversity-conservation-cocos-keeling-islands-marin",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Environment Protection and Biodiversity Conservation (Cocos (Keeling) Islands Marine Park Management Plan) Instrument 2025 (CTH)",
+    "url": "https://www.legislation.gov.au/F2025L00071/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "is prepared by the Director of National Parks under sections 366 and 368 of the Environment Protection and Biodiversity Conservation Act 1999"
+   }
+  },
+  {
+   "source": "law-cth-environment-protection-and-biodiversity-conservation-act-1999",
+   "target": "law-cth-environment-protection-and-biodiversity-conservation-commonwealth-marine-reserve",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Environment Protection and Biodiversity Conservation (Commonwealth Marine Reserves) Proclamation 2013 (CTH)",
+    "url": "https://www.legislation.gov.au/F2013L02108/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Environment Protection and Biodiversity Conservation Act 1999"
+   }
+  },
+  {
+   "source": "law-cth-environment-protection-and-biodiversity-conservation-act-1999",
+   "target": "law-cth-environment-protection-and-biodiversity-conservation-indian-ocean-territories-ma",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Environment Protection and Biodiversity Conservation (Indian Ocean Territories Marine Parks) Proclamation 2022 (CTH)",
+    "url": "https://www.legislation.gov.au/F2022L00427/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Environment Protection and Biodiversity Conservation Act 1999"
+   }
+  },
+  {
+   "source": "law-cth-environment-protection-and-biodiversity-conservation-act-1999",
+   "target": "law-cth-environment-protection-and-biodiversity-conservation-jabiru-town-plan-approval-2",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Environment Protection and Biodiversity Conservation (Jabiru Town Plan) Approval 2019 (CTH)",
+    "url": "https://www.legislation.gov.au/F2019L01386/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Environment Protection and Biodiversity Conservation Act 1999"
+   }
+  },
+  {
+   "source": "law-cth-environment-protection-and-biodiversity-conservation-act-1999",
+   "target": "law-cth-environment-protection-and-biodiversity-conservation-national-recovery-plan-for-",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Environment Protection and Biodiversity Conservation (National Recovery Plan for Leadbeater’s Possum (Gymnobelideus leadbeateri)) Instrument 2024 (CTH)",
+    "url": "https://www.legislation.gov.au/F2024L00270/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Instrument 2024 We jointly make this recovery plan under subsection 269A(3) of the Environment Protection and Biodiversity Conservation Act 1999"
+   }
+  },
+  {
+   "source": "law-cth-environment-protection-and-biodiversity-conservation-act-1999",
+   "target": "law-cth-environment-protection-and-biodiversity-conservation-national-recovery-plan-clay",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Environment Protection and Biodiversity Conservation (National Recovery Plan—Clay Pans of the Swan Coastal Plain Ecological Community) Adoption Instrument 2019 (CTH)",
+    "url": "https://www.legislation.gov.au/F2019L00172/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "2019 I, MELISSA PRICE, Minister for the Environment, under subsection section 269A(7) of the Environment Protection and Biodiversity Conservation Act 1999"
+   }
+  },
+  {
+   "source": "law-cth-environment-protection-and-biodiversity-conservation-act-1999",
+   "target": "law-cth-environment-protection-and-biodiversity-conservation-norfolk-island-region-threa",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Environment Protection and Biodiversity Conservation (Norfolk Island Region Threatened Species Recovery Plan) Instrument 2025 (CTH)",
+    "url": "https://www.legislation.gov.au/F2025L00287/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "3 Authority This instrument is made under subsection 269A(2) of the Environment Protection and Biodiversity Conservation Act 1999"
+   }
+  },
+  {
+   "source": "law-cth-environment-protection-and-biodiversity-conservation-act-1999",
+   "target": "law-cth-environment-protection-and-biodiversity-conservation-old-parliament-house-and-cu",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Environment Protection and Biodiversity Conservation (Old Parliament House and Curtilage National Heritage) Management Plan 2021 (CTH)",
+    "url": "https://www.legislation.gov.au/F2021L01869/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "delegate for the Minister for the Environment, acting pursuant to subsection 324S(2) of the Environment Protection and Biodiversity Conservation Act 1999"
+   }
+  },
+  {
+   "source": "law-cth-environment-protection-and-biodiversity-conservation-act-1999",
+   "target": "law-cth-environment-protection-and-biodiversity-conservation-recovery-plan-for-the-great",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Environment Protection and Biodiversity Conservation (Recovery Plan for the Greater Bilby Macrotis lagotis) Instrument 2023 (CTH)",
+    "url": "https://www.legislation.gov.au/F2023L00432/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Instrument 2023 We jointly make this recovery plan under subsection 269A(3) of the Environment Protection and Biodiversity Conservation Act 1999"
+   }
+  },
+  {
+   "source": "law-cth-environment-protection-and-biodiversity-conservation-act-1999",
+   "target": "law-cth-environment-protection-and-biodiversity-conservation-recovery-plan-for-the-spiny",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Environment Protection and Biodiversity Conservation (Recovery Plan for the Spiny Rice-flower (Pimelea spinescens subsp. spinescens)) Instrument 2024 (CTH)",
+    "url": "https://www.legislation.gov.au/F2024L00346/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Instrument 2024 We jointly make this recovery plan under subsection 269A(3) of the Environment Protection and Biodiversity Conservation Act 1999"
+   }
+  },
+  {
+   "source": "law-cth-environment-protection-and-biodiversity-conservation-act-1999",
+   "target": "law-cth-environment-protection-and-biodiversity-conservation-recovery-plan-dasyornis-bra",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Environment Protection and Biodiversity Conservation (Recovery Plan— Dasyornis brachypterus) Instrument 2023 (CTH)",
+    "url": "https://www.legislation.gov.au/F2024L00006/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Instrument 2023 We jointly make a recovery plan under subsection 269A(3) of the Environment Protection and Biodiversity Conservation Act 1999"
+   }
+  },
+  {
+   "source": "law-cth-environment-protection-and-biodiversity-conservation-act-1999",
+   "target": "law-cth-environment-protection-and-biodiversity-conservation-recovery-plan-phascolarctos",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Environment Protection and Biodiversity Conservation (Recovery Plan— Phascolarctos cinereus (combined populations of Queensland, New South Wales and the Australian Capital Territory)) Instrument 2022 (CTH)",
+    "url": "https://www.legislation.gov.au/F2022L00555/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Environment and Heritage (State of New South Wales), under subsection 269A(3) of the Environment Protection and Biodiversity Conservation Act 1999"
+   }
+  },
+  {
+   "source": "law-cth-environment-protection-and-biodiversity-conservation-act-1999",
+   "target": "law-cth-environment-protection-and-biodiversity-conservation-recovery-plan-turnix-melano",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Environment Protection and Biodiversity Conservation (Recovery Plan— Turnix melanogaster) Instrument 2023 (CTH)",
+    "url": "https://www.legislation.gov.au/F2023L00858/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Instrument 2023 We jointly make a recovery plan under subsection 269A(3) of the Environment Protection and Biodiversity Conservation Act 1999"
+   }
+  },
+  {
+   "source": "law-cth-environment-protection-and-biodiversity-conservation-act-1999",
+   "target": "law-cth-environment-protection-and-biodiversity-conservation-recovery-plan-perameles-gun",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Environment Protection and Biodiversity Conservation (Recovery Plan—(Perameles gunnii (Victorian subspecies)) Instrument 2021 (CTH)",
+    "url": "https://www.legislation.gov.au/F2022L00169/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "2021 I, SUSSAN LEY, Minister for the Environment, under section 269A(7) of the Environment Protection and Biodiversity Conservation Act 1999"
+   }
+  },
+  {
+   "source": "law-cth-environment-protection-and-biodiversity-conservation-act-1999",
+   "target": "law-cth-environment-protection-and-biodiversity-conservation-recovery-plan-australian-fa",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Environment Protection and Biodiversity Conservation (Recovery Plan—Australian Fairy Tern (Sternula nereis nereis)) Instrument 2022 (CTH)",
+    "url": "https://www.legislation.gov.au/F2022L00677/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "2022 I, Sussan Ley, Minister for the Environment, under section 269A(3) of the Environment Protection and Biodiversity Conservation Act 1999"
+   }
+  },
+  {
+   "source": "law-cth-environment-protection-and-biodiversity-conservation-act-1999",
+   "target": "law-cth-environment-protection-and-biodiversity-conservation-recovery-plan-botaurus-poic",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Environment Protection and Biodiversity Conservation (Recovery Plan—Botaurus poiciloptilus) Instrument 2023 (CTH)",
+    "url": "https://www.legislation.gov.au/F2023L00138/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "and the Great Barrier Reef (State of Queensland) under subsection 269A(3) of the Environment Protection and Biodiversity Conservation Act 1999"
+   }
+  },
+  {
+   "source": "law-cth-environment-protection-and-biodiversity-conservation-act-1999",
+   "target": "law-cth-environment-protection-and-biodiversity-conservation-recovery-plan-conilurus-pen",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Environment Protection and Biodiversity Conservation (Recovery Plan—Conilurus penicillatus) Adoption Instrument 2019 (CTH)",
+    "url": "https://www.legislation.gov.au/F2019L00171/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "2019 I, MELISSA PRICE, Minister for the Environment, under section 269A(7) of the Environment Protection and Biodiversity Conservation Act 1999"
+   }
+  },
+  {
+   "source": "law-cth-environment-protection-and-biodiversity-conservation-act-1999",
+   "target": "law-cth-environment-protection-and-biodiversity-conservation-recovery-plan-grantiella-pi",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Environment Protection and Biodiversity Conservation (Recovery Plan—Grantiella picta) Instrument 2022 (CTH)",
+    "url": "https://www.legislation.gov.au/F2022L00777/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "2022 I, Sussan Ley, Minister for the Environment, under subsection 269A(2) of the Environment Protection and Biodiversity Conservation Act 1999"
+   }
+  },
+  {
+   "source": "law-cth-environment-protection-and-biodiversity-conservation-act-1999",
+   "target": "law-cth-environment-protection-and-biodiversity-conservation-recovery-plan-mahogany-glid",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Environment Protection and Biodiversity Conservation (Recovery Plan—Mahogany Glider (Petaurus gracilis)) Instrument 2021 (CTH)",
+    "url": "https://www.legislation.gov.au/F2022L00195/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "2021 I, SUSSAN LEY, Minister for the Environment, under subsection 269A(3) of the Environment Protection and Biodiversity Conservation Act 1999"
+   }
+  },
+  {
+   "source": "law-cth-environment-protection-and-biodiversity-conservation-act-1999",
+   "target": "law-cth-environment-protection-and-biodiversity-conservation-recovery-plan-polytelis-swa",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Environment Protection and Biodiversity Conservation (Recovery Plan—Polytelis swainsonii) Instrument 2022 (CTH)",
+    "url": "https://www.legislation.gov.au/F2022L00747/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "2022 I, Sussan Ley, Minister for the Environment, under subsection 269A(2) of the Environment Protection and Biodiversity Conservation Act 1999"
+   }
+  },
+  {
+   "source": "law-cth-environment-protection-and-biodiversity-conservation-act-1999",
+   "target": "law-cth-environment-protection-and-biodiversity-conservation-recovery-plan-rostratula-au",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Environment Protection and Biodiversity Conservation (Recovery Plan—Rostratula australis) Instrument 2023 (CTH)",
+    "url": "https://www.legislation.gov.au/F2023L00199/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "and the Great Barrier Reef (State of Queensland) under section 269A(3) of the Environment Protection and Biodiversity Conservation Act 1999"
+   }
+  },
+  {
+   "source": "law-cth-environment-protection-and-biodiversity-conservation-act-1999",
+   "target": "law-cth-environment-protection-and-biodiversity-conservation-recovery-plan-white-throate",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Environment Protection and Biodiversity Conservation (Recovery Plan—White-throated Snapping Turtle (Elseya albagula)) Instrument 2021 (CTH)",
+    "url": "https://www.legislation.gov.au/F2021L00476/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "2021 I, SUSSAN LEY, Minister for the Environment, under subsection 269A(2) of the Environment Protection and Biodiversity Conservation Act 1999"
+   }
+  },
+  {
+   "source": "law-cth-environment-protection-and-biodiversity-conservation-act-1999",
+   "target": "law-cth-environment-protection-and-biodiversity-conservation-recovery-plan-zyzomys-pedun",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Environment Protection and Biodiversity Conservation (Recovery Plan—Zyzomys pedunculatus) Adoption Instrument 2019 (CTH)",
+    "url": "https://www.legislation.gov.au/F2019L00173/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "2019 I, MELISSA PRICE, Minister for the Environment, under section 269A(7) of the Environment Protection and Biodiversity Conservation Act 1999"
+   }
+  },
+  {
+   "source": "law-cth-environment-protection-and-biodiversity-conservation-act-1999",
+   "target": "law-cth-environment-protection-and-biodiversity-conservation-species-erythroxylum-sp-cho",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Environment Protection and Biodiversity Conservation (Species - Erythroxylum sp. Cholmondely Creek (J.R.Clarkson 9367) (Northern Territory population) (319)) Determination 2023 (CTH)",
+    "url": "https://www.legislation.gov.au/F2023L00333/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "3 Authority This instrument is made under section 517 of the Environment Protection and Biodiversity Conservation Act 1999"
+   }
+  },
+  {
+   "source": "law-cth-environment-protection-and-biodiversity-conservation-act-1999",
+   "target": "law-cth-environment-protection-and-biodiversity-conservation-stricter-domestic-measures-",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Environment Protection and Biodiversity Conservation (Stricter Domestic Measures—Panthera Leo (African lion)) Declaration 2025 (CTH)",
+    "url": "https://www.legislation.gov.au/F2025L00101/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Environment Protection and Biodiversity Conservation Act 1999"
+   }
+  },
+  {
+   "source": "law-cth-environment-protection-and-biodiversity-conservation-act-1999",
+   "target": "law-cth-environment-protection-and-biodiversity-conservation-threat-abatement-plan-for-p",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Environment Protection and Biodiversity Conservation (Threat Abatement Plan for Predation by Feral Cats 2024) Instrument 2024 (CTH)",
+    "url": "https://www.legislation.gov.au/F2024L01747/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "3 Authority This instrument is made under subsection 270B(3) of the Environment Protection and Biodiversity Conservation Act 1999"
+   }
+  },
+  {
+   "source": "law-cth-environment-protection-and-biodiversity-conservation-act-1999",
+   "target": "law-cth-environment-protection-and-biodiversity-conservation-villawood-immigration-centr",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Environment Protection and Biodiversity Conservation (Villawood Immigration Centre—Removal of Commonwealth Heritage Value) Instrument 2022 (CTH)",
+    "url": "https://www.legislation.gov.au/F2022L00551/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Environment Protection and Biodiversity Conservation Act 1999"
+   }
+  },
+  {
+   "source": "law-cth-environment-protection-and-biodiversity-conservation-act-1999",
+   "target": "law-cth-environment-protection-and-biodiversity-conservation-wildlife-conservation-plan-",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Environment Protection and Biodiversity Conservation (Wildlife Conservation Plan for Seabirds) Instrument 2022 (CTH)",
+    "url": "https://www.legislation.gov.au/F2022L00775/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "2022 I, Sussan Ley, Minister for the Environment, pursuant to section 285 of the Environment Protection and Biodiversity Conservation Act 1999"
+   }
+  },
+  {
+   "source": "law-cth-great-barrier-reef-marine-park-act-1975",
+   "target": "law-cth-great-barrier-reef-marine-park-regulations-2019",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Great Barrier Reef Marine Park Regulations 2019 (CTH)",
+    "url": "https://www.legislation.gov.au/F2019L00166/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Great Barrier Reef Marine Park Act 1975"
+   }
+  },
+  {
+   "source": "law-cth-illegal-logging-prohibition-act-2012",
+   "target": "law-cth-illegal-logging-prohibition-rules-2024",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Illegal Logging Prohibition Rules 2024 (CTH)",
+    "url": "https://www.legislation.gov.au/F2024L01758/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Illegal Logging Prohibition Act 2012"
+   }
+  },
+  {
+   "source": "law-cth-new-vehicle-efficiency-standard-act-2024",
+   "target": "law-cth-new-vehicle-efficiency-standard-determination-2024",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "New Vehicle Efficiency Standard Determination 2024 (CTH)",
+    "url": "https://www.legislation.gov.au/F2024L01569/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the New Vehicle Efficiency Standard Act 2024"
+   }
+  },
+  {
+   "source": "law-cth-national-greenhouse-and-energy-reporting-act-2007",
+   "target": "law-cth-national-greenhouse-and-energy-reporting-audit-determination-2009",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "National Greenhouse and Energy Reporting (Audit) Determination 2009 (CTH)",
+    "url": "https://www.legislation.gov.au/F2010L00053/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the National Greenhouse and Energy Reporting Act 2007"
+   }
+  },
+  {
+   "source": "law-cth-national-greenhouse-and-energy-reporting-act-2007",
+   "target": "law-cth-national-greenhouse-and-energy-reporting-measurement-determination-2008",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "National Greenhouse and Energy Reporting (Measurement) Determination 2008 (CTH)",
+    "url": "https://www.legislation.gov.au/F2008L02309/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the National Greenhouse and Energy Reporting Act 2007"
+   }
+  },
+  {
+   "source": "law-cth-national-greenhouse-and-energy-reporting-act-2007",
+   "target": "law-cth-national-greenhouse-and-energy-reporting-safeguard-mechanism-rule-2015",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "National Greenhouse and Energy Reporting (Safeguard Mechanism) Rule 2015 (CTH)",
+    "url": "https://www.legislation.gov.au/F2015L01637/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the National Greenhouse and Energy Reporting Act 2007"
+   }
+  },
+  {
+   "source": "law-cth-national-greenhouse-and-energy-reporting-act-2007",
+   "target": "law-cth-national-greenhouse-and-energy-reporting-regulations-2008",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "National Greenhouse and Energy Reporting Regulations 2008 (CTH)",
+    "url": "https://www.legislation.gov.au/F2008L02230/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the National Greenhouse and Energy Reporting Act 2007"
+   }
+  },
+  {
+   "source": "law-cth-ozone-protection-and-synthetic-greenhouse-gas-management-act-1989",
+   "target": "law-cth-ozone-protection-and-synthetic-greenhouse-gas-management-non-grandfathered-quota",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Ozone Protection and Synthetic Greenhouse Gas Management (Non-grandfathered Quota- 2022-2023) Determination 2021 (CTH)",
+    "url": "https://www.legislation.gov.au/F2021L00830/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Ozone Protection and Synthetic Greenhouse Gas Management Act 1989"
+   }
+  },
+  {
+   "source": "law-cth-ozone-protection-and-synthetic-greenhouse-gas-management-act-1989",
+   "target": "law-cth-ozone-protection-and-synthetic-greenhouse-gas-management-regulations-1995",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Ozone Protection and Synthetic Greenhouse Gas Management Regulations 1995 (CTH)",
+    "url": "https://www.legislation.gov.au/F1996B02085/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Ozone Protection and Synthetic Greenhouse Gas Management Act 1989"
+   }
+  },
+  {
+   "source": "law-cth-product-emissions-standards-act-2017",
+   "target": "law-cth-product-emissions-standards-rules-2017",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Product Emissions Standards Rules 2017 (CTH)",
+    "url": "https://www.legislation.gov.au/F2018L00021/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Product Emissions Standards Act 2017"
+   }
+  },
+  {
+   "source": "law-cth-environment-protection-sea-dumping-act-1981",
+   "target": "law-cth-environment-protection-sea-dumping-regulations-1983",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Environment Protection (Sea Dumping) Regulations 1983 (CTH)",
+    "url": "https://www.legislation.gov.au/F1997B02079/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "the Act means the Environment Protection (Sea Dumping) Act 1981"
+   }
+  },
+  {
+   "source": "law-act-environment-protection-act-1997",
+   "target": "law-act-environment-protection-regulation-2005",
+   "relation": "made-under",
+   "jurisdiction": "ACT",
+   "basis": {
+    "source": "ACT legislation catalogue",
+    "locator": "Matched by name only: the instrument's text is not in the corpus, so the Act it is made under was not read"
+   }
+  },
+  {
+   "source": "law-nsw-contaminated-land-management-act-1997",
+   "target": "law-nsw-contaminated-land-management-regulation-2022",
+   "relation": "made-under",
+   "jurisdiction": "NSW",
+   "basis": {
+    "source": "Contaminated Land Management Regulation 2022 (NSW)",
+    "url": "https://legislation.nsw.gov.au/view/whole/html/inforce/2022-08-26/sl-2022-0482",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "the Act means the Contaminated Land Management Act 1997"
+   }
+  },
+  {
+   "source": "law-nsw-protection-of-the-environment-operations-act-1997",
+   "target": "law-nsw-protection-of-the-environment-operations-clean-air-regulation-2022",
+   "relation": "made-under",
+   "jurisdiction": "NSW",
+   "basis": {
+    "source": "Protection of the Environment Operations (Clean Air) Regulation 2022 (NSW)",
+    "url": "https://legislation.nsw.gov.au/view/whole/html/inforce/2023-07-14/sl-2022-0811",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "the Act means the Protection of the Environment Operations Act 1997"
+   }
+  },
+  {
+   "source": "law-nsw-protection-of-the-environment-operations-act-1997",
+   "target": "law-nsw-protection-of-the-environment-operations-general-regulation-2022",
+   "relation": "made-under",
+   "jurisdiction": "NSW",
+   "basis": {
+    "source": "Protection of the Environment Operations (General) Regulation 2022 (NSW)",
+    "url": "https://legislation.nsw.gov.au/view/whole/html/inforce/2025-03-02/sl-2022-0449",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "the Act means the Protection of the Environment Operations Act 1997"
+   }
+  },
+  {
+   "source": "law-nsw-protection-of-the-environment-operations-act-1997",
+   "target": "law-nsw-protection-of-the-environment-operations-hunter-river-salinity-trading-scheme-re",
+   "relation": "made-under",
+   "jurisdiction": "NSW",
+   "basis": {
+    "source": "Protection of the Environment Operations (Hunter River Salinity Trading Scheme) Regulation 2002 (NSW)",
+    "url": "https://legislation.nsw.gov.au/view/whole/html/inforce/2017-03-16/sl-2002-0856",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "the Act means the Protection of the Environment Operations Act 1997"
+   }
+  },
+  {
+   "source": "law-nsw-protection-of-the-environment-operations-act-1997",
+   "target": "law-nsw-protection-of-the-environment-operations-noise-control-regulation-2017",
+   "relation": "made-under",
+   "jurisdiction": "NSW",
+   "basis": {
+    "source": "Protection of the Environment Operations (Noise Control) Regulation 2017 (NSW)",
+    "url": "https://legislation.nsw.gov.au/view/whole/html/inforce/2023-02-17/sl-2017-0449",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "the Act means the Protection of the Environment Operations Act 1997"
+   }
+  },
+  {
+   "source": "law-nsw-protection-of-the-environment-operations-act-1997",
+   "target": "law-nsw-protection-of-the-environment-operations-underground-petroleum-storage-systems-r",
+   "relation": "made-under",
+   "jurisdiction": "NSW",
+   "basis": {
+    "source": "Protection of the Environment Operations (Underground Petroleum Storage Systems) Regulation 2019 (NSW)",
+    "url": "https://legislation.nsw.gov.au/view/whole/html/inforce/2019-08-23/sl-2019-0411",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "the Act means the Protection of the Environment Operations Act 1997"
+   }
+  },
+  {
+   "source": "law-nsw-protection-of-the-environment-operations-act-1997",
+   "target": "law-nsw-protection-of-the-environment-operations-waste-regulation-2014",
+   "relation": "made-under",
+   "jurisdiction": "NSW",
+   "basis": {
+    "source": "Protection of the Environment Operations (Waste) Regulation 2014 (NSW)",
+    "url": "https://legislation.nsw.gov.au/view/whole/html/inforce/2025-03-02/sl-2014-0666",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "the Act means the Protection of the Environment Operations Act 1997"
+   }
+  },
+  {
+   "source": "law-nt-waste-management-and-pollution-control-act-1998",
+   "target": "law-nt-waste-management-and-pollution-control-administration-regulations-1998",
+   "relation": "made-under",
+   "jurisdiction": "NT",
+   "basis": {
+    "source": "NT legislation catalogue",
+    "locator": "Matched by name only: the instrument's text is not in the corpus, so the Act it is made under was not read"
+   }
+  },
+  {
+   "source": "law-sa-environment-protection-act-1993",
+   "target": "law-sa-environment-protection-commercial-and-industrial-noise-policy-2023",
+   "relation": "made-under",
+   "jurisdiction": "SA",
+   "basis": {
+    "source": "Environment Protection (Commercial and Industrial Noise) Policy 2023 (SA)",
+    "url": "https://www.legislation.sa.gov.au/__legislation/lz/c/pol/environment%20protection%20(commercial%20and%20industrial%20noise)%20policy%202023/current/2023.-.un.rtf",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Environment Protection Act 1993"
+   }
+  },
+  {
+   "source": "law-sa-environment-protection-act-1993",
+   "target": "law-sa-environment-protection-movement-of-controlled-waste-policy-2014",
+   "relation": "made-under",
+   "jurisdiction": "SA",
+   "basis": {
+    "source": "Environment Protection (Movement of Controlled Waste) Policy 2014 (SA)",
+    "url": "https://www.legislation.sa.gov.au/__legislation/lz/c/pol/environment%20protection%20(movement%20of%20controlled%20waste)%20policy%202014/current/2014.-.un.rtf",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Environment Protection Act 1993"
+   }
+  },
+  {
+   "source": "law-sa-environment-protection-act-1993",
+   "target": "law-sa-environment-protection-used-packaging-materials-policy-2012",
+   "relation": "made-under",
+   "jurisdiction": "SA",
+   "basis": {
+    "source": "Environment Protection (Used Packaging Materials) Policy 2012 (SA)",
+    "url": "https://www.legislation.sa.gov.au/__legislation/lz/c/pol/environment%20protection%20(used%20packaging%20materials)%20policy%202012/current/2012.-.un.rtf",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Environment Protection Act 1993"
+   }
+  },
+  {
+   "source": "law-sa-environment-protection-act-1993",
+   "target": "law-sa-environment-protection-waste-to-resources-policy-2010",
+   "relation": "made-under",
+   "jurisdiction": "SA",
+   "basis": {
+    "source": "Environment Protection (Waste to Resources) Policy 2010 (SA)",
+    "url": "https://www.legislation.sa.gov.au/__legislation/lz/c/pol/environment%20protection%20(waste%20to%20resources)%20policy%202010/current/2010.-.un.rtf",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Environment Protection Act 1993"
+   }
+  },
+  {
+   "source": "law-sa-environment-protection-act-1993",
+   "target": "law-sa-environment-protection-regulations-2023",
+   "relation": "made-under",
+   "jurisdiction": "SA",
+   "basis": {
+    "source": "Environment Protection Regulations 2023 (SA)",
+    "url": "https://www.legislation.sa.gov.au/__legislation/lz/c/r/environment%20protection%20regulations%202023/current/2023.109.un.rtf",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Environment Protection Act 1993"
+   }
+  },
+  {
+   "source": "law-tas-environmental-management-and-pollution-control-act-1994",
+   "target": "law-tas-environmental-management-and-pollution-control-environmental-licences-regulation",
+   "relation": "made-under",
+   "jurisdiction": "TAS",
+   "basis": {
+    "source": "Environmental Management and Pollution Control (Environmental Licences) Regulations 2019 (TAS)",
+    "url": "https://www.legislation.tas.gov.au/view/whole/html/inforce/current/sr-2019-020",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Environmental Management and Pollution Control Act 1994"
+   }
+  },
+  {
+   "source": "law-tas-environmental-management-and-pollution-control-act-1994",
+   "target": "law-tas-environmental-management-and-pollution-control-general-regulations-2017",
+   "relation": "made-under",
+   "jurisdiction": "TAS",
+   "basis": {
+    "source": "Environmental Management and Pollution Control (General) Regulations 2017 (TAS)",
+    "url": "https://www.legislation.tas.gov.au/view/whole/html/inforce/current/sr-2017-080",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Environmental Management and Pollution Control Act 1994"
+   }
+  },
+  {
+   "source": "law-tas-environmental-management-and-pollution-control-act-1994",
+   "target": "law-tas-environmental-management-and-pollution-control-noise-regulations-2016",
+   "relation": "made-under",
+   "jurisdiction": "TAS",
+   "basis": {
+    "source": "Environmental Management and Pollution Control (Noise) Regulations 2016 (TAS)",
+    "url": "https://www.legislation.tas.gov.au/view/whole/html/inforce/current/sr-2016-057",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Environmental Management and Pollution Control Act 1994"
+   }
+  },
+  {
+   "source": "law-tas-environmental-management-and-pollution-control-act-1994",
+   "target": "law-tas-environmental-management-and-pollution-control-rescission-regulations-2020",
+   "relation": "made-under",
+   "jurisdiction": "TAS",
+   "basis": {
+    "source": "Environmental Management and Pollution Control (Rescission) Regulations 2020 (TAS)",
+    "url": "https://www.legislation.tas.gov.au/view/whole/html/inforce/current/sr-2020-046",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "of the Executive Council, make the following regulations under the Environmental Management and Pollution Control Act 1994"
+   }
+  },
+  {
+   "source": "law-tas-environmental-management-and-pollution-control-act-1994",
+   "target": "law-tas-environmental-management-and-pollution-control-smoke-regulations-2019",
+   "relation": "made-under",
+   "jurisdiction": "TAS",
+   "basis": {
+    "source": "Environmental Management and Pollution Control (Smoke) Regulations 2019 (TAS)",
+    "url": "https://www.legislation.tas.gov.au/view/whole/html/inforce/current/sr-2019-034",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Environmental Management and Pollution Control Act 1994"
+   }
+  },
+  {
+   "source": "law-tas-environmental-management-and-pollution-control-act-1994",
+   "target": "law-tas-environmental-management-and-pollution-control-underground-petroleum-storage-sys",
+   "relation": "made-under",
+   "jurisdiction": "TAS",
+   "basis": {
+    "source": "Environmental Management and Pollution Control (Underground Petroleum Storage Systems) Regulations 2020 (TAS)",
+    "url": "https://www.legislation.tas.gov.au/view/whole/html/inforce/current/sr-2020-004",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Environmental Management and Pollution Control Act 1994"
+   }
+  },
+  {
+   "source": "law-tas-environmental-management-and-pollution-control-act-1994",
+   "target": "law-tas-environmental-management-and-pollution-control-waste-management-regulations-2020",
+   "relation": "made-under",
+   "jurisdiction": "TAS",
+   "basis": {
+    "source": "Environmental Management and Pollution Control (Waste Management) Regulations 2020 (TAS)",
+    "url": "https://www.legislation.tas.gov.au/view/whole/html/inforce/current/sr-2020-015",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Environmental Management and Pollution Control Act 1994"
+   }
+  },
+  {
+   "source": "law-tas-environmental-management-and-pollution-control-act-1994",
+   "target": "law-tas-environmental-management-and-pollution-control-order-2010",
+   "relation": "made-under",
+   "jurisdiction": "TAS",
+   "basis": {
+    "source": "Environmental Management and Pollution Control Order 2010 (TAS)",
+    "url": "https://www.legislation.tas.gov.au/view/whole/html/inforce/current/sr-2010-015",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "of the Executive Council, make the following order under section 11 of the Environmental Management and Pollution Control Act 1994"
+   }
+  },
+  {
+   "source": "law-tas-environmental-management-and-pollution-control-act-1994",
+   "target": "law-tas-environmental-management-and-pollution-control-order-2019",
+   "relation": "made-under",
+   "jurisdiction": "TAS",
+   "basis": {
+    "source": "Environmental Management and Pollution Control Order 2019 (TAS)",
+    "url": "https://www.legislation.tas.gov.au/view/whole/html/inforce/current/sr-2019-012",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "of the Executive Council, make the following order under section 11 of the Environmental Management and Pollution Control Act 1994"
+   }
+  },
+  {
+   "source": "law-vic-environment-protection-act-2017",
+   "target": "law-vic-environment-protection-regulations-2021",
+   "relation": "made-under",
+   "jurisdiction": "VIC",
+   "basis": {
+    "source": "VIC legislation catalogue",
+    "locator": "Matched by name only: the instrument's text is not in the corpus, so the Act it is made under was not read"
+   }
+  }
+ ]
+}

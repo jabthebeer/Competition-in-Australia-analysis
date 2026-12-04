@@ -1,0 +1,3016 @@
+{
+ "note": "Regulatory map for building licensing, approvals and the building code (beta). Each state's building, building practitioner and home building laws, with the regulations under them; the National Construction Code has its own map. Nodes are the regime, the principal laws the ALICIA register cites for it in each jurisdiction, the instruments made under them (regulations, rules, codes of practice and modern awards) and the register requirements they impose; links run from parent to child and are typed. Built by alicia/scripts/regime_maps.py from the register, the state and Commonwealth legislation catalogues and the Open Australian Legal Corpus (v7.1.0, CC BY 4.0; legislation sourced from each register at 10 March 2025). Victorian, ACT and NT instruments are matched by name only. Methods: docs/regime_maps.md.",
+ "built_on": "2026-12-04",
+ "node_types": [
+  "amending-law",
+  "instrument",
+  "principal-law",
+  "regime",
+  "requirement"
+ ],
+ "relations": [
+  "amended-by",
+  "cited-with",
+  "covers",
+  "imposes",
+  "made-under",
+  "principal-law"
+ ],
+ "nodes": [
+  {
+   "id": "regime-building-licensing-and-approvals",
+   "type": "regime",
+   "label": "Building licensing, approvals and the building code",
+   "jurisdiction": "national",
+   "what": "Hold a builder's or building practitioner's licence or registration, get building approval and inspections from a council or private certifier, and build to the National Construction Code and each state's variations.",
+   "consistency": "One national code adopted by each state with its own variations; licensing and approvals differ by state.",
+   "source": {
+    "publisher": "Open Australian Legal Corpus v7.1.0 (Isaacus)",
+    "url": "https://huggingface.co/datasets/isaacus/open-australian-legal-corpus",
+    "licence": "CC BY 4.0",
+    "as_at": "2025-03-10"
+   }
+  },
+  {
+   "id": "law-act-building-act-2004",
+   "type": "principal-law",
+   "label": "Building Act 2004",
+   "jurisdiction": "ACT",
+   "register_id": "A2004-11",
+   "url": "https://www.legislation.act.gov.au/a/2004-11/",
+   "register_records": [
+    "act-building-code-class-2-9",
+    "act-building-code-housing",
+    "act-ncc-2022-2024",
+    "act-ncc-2025-2026"
+   ]
+  },
+  {
+   "id": "law-act-water-and-sewerage-act-2000",
+   "type": "principal-law",
+   "label": "Water and Sewerage Act 2000",
+   "jurisdiction": "ACT",
+   "register_id": "A2000-68",
+   "url": "https://www.legislation.act.gov.au/a/2000-68/",
+   "register_records": [
+    "act-ncc-2022-2024",
+    "act-ncc-2025-2026",
+    "act-plumbing-code"
+   ]
+  },
+  {
+   "id": "law-act-national-construction-code-2022",
+   "type": "instrument",
+   "label": "National Construction Code 2022",
+   "jurisdiction": "ACT",
+   "url": "https://data.gov.au/data/dataset/national-construction-code-ncc-2022",
+   "register_records": [
+    "act-ncc-2022-2024"
+   ]
+  },
+  {
+   "id": "law-act-national-construction-code-2025",
+   "type": "instrument",
+   "label": "National Construction Code 2025",
+   "jurisdiction": "ACT",
+   "url": "https://data.gov.au/data/dataset/national-construction-code-2025-version-1-2",
+   "register_records": [
+    "act-ncc-2025-2026"
+   ]
+  },
+  {
+   "id": "law-act-construction-occupations-licensing-act-2004",
+   "type": "principal-law",
+   "label": "Construction Occupations (Licensing) Act 2004",
+   "jurisdiction": "ACT",
+   "url": "https://www.legislation.act.gov.au/DownloadFile/a/2004-12/20251116-88609/PDF/2004-12.PDF",
+   "register_records": [
+    "act-builder-licence",
+    "act-building-certifier-registration",
+    "act-occupational-licensing"
+   ],
+   "register_id": "A2004-12"
+  },
+  {
+   "id": "law-nsw-design-and-building-practitioners-act-2020",
+   "type": "principal-law",
+   "label": "Design and Building Practitioners Act 2020",
+   "jurisdiction": "NSW",
+   "register_id": "2020 No 7",
+   "url": "https://legislation.nsw.gov.au/view/whole/html/inforce/2021-12-01/act-2020-007",
+   "register_records": [
+    "nsw-design-building-practitioners-2021",
+    "nsw-professional-engineer-registration"
+   ]
+  },
+  {
+   "id": "law-nsw-design-and-building-practitioners-regulation-2021",
+   "type": "instrument",
+   "label": "Design and Building Practitioners Regulation 2021",
+   "jurisdiction": "NSW",
+   "register_records": [
+    "nsw-design-building-practitioners-2021"
+   ],
+   "matched": "register",
+   "register_id": "sl-2021-0152",
+   "url": "https://legislation.nsw.gov.au/view/whole/html/inforce/2024-07-01/sl-2021-0152"
+  },
+  {
+   "id": "law-nsw-environmental-planning-and-assessment-act-1979",
+   "type": "principal-law",
+   "label": "Environmental Planning and Assessment Act 1979",
+   "jurisdiction": "NSW",
+   "register_id": "act-1979-203",
+   "url": "https://legislation.nsw.gov.au/view/html/inforce/current/act-1979-203",
+   "register_records": [
+    "nsw-ncc-2022-2023",
+    "nsw-ncc-2025-2027"
+   ]
+  },
+  {
+   "id": "law-nsw-national-construction-code-2022",
+   "type": "instrument",
+   "label": "National Construction Code 2022",
+   "jurisdiction": "NSW",
+   "url": "https://data.gov.au/data/dataset/national-construction-code-ncc-2022",
+   "register_records": [
+    "nsw-ncc-2022-2023"
+   ],
+   "matched": "register"
+  },
+  {
+   "id": "law-nsw-environmental-planning-and-assessment-development-certification-and-fire-safety-",
+   "type": "instrument",
+   "label": "Environmental Planning and Assessment (Development Certification and Fire Safety) Regulation 2021",
+   "jurisdiction": "NSW",
+   "register_id": "sl-2021-0689",
+   "url": "https://legislation.nsw.gov.au/view/html/inforce/current/sl-2021-0689",
+   "register_records": [
+    "nsw-annual-fire-safety-statement",
+    "nsw-ncc-2022-2023",
+    "nsw-ncc-2025-2027"
+   ],
+   "matched": "text"
+  },
+  {
+   "id": "law-nsw-state-environmental-planning-policy-sustainable-buildings-2022-nsw-basix",
+   "type": "instrument",
+   "label": "State Environmental Planning Policy (Sustainable Buildings) 2022 (NSW) (BASIX)",
+   "jurisdiction": "NSW",
+   "register_id": "epi-2022-0521",
+   "url": "https://legislation.nsw.gov.au/view/html/inforce/current/epi-2022-0521",
+   "register_records": [
+    "nsw-ncc-2022-2023"
+   ],
+   "matched": "text"
+  },
+  {
+   "id": "law-nsw-national-construction-code-2025",
+   "type": "instrument",
+   "label": "National Construction Code 2025",
+   "jurisdiction": "NSW",
+   "url": "https://data.gov.au/data/dataset/national-construction-code-2025-version-1-2",
+   "register_records": [
+    "nsw-ncc-2025-2027"
+   ],
+   "matched": "register"
+  },
+  {
+   "id": "law-nsw-home-building-act-1989",
+   "type": "principal-law",
+   "label": "Home Building Act 1989",
+   "jurisdiction": "NSW",
+   "url": "https://legislation.nsw.gov.au/view/whole/html/inforce/2024-08-20/act-1989-147",
+   "register_records": [
+    "nsw-builder-licence",
+    "nsw-occupational-licensing"
+   ],
+   "register_id": "act-1989-147"
+  },
+  {
+   "id": "law-nt-building-act-1993",
+   "type": "principal-law",
+   "label": "Building Act 1993",
+   "jurisdiction": "NT",
+   "register_id": "BUILDING-ACT-1993",
+   "url": "https://legislation.nt.gov.au/en/Legislation/BUILDING-ACT-1993",
+   "register_records": [
+    "nt-builder-licence",
+    "nt-building-code-class-2-9",
+    "nt-building-code-housing",
+    "nt-ncc-2022-2023",
+    "nt-ncc-2025-not-adopted",
+    "nt-plumbing-code"
+   ]
+  },
+  {
+   "id": "law-nt-national-construction-code-2022",
+   "type": "instrument",
+   "label": "National Construction Code 2022",
+   "jurisdiction": "NT",
+   "url": "https://data.gov.au/data/dataset/national-construction-code-ncc-2022",
+   "register_records": [
+    "nt-ncc-2022-2023"
+   ],
+   "matched": "register"
+  },
+  {
+   "id": "law-nt-building-regulations-1993",
+   "type": "instrument",
+   "label": "Building Regulations 1993",
+   "jurisdiction": "NT",
+   "register_id": "BUILDING-REGULATIONS-1993",
+   "url": "https://legislation.nt.gov.au/en/Legislation/BUILDING-REGULATIONS-1993",
+   "register_records": [
+    "nt-building-code-class-2-9",
+    "nt-building-code-housing",
+    "nt-ncc-2022-2023",
+    "nt-ncc-2025-not-adopted",
+    "nt-plumbing-code"
+   ],
+   "matched": "register"
+  },
+  {
+   "id": "law-nt-national-construction-code-2025",
+   "type": "instrument",
+   "label": "National Construction Code 2025",
+   "jurisdiction": "NT",
+   "url": "https://data.gov.au/data/dataset/national-construction-code-2025-version-1-2",
+   "register_records": [
+    "nt-ncc-2025-not-adopted"
+   ],
+   "matched": "register"
+  },
+  {
+   "id": "law-nt-electrical-safety-act-2022",
+   "type": "principal-law",
+   "label": "Electrical Safety Act 2022",
+   "jurisdiction": "NT",
+   "register_records": [
+    "nt-occupational-licensing"
+   ]
+  },
+  {
+   "id": "law-qld-building-act-1975",
+   "type": "principal-law",
+   "label": "Building Act 1975",
+   "jurisdiction": "QLD",
+   "register_id": "act-1975-011",
+   "url": "https://www.legislation.qld.gov.au/view/whole/html/inforce/current/act-1975-011",
+   "register_records": [
+    "qld-building-certifier-registration",
+    "qld-building-code-class-2-9",
+    "qld-building-code-housing",
+    "qld-ncc-2022-2024",
+    "qld-ncc-2025-2027"
+   ]
+  },
+  {
+   "id": "law-qld-national-construction-code-2022",
+   "type": "instrument",
+   "label": "National Construction Code 2022",
+   "jurisdiction": "QLD",
+   "url": "https://data.gov.au/data/dataset/national-construction-code-ncc-2022",
+   "register_records": [
+    "qld-ncc-2022-2024"
+   ],
+   "matched": "register"
+  },
+  {
+   "id": "law-qld-queensland-development-code-mp-4-1-sustainable-buildings",
+   "type": "instrument",
+   "label": "Queensland Development Code MP 4.1 Sustainable buildings",
+   "jurisdiction": "QLD",
+   "register_records": [
+    "qld-ncc-2022-2024"
+   ],
+   "matched": "register"
+  },
+  {
+   "id": "law-qld-national-construction-code-2025",
+   "type": "instrument",
+   "label": "National Construction Code 2025",
+   "jurisdiction": "QLD",
+   "url": "https://data.gov.au/data/dataset/national-construction-code-2025-version-1-2",
+   "register_records": [
+    "qld-ncc-2025-2027"
+   ],
+   "matched": "register"
+  },
+  {
+   "id": "law-qld-electrical-safety-act-2002",
+   "type": "principal-law",
+   "label": "Electrical Safety Act 2002",
+   "jurisdiction": "QLD",
+   "register_records": [
+    "qld-occupational-licensing"
+   ]
+  },
+  {
+   "id": "law-qld-queensland-building-and-construction-commission-act-1991",
+   "type": "principal-law",
+   "label": "Queensland Building and Construction Commission Act 1991",
+   "jurisdiction": "QLD",
+   "url": "https://www.legislation.qld.gov.au/view/whole/html/inforce/current/act-1991-098",
+   "register_records": [
+    "qld-builder-licence",
+    "qld-occupational-licensing"
+   ],
+   "register_id": "act-1991-098"
+  },
+  {
+   "id": "law-sa-planning-development-and-infrastructure-act-2016",
+   "type": "principal-law",
+   "label": "Planning, Development and Infrastructure Act 2016",
+   "jurisdiction": "SA",
+   "register_id": "2016.14.un.rtf",
+   "url": "https://www.legislation.sa.gov.au/lz?path=/c/a/planning,%20development%20and%20infrastructure%20act%202016",
+   "register_records": [
+    "sa-building-code-class-2-9",
+    "sa-building-code-housing",
+    "sa-ncc-2022-2024",
+    "sa-ncc-2025-2027"
+   ]
+  },
+  {
+   "id": "law-sa-national-construction-code-2022",
+   "type": "instrument",
+   "label": "National Construction Code 2022",
+   "jurisdiction": "SA",
+   "url": "https://data.gov.au/data/dataset/national-construction-code-ncc-2022",
+   "register_records": [
+    "sa-ncc-2022-2024"
+   ],
+   "matched": "register"
+  },
+  {
+   "id": "law-sa-planning-development-and-infrastructure-general-regulations-2017",
+   "type": "instrument",
+   "label": "Planning, Development and Infrastructure (General) Regulations 2017",
+   "jurisdiction": "SA",
+   "register_id": "2017.24.un.rtf",
+   "url": "https://www.legislation.sa.gov.au/lz?path=/c/r/planning,%20development%20and%20infrastructure%20(general)%20regulations%202017",
+   "register_records": [
+    "sa-annual-fire-safety-statement",
+    "sa-ncc-2022-2024",
+    "sa-ncc-2025-2027"
+   ],
+   "matched": "text"
+  },
+  {
+   "id": "law-sa-national-construction-code-2025",
+   "type": "instrument",
+   "label": "National Construction Code 2025",
+   "jurisdiction": "SA",
+   "url": "https://data.gov.au/data/dataset/national-construction-code-2025-version-1-2",
+   "register_records": [
+    "sa-ncc-2025-2027"
+   ],
+   "matched": "register"
+  },
+  {
+   "id": "law-sa-plumbers-gas-fitters-and-electricians-act-1995",
+   "type": "principal-law",
+   "label": "Plumbers, Gas Fitters and Electricians Act 1995",
+   "jurisdiction": "SA",
+   "register_records": [
+    "sa-occupational-licensing"
+   ]
+  },
+  {
+   "id": "law-tas-building-act-2016",
+   "type": "principal-law",
+   "label": "Building Act 2016",
+   "jurisdiction": "TAS",
+   "register_id": "act-2016-025",
+   "url": "https://www.legislation.tas.gov.au/view/whole/html/inforce/current/act-2016-025",
+   "register_records": [
+    "tas-annual-fire-safety-statement",
+    "tas-building-code-class-2-9",
+    "tas-building-code-housing",
+    "tas-ncc-2022-2024",
+    "tas-ncc-2025-2027",
+    "tas-plumbing-code"
+   ]
+  },
+  {
+   "id": "law-tas-national-construction-code-2022",
+   "type": "instrument",
+   "label": "National Construction Code 2022",
+   "jurisdiction": "TAS",
+   "url": "https://data.gov.au/data/dataset/national-construction-code-ncc-2022",
+   "register_records": [
+    "tas-ncc-2022-2024"
+   ],
+   "matched": "register"
+  },
+  {
+   "id": "law-tas-national-construction-code-2025",
+   "type": "instrument",
+   "label": "National Construction Code 2025",
+   "jurisdiction": "TAS",
+   "url": "https://data.gov.au/data/dataset/national-construction-code-2025-version-1-2",
+   "register_records": [
+    "tas-ncc-2025-2027"
+   ],
+   "matched": "register"
+  },
+  {
+   "id": "law-tas-building-amendment-act-2026",
+   "type": "amending-law",
+   "label": "Building Amendment Act 2026",
+   "jurisdiction": "TAS",
+   "register_id": "act-2026-006",
+   "url": "https://www.legislation.tas.gov.au/view/whole/html/asmade/act-2026-006",
+   "register_records": [
+    "tas-ncc-2025-2027"
+   ]
+  },
+  {
+   "id": "law-tas-occupational-licensing-act-2005",
+   "type": "principal-law",
+   "label": "Occupational Licensing Act 2005",
+   "jurisdiction": "TAS",
+   "url": "https://www.legislation.tas.gov.au/view/whole/html/inforce/current/act-2005-047",
+   "register_records": [
+    "tas-builder-licence",
+    "tas-building-certifier-registration",
+    "tas-occupational-licensing",
+    "tas-professional-engineer-registration"
+   ],
+   "register_id": "act-2005-047"
+  },
+  {
+   "id": "law-vic-professional-engineers-registration-act-2019",
+   "type": "principal-law",
+   "label": "Professional Engineers Registration Act 2019",
+   "jurisdiction": "VIC",
+   "register_records": [
+    "vic-engineers-registration-2021"
+   ]
+  },
+  {
+   "id": "law-vic-building-act-1993",
+   "type": "principal-law",
+   "label": "Building Act 1993",
+   "jurisdiction": "VIC",
+   "register_id": "126/1993",
+   "url": "https://www.legislation.vic.gov.au/in-force/acts/building-act-1993",
+   "register_records": [
+    "vic-builder-licence",
+    "vic-building-certifier-registration",
+    "vic-ncc-2022-2024",
+    "vic-ncc-2025-2026"
+   ]
+  },
+  {
+   "id": "law-vic-national-construction-code-2022",
+   "type": "instrument",
+   "label": "National Construction Code 2022",
+   "jurisdiction": "VIC",
+   "url": "https://data.gov.au/data/dataset/national-construction-code-ncc-2022",
+   "register_records": [
+    "vic-ncc-2022-2024"
+   ],
+   "matched": "register"
+  },
+  {
+   "id": "law-vic-building-regulations-2018",
+   "type": "instrument",
+   "label": "Building Regulations 2018",
+   "jurisdiction": "VIC",
+   "register_id": "building-regulations-2018",
+   "url": "https://www.legislation.vic.gov.au/in-force/statutory-rules/building-regulations-2018",
+   "register_records": [
+    "vic-ncc-2022-2024",
+    "vic-ncc-2025-2026"
+   ],
+   "matched": "register"
+  },
+  {
+   "id": "law-vic-national-construction-code-2025",
+   "type": "instrument",
+   "label": "National Construction Code 2025",
+   "jurisdiction": "VIC",
+   "url": "https://data.gov.au/data/dataset/national-construction-code-2025-version-1-2",
+   "register_records": [
+    "vic-ncc-2025-2026"
+   ],
+   "matched": "register"
+  },
+  {
+   "id": "law-vic-electricity-safety-act-1998",
+   "type": "principal-law",
+   "label": "Electricity Safety Act 1998",
+   "jurisdiction": "VIC",
+   "register_records": [
+    "vic-occupational-licensing"
+   ]
+  },
+  {
+   "id": "law-wa-building-act-2011",
+   "type": "principal-law",
+   "label": "Building Act 2011",
+   "jurisdiction": "WA",
+   "register_id": "mrdoc_47126.docx",
+   "url": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a146834.html",
+   "register_records": [
+    "wa-building-code-class-2-9",
+    "wa-building-code-housing",
+    "wa-ncc-2022-2025",
+    "wa-ncc-2025-2026"
+   ]
+  },
+  {
+   "id": "law-wa-national-construction-code-2022",
+   "type": "instrument",
+   "label": "National Construction Code 2022",
+   "jurisdiction": "WA",
+   "url": "https://data.gov.au/data/dataset/national-construction-code-ncc-2022",
+   "register_records": [
+    "wa-ncc-2022-2025"
+   ],
+   "matched": "register"
+  },
+  {
+   "id": "law-wa-building-regulations-2012",
+   "type": "instrument",
+   "label": "Building Regulations 2012",
+   "jurisdiction": "WA",
+   "register_id": "mrdoc_48272.docx",
+   "url": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/RedirectURL?OpenAgent&query=mrdoc_48272.docx",
+   "register_records": [
+    "wa-building-code-class-2-9",
+    "wa-building-code-housing",
+    "wa-ncc-2022-2025",
+    "wa-ncc-2025-2026"
+   ],
+   "matched": "register"
+  },
+  {
+   "id": "law-wa-national-construction-code-2025",
+   "type": "instrument",
+   "label": "National Construction Code 2025",
+   "jurisdiction": "WA",
+   "url": "https://data.gov.au/data/dataset/national-construction-code-2025-version-1-2",
+   "register_records": [
+    "wa-ncc-2025-2026"
+   ],
+   "matched": "register"
+  },
+  {
+   "id": "law-wa-building-services-registration-act-2011",
+   "type": "principal-law",
+   "label": "Building Services (Registration) Act 2011",
+   "jurisdiction": "WA",
+   "url": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a146829.html",
+   "register_records": [
+    "wa-builder-licence",
+    "wa-occupational-licensing"
+   ],
+   "register_id": "law_a146829"
+  },
+  {
+   "id": "law-wa-electricity-licensing-regulations-1991",
+   "type": "instrument",
+   "label": "Electricity (Licensing) Regulations 1991",
+   "jurisdiction": "WA",
+   "register_records": [
+    "wa-occupational-licensing"
+   ],
+   "matched": "register"
+  },
+  {
+   "id": "req-act-builder-licence",
+   "type": "requirement",
+   "label": "Hold a builder's licence",
+   "jurisdiction": "ACT",
+   "register_records": [
+    "act-builder-licence"
+   ],
+   "kind": "licence"
+  },
+  {
+   "id": "req-act-building-certifier-registration",
+   "type": "requirement",
+   "label": "Hold a building surveyor licence",
+   "jurisdiction": "ACT",
+   "register_records": [
+    "act-building-certifier-registration"
+   ],
+   "kind": "licence"
+  },
+  {
+   "id": "req-act-building-code-class-2-9",
+   "type": "requirement",
+   "label": "Build apartments and commercial buildings to the building code (NCC Volume One)",
+   "jurisdiction": "ACT",
+   "register_records": [
+    "act-building-code-class-2-9"
+   ],
+   "kind": "standard"
+  },
+  {
+   "id": "req-act-building-code-housing",
+   "type": "requirement",
+   "label": "Build houses to the building code (NCC Volume Two and the Housing Provisions)",
+   "jurisdiction": "ACT",
+   "register_records": [
+    "act-building-code-housing"
+   ],
+   "kind": "standard"
+  },
+  {
+   "id": "req-act-plumbing-code",
+   "type": "requirement",
+   "label": "Do plumbing and drainage work to the plumbing code (NCC Volume Three)",
+   "jurisdiction": "ACT",
+   "register_records": [
+    "act-plumbing-code"
+   ],
+   "kind": "standard"
+  },
+  {
+   "id": "law-act-professional-engineers-act-2023",
+   "type": "principal-law",
+   "label": "Professional Engineers Act 2023",
+   "jurisdiction": "ACT",
+   "register_id": "2023-8",
+   "url": "https://www.legislation.act.gov.au/DownloadFile/a/2023-8/current/PDF/2023-8.PDF",
+   "register_records": [
+    "act-professional-engineer-registration"
+   ]
+  },
+  {
+   "id": "req-act-professional-engineer-registration",
+   "type": "requirement",
+   "label": "Be a registered professional engineer",
+   "jurisdiction": "ACT",
+   "register_records": [
+    "act-professional-engineer-registration"
+   ],
+   "kind": "registration"
+  },
+  {
+   "id": "law-cth-building-energy-efficiency-disclosure-act-2010",
+   "type": "principal-law",
+   "label": "Building Energy Efficiency Disclosure Act 2010",
+   "jurisdiction": "CTH",
+   "register_id": "C2010A00067",
+   "url": "https://www.legislation.gov.au/C2010A00067/latest/text",
+   "register_records": [
+    "cth-building-energy-efficiency-disclosure"
+   ]
+  },
+  {
+   "id": "law-cth-building-energy-efficiency-disclosure-disclosure-affected-buildings-determinatio",
+   "type": "instrument",
+   "label": "Building Energy Efficiency Disclosure (Disclosure Affected Buildings) Determination 2016",
+   "jurisdiction": "CTH",
+   "register_id": "F2016L01148",
+   "url": "https://www.legislation.gov.au/F2016L01148/latest/text",
+   "register_records": [
+    "cth-building-energy-efficiency-disclosure"
+   ],
+   "matched": "text"
+  },
+  {
+   "id": "req-cth-building-energy-efficiency-disclosure",
+   "type": "requirement",
+   "label": "Disclose energy efficiency when selling or leasing large office space",
+   "jurisdiction": "CTH",
+   "register_records": [
+    "cth-building-energy-efficiency-disclosure"
+   ],
+   "kind": "reporting"
+  },
+  {
+   "id": "law-cth-disability-access-to-premises-buildings-standards-2010",
+   "type": "instrument",
+   "label": "Disability (Access to Premises — Buildings) Standards 2010",
+   "jurisdiction": "CTH",
+   "register_id": "F2010L00668",
+   "url": "https://www.legislation.gov.au/F2010L00668/latest/text",
+   "register_records": [
+    "cth-disability-standards-premises"
+   ],
+   "matched": "register"
+  },
+  {
+   "id": "req-cth-disability-standards-premises",
+   "type": "requirement",
+   "label": "Meet the Premises Standards for public transport buildings",
+   "jurisdiction": "CTH",
+   "register_records": [
+    "cth-disability-standards-premises"
+   ],
+   "kind": "standard"
+  },
+  {
+   "id": "req-nsw-annual-fire-safety-statement",
+   "type": "requirement",
+   "label": "Give the council an annual fire safety statement",
+   "jurisdiction": "NSW",
+   "register_records": [
+    "nsw-annual-fire-safety-statement"
+   ],
+   "kind": "reporting"
+  },
+  {
+   "id": "req-nsw-builder-licence",
+   "type": "requirement",
+   "label": "Hold a builder's licence",
+   "jurisdiction": "NSW",
+   "register_records": [
+    "nsw-builder-licence"
+   ],
+   "kind": "licence"
+  },
+  {
+   "id": "law-nsw-building-and-development-certifiers-act-2018",
+   "type": "principal-law",
+   "label": "Building and Development Certifiers Act 2018",
+   "jurisdiction": "NSW",
+   "register_id": "act-2018-063",
+   "url": "https://legislation.nsw.gov.au/view/whole/html/inforce/2024-10-23/act-2018-063",
+   "register_records": [
+    "nsw-building-certifier-registration"
+   ]
+  },
+  {
+   "id": "req-nsw-building-certifier-registration",
+   "type": "requirement",
+   "label": "Be registered to carry out certification work",
+   "jurisdiction": "NSW",
+   "register_records": [
+    "nsw-building-certifier-registration"
+   ],
+   "kind": "registration"
+  },
+  {
+   "id": "law-nsw-environmental-planning-and-assessment-regulation-2021",
+   "type": "instrument",
+   "label": "Environmental Planning and Assessment Regulation 2021",
+   "jurisdiction": "NSW",
+   "register_id": "sl-2021-0759",
+   "url": "https://legislation.nsw.gov.au/view/whole/html/inforce/2025-02-13/sl-2021-0759",
+   "register_records": [
+    "nsw-building-code-class-2-9",
+    "nsw-building-code-housing"
+   ],
+   "matched": "text"
+  },
+  {
+   "id": "req-nsw-building-code-class-2-9",
+   "type": "requirement",
+   "label": "Build apartments and commercial buildings to the building code (NCC Volume One)",
+   "jurisdiction": "NSW",
+   "register_records": [
+    "nsw-building-code-class-2-9"
+   ],
+   "kind": "standard"
+  },
+  {
+   "id": "req-nsw-building-code-housing",
+   "type": "requirement",
+   "label": "Build houses to the building code (NCC Volume Two and the Housing Provisions)",
+   "jurisdiction": "NSW",
+   "register_records": [
+    "nsw-building-code-housing"
+   ],
+   "kind": "standard"
+  },
+  {
+   "id": "law-nsw-plumbing-and-drainage-act-2011",
+   "type": "principal-law",
+   "label": "Plumbing and Drainage Act 2011",
+   "jurisdiction": "NSW",
+   "register_id": "act-2011-059",
+   "url": "https://legislation.nsw.gov.au/view/whole/html/inforce/2024-08-20/act-2011-059",
+   "register_records": [
+    "nsw-plumbing-code"
+   ]
+  },
+  {
+   "id": "req-nsw-plumbing-code",
+   "type": "requirement",
+   "label": "Do plumbing and drainage work to the plumbing code (NCC Volume Three)",
+   "jurisdiction": "NSW",
+   "register_records": [
+    "nsw-plumbing-code"
+   ],
+   "kind": "standard"
+  },
+  {
+   "id": "req-nsw-professional-engineer-registration",
+   "type": "requirement",
+   "label": "Be a registered professional engineer",
+   "jurisdiction": "NSW",
+   "register_records": [
+    "nsw-professional-engineer-registration"
+   ],
+   "kind": "registration"
+  },
+  {
+   "id": "req-nt-builder-licence",
+   "type": "requirement",
+   "label": "Hold a builder's licence",
+   "jurisdiction": "NT",
+   "register_records": [
+    "nt-builder-licence"
+   ],
+   "kind": "licence"
+  },
+  {
+   "id": "req-nt-building-code-class-2-9",
+   "type": "requirement",
+   "label": "Build apartments and commercial buildings to the building code (NCC Volume One)",
+   "jurisdiction": "NT",
+   "register_records": [
+    "nt-building-code-class-2-9"
+   ],
+   "kind": "standard"
+  },
+  {
+   "id": "req-nt-building-code-housing",
+   "type": "requirement",
+   "label": "Build houses to the building code (NCC Volume Two and the Housing Provisions)",
+   "jurisdiction": "NT",
+   "register_records": [
+    "nt-building-code-housing"
+   ],
+   "kind": "standard"
+  },
+  {
+   "id": "req-nt-plumbing-code",
+   "type": "requirement",
+   "label": "Do plumbing and drainage work to the plumbing code (NCC Volume Three)",
+   "jurisdiction": "NT",
+   "register_records": [
+    "nt-plumbing-code"
+   ],
+   "kind": "standard"
+  },
+  {
+   "id": "law-qld-building-fire-safety-regulation-2008",
+   "type": "instrument",
+   "label": "Building Fire Safety Regulation 2008",
+   "jurisdiction": "QLD",
+   "register_id": "sl-2008-0160",
+   "url": "https://www.legislation.qld.gov.au/view/whole/html/inforce/current/sl-2008-0160",
+   "register_records": [
+    "qld-annual-fire-safety-statement"
+   ]
+  },
+  {
+   "id": "req-qld-annual-fire-safety-statement",
+   "type": "requirement",
+   "label": "Prepare occupier statements on fire safety installations",
+   "jurisdiction": "QLD",
+   "register_records": [
+    "qld-annual-fire-safety-statement"
+   ],
+   "kind": "reporting"
+  },
+  {
+   "id": "req-qld-builder-licence",
+   "type": "requirement",
+   "label": "Hold a builder's licence",
+   "jurisdiction": "QLD",
+   "register_records": [
+    "qld-builder-licence"
+   ],
+   "kind": "licence"
+  },
+  {
+   "id": "req-qld-building-certifier-registration",
+   "type": "requirement",
+   "label": "Hold a building certifier licence",
+   "jurisdiction": "QLD",
+   "register_records": [
+    "qld-building-certifier-registration"
+   ],
+   "kind": "licence"
+  },
+  {
+   "id": "req-qld-building-code-class-2-9",
+   "type": "requirement",
+   "label": "Build apartments and commercial buildings to the building code (NCC Volume One)",
+   "jurisdiction": "QLD",
+   "register_records": [
+    "qld-building-code-class-2-9"
+   ],
+   "kind": "standard"
+  },
+  {
+   "id": "req-qld-building-code-housing",
+   "type": "requirement",
+   "label": "Build houses to the building code (NCC Volume Two and the Housing Provisions)",
+   "jurisdiction": "QLD",
+   "register_records": [
+    "qld-building-code-housing"
+   ],
+   "kind": "standard"
+  },
+  {
+   "id": "law-qld-plumbing-and-drainage-act-2018",
+   "type": "principal-law",
+   "label": "Plumbing and Drainage Act 2018",
+   "jurisdiction": "QLD",
+   "register_id": "act-2018-017",
+   "url": "https://www.legislation.qld.gov.au/view/whole/html/inforce/current/act-2018-017",
+   "register_records": [
+    "qld-plumbing-code"
+   ]
+  },
+  {
+   "id": "req-qld-plumbing-code",
+   "type": "requirement",
+   "label": "Do plumbing and drainage work to the plumbing code (NCC Volume Three)",
+   "jurisdiction": "QLD",
+   "register_records": [
+    "qld-plumbing-code"
+   ],
+   "kind": "standard"
+  },
+  {
+   "id": "law-qld-professional-engineers-act-2002",
+   "type": "principal-law",
+   "label": "Professional Engineers Act 2002",
+   "jurisdiction": "QLD",
+   "register_id": "act-2002-054",
+   "url": "https://www.legislation.qld.gov.au/view/whole/html/inforce/current/act-2002-054",
+   "register_records": [
+    "qld-professional-engineer-registration"
+   ]
+  },
+  {
+   "id": "req-qld-professional-engineer-registration",
+   "type": "requirement",
+   "label": "Be a registered professional engineer",
+   "jurisdiction": "QLD",
+   "register_records": [
+    "qld-professional-engineer-registration"
+   ],
+   "kind": "registration"
+  },
+  {
+   "id": "req-sa-annual-fire-safety-statement",
+   "type": "requirement",
+   "label": "Maintain and test essential safety provisions each year",
+   "jurisdiction": "SA",
+   "register_records": [
+    "sa-annual-fire-safety-statement"
+   ],
+   "kind": "standard"
+  },
+  {
+   "id": "law-sa-building-work-contractors-act-1995",
+   "type": "principal-law",
+   "label": "Building Work Contractors Act 1995",
+   "jurisdiction": "SA",
+   "register_id": "1995.87",
+   "url": "https://www.legislation.sa.gov.au/__legislation/lz/c/a/building%20work%20contractors%20act%201995/current/1995.87.un.rtf",
+   "register_records": [
+    "sa-builder-licence"
+   ]
+  },
+  {
+   "id": "req-sa-builder-licence",
+   "type": "requirement",
+   "label": "Hold a builder's licence",
+   "jurisdiction": "SA",
+   "register_records": [
+    "sa-builder-licence"
+   ],
+   "kind": "licence"
+  },
+  {
+   "id": "req-sa-building-code-class-2-9",
+   "type": "requirement",
+   "label": "Build apartments and commercial buildings to the building code (NCC Volume One)",
+   "jurisdiction": "SA",
+   "register_records": [
+    "sa-building-code-class-2-9"
+   ],
+   "kind": "standard"
+  },
+  {
+   "id": "req-sa-building-code-housing",
+   "type": "requirement",
+   "label": "Build houses to the building code (NCC Volume Two and the Housing Provisions)",
+   "jurisdiction": "SA",
+   "register_records": [
+    "sa-building-code-housing"
+   ],
+   "kind": "standard"
+  },
+  {
+   "id": "req-tas-annual-fire-safety-statement",
+   "type": "requirement",
+   "label": "Maintain essential building services",
+   "jurisdiction": "TAS",
+   "register_records": [
+    "tas-annual-fire-safety-statement"
+   ],
+   "kind": "standard"
+  },
+  {
+   "id": "req-tas-builder-licence",
+   "type": "requirement",
+   "label": "Hold a builder's licence",
+   "jurisdiction": "TAS",
+   "register_records": [
+    "tas-builder-licence"
+   ],
+   "kind": "licence"
+  },
+  {
+   "id": "law-tas-occupational-licensing-building-services-work-regulations-2016",
+   "type": "instrument",
+   "label": "Occupational Licensing (Building Services Work) Regulations 2016",
+   "jurisdiction": "TAS",
+   "register_id": "sr-2016-112",
+   "url": "https://www.legislation.tas.gov.au/view/whole/html/inforce/current/sr-2016-112",
+   "register_records": [
+    "tas-building-certifier-registration",
+    "tas-professional-engineer-registration"
+   ],
+   "matched": "text"
+  },
+  {
+   "id": "req-tas-building-certifier-registration",
+   "type": "requirement",
+   "label": "Hold a building services licence (certification)",
+   "jurisdiction": "TAS",
+   "register_records": [
+    "tas-building-certifier-registration"
+   ],
+   "kind": "licence"
+  },
+  {
+   "id": "req-tas-building-code-class-2-9",
+   "type": "requirement",
+   "label": "Build apartments and commercial buildings to the building code (NCC Volume One)",
+   "jurisdiction": "TAS",
+   "register_records": [
+    "tas-building-code-class-2-9"
+   ],
+   "kind": "standard"
+  },
+  {
+   "id": "req-tas-building-code-housing",
+   "type": "requirement",
+   "label": "Build houses to the building code (NCC Volume Two and the Housing Provisions)",
+   "jurisdiction": "TAS",
+   "register_records": [
+    "tas-building-code-housing"
+   ],
+   "kind": "standard"
+  },
+  {
+   "id": "req-tas-plumbing-code",
+   "type": "requirement",
+   "label": "Do plumbing and drainage work to the plumbing code (NCC Volume Three)",
+   "jurisdiction": "TAS",
+   "register_records": [
+    "tas-plumbing-code"
+   ],
+   "kind": "standard"
+  },
+  {
+   "id": "req-tas-professional-engineer-registration",
+   "type": "requirement",
+   "label": "Hold a building services licence (engineering design)",
+   "jurisdiction": "TAS",
+   "register_records": [
+    "tas-professional-engineer-registration"
+   ],
+   "kind": "licence"
+  },
+  {
+   "id": "req-vic-builder-licence",
+   "type": "requirement",
+   "label": "Register as a domestic builder",
+   "jurisdiction": "VIC",
+   "register_records": [
+    "vic-builder-licence"
+   ],
+   "kind": "licence"
+  },
+  {
+   "id": "req-vic-building-certifier-registration",
+   "type": "requirement",
+   "label": "Register as a building surveyor",
+   "jurisdiction": "VIC",
+   "register_records": [
+    "vic-building-certifier-registration"
+   ],
+   "kind": "registration"
+  },
+  {
+   "id": "req-wa-builder-licence",
+   "type": "requirement",
+   "label": "Register as a building contractor",
+   "jurisdiction": "WA",
+   "register_records": [
+    "wa-builder-licence"
+   ],
+   "kind": "licence"
+  },
+  {
+   "id": "req-wa-building-code-class-2-9",
+   "type": "requirement",
+   "label": "Build apartments and commercial buildings to the building code (NCC Volume One)",
+   "jurisdiction": "WA",
+   "register_records": [
+    "wa-building-code-class-2-9"
+   ],
+   "kind": "standard"
+  },
+  {
+   "id": "req-wa-building-code-housing",
+   "type": "requirement",
+   "label": "Build houses to the building code (NCC Volume Two and the Housing Provisions)",
+   "jurisdiction": "WA",
+   "register_records": [
+    "wa-building-code-housing"
+   ],
+   "kind": "standard"
+  },
+  {
+   "id": "law-wa-plumbers-licensing-and-plumbing-standards-regulations-2000",
+   "type": "instrument",
+   "label": "Plumbers Licensing and Plumbing Standards Regulations 2000",
+   "jurisdiction": "WA",
+   "register_id": "law_s1820",
+   "url": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/RedirectURL?OpenAgent&query=mrdoc_49686.docx",
+   "register_records": [
+    "wa-plumbing-code"
+   ]
+  },
+  {
+   "id": "req-wa-plumbing-code",
+   "type": "requirement",
+   "label": "Do plumbing and drainage work to the plumbing code (NCC Volume Three)",
+   "jurisdiction": "WA",
+   "register_records": [
+    "wa-plumbing-code"
+   ],
+   "kind": "standard"
+  },
+  {
+   "id": "law-act-building-general-regulation-2008",
+   "type": "instrument",
+   "label": "Building (General) Regulation 2008",
+   "jurisdiction": "ACT",
+   "register_id": "SL2008-3",
+   "url": "https://www.legislation.act.gov.au/sl/2008-3/",
+   "matched": "title"
+  },
+  {
+   "id": "law-act-water-and-sewerage-regulation-2001",
+   "type": "instrument",
+   "label": "Water and Sewerage Regulation 2001",
+   "jurisdiction": "ACT",
+   "register_id": "SL2001-2",
+   "url": "https://www.legislation.act.gov.au/sl/2001-2/",
+   "matched": "title"
+  },
+  {
+   "id": "law-act-construction-occupations-licensing-regulation-2004",
+   "type": "instrument",
+   "label": "Construction Occupations (Licensing) Regulation 2004",
+   "jurisdiction": "ACT",
+   "register_id": "SL2004-36",
+   "url": "https://www.legislation.act.gov.au/sl/2004-36/",
+   "matched": "title"
+  },
+  {
+   "id": "law-act-professional-engineers-regulation-2024",
+   "type": "instrument",
+   "label": "Professional Engineers Regulation 2024",
+   "jurisdiction": "ACT",
+   "register_id": "SL2024-3",
+   "url": "https://www.legislation.act.gov.au/sl/2024-3/",
+   "matched": "title"
+  },
+  {
+   "id": "law-nsw-environmental-planning-and-assessment-savings-transitional-and-other-provisions-",
+   "type": "instrument",
+   "label": "Environmental Planning and Assessment (Savings, Transitional and Other Provisions) Regulation 2017",
+   "jurisdiction": "NSW",
+   "register_id": "sl-2018-0067",
+   "url": "https://legislation.nsw.gov.au/view/whole/html/inforce/2024-10-23/sl-2018-0067",
+   "matched": "text"
+  },
+  {
+   "id": "law-nsw-home-building-regulation-2014",
+   "type": "instrument",
+   "label": "Home Building Regulation 2014",
+   "jurisdiction": "NSW",
+   "register_id": "sl-2014-0811",
+   "url": "https://legislation.nsw.gov.au/view/whole/html/inforce/2024-09-01/sl-2014-0811",
+   "matched": "text"
+  },
+  {
+   "id": "law-nsw-building-and-development-certifiers-regulation-2020",
+   "type": "instrument",
+   "label": "Building and Development Certifiers Regulation 2020",
+   "jurisdiction": "NSW",
+   "register_id": "sl-2020-0078",
+   "url": "https://legislation.nsw.gov.au/view/whole/html/inforce/2024-06-21/sl-2020-0078",
+   "matched": "text"
+  },
+  {
+   "id": "law-nsw-plumbing-and-drainage-regulation-2017",
+   "type": "instrument",
+   "label": "Plumbing and Drainage Regulation 2017",
+   "jurisdiction": "NSW",
+   "register_id": "sl-2017-0482",
+   "url": "https://legislation.nsw.gov.au/view/whole/html/inforce/2023-05-01/sl-2017-0482",
+   "matched": "text"
+  },
+  {
+   "id": "law-nt-building-rbi-and-fidelity-fund-schemes-regulations-2012",
+   "type": "instrument",
+   "label": "Building (Rbi and Fidelity Fund Schemes) Regulations 2012",
+   "jurisdiction": "NT",
+   "register_id": "BUILDING-RBI-AND-FIDELITY-FUND-SCHEMES-REGULATIONS-2012",
+   "url": "https://legislation.nt.gov.au/en/Legislation/BUILDING-RBI-AND-FIDELITY-FUND-SCHEMES-REGULATIONS-2012",
+   "matched": "title"
+  },
+  {
+   "id": "law-nt-building-resolution-of-residential-building-work-disputes-regulations-2012",
+   "type": "instrument",
+   "label": "Building (Resolution of Residential Building Work Disputes) Regulations 2012",
+   "jurisdiction": "NT",
+   "register_id": "BUILDING-RESOLUTION-OF-RESIDENTIAL-BUILDING-WORK-DISPUTES-REGULATIONS-2012",
+   "url": "https://legislation.nt.gov.au/en/Legislation/BUILDING-RESOLUTION-OF-RESIDENTIAL-BUILDING-WORK-DISPUTES-REGULATIONS-2012",
+   "matched": "title"
+  },
+  {
+   "id": "law-nt-electrical-safety-regulations-2024",
+   "type": "instrument",
+   "label": "Electrical Safety Regulations 2024",
+   "jurisdiction": "NT",
+   "register_id": "ELECTRICAL-SAFETY-REGULATIONS-2024",
+   "url": "https://legislation.nt.gov.au/en/Legislation/ELECTRICAL-SAFETY-REGULATIONS-2024",
+   "matched": "title"
+  },
+  {
+   "id": "law-qld-queensland-building-and-construction-commission-regulation-2018",
+   "type": "instrument",
+   "label": "Queensland Building and Construction Commission Regulation 2018",
+   "jurisdiction": "QLD",
+   "register_id": "sl-2018-0138",
+   "url": "https://legislation.qld.gov.au/view/whole/html/inforce/2025-03-07/sl-2018-0138",
+   "matched": "text"
+  },
+  {
+   "id": "law-sa-planning-development-and-infrastructure-accredited-professionals-regulations-201",
+   "type": "instrument",
+   "label": "Planning, Development and Infrastructure (Accredited Professionals) Regulations 2019",
+   "jurisdiction": "SA",
+   "register_id": "2019.11.un.rtf",
+   "url": "https://www.legislation.sa.gov.au/__legislation/lz/c/r/planning%20development%20and%20infrastructure%20(accredited%20professionals)%20regulations%202019/current/2019.11.un.rtf",
+   "matched": "text"
+  },
+  {
+   "id": "law-sa-planning-development-and-infrastructure-fees-charges-and-contributions-regulatio",
+   "type": "instrument",
+   "label": "Planning, Development and Infrastructure (Fees, Charges and Contributions) Regulations 2019",
+   "jurisdiction": "SA",
+   "register_id": "2019.12.un.rtf",
+   "url": "https://www.legislation.sa.gov.au/__legislation/lz/c/r/planning%20development%20and%20infrastructure%20(fees%20charges%20and%20contributions)%20regulations%202019/current/2019.12.un.rtf",
+   "matched": "text"
+  },
+  {
+   "id": "law-sa-planning-development-and-infrastructure-planning-agreements-regulations-2020",
+   "type": "instrument",
+   "label": "Planning, Development and Infrastructure (Planning Agreements) Regulations 2020",
+   "jurisdiction": "SA",
+   "register_id": "2020.5.un.rtf",
+   "url": "https://www.legislation.sa.gov.au/__legislation/lz/c/r/planning%20development%20and%20infrastructure%20(planning%20agreements)%20regulations%202020/current/2020.5.un.rtf",
+   "matched": "text"
+  },
+  {
+   "id": "law-sa-planning-development-and-infrastructure-swimming-pool-safety-regulations-2019",
+   "type": "instrument",
+   "label": "Planning, Development and Infrastructure (Swimming Pool Safety) Regulations 2019",
+   "jurisdiction": "SA",
+   "register_id": "2019.175.un.rtf",
+   "url": "https://www.legislation.sa.gov.au/__legislation/lz/c/r/planning%20development%20and%20infrastructure%20(swimming%20pool%20safety)%20regulations%202019/current/2019.175.un.rtf",
+   "matched": "text"
+  },
+  {
+   "id": "law-sa-planning-development-and-infrastructure-transitional-provisions-regulations-2017",
+   "type": "instrument",
+   "label": "Planning, Development and Infrastructure (Transitional Provisions) Regulations 2017",
+   "jurisdiction": "SA",
+   "register_id": "2017.25.un.rtf",
+   "url": "https://www.legislation.sa.gov.au/__legislation/lz/c/r/planning%20development%20and%20infrastructure%20(transitional%20provisions)%20regulations%202017/current/2017.25.un.rtf",
+   "matched": "text"
+  },
+  {
+   "id": "law-sa-plumbers-gas-fitters-and-electricians-regulations-2010",
+   "type": "instrument",
+   "label": "Plumbers, Gas Fitters and Electricians Regulations 2010",
+   "jurisdiction": "SA",
+   "register_id": "2010.187.un.rtf",
+   "url": "https://www.legislation.sa.gov.au/__legislation/lz/c/r/plumbers%20gas%20fitters%20and%20electricians%20regulations%202010/current/2010.187.un.rtf",
+   "matched": "text"
+  },
+  {
+   "id": "law-sa-building-work-contractors-regulations-2011",
+   "type": "instrument",
+   "label": "Building Work Contractors Regulations 2011",
+   "jurisdiction": "SA",
+   "register_id": "2011.197.un.rtf",
+   "url": "https://www.legislation.sa.gov.au/__legislation/lz/c/r/building%20work%20contractors%20regulations%202011/current/2011.197.un.rtf",
+   "matched": "text"
+  },
+  {
+   "id": "law-tas-building-regulations-2016",
+   "type": "instrument",
+   "label": "Building Regulations 2016",
+   "jurisdiction": "TAS",
+   "register_id": "sr-2016-110",
+   "url": "https://www.legislation.tas.gov.au/view/whole/html/inforce/current/sr-2016-110",
+   "matched": "text"
+  },
+  {
+   "id": "law-tas-occupational-licensing-electrical-work-regulations-2018",
+   "type": "instrument",
+   "label": "Occupational Licensing (Electrical Work) Regulations 2018",
+   "jurisdiction": "TAS",
+   "register_id": "sr-2018-089",
+   "url": "https://www.legislation.tas.gov.au/view/whole/html/inforce/current/sr-2018-089",
+   "matched": "text"
+  },
+  {
+   "id": "law-tas-occupational-licensing-gas-fitting-work-regulations-2021",
+   "type": "instrument",
+   "label": "Occupational Licensing (Gas-fitting Work) Regulations 2021",
+   "jurisdiction": "TAS",
+   "register_id": "sr-2021-113",
+   "url": "https://www.legislation.tas.gov.au/view/whole/html/inforce/current/sr-2021-113",
+   "matched": "text"
+  },
+  {
+   "id": "law-tas-occupational-licensing-plumbing-work-regulations-2021",
+   "type": "instrument",
+   "label": "Occupational Licensing (Plumbing Work) Regulations 2021",
+   "jurisdiction": "TAS",
+   "register_id": "sr-2021-114",
+   "url": "https://www.legislation.tas.gov.au/view/whole/html/inforce/current/sr-2021-114",
+   "matched": "text"
+  },
+  {
+   "id": "law-vic-professional-engineers-registration-fees-regulations-2021",
+   "type": "instrument",
+   "label": "Professional Engineers Registration (Fees) Regulations 2021",
+   "jurisdiction": "VIC",
+   "register_id": "professional-engineers-registration-general-exemption-and-assessment-0",
+   "url": "https://www.legislation.vic.gov.au/in-force/statutory-rules/professional-engineers-registration-general-exemption-and-assessment-0",
+   "matched": "title"
+  },
+  {
+   "id": "law-vic-professional-engineers-registration-general-exemption-and-assessment-scheme-fees",
+   "type": "instrument",
+   "label": "Professional Engineers Registration (General, Exemption and Assessment Scheme Fees) Regulations 2021",
+   "jurisdiction": "VIC",
+   "register_id": "professional-engineers-registration-general-exemption-and-assessment",
+   "url": "https://www.legislation.vic.gov.au/in-force/statutory-rules/professional-engineers-registration-general-exemption-and-assessment",
+   "matched": "title"
+  },
+  {
+   "id": "law-vic-building-developer-bonds-regulations-2026",
+   "type": "instrument",
+   "label": "Building (Developer Bonds) Regulations 2026",
+   "jurisdiction": "VIC",
+   "register_id": "building-developer-bonds-regulations-2026",
+   "url": "https://www.legislation.vic.gov.au/in-force/statutory-rules/building-developer-bonds-regulations-2026",
+   "matched": "title"
+  },
+  {
+   "id": "law-vic-building-statutory-insurance-scheme-regulations-2026",
+   "type": "instrument",
+   "label": "Building (Statutory Insurance Scheme) Regulations 2026",
+   "jurisdiction": "VIC",
+   "register_id": "building-statutory-insurance-scheme-regulations-2026",
+   "url": "https://www.legislation.vic.gov.au/in-force/statutory-rules/building-statutory-insurance-scheme-regulations-2026",
+   "matched": "title"
+  },
+  {
+   "id": "law-vic-electricity-safety-bushfire-mitigation-duties-regulations-2017",
+   "type": "instrument",
+   "label": "Electricity Safety (Bushfire Mitigation Duties) Regulations 2017",
+   "jurisdiction": "VIC",
+   "register_id": "electricity-safety-bushfire-mitigation-duties-regulations-2017",
+   "url": "https://www.legislation.vic.gov.au/in-force/statutory-rules/electricity-safety-bushfire-mitigation-duties-regulations-2017",
+   "matched": "title"
+  },
+  {
+   "id": "law-vic-electricity-safety-bushfire-mitigation-regulations-2023",
+   "type": "instrument",
+   "label": "Electricity Safety (Bushfire Mitigation) Regulations 2023",
+   "jurisdiction": "VIC",
+   "register_id": "electricity-safety-bushfire-mitigation-regulations-2023",
+   "url": "https://www.legislation.vic.gov.au/in-force/statutory-rules/electricity-safety-bushfire-mitigation-regulations-2023",
+   "matched": "title"
+  },
+  {
+   "id": "law-vic-electricity-safety-cathodic-protection-regulations-2019",
+   "type": "instrument",
+   "label": "Electricity Safety (Cathodic Protection) Regulations 2019",
+   "jurisdiction": "VIC",
+   "register_id": "electricity-safety-cathodic-protection-regulations-2019",
+   "url": "https://www.legislation.vic.gov.au/in-force/statutory-rules/electricity-safety-cathodic-protection-regulations-2019",
+   "matched": "title"
+  },
+  {
+   "id": "law-vic-electricity-safety-electric-line-clearance-regulations-2026",
+   "type": "instrument",
+   "label": "Electricity Safety (Electric Line Clearance) Regulations 2026",
+   "jurisdiction": "VIC",
+   "register_id": "electricity-safety-electric-line-clearance-regulations-2026",
+   "url": "https://www.legislation.vic.gov.au/in-force/statutory-rules/electricity-safety-electric-line-clearance-regulations-2026",
+   "matched": "title"
+  },
+  {
+   "id": "law-vic-electricity-safety-equipment-safety-scheme-regulations-2019",
+   "type": "instrument",
+   "label": "Electricity Safety (Equipment Safety Scheme) Regulations 2019",
+   "jurisdiction": "VIC",
+   "register_id": "electricity-safety-equipment-safety-scheme-regulations-2019",
+   "url": "https://www.legislation.vic.gov.au/in-force/statutory-rules/electricity-safety-equipment-safety-scheme-regulations-2019",
+   "matched": "title"
+  },
+  {
+   "id": "law-vic-electricity-safety-general-regulations-2019",
+   "type": "instrument",
+   "label": "Electricity Safety (General) Regulations 2019",
+   "jurisdiction": "VIC",
+   "register_id": "electricity-safety-general-regulations-2019",
+   "url": "https://www.legislation.vic.gov.au/in-force/statutory-rules/electricity-safety-general-regulations-2019",
+   "matched": "title"
+  },
+  {
+   "id": "law-vic-electricity-safety-management-regulations-2019",
+   "type": "instrument",
+   "label": "Electricity Safety (Management) Regulations 2019",
+   "jurisdiction": "VIC",
+   "register_id": "electricity-safety-management-regulations-2019",
+   "url": "https://www.legislation.vic.gov.au/in-force/statutory-rules/electricity-safety-management-regulations-2019",
+   "matched": "title"
+  },
+  {
+   "id": "law-vic-electricity-safety-network-resilience-plan-regulations-2026",
+   "type": "instrument",
+   "label": "Electricity Safety (Network Resilience Plan) Regulations 2026",
+   "jurisdiction": "VIC",
+   "register_id": "electricity-safety-network-resilience-plan-regulations-2026",
+   "url": "https://www.legislation.vic.gov.au/in-force/statutory-rules/electricity-safety-network-resilience-plan-regulations-2026",
+   "matched": "title"
+  },
+  {
+   "id": "law-vic-electricity-safety-registration-and-licensing-regulations-2020",
+   "type": "instrument",
+   "label": "Electricity Safety (Registration and Licensing) Regulations 2020",
+   "jurisdiction": "VIC",
+   "register_id": "electricity-safety-registration-and-licensing-regulations-2020",
+   "url": "https://www.legislation.vic.gov.au/in-force/statutory-rules/electricity-safety-registration-and-licensing-regulations-2020",
+   "matched": "title"
+  },
+  {
+   "id": "law-wa-building-services-registration-regulations-2011",
+   "type": "instrument",
+   "label": "Building Services (Registration) Regulations 2011",
+   "jurisdiction": "WA",
+   "register_id": "mrdoc_48050.docx",
+   "url": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/RedirectURL?OpenAgent&query=mrdoc_48050.docx",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-building-energy-efficiency-disclosure-regulations-2010",
+   "type": "instrument",
+   "label": "Building Energy Efficiency Disclosure Regulations 2010",
+   "jurisdiction": "CTH",
+   "register_id": "F2010L01955",
+   "url": "https://www.legislation.gov.au/F2010L01955/latest/text",
+   "matched": "text"
+  }
+ ],
+ "links": [
+  {
+   "source": "regime-building-licensing-and-approvals",
+   "target": "law-act-building-act-2004",
+   "relation": "principal-law",
+   "jurisdiction": "ACT",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Register item act-ncc-2022-2024"
+   }
+  },
+  {
+   "source": "regime-building-licensing-and-approvals",
+   "target": "law-act-water-and-sewerage-act-2000",
+   "relation": "principal-law",
+   "jurisdiction": "ACT",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Register item act-ncc-2022-2024"
+   }
+  },
+  {
+   "source": "regime-building-licensing-and-approvals",
+   "target": "law-act-national-construction-code-2022",
+   "relation": "covers",
+   "jurisdiction": "ACT",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Register item act-ncc-2022-2024"
+   }
+  },
+  {
+   "source": "regime-building-licensing-and-approvals",
+   "target": "law-act-national-construction-code-2025",
+   "relation": "covers",
+   "jurisdiction": "ACT",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Register item act-ncc-2025-2026"
+   }
+  },
+  {
+   "source": "regime-building-licensing-and-approvals",
+   "target": "law-act-construction-occupations-licensing-act-2004",
+   "relation": "principal-law",
+   "jurisdiction": "ACT",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Register item act-occupational-licensing"
+   }
+  },
+  {
+   "source": "regime-building-licensing-and-approvals",
+   "target": "law-nsw-design-and-building-practitioners-act-2020",
+   "relation": "principal-law",
+   "jurisdiction": "NSW",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Register item nsw-design-building-practitioners-2021"
+   }
+  },
+  {
+   "source": "law-nsw-design-and-building-practitioners-act-2020",
+   "target": "law-nsw-design-and-building-practitioners-regulation-2021",
+   "relation": "cited-with",
+   "jurisdiction": "NSW",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Register item nsw-design-building-practitioners-2021 lists both"
+   }
+  },
+  {
+   "source": "regime-building-licensing-and-approvals",
+   "target": "law-nsw-environmental-planning-and-assessment-act-1979",
+   "relation": "principal-law",
+   "jurisdiction": "NSW",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Register item nsw-ncc-2022-2023"
+   }
+  },
+  {
+   "source": "law-nsw-environmental-planning-and-assessment-act-1979",
+   "target": "law-nsw-national-construction-code-2022",
+   "relation": "cited-with",
+   "jurisdiction": "NSW",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Register item nsw-ncc-2022-2023 lists both"
+   }
+  },
+  {
+   "source": "law-nsw-environmental-planning-and-assessment-act-1979",
+   "target": "law-nsw-environmental-planning-and-assessment-development-certification-and-fire-safety-",
+   "relation": "made-under",
+   "jurisdiction": "NSW",
+   "basis": {
+    "source": "Environmental Planning and Assessment (Development Certification and Fire Safety) Regulation 2021 (NSW)",
+    "url": "https://legislation.nsw.gov.au/view/html/inforce/current/sl-2021-0689",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "the Act means the Environmental Planning and Assessment Act 1979"
+   }
+  },
+  {
+   "source": "law-nsw-environmental-planning-and-assessment-act-1979",
+   "target": "law-nsw-state-environmental-planning-policy-sustainable-buildings-2022-nsw-basix",
+   "relation": "made-under",
+   "jurisdiction": "NSW",
+   "basis": {
+    "source": "State Environmental Planning Policy (Sustainable Buildings) 2022 (NSW) (BASIX) (NSW)",
+    "url": "https://legislation.nsw.gov.au/view/html/inforce/current/epi-2022-0521",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "the Act means the Environmental Planning and Assessment Act 1979"
+   }
+  },
+  {
+   "source": "law-nsw-environmental-planning-and-assessment-act-1979",
+   "target": "law-nsw-national-construction-code-2025",
+   "relation": "cited-with",
+   "jurisdiction": "NSW",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Register item nsw-ncc-2025-2027 lists both"
+   }
+  },
+  {
+   "source": "regime-building-licensing-and-approvals",
+   "target": "law-nsw-home-building-act-1989",
+   "relation": "principal-law",
+   "jurisdiction": "NSW",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Register item nsw-occupational-licensing"
+   }
+  },
+  {
+   "source": "regime-building-licensing-and-approvals",
+   "target": "law-nt-building-act-1993",
+   "relation": "principal-law",
+   "jurisdiction": "NT",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Register item nt-ncc-2022-2023"
+   }
+  },
+  {
+   "source": "law-nt-building-act-1993",
+   "target": "law-nt-national-construction-code-2022",
+   "relation": "cited-with",
+   "jurisdiction": "NT",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Register item nt-ncc-2022-2023 lists both"
+   }
+  },
+  {
+   "source": "law-nt-building-act-1993",
+   "target": "law-nt-building-regulations-1993",
+   "relation": "cited-with",
+   "jurisdiction": "NT",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Register item nt-ncc-2022-2023 lists both"
+   }
+  },
+  {
+   "source": "law-nt-building-act-1993",
+   "target": "law-nt-national-construction-code-2025",
+   "relation": "cited-with",
+   "jurisdiction": "NT",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Register item nt-ncc-2025-not-adopted lists both"
+   }
+  },
+  {
+   "source": "regime-building-licensing-and-approvals",
+   "target": "law-nt-electrical-safety-act-2022",
+   "relation": "principal-law",
+   "jurisdiction": "NT",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Register item nt-occupational-licensing"
+   }
+  },
+  {
+   "source": "regime-building-licensing-and-approvals",
+   "target": "law-qld-building-act-1975",
+   "relation": "principal-law",
+   "jurisdiction": "QLD",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Register item qld-ncc-2022-2024"
+   }
+  },
+  {
+   "source": "law-qld-building-act-1975",
+   "target": "law-qld-national-construction-code-2022",
+   "relation": "cited-with",
+   "jurisdiction": "QLD",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Register item qld-ncc-2022-2024 lists both"
+   }
+  },
+  {
+   "source": "law-qld-building-act-1975",
+   "target": "law-qld-queensland-development-code-mp-4-1-sustainable-buildings",
+   "relation": "cited-with",
+   "jurisdiction": "QLD",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Register item qld-ncc-2022-2024 lists both"
+   }
+  },
+  {
+   "source": "law-qld-building-act-1975",
+   "target": "law-qld-national-construction-code-2025",
+   "relation": "cited-with",
+   "jurisdiction": "QLD",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Register item qld-ncc-2025-2027 lists both"
+   }
+  },
+  {
+   "source": "regime-building-licensing-and-approvals",
+   "target": "law-qld-electrical-safety-act-2002",
+   "relation": "principal-law",
+   "jurisdiction": "QLD",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Register item qld-occupational-licensing"
+   }
+  },
+  {
+   "source": "regime-building-licensing-and-approvals",
+   "target": "law-qld-queensland-building-and-construction-commission-act-1991",
+   "relation": "principal-law",
+   "jurisdiction": "QLD",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Register item qld-occupational-licensing"
+   }
+  },
+  {
+   "source": "regime-building-licensing-and-approvals",
+   "target": "law-sa-planning-development-and-infrastructure-act-2016",
+   "relation": "principal-law",
+   "jurisdiction": "SA",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Register item sa-ncc-2022-2024"
+   }
+  },
+  {
+   "source": "law-sa-planning-development-and-infrastructure-act-2016",
+   "target": "law-sa-national-construction-code-2022",
+   "relation": "cited-with",
+   "jurisdiction": "SA",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Register item sa-ncc-2022-2024 lists both"
+   }
+  },
+  {
+   "source": "law-sa-planning-development-and-infrastructure-act-2016",
+   "target": "law-sa-planning-development-and-infrastructure-general-regulations-2017",
+   "relation": "made-under",
+   "jurisdiction": "SA",
+   "basis": {
+    "source": "Planning, Development and Infrastructure (General) Regulations 2017 (SA)",
+    "url": "https://www.legislation.sa.gov.au/lz?path=/c/r/planning,%20development%20and%20infrastructure%20(general)%20regulations%202017",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Planning, Development and Infrastructure Act 2016"
+   }
+  },
+  {
+   "source": "law-sa-planning-development-and-infrastructure-act-2016",
+   "target": "law-sa-national-construction-code-2025",
+   "relation": "cited-with",
+   "jurisdiction": "SA",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Register item sa-ncc-2025-2027 lists both"
+   }
+  },
+  {
+   "source": "regime-building-licensing-and-approvals",
+   "target": "law-sa-plumbers-gas-fitters-and-electricians-act-1995",
+   "relation": "principal-law",
+   "jurisdiction": "SA",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Register item sa-occupational-licensing"
+   }
+  },
+  {
+   "source": "regime-building-licensing-and-approvals",
+   "target": "law-tas-building-act-2016",
+   "relation": "principal-law",
+   "jurisdiction": "TAS",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Register item tas-ncc-2022-2024"
+   }
+  },
+  {
+   "source": "law-tas-building-act-2016",
+   "target": "law-tas-national-construction-code-2022",
+   "relation": "cited-with",
+   "jurisdiction": "TAS",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Register item tas-ncc-2022-2024 lists both"
+   }
+  },
+  {
+   "source": "law-tas-building-act-2016",
+   "target": "law-tas-national-construction-code-2025",
+   "relation": "cited-with",
+   "jurisdiction": "TAS",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Register item tas-ncc-2025-2027 lists both"
+   }
+  },
+  {
+   "source": "law-tas-building-act-2016",
+   "target": "law-tas-building-amendment-act-2026",
+   "relation": "amended-by",
+   "jurisdiction": "TAS",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Register item tas-ncc-2025-2027"
+   }
+  },
+  {
+   "source": "regime-building-licensing-and-approvals",
+   "target": "law-tas-occupational-licensing-act-2005",
+   "relation": "principal-law",
+   "jurisdiction": "TAS",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Register item tas-occupational-licensing"
+   }
+  },
+  {
+   "source": "regime-building-licensing-and-approvals",
+   "target": "law-vic-professional-engineers-registration-act-2019",
+   "relation": "principal-law",
+   "jurisdiction": "VIC",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Register item vic-engineers-registration-2021"
+   }
+  },
+  {
+   "source": "regime-building-licensing-and-approvals",
+   "target": "law-vic-building-act-1993",
+   "relation": "principal-law",
+   "jurisdiction": "VIC",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Register item vic-ncc-2022-2024"
+   }
+  },
+  {
+   "source": "law-vic-building-act-1993",
+   "target": "law-vic-national-construction-code-2022",
+   "relation": "cited-with",
+   "jurisdiction": "VIC",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Register item vic-ncc-2022-2024 lists both"
+   }
+  },
+  {
+   "source": "law-vic-building-act-1993",
+   "target": "law-vic-building-regulations-2018",
+   "relation": "cited-with",
+   "jurisdiction": "VIC",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Register item vic-ncc-2022-2024 lists both"
+   }
+  },
+  {
+   "source": "law-vic-building-act-1993",
+   "target": "law-vic-national-construction-code-2025",
+   "relation": "cited-with",
+   "jurisdiction": "VIC",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Register item vic-ncc-2025-2026 lists both"
+   }
+  },
+  {
+   "source": "regime-building-licensing-and-approvals",
+   "target": "law-vic-electricity-safety-act-1998",
+   "relation": "principal-law",
+   "jurisdiction": "VIC",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Register item vic-occupational-licensing"
+   }
+  },
+  {
+   "source": "regime-building-licensing-and-approvals",
+   "target": "law-wa-building-act-2011",
+   "relation": "principal-law",
+   "jurisdiction": "WA",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Register item wa-ncc-2022-2025"
+   }
+  },
+  {
+   "source": "law-wa-building-act-2011",
+   "target": "law-wa-national-construction-code-2022",
+   "relation": "cited-with",
+   "jurisdiction": "WA",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Register item wa-ncc-2022-2025 lists both"
+   }
+  },
+  {
+   "source": "law-wa-building-act-2011",
+   "target": "law-wa-building-regulations-2012",
+   "relation": "cited-with",
+   "jurisdiction": "WA",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Register item wa-ncc-2022-2025 lists both"
+   }
+  },
+  {
+   "source": "law-wa-building-act-2011",
+   "target": "law-wa-national-construction-code-2025",
+   "relation": "cited-with",
+   "jurisdiction": "WA",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Register item wa-ncc-2025-2026 lists both"
+   }
+  },
+  {
+   "source": "regime-building-licensing-and-approvals",
+   "target": "law-wa-building-services-registration-act-2011",
+   "relation": "principal-law",
+   "jurisdiction": "WA",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Register item wa-occupational-licensing"
+   }
+  },
+  {
+   "source": "law-wa-building-services-registration-act-2011",
+   "target": "law-wa-electricity-licensing-regulations-1991",
+   "relation": "cited-with",
+   "jurisdiction": "WA",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Register item wa-occupational-licensing lists both"
+   }
+  },
+  {
+   "source": "law-act-construction-occupations-licensing-act-2004",
+   "target": "req-act-builder-licence",
+   "relation": "imposes",
+   "jurisdiction": "ACT",
+   "basis": {
+    "source": "Construction Occupations (Licensing) Act 2004",
+    "locator": "s 84(1)"
+   }
+  },
+  {
+   "source": "law-act-construction-occupations-licensing-act-2004",
+   "target": "req-act-building-certifier-registration",
+   "relation": "imposes",
+   "jurisdiction": "ACT",
+   "basis": {
+    "source": "Construction Occupations (Licensing) Act 2004",
+    "locator": "ss 7, 84(1)"
+   }
+  },
+  {
+   "source": "law-act-building-act-2004",
+   "target": "req-act-building-code-class-2-9",
+   "relation": "imposes",
+   "jurisdiction": "ACT",
+   "basis": {
+    "source": "Building Act 2004",
+    "locator": "ss 30(1), 49(2), 136(1)"
+   }
+  },
+  {
+   "source": "law-act-building-act-2004",
+   "target": "req-act-building-code-housing",
+   "relation": "imposes",
+   "jurisdiction": "ACT",
+   "basis": {
+    "source": "Building Act 2004",
+    "locator": "ss 30(1), 49(2), 136(1)"
+   }
+  },
+  {
+   "source": "law-act-water-and-sewerage-act-2000",
+   "target": "req-act-plumbing-code",
+   "relation": "imposes",
+   "jurisdiction": "ACT",
+   "basis": {
+    "source": "Water and Sewerage Act 2000",
+    "locator": "ss 8(2), 44C(1)"
+   }
+  },
+  {
+   "source": "regime-building-licensing-and-approvals",
+   "target": "law-act-professional-engineers-act-2023",
+   "relation": "principal-law",
+   "jurisdiction": "ACT",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Requirement act-professional-engineer-registration"
+   }
+  },
+  {
+   "source": "law-act-professional-engineers-act-2023",
+   "target": "req-act-professional-engineer-registration",
+   "relation": "imposes",
+   "jurisdiction": "ACT",
+   "basis": {
+    "source": "Professional Engineers Act 2023",
+    "locator": "s 58(1)"
+   }
+  },
+  {
+   "source": "regime-building-licensing-and-approvals",
+   "target": "law-cth-building-energy-efficiency-disclosure-act-2010",
+   "relation": "principal-law",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Requirement cth-building-energy-efficiency-disclosure"
+   }
+  },
+  {
+   "source": "law-cth-building-energy-efficiency-disclosure-act-2010",
+   "target": "law-cth-building-energy-efficiency-disclosure-disclosure-affected-buildings-determinatio",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Building Energy Efficiency Disclosure (Disclosure Affected Buildings) Determination 2016 (CTH)",
+    "url": "https://www.legislation.gov.au/F2016L01148/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Building Energy Efficiency Disclosure Act 2010"
+   }
+  },
+  {
+   "source": "law-cth-building-energy-efficiency-disclosure-disclosure-affected-buildings-determinatio",
+   "target": "req-cth-building-energy-efficiency-disclosure",
+   "relation": "imposes",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Building Energy Efficiency Disclosure (Disclosure Affected Buildings) Determination 2016",
+    "locator": "s 5"
+   }
+  },
+  {
+   "source": "law-cth-building-energy-efficiency-disclosure-act-2010",
+   "target": "law-cth-disability-access-to-premises-buildings-standards-2010",
+   "relation": "cited-with",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Requirement cth-disability-standards-premises cites both laws"
+   }
+  },
+  {
+   "source": "law-cth-disability-access-to-premises-buildings-standards-2010",
+   "target": "req-cth-disability-standards-premises",
+   "relation": "imposes",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Disability (Access to Premises — Buildings) Standards 2010",
+    "locator": "s 3.1(3) (compilation F2024C01272 from 2024-11-23)",
+    "quote": "(3) The building certifier, building developer or building manager must ensure that the public transport service meets the performance requirements of the Access Code that apply to it for each aspect of the public transport building mentioned in an item of the following table, on and after the…"
+   }
+  },
+  {
+   "source": "law-nsw-environmental-planning-and-assessment-development-certification-and-fire-safety-",
+   "target": "req-nsw-annual-fire-safety-statement",
+   "relation": "imposes",
+   "jurisdiction": "NSW",
+   "basis": {
+    "source": "Environmental Planning and Assessment (Development Certification and Fire Safety) Regulation 2021",
+    "locator": "s 89(1) (version of 2025-02-13)",
+    "quote": "The owner of a building to which an essential fire safety measure applies must give the council an annual fire safety statement for the building"
+   }
+  },
+  {
+   "source": "law-nsw-home-building-act-1989",
+   "target": "req-nsw-builder-licence",
+   "relation": "imposes",
+   "jurisdiction": "NSW",
+   "basis": {
+    "source": "Home Building Act 1989",
+    "locator": "s 4(1) (version of 2024-08-20)",
+    "quote": "A person must not contract to do— (a) any residential building work, or (b) any specialist work, except as or on behalf of an individual, partnership or corporation that is the holder of a contractor licence authorising its holder to contract to do that work."
+   }
+  },
+  {
+   "source": "regime-building-licensing-and-approvals",
+   "target": "law-nsw-building-and-development-certifiers-act-2018",
+   "relation": "principal-law",
+   "jurisdiction": "NSW",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Requirement nsw-building-certifier-registration"
+   }
+  },
+  {
+   "source": "law-nsw-building-and-development-certifiers-act-2018",
+   "target": "req-nsw-building-certifier-registration",
+   "relation": "imposes",
+   "jurisdiction": "NSW",
+   "basis": {
+    "source": "Building and Development Certifiers Act 2018",
+    "locator": "s 5(1) (version of 2024-10-23)",
+    "quote": "(1) A person must not carry out certification work unless— (a) the person is registered and the registration authorises the person to carry out the certification work,"
+   }
+  },
+  {
+   "source": "law-nsw-environmental-planning-and-assessment-act-1979",
+   "target": "law-nsw-environmental-planning-and-assessment-regulation-2021",
+   "relation": "made-under",
+   "jurisdiction": "NSW",
+   "basis": {
+    "source": "Environmental Planning and Assessment Regulation 2021 (NSW)",
+    "url": "https://legislation.nsw.gov.au/view/whole/html/inforce/2025-02-13/sl-2021-0759",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "the Act means the Environmental Planning and Assessment Act 1979"
+   }
+  },
+  {
+   "source": "law-nsw-environmental-planning-and-assessment-regulation-2021",
+   "target": "req-nsw-building-code-class-2-9",
+   "relation": "imposes",
+   "jurisdiction": "NSW",
+   "basis": {
+    "source": "Environmental Planning and Assessment Regulation 2021",
+    "locator": "s 69(1) (version of 2025-02-13)",
+    "quote": "69 Compliance with Building Code of Australia and insurance requirements under Home Building Act 1989 (1) It is a condition of a development consent for development that involves building work that the work must be carried out in accordance with the requirements of the Building Code of Australia."
+   }
+  },
+  {
+   "source": "law-nsw-environmental-planning-and-assessment-regulation-2021",
+   "target": "req-nsw-building-code-housing",
+   "relation": "imposes",
+   "jurisdiction": "NSW",
+   "basis": {
+    "source": "Environmental Planning and Assessment Regulation 2021",
+    "locator": "s 69(1) (version of 2025-02-13)",
+    "quote": "69 Compliance with Building Code of Australia and insurance requirements under Home Building Act 1989 (1) It is a condition of a development consent for development that involves building work that the work must be carried out in accordance with the requirements of the Building Code of Australia."
+   }
+  },
+  {
+   "source": "regime-building-licensing-and-approvals",
+   "target": "law-nsw-plumbing-and-drainage-act-2011",
+   "relation": "principal-law",
+   "jurisdiction": "NSW",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Requirement nsw-plumbing-code"
+   }
+  },
+  {
+   "source": "law-nsw-plumbing-and-drainage-act-2011",
+   "target": "req-nsw-plumbing-code",
+   "relation": "imposes",
+   "jurisdiction": "NSW",
+   "basis": {
+    "source": "Plumbing and Drainage Act 2011",
+    "locator": "s 7(1) (version of 2024-08-20)",
+    "quote": "7 Plumbing and drainage work to comply with certain standards (1) The responsible person for plumbing and drainage work must ensure the work complies with— (a) the Plumbing Code of Australia, and (b) any other standards or requirements prescribed by the regulations."
+   }
+  },
+  {
+   "source": "law-nsw-design-and-building-practitioners-act-2020",
+   "target": "req-nsw-professional-engineer-registration",
+   "relation": "imposes",
+   "jurisdiction": "NSW",
+   "basis": {
+    "source": "Design and Building Practitioners Act 2020",
+    "locator": "s 32(1) (version of 2024-08-20)",
+    "quote": "A person must not carry out professional engineering work in a prescribed area of engineering unless— (a) the person is a registered professional engineer and the person's registration authorises the person to carry out the professional engineering work,"
+   }
+  },
+  {
+   "source": "law-nt-building-act-1993",
+   "target": "req-nt-builder-licence",
+   "relation": "imposes",
+   "jurisdiction": "NT",
+   "basis": {
+    "source": "Building Act 1993",
+    "locator": "s 48A(1) (current reprint)",
+    "quote": "A person must not commence or continue to carry out prescribed building work unless the person is: (a) a building contractor registered to carry out the building work as specified in the Regulations;"
+   }
+  },
+  {
+   "source": "law-nt-building-regulations-1993",
+   "target": "req-nt-building-code-class-2-9",
+   "relation": "imposes",
+   "jurisdiction": "NT",
+   "basis": {
+    "source": "Building Regulations 1993",
+    "locator": "reg 4(1) (current reprint)",
+    "quote": "4 Building Code and other codes adopted (1) Subject to these Regulations, the following apply to any building that can be classified according to use under Part A6 of the Building Code and to any building work referred to in the Act or in the Building Code: (a) the Building Code; (b) the Plumbing…"
+   }
+  },
+  {
+   "source": "law-nt-building-regulations-1993",
+   "target": "req-nt-building-code-housing",
+   "relation": "imposes",
+   "jurisdiction": "NT",
+   "basis": {
+    "source": "Building Regulations 1993",
+    "locator": "reg 4(1) (current reprint)",
+    "quote": "4 Building Code and other codes adopted (1) Subject to these Regulations, the following apply to any building that can be classified according to use under Part A6 of the Building Code and to any building work referred to in the Act or in the Building Code: (a) the Building Code; (b) the Plumbing…"
+   }
+  },
+  {
+   "source": "law-nt-building-regulations-1993",
+   "target": "req-nt-plumbing-code",
+   "relation": "imposes",
+   "jurisdiction": "NT",
+   "basis": {
+    "source": "Building Regulations 1993",
+    "locator": "reg 4(1) (current reprint)",
+    "quote": "4 Building Code and other codes adopted (1) Subject to these Regulations, the following apply to any building that can be classified according to use under Part A6 of the Building Code and to any building work referred to in the Act or in the Building Code: (a) the Building Code; (b) the Plumbing…"
+   }
+  },
+  {
+   "source": "regime-building-licensing-and-approvals",
+   "target": "law-qld-building-fire-safety-regulation-2008",
+   "relation": "covers",
+   "jurisdiction": "QLD",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Requirement qld-annual-fire-safety-statement"
+   }
+  },
+  {
+   "source": "law-qld-building-fire-safety-regulation-2008",
+   "target": "req-qld-annual-fire-safety-statement",
+   "relation": "imposes",
+   "jurisdiction": "QLD",
+   "basis": {
+    "source": "Building Fire Safety Regulation 2008",
+    "locator": "s 55A(1) (current)",
+    "quote": "The occupier of a building must, at intervals in compliance with QDC, part MP6.1, prepare a statement (an occupier statement ) that complies with the part about the maintenance of each prescribed fire safety installation for the building"
+   }
+  },
+  {
+   "source": "law-qld-queensland-building-and-construction-commission-act-1991",
+   "target": "req-qld-builder-licence",
+   "relation": "imposes",
+   "jurisdiction": "QLD",
+   "basis": {
+    "source": "Queensland Building and Construction Commission Act 1991",
+    "locator": "s 42(1) (current)",
+    "quote": "a person must not carry out, or undertake to carry out, building work unless the person holds a contractor’s licence of the appropriate class under this Act."
+   }
+  },
+  {
+   "source": "law-qld-building-act-1975",
+   "target": "req-qld-building-certifier-registration",
+   "relation": "imposes",
+   "jurisdiction": "QLD",
+   "basis": {
+    "source": "Building Act 1975",
+    "locator": "s 125 (current)",
+    "quote": "A person must not perform a building certifying function unless the person is a building certifier."
+   }
+  },
+  {
+   "source": "law-qld-building-act-1975",
+   "target": "req-qld-building-code-class-2-9",
+   "relation": "imposes",
+   "jurisdiction": "QLD",
+   "basis": {
+    "source": "Building Act 1975",
+    "locator": "s 30 (current)",
+    "quote": "30 Meaning of building assessment provisions The following laws and other documents are the building assessment provisions — (a) chapter 3 and this chapter; (b) the fire safety standard; (c) the fire safety standard (RCB); (d) any provisions of a regulation made under this Act relating to building…"
+   }
+  },
+  {
+   "source": "law-qld-building-act-1975",
+   "target": "req-qld-building-code-housing",
+   "relation": "imposes",
+   "jurisdiction": "QLD",
+   "basis": {
+    "source": "Building Act 1975",
+    "locator": "s 30 (current)",
+    "quote": "30 Meaning of building assessment provisions The following laws and other documents are the building assessment provisions — (a) chapter 3 and this chapter; (b) the fire safety standard; (c) the fire safety standard (RCB); (d) any provisions of a regulation made under this Act relating to building…"
+   }
+  },
+  {
+   "source": "regime-building-licensing-and-approvals",
+   "target": "law-qld-plumbing-and-drainage-act-2018",
+   "relation": "principal-law",
+   "jurisdiction": "QLD",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Requirement qld-plumbing-code"
+   }
+  },
+  {
+   "source": "law-qld-plumbing-and-drainage-act-2018",
+   "target": "req-qld-plumbing-code",
+   "relation": "imposes",
+   "jurisdiction": "QLD",
+   "basis": {
+    "source": "Plumbing and Drainage Act 2018",
+    "locator": "s 64(1) (current)",
+    "quote": "64 Complying with code requirements for plumbing and drainage work (1) A person who carries out plumbing or drainage work must ensure the work complies with the code requirements for the work."
+   }
+  },
+  {
+   "source": "regime-building-licensing-and-approvals",
+   "target": "law-qld-professional-engineers-act-2002",
+   "relation": "principal-law",
+   "jurisdiction": "QLD",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Requirement qld-professional-engineer-registration"
+   }
+  },
+  {
+   "source": "law-qld-professional-engineers-act-2002",
+   "target": "req-qld-professional-engineer-registration",
+   "relation": "imposes",
+   "jurisdiction": "QLD",
+   "basis": {
+    "source": "Professional Engineers Act 2002",
+    "locator": "s 115(1) (current)",
+    "quote": "A person who is not a practising professional engineer must not carry out professional engineering services."
+   }
+  },
+  {
+   "source": "law-sa-planning-development-and-infrastructure-general-regulations-2017",
+   "target": "req-sa-annual-fire-safety-statement",
+   "relation": "imposes",
+   "jurisdiction": "SA",
+   "basis": {
+    "source": "Planning, Development and Infrastructure (General) Regulations 2017",
+    "locator": "reg 94(9) (version of 2025-02-06)",
+    "quote": "The owner of a building in relation to which a schedule of essential safety provisions has been issued must not use or permit the use of the building unless maintenance and testing have been carried out, on an annual basis (according to calendar years), in respect of each essential safety…"
+   }
+  },
+  {
+   "source": "regime-building-licensing-and-approvals",
+   "target": "law-sa-building-work-contractors-act-1995",
+   "relation": "principal-law",
+   "jurisdiction": "SA",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Requirement sa-builder-licence"
+   }
+  },
+  {
+   "source": "law-sa-building-work-contractors-act-1995",
+   "target": "req-sa-builder-licence",
+   "relation": "imposes",
+   "jurisdiction": "SA",
+   "basis": {
+    "source": "Building Work Contractors Act 1995",
+    "locator": "s 6(1) (version of 2024-01-01)",
+    "quote": "A person must not— (a) carry on business as a building work contractor except as authorised by a licence under this Part;"
+   }
+  },
+  {
+   "source": "law-sa-planning-development-and-infrastructure-act-2016",
+   "target": "req-sa-building-code-class-2-9",
+   "relation": "imposes",
+   "jurisdiction": "SA",
+   "basis": {
+    "source": "Planning, Development and Infrastructure Act 2016",
+    "locator": "s 216(2) (version of 2024-09-19)",
+    "quote": "(2) A person must, in performing any building work, comply with the Building Rules (unless modified under this Act), and any other requirements imposed by or under this Act in respect of that work."
+   }
+  },
+  {
+   "source": "law-sa-planning-development-and-infrastructure-act-2016",
+   "target": "req-sa-building-code-housing",
+   "relation": "imposes",
+   "jurisdiction": "SA",
+   "basis": {
+    "source": "Planning, Development and Infrastructure Act 2016",
+    "locator": "s 216(2) (version of 2024-09-19)",
+    "quote": "(2) A person must, in performing any building work, comply with the Building Rules (unless modified under this Act), and any other requirements imposed by or under this Act in respect of that work."
+   }
+  },
+  {
+   "source": "law-tas-building-act-2016",
+   "target": "req-tas-annual-fire-safety-statement",
+   "relation": "imposes",
+   "jurisdiction": "TAS",
+   "basis": {
+    "source": "Building Act 2016",
+    "locator": "s 205(1) (current)",
+    "quote": "A responsible owner of a building must ensure that the building is used and maintained in accordance with this Act"
+   }
+  },
+  {
+   "source": "law-tas-occupational-licensing-act-2005",
+   "target": "req-tas-builder-licence",
+   "relation": "imposes",
+   "jurisdiction": "TAS",
+   "basis": {
+    "source": "Occupational Licensing Act 2005",
+    "locator": "s 22A(1) (current)",
+    "quote": "A person must not manage, carry out, or enter into a contract to manage or carry out, any building services work unless the person holds – (a) a building services licence of the occupation and class relevant to the building services work;"
+   }
+  },
+  {
+   "source": "law-tas-occupational-licensing-act-2005",
+   "target": "law-tas-occupational-licensing-building-services-work-regulations-2016",
+   "relation": "made-under",
+   "jurisdiction": "TAS",
+   "basis": {
+    "source": "Occupational Licensing (Building Services Work) Regulations 2016 (TAS)",
+    "url": "https://www.legislation.tas.gov.au/view/whole/html/inforce/current/sr-2016-112",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Occupational Licensing Act 2005"
+   }
+  },
+  {
+   "source": "law-tas-occupational-licensing-building-services-work-regulations-2016",
+   "target": "req-tas-building-certifier-registration",
+   "relation": "imposes",
+   "jurisdiction": "TAS",
+   "basis": {
+    "source": "Occupational Licensing (Building Services Work) Regulations 2016",
+    "locator": "Sch 1, Pt 1, item 3"
+   }
+  },
+  {
+   "source": "law-tas-building-act-2016",
+   "target": "req-tas-building-code-class-2-9",
+   "relation": "imposes",
+   "jurisdiction": "TAS",
+   "basis": {
+    "source": "Building Act 2016",
+    "locator": "s 11(1) (current)",
+    "quote": "11. All work must comply with Act and National Construction Code (1) A person performing building work, plumbing work or demolition work must ensure that the work complies with – (a) this Act; and (b) all of the applicable provisions of the National Construction Code, unless otherwise authorised…"
+   }
+  },
+  {
+   "source": "law-tas-building-act-2016",
+   "target": "req-tas-building-code-housing",
+   "relation": "imposes",
+   "jurisdiction": "TAS",
+   "basis": {
+    "source": "Building Act 2016",
+    "locator": "s 11(1) (current)",
+    "quote": "11. All work must comply with Act and National Construction Code (1) A person performing building work, plumbing work or demolition work must ensure that the work complies with – (a) this Act; and (b) all of the applicable provisions of the National Construction Code, unless otherwise authorised…"
+   }
+  },
+  {
+   "source": "law-tas-building-act-2016",
+   "target": "req-tas-plumbing-code",
+   "relation": "imposes",
+   "jurisdiction": "TAS",
+   "basis": {
+    "source": "Building Act 2016",
+    "locator": "s 11(1) (current)",
+    "quote": "11. All work must comply with Act and National Construction Code (1) A person performing building work, plumbing work or demolition work must ensure that the work complies with – (a) this Act; and (b) all of the applicable provisions of the National Construction Code, unless otherwise authorised…"
+   }
+  },
+  {
+   "source": "law-tas-occupational-licensing-building-services-work-regulations-2016",
+   "target": "req-tas-professional-engineer-registration",
+   "relation": "imposes",
+   "jurisdiction": "TAS",
+   "basis": {
+    "source": "Occupational Licensing (Building Services Work) Regulations 2016",
+    "locator": "Sch 1, Pt 1, item 2(b)"
+   }
+  },
+  {
+   "source": "law-vic-building-act-1993",
+   "target": "req-vic-builder-licence",
+   "relation": "imposes",
+   "jurisdiction": "VIC",
+   "basis": {
+    "source": "Building Act 1993",
+    "locator": "s 169F"
+   }
+  },
+  {
+   "source": "law-vic-building-act-1993",
+   "target": "req-vic-building-certifier-registration",
+   "relation": "imposes",
+   "jurisdiction": "VIC",
+   "basis": {
+    "source": "Building Act 1993",
+    "locator": "ss 3 (building practitioner), 169D(1)"
+   }
+  },
+  {
+   "source": "law-wa-building-services-registration-act-2011",
+   "target": "req-wa-builder-licence",
+   "relation": "imposes",
+   "jurisdiction": "WA",
+   "basis": {
+    "source": "Building Services (Registration) Act 2011",
+    "locator": "registration of building contractors"
+   }
+  },
+  {
+   "source": "law-wa-building-regulations-2012",
+   "target": "req-wa-building-code-class-2-9",
+   "relation": "imposes",
+   "jurisdiction": "WA",
+   "basis": {
+    "source": "Building Regulations 2012",
+    "locator": "rr 3A, 31A"
+   }
+  },
+  {
+   "source": "law-wa-building-regulations-2012",
+   "target": "req-wa-building-code-housing",
+   "relation": "imposes",
+   "jurisdiction": "WA",
+   "basis": {
+    "source": "Building Regulations 2012",
+    "locator": "rr 3A, 31A"
+   }
+  },
+  {
+   "source": "regime-building-licensing-and-approvals",
+   "target": "law-wa-plumbers-licensing-and-plumbing-standards-regulations-2000",
+   "relation": "covers",
+   "jurisdiction": "WA",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Requirement wa-plumbing-code"
+   }
+  },
+  {
+   "source": "law-wa-plumbers-licensing-and-plumbing-standards-regulations-2000",
+   "target": "req-wa-plumbing-code",
+   "relation": "imposes",
+   "jurisdiction": "WA",
+   "basis": {
+    "source": "Plumbers Licensing and Plumbing Standards Regulations 2000",
+    "locator": "r 50 (current version)",
+    "quote": "A person must ensure that plumbing work for which the person is a responsible person — (a) complies with the plumbing standards that apply to the plumbing work; and (b) is carried out with reasonable care and skill."
+   }
+  },
+  {
+   "source": "law-act-building-act-2004",
+   "target": "law-act-building-general-regulation-2008",
+   "relation": "made-under",
+   "jurisdiction": "ACT",
+   "basis": {
+    "source": "ACT legislation catalogue",
+    "locator": "Matched by name only: the instrument's text is not in the corpus, so the Act it is made under was not read"
+   }
+  },
+  {
+   "source": "law-act-water-and-sewerage-act-2000",
+   "target": "law-act-water-and-sewerage-regulation-2001",
+   "relation": "made-under",
+   "jurisdiction": "ACT",
+   "basis": {
+    "source": "ACT legislation catalogue",
+    "locator": "Matched by name only: the instrument's text is not in the corpus, so the Act it is made under was not read"
+   }
+  },
+  {
+   "source": "law-act-construction-occupations-licensing-act-2004",
+   "target": "law-act-construction-occupations-licensing-regulation-2004",
+   "relation": "made-under",
+   "jurisdiction": "ACT",
+   "basis": {
+    "source": "ACT legislation catalogue",
+    "locator": "Matched by name only: the instrument's text is not in the corpus, so the Act it is made under was not read"
+   }
+  },
+  {
+   "source": "law-act-professional-engineers-act-2023",
+   "target": "law-act-professional-engineers-regulation-2024",
+   "relation": "made-under",
+   "jurisdiction": "ACT",
+   "basis": {
+    "source": "ACT legislation catalogue",
+    "locator": "Matched by name only: the instrument's text is not in the corpus, so the Act it is made under was not read"
+   }
+  },
+  {
+   "source": "law-nsw-design-and-building-practitioners-act-2020",
+   "target": "law-nsw-design-and-building-practitioners-regulation-2021",
+   "relation": "made-under",
+   "jurisdiction": "NSW",
+   "basis": {
+    "source": "Design and Building Practitioners Regulation 2021 (NSW)",
+    "url": "https://legislation.nsw.gov.au/view/whole/html/inforce/2024-07-01/sl-2021-0152",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "the Act means the Design and Building Practitioners Act 2020"
+   }
+  },
+  {
+   "source": "law-nsw-environmental-planning-and-assessment-act-1979",
+   "target": "law-nsw-environmental-planning-and-assessment-savings-transitional-and-other-provisions-",
+   "relation": "made-under",
+   "jurisdiction": "NSW",
+   "basis": {
+    "source": "Environmental Planning and Assessment (Savings, Transitional and Other Provisions) Regulation 2017 (NSW)",
+    "url": "https://legislation.nsw.gov.au/view/whole/html/inforce/2024-10-23/sl-2018-0067",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "the Act means the Environmental Planning and Assessment Act 1979"
+   }
+  },
+  {
+   "source": "law-nsw-home-building-act-1989",
+   "target": "law-nsw-home-building-regulation-2014",
+   "relation": "made-under",
+   "jurisdiction": "NSW",
+   "basis": {
+    "source": "Home Building Regulation 2014 (NSW)",
+    "url": "https://legislation.nsw.gov.au/view/whole/html/inforce/2024-09-01/sl-2014-0811",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "the Act means the Home Building Act 1989"
+   }
+  },
+  {
+   "source": "law-nsw-building-and-development-certifiers-act-2018",
+   "target": "law-nsw-building-and-development-certifiers-regulation-2020",
+   "relation": "made-under",
+   "jurisdiction": "NSW",
+   "basis": {
+    "source": "Building and Development Certifiers Regulation 2020 (NSW)",
+    "url": "https://legislation.nsw.gov.au/view/whole/html/inforce/2024-06-21/sl-2020-0078",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "the Act means the Building and Development Certifiers Act 2018"
+   }
+  },
+  {
+   "source": "law-nsw-plumbing-and-drainage-act-2011",
+   "target": "law-nsw-plumbing-and-drainage-regulation-2017",
+   "relation": "made-under",
+   "jurisdiction": "NSW",
+   "basis": {
+    "source": "Plumbing and Drainage Regulation 2017 (NSW)",
+    "url": "https://legislation.nsw.gov.au/view/whole/html/inforce/2023-05-01/sl-2017-0482",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "the Act means the Plumbing and Drainage Act 2011"
+   }
+  },
+  {
+   "source": "law-nt-building-act-1993",
+   "target": "law-nt-building-rbi-and-fidelity-fund-schemes-regulations-2012",
+   "relation": "made-under",
+   "jurisdiction": "NT",
+   "basis": {
+    "source": "NT legislation catalogue",
+    "locator": "Matched by name only: the instrument's text is not in the corpus, so the Act it is made under was not read"
+   }
+  },
+  {
+   "source": "law-nt-building-act-1993",
+   "target": "law-nt-building-resolution-of-residential-building-work-disputes-regulations-2012",
+   "relation": "made-under",
+   "jurisdiction": "NT",
+   "basis": {
+    "source": "NT legislation catalogue",
+    "locator": "Matched by name only: the instrument's text is not in the corpus, so the Act it is made under was not read"
+   }
+  },
+  {
+   "source": "law-nt-building-act-1993",
+   "target": "law-nt-building-regulations-1993",
+   "relation": "made-under",
+   "jurisdiction": "NT",
+   "basis": {
+    "source": "NT legislation catalogue",
+    "locator": "Matched by name only: the instrument's text is not in the corpus, so the Act it is made under was not read"
+   }
+  },
+  {
+   "source": "law-nt-electrical-safety-act-2022",
+   "target": "law-nt-electrical-safety-regulations-2024",
+   "relation": "made-under",
+   "jurisdiction": "NT",
+   "basis": {
+    "source": "NT legislation catalogue",
+    "locator": "Matched by name only: the instrument's text is not in the corpus, so the Act it is made under was not read"
+   }
+  },
+  {
+   "source": "law-qld-queensland-building-and-construction-commission-act-1991",
+   "target": "law-qld-queensland-building-and-construction-commission-regulation-2018",
+   "relation": "made-under",
+   "jurisdiction": "QLD",
+   "basis": {
+    "source": "Queensland Building and Construction Commission Regulation 2018 (QLD)",
+    "url": "https://legislation.qld.gov.au/view/whole/html/inforce/2025-03-07/sl-2018-0138",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "to demonstrate financial capacity to undertake the project under the Queensland Building and Construction Commission Act 1991"
+   }
+  },
+  {
+   "source": "law-sa-planning-development-and-infrastructure-act-2016",
+   "target": "law-sa-planning-development-and-infrastructure-accredited-professionals-regulations-201",
+   "relation": "made-under",
+   "jurisdiction": "SA",
+   "basis": {
+    "source": "Planning, Development and Infrastructure (Accredited Professionals) Regulations 2019 (SA)",
+    "url": "https://www.legislation.sa.gov.au/__legislation/lz/c/r/planning%20development%20and%20infrastructure%20(accredited%20professionals)%20regulations%202019/current/2019.11.un.rtf",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Planning, Development and Infrastructure Act 2016"
+   }
+  },
+  {
+   "source": "law-sa-planning-development-and-infrastructure-act-2016",
+   "target": "law-sa-planning-development-and-infrastructure-fees-charges-and-contributions-regulatio",
+   "relation": "made-under",
+   "jurisdiction": "SA",
+   "basis": {
+    "source": "Planning, Development and Infrastructure (Fees, Charges and Contributions) Regulations 2019 (SA)",
+    "url": "https://www.legislation.sa.gov.au/__legislation/lz/c/r/planning%20development%20and%20infrastructure%20(fees%20charges%20and%20contributions)%20regulations%202019/current/2019.12.un.rtf",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Planning, Development and Infrastructure Act 2016"
+   }
+  },
+  {
+   "source": "law-sa-planning-development-and-infrastructure-act-2016",
+   "target": "law-sa-planning-development-and-infrastructure-planning-agreements-regulations-2020",
+   "relation": "made-under",
+   "jurisdiction": "SA",
+   "basis": {
+    "source": "Planning, Development and Infrastructure (Planning Agreements) Regulations 2020 (SA)",
+    "url": "https://www.legislation.sa.gov.au/__legislation/lz/c/r/planning%20development%20and%20infrastructure%20(planning%20agreements)%20regulations%202020/current/2020.5.un.rtf",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Planning, Development and Infrastructure Act 2016"
+   }
+  },
+  {
+   "source": "law-sa-planning-development-and-infrastructure-act-2016",
+   "target": "law-sa-planning-development-and-infrastructure-swimming-pool-safety-regulations-2019",
+   "relation": "made-under",
+   "jurisdiction": "SA",
+   "basis": {
+    "source": "Planning, Development and Infrastructure (Swimming Pool Safety) Regulations 2019 (SA)",
+    "url": "https://www.legislation.sa.gov.au/__legislation/lz/c/r/planning%20development%20and%20infrastructure%20(swimming%20pool%20safety)%20regulations%202019/current/2019.175.un.rtf",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Planning, Development and Infrastructure Act 2016"
+   }
+  },
+  {
+   "source": "law-sa-planning-development-and-infrastructure-act-2016",
+   "target": "law-sa-planning-development-and-infrastructure-transitional-provisions-regulations-2017",
+   "relation": "made-under",
+   "jurisdiction": "SA",
+   "basis": {
+    "source": "Planning, Development and Infrastructure (Transitional Provisions) Regulations 2017 (SA)",
+    "url": "https://www.legislation.sa.gov.au/__legislation/lz/c/r/planning%20development%20and%20infrastructure%20(transitional%20provisions)%20regulations%202017/current/2017.25.un.rtf",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Planning, Development and Infrastructure Act 2016"
+   }
+  },
+  {
+   "source": "law-sa-plumbers-gas-fitters-and-electricians-act-1995",
+   "target": "law-sa-plumbers-gas-fitters-and-electricians-regulations-2010",
+   "relation": "made-under",
+   "jurisdiction": "SA",
+   "basis": {
+    "source": "Plumbers, Gas Fitters and Electricians Regulations 2010 (SA)",
+    "url": "https://www.legislation.sa.gov.au/__legislation/lz/c/r/plumbers%20gas%20fitters%20and%20electricians%20regulations%202010/current/2010.187.un.rtf",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Plumbers, Gas Fitters and Electricians Act 1995"
+   }
+  },
+  {
+   "source": "law-sa-building-work-contractors-act-1995",
+   "target": "law-sa-building-work-contractors-regulations-2011",
+   "relation": "made-under",
+   "jurisdiction": "SA",
+   "basis": {
+    "source": "Building Work Contractors Regulations 2011 (SA)",
+    "url": "https://www.legislation.sa.gov.au/__legislation/lz/c/r/building%20work%20contractors%20regulations%202011/current/2011.197.un.rtf",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Building Work Contractors Act 1995"
+   }
+  },
+  {
+   "source": "law-tas-building-act-2016",
+   "target": "law-tas-building-regulations-2016",
+   "relation": "made-under",
+   "jurisdiction": "TAS",
+   "basis": {
+    "source": "Building Regulations 2016 (TAS)",
+    "url": "https://www.legislation.tas.gov.au/view/whole/html/inforce/current/sr-2016-110",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Building Act 2016"
+   }
+  },
+  {
+   "source": "law-tas-occupational-licensing-act-2005",
+   "target": "law-tas-occupational-licensing-electrical-work-regulations-2018",
+   "relation": "made-under",
+   "jurisdiction": "TAS",
+   "basis": {
+    "source": "Occupational Licensing (Electrical Work) Regulations 2018 (TAS)",
+    "url": "https://www.legislation.tas.gov.au/view/whole/html/inforce/current/sr-2018-089",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Occupational Licensing Act 2005"
+   }
+  },
+  {
+   "source": "law-tas-occupational-licensing-act-2005",
+   "target": "law-tas-occupational-licensing-gas-fitting-work-regulations-2021",
+   "relation": "made-under",
+   "jurisdiction": "TAS",
+   "basis": {
+    "source": "Occupational Licensing (Gas-fitting Work) Regulations 2021 (TAS)",
+    "url": "https://www.legislation.tas.gov.au/view/whole/html/inforce/current/sr-2021-113",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Occupational Licensing Act 2005"
+   }
+  },
+  {
+   "source": "law-tas-occupational-licensing-act-2005",
+   "target": "law-tas-occupational-licensing-plumbing-work-regulations-2021",
+   "relation": "made-under",
+   "jurisdiction": "TAS",
+   "basis": {
+    "source": "Occupational Licensing (Plumbing Work) Regulations 2021 (TAS)",
+    "url": "https://www.legislation.tas.gov.au/view/whole/html/inforce/current/sr-2021-114",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Occupational Licensing Act 2005"
+   }
+  },
+  {
+   "source": "law-vic-professional-engineers-registration-act-2019",
+   "target": "law-vic-professional-engineers-registration-fees-regulations-2021",
+   "relation": "made-under",
+   "jurisdiction": "VIC",
+   "basis": {
+    "source": "VIC legislation catalogue",
+    "locator": "Matched by name only: the instrument's text is not in the corpus, so the Act it is made under was not read"
+   }
+  },
+  {
+   "source": "law-vic-professional-engineers-registration-act-2019",
+   "target": "law-vic-professional-engineers-registration-general-exemption-and-assessment-scheme-fees",
+   "relation": "made-under",
+   "jurisdiction": "VIC",
+   "basis": {
+    "source": "VIC legislation catalogue",
+    "locator": "Matched by name only: the instrument's text is not in the corpus, so the Act it is made under was not read"
+   }
+  },
+  {
+   "source": "law-vic-building-act-1993",
+   "target": "law-vic-building-developer-bonds-regulations-2026",
+   "relation": "made-under",
+   "jurisdiction": "VIC",
+   "basis": {
+    "source": "VIC legislation catalogue",
+    "locator": "Matched by name only: the instrument's text is not in the corpus, so the Act it is made under was not read"
+   }
+  },
+  {
+   "source": "law-vic-building-act-1993",
+   "target": "law-vic-building-statutory-insurance-scheme-regulations-2026",
+   "relation": "made-under",
+   "jurisdiction": "VIC",
+   "basis": {
+    "source": "VIC legislation catalogue",
+    "locator": "Matched by name only: the instrument's text is not in the corpus, so the Act it is made under was not read"
+   }
+  },
+  {
+   "source": "law-vic-building-act-1993",
+   "target": "law-vic-building-regulations-2018",
+   "relation": "made-under",
+   "jurisdiction": "VIC",
+   "basis": {
+    "source": "VIC legislation catalogue",
+    "locator": "Matched by name only: the instrument's text is not in the corpus, so the Act it is made under was not read"
+   }
+  },
+  {
+   "source": "law-vic-electricity-safety-act-1998",
+   "target": "law-vic-electricity-safety-bushfire-mitigation-duties-regulations-2017",
+   "relation": "made-under",
+   "jurisdiction": "VIC",
+   "basis": {
+    "source": "VIC legislation catalogue",
+    "locator": "Matched by name only: the instrument's text is not in the corpus, so the Act it is made under was not read"
+   }
+  },
+  {
+   "source": "law-vic-electricity-safety-act-1998",
+   "target": "law-vic-electricity-safety-bushfire-mitigation-regulations-2023",
+   "relation": "made-under",
+   "jurisdiction": "VIC",
+   "basis": {
+    "source": "VIC legislation catalogue",
+    "locator": "Matched by name only: the instrument's text is not in the corpus, so the Act it is made under was not read"
+   }
+  },
+  {
+   "source": "law-vic-electricity-safety-act-1998",
+   "target": "law-vic-electricity-safety-cathodic-protection-regulations-2019",
+   "relation": "made-under",
+   "jurisdiction": "VIC",
+   "basis": {
+    "source": "VIC legislation catalogue",
+    "locator": "Matched by name only: the instrument's text is not in the corpus, so the Act it is made under was not read"
+   }
+  },
+  {
+   "source": "law-vic-electricity-safety-act-1998",
+   "target": "law-vic-electricity-safety-electric-line-clearance-regulations-2026",
+   "relation": "made-under",
+   "jurisdiction": "VIC",
+   "basis": {
+    "source": "VIC legislation catalogue",
+    "locator": "Matched by name only: the instrument's text is not in the corpus, so the Act it is made under was not read"
+   }
+  },
+  {
+   "source": "law-vic-electricity-safety-act-1998",
+   "target": "law-vic-electricity-safety-equipment-safety-scheme-regulations-2019",
+   "relation": "made-under",
+   "jurisdiction": "VIC",
+   "basis": {
+    "source": "VIC legislation catalogue",
+    "locator": "Matched by name only: the instrument's text is not in the corpus, so the Act it is made under was not read"
+   }
+  },
+  {
+   "source": "law-vic-electricity-safety-act-1998",
+   "target": "law-vic-electricity-safety-general-regulations-2019",
+   "relation": "made-under",
+   "jurisdiction": "VIC",
+   "basis": {
+    "source": "VIC legislation catalogue",
+    "locator": "Matched by name only: the instrument's text is not in the corpus, so the Act it is made under was not read"
+   }
+  },
+  {
+   "source": "law-vic-electricity-safety-act-1998",
+   "target": "law-vic-electricity-safety-management-regulations-2019",
+   "relation": "made-under",
+   "jurisdiction": "VIC",
+   "basis": {
+    "source": "VIC legislation catalogue",
+    "locator": "Matched by name only: the instrument's text is not in the corpus, so the Act it is made under was not read"
+   }
+  },
+  {
+   "source": "law-vic-electricity-safety-act-1998",
+   "target": "law-vic-electricity-safety-network-resilience-plan-regulations-2026",
+   "relation": "made-under",
+   "jurisdiction": "VIC",
+   "basis": {
+    "source": "VIC legislation catalogue",
+    "locator": "Matched by name only: the instrument's text is not in the corpus, so the Act it is made under was not read"
+   }
+  },
+  {
+   "source": "law-vic-electricity-safety-act-1998",
+   "target": "law-vic-electricity-safety-registration-and-licensing-regulations-2020",
+   "relation": "made-under",
+   "jurisdiction": "VIC",
+   "basis": {
+    "source": "VIC legislation catalogue",
+    "locator": "Matched by name only: the instrument's text is not in the corpus, so the Act it is made under was not read"
+   }
+  },
+  {
+   "source": "law-wa-building-services-registration-act-2011",
+   "target": "law-wa-building-services-registration-regulations-2011",
+   "relation": "made-under",
+   "jurisdiction": "WA",
+   "basis": {
+    "source": "Building Services (Registration) Regulations 2011 (WA)",
+    "url": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/RedirectURL?OpenAgent&query=mrdoc_48050.docx",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "a person who has an owner‑builder approval granted under the Building Services (Registration) Act 2011"
+   }
+  },
+  {
+   "source": "law-cth-building-energy-efficiency-disclosure-act-2010",
+   "target": "law-cth-building-energy-efficiency-disclosure-regulations-2010",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Building Energy Efficiency Disclosure Regulations 2010 (CTH)",
+    "url": "https://www.legislation.gov.au/F2010L01955/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Building Energy Efficiency Disclosure Act 2010"
+   }
+  }
+ ]
+}

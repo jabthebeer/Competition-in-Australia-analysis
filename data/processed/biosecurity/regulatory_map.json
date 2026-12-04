@@ -1,0 +1,2607 @@
+{
+ "note": "Regulatory map for biosecurity (beta). The Commonwealth's biosecurity law and each state's biosecurity or plant and animal health laws, with the instruments made under them. Nodes are the regime, the principal laws the ALICIA register cites for it in each jurisdiction, the instruments made under them (regulations, rules, codes of practice and modern awards) and the register requirements they impose; links run from parent to child and are typed. Built by alicia/scripts/regime_maps.py from the register, the state and Commonwealth legislation catalogues and the Open Australian Legal Corpus (v7.1.0, CC BY 4.0; legislation sourced from each register at 10 March 2025). Victorian, ACT and NT instruments are matched by name only. Methods: docs/regime_maps.md.",
+ "built_on": "2026-12-04",
+ "node_types": [
+  "instrument",
+  "principal-law",
+  "regime",
+  "requirement"
+ ],
+ "relations": [
+  "covers",
+  "imposes",
+  "made-under",
+  "principal-law"
+ ],
+ "nodes": [
+  {
+   "id": "regime-biosecurity",
+   "type": "regime",
+   "label": "Biosecurity",
+   "jurisdiction": "national",
+   "what": "Meet Commonwealth biosecurity rules for imports and exports, and state rules for moving plants, animals and produce between states and managing pests and diseases.",
+   "consistency": "varies",
+   "source": {
+    "publisher": "Open Australian Legal Corpus v7.1.0 (Isaacus)",
+    "url": "https://huggingface.co/datasets/isaacus/open-australian-legal-corpus",
+    "licence": "CC BY 4.0",
+    "as_at": "2025-03-10"
+   }
+  },
+  {
+   "id": "law-cth-biosecurity-act-2015",
+   "type": "principal-law",
+   "label": "Biosecurity Act 2015",
+   "jurisdiction": "CTH",
+   "register_id": "C2015A00061",
+   "url": "https://www.legislation.gov.au/C2015A00061/asmade/text",
+   "register_records": [
+    "cth-biosecurity-act-2016",
+    "cth-biosecurity-import-conditions"
+   ]
+  },
+  {
+   "id": "law-act-biosecurity-act-2023",
+   "type": "principal-law",
+   "label": "Biosecurity Act 2023",
+   "jurisdiction": "ACT",
+   "url": "https://ablis.business.gov.au/service/act/registration-of-a-property-identification-code-pic-/32538",
+   "register_records": [
+    "act-livestock-property-identification"
+   ]
+  },
+  {
+   "id": "req-act-livestock-property-identification",
+   "type": "requirement",
+   "label": "Register the property for livestock (PIC)",
+   "jurisdiction": "ACT",
+   "register_records": [
+    "act-livestock-property-identification"
+   ],
+   "kind": "registration"
+  },
+  {
+   "id": "req-cth-biosecurity-import-conditions",
+   "type": "requirement",
+   "label": "Meet biosecurity conditions when importing conditionally non-prohibited goods",
+   "jurisdiction": "CTH",
+   "register_records": [
+    "cth-biosecurity-import-conditions"
+   ],
+   "kind": "approval"
+  },
+  {
+   "id": "law-nsw-biosecurity-national-livestock-identification-system-regulation-2017",
+   "type": "instrument",
+   "label": "Biosecurity (National Livestock Identification System) Regulation 2017",
+   "jurisdiction": "NSW",
+   "register_id": "sl-2017-0231",
+   "url": "https://legislation.nsw.gov.au/view/html/inforce/current/sl-2017-0231",
+   "register_records": [
+    "nsw-livestock-property-identification"
+   ],
+   "matched": "text"
+  },
+  {
+   "id": "law-nsw-biosecurity-act-2015",
+   "type": "principal-law",
+   "label": "Biosecurity Act 2015",
+   "jurisdiction": "NSW",
+   "register_id": "act-2015-024",
+   "url": "https://legislation.nsw.gov.au/view/html/inforce/current/act-2015-024",
+   "register_records": [
+    "nsw-livestock-property-identification"
+   ]
+  },
+  {
+   "id": "req-nsw-livestock-property-identification",
+   "type": "requirement",
+   "label": "Register the property for livestock (PIC)",
+   "jurisdiction": "NSW",
+   "register_records": [
+    "nsw-livestock-property-identification"
+   ],
+   "kind": "registration"
+  },
+  {
+   "id": "law-nt-livestock-act-2008",
+   "type": "principal-law",
+   "label": "Livestock Act 2008",
+   "jurisdiction": "NT",
+   "url": "https://ablis.business.gov.au/service/nt/property-identification-code/44202",
+   "register_records": [
+    "nt-livestock-property-identification"
+   ]
+  },
+  {
+   "id": "req-nt-livestock-property-identification",
+   "type": "requirement",
+   "label": "Register the property for livestock (PIC)",
+   "jurisdiction": "NT",
+   "register_records": [
+    "nt-livestock-property-identification"
+   ],
+   "kind": "registration"
+  },
+  {
+   "id": "law-qld-biosecurity-act-2014",
+   "type": "principal-law",
+   "label": "Biosecurity Act 2014",
+   "jurisdiction": "QLD",
+   "register_id": "act-2014-007",
+   "url": "https://www.legislation.qld.gov.au/view/html/inforce/current/act-2014-007",
+   "register_records": [
+    "qld-livestock-property-identification"
+   ]
+  },
+  {
+   "id": "req-qld-livestock-property-identification",
+   "type": "requirement",
+   "label": "Register the property for livestock (PIC)",
+   "jurisdiction": "QLD",
+   "register_records": [
+    "qld-livestock-property-identification"
+   ],
+   "kind": "registration"
+  },
+  {
+   "id": "law-sa-livestock-regulations-2013",
+   "type": "instrument",
+   "label": "Livestock Regulations 2013",
+   "jurisdiction": "SA",
+   "register_id": "2013.197",
+   "url": "https://www.legislation.sa.gov.au/__legislation/lz/c/r/livestock%20regulations%202013/current/2013.197.un.rtf",
+   "register_records": [
+    "sa-livestock-property-identification"
+   ],
+   "matched": "text"
+  },
+  {
+   "id": "law-sa-livestock-act-1997",
+   "type": "principal-law",
+   "label": "Livestock Act 1997",
+   "jurisdiction": "SA",
+   "register_id": "1997.6",
+   "url": "https://www.legislation.sa.gov.au/__legislation/lz/c/a/livestock%20act%201997/current/1997.6.un.rtf",
+   "register_records": [
+    "sa-livestock-property-identification"
+   ]
+  },
+  {
+   "id": "req-sa-livestock-property-identification",
+   "type": "requirement",
+   "label": "Register the property for livestock (PIC)",
+   "jurisdiction": "SA",
+   "register_records": [
+    "sa-livestock-property-identification"
+   ],
+   "kind": "registration"
+  },
+  {
+   "id": "law-tas-biosecurity-act-2019",
+   "type": "principal-law",
+   "label": "Biosecurity Act 2019",
+   "jurisdiction": "TAS",
+   "url": "https://ablis.business.gov.au/service/tas/registration-of-a-property-identification-code/39221",
+   "register_records": [
+    "tas-livestock-property-identification"
+   ]
+  },
+  {
+   "id": "req-tas-livestock-property-identification",
+   "type": "requirement",
+   "label": "Register the property for livestock (PIC)",
+   "jurisdiction": "TAS",
+   "register_records": [
+    "tas-livestock-property-identification"
+   ],
+   "kind": "registration"
+  },
+  {
+   "id": "law-vic-livestock-disease-control-act-1994",
+   "type": "principal-law",
+   "label": "Livestock Disease Control Act 1994",
+   "jurisdiction": "VIC",
+   "register_id": "115/1994",
+   "url": "https://www.legislation.vic.gov.au/in-force/acts/livestock-disease-control-act-1994",
+   "register_records": [
+    "vic-livestock-property-identification"
+   ]
+  },
+  {
+   "id": "req-vic-livestock-property-identification",
+   "type": "requirement",
+   "label": "Register the property for livestock (PIC)",
+   "jurisdiction": "VIC",
+   "register_records": [
+    "vic-livestock-property-identification"
+   ],
+   "kind": "registration"
+  },
+  {
+   "id": "law-wa-biosecurity-and-agriculture-management-identification-and-movement-of-stock-and-",
+   "type": "instrument",
+   "label": "Biosecurity and Agriculture Management (Identification and Movement of Stock and Apiaries) Regulations 2013",
+   "jurisdiction": "WA",
+   "register_id": "law_s43884",
+   "url": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_s43884.html",
+   "register_records": [
+    "wa-livestock-property-identification"
+   ]
+  },
+  {
+   "id": "req-wa-livestock-property-identification",
+   "type": "requirement",
+   "label": "Register as an owner of stock",
+   "jurisdiction": "WA",
+   "register_records": [
+    "wa-livestock-property-identification"
+   ],
+   "kind": "registration"
+  },
+  {
+   "id": "law-cth-biosecurity-ballast-water-and-sediment-determination-2017",
+   "type": "instrument",
+   "label": "Biosecurity (Ballast Water and Sediment) Determination 2017",
+   "jurisdiction": "CTH",
+   "register_id": "F2017L01123",
+   "url": "https://www.legislation.gov.au/F2017L01123/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-biosecurity-biosecurity-activity-zones-determination-2021",
+   "type": "instrument",
+   "label": "Biosecurity (Biosecurity Activity Zones) Determination 2021",
+   "jurisdiction": "CTH",
+   "register_id": "F2021L01894",
+   "url": "https://www.legislation.gov.au/F2021L01894/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-biosecurity-conditionally-non-prohibited-goods-determination-2021",
+   "type": "instrument",
+   "label": "Biosecurity (Conditionally Non-prohibited Goods) Determination 2021",
+   "jurisdiction": "CTH",
+   "register_id": "F2021L00258",
+   "url": "https://www.legislation.gov.au/F2021L00258/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-biosecurity-electronic-decisions-determination-2023",
+   "type": "instrument",
+   "label": "Biosecurity (Electronic Decisions) Determination 2023",
+   "jurisdiction": "CTH",
+   "register_id": "F2023L01672",
+   "url": "https://www.legislation.gov.au/F2023L01672/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-biosecurity-first-point-of-entry-port-of-thevenard-determination-2019",
+   "type": "instrument",
+   "label": "Biosecurity (First Point of Entry–Port of Thevenard) Determination 2019",
+   "jurisdiction": "CTH",
+   "register_id": "F2019L00785",
+   "url": "https://www.legislation.gov.au/F2019L00785/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-biosecurity-first-point-of-entry-newcastle-airport-and-royal-australian-air-forc",
+   "type": "instrument",
+   "label": "Biosecurity (First Point of Entry— Newcastle Airport and Royal Australian Air Force Base Williamtown) Determination 2019",
+   "jurisdiction": "CTH",
+   "register_id": "F2019L00786",
+   "url": "https://www.legislation.gov.au/F2019L00786/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-biosecurity-first-point-of-entry-townsville-airport-and-royal-australian-air-for",
+   "type": "instrument",
+   "label": "Biosecurity (First Point of Entry— Townsville Airport and Royal Australian Air Force Base Townsville) Determination 2019",
+   "jurisdiction": "CTH",
+   "register_id": "F2019L00775",
+   "url": "https://www.legislation.gov.au/F2019L00775/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-biosecurity-first-point-of-entry-adelaide-airport-determination-2019",
+   "type": "instrument",
+   "label": "Biosecurity (First Point of Entry—Adelaide Airport) Determination 2019",
+   "jurisdiction": "CTH",
+   "register_id": "F2019L00742",
+   "url": "https://www.legislation.gov.au/F2019L00742/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-biosecurity-first-point-of-entry-alice-springs-airport-determination-2021",
+   "type": "instrument",
+   "label": "Biosecurity (First Point of Entry—Alice Springs Airport) Determination 2021",
+   "jurisdiction": "CTH",
+   "register_id": "F2021L00726",
+   "url": "https://www.legislation.gov.au/F2021L00726/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-biosecurity-first-point-of-entry-avalon-airport-determination-2019",
+   "type": "instrument",
+   "label": "Biosecurity (First Point of Entry—Avalon Airport) Determination 2019",
+   "jurisdiction": "CTH",
+   "register_id": "F2019L00776",
+   "url": "https://www.legislation.gov.au/F2019L00776/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-biosecurity-first-point-of-entry-brisbane-airport-determination-2019",
+   "type": "instrument",
+   "label": "Biosecurity (First Point of Entry—Brisbane Airport) Determination 2019",
+   "jurisdiction": "CTH",
+   "register_id": "F2019L00751",
+   "url": "https://www.legislation.gov.au/F2019L00751/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-biosecurity-first-point-of-entry-brisbane-west-wellcamp-airport-determination-20",
+   "type": "instrument",
+   "label": "Biosecurity (First Point of Entry—Brisbane West Wellcamp Airport) Determination 2020",
+   "jurisdiction": "CTH",
+   "register_id": "F2020L00170",
+   "url": "https://www.legislation.gov.au/F2020L00170/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-biosecurity-first-point-of-entry-broome-international-airport-determination-2020",
+   "type": "instrument",
+   "label": "Biosecurity (First Point of Entry—Broome International Airport) Determination 2020",
+   "jurisdiction": "CTH",
+   "register_id": "F2020L00708",
+   "url": "https://www.legislation.gov.au/F2020L00708/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-biosecurity-first-point-of-entry-cairns-airport-determination-2019",
+   "type": "instrument",
+   "label": "Biosecurity (First Point of Entry—Cairns Airport) Determination 2019",
+   "jurisdiction": "CTH",
+   "register_id": "F2019L00761",
+   "url": "https://www.legislation.gov.au/F2019L00761/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-biosecurity-first-point-of-entry-canberra-airport-determination-2019",
+   "type": "instrument",
+   "label": "Biosecurity (First Point of Entry—Canberra Airport) Determination 2019",
+   "jurisdiction": "CTH",
+   "register_id": "F2019L00740",
+   "url": "https://www.legislation.gov.au/F2019L00740/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-biosecurity-first-point-of-entry-christmas-island-international-airport-determin",
+   "type": "instrument",
+   "label": "Biosecurity (First Point of Entry—Christmas Island International Airport) Determination 2021",
+   "jurisdiction": "CTH",
+   "register_id": "F2021L00719",
+   "url": "https://www.legislation.gov.au/F2021L00719/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-biosecurity-first-point-of-entry-cocos-keeling-islands-airport-determination-202",
+   "type": "instrument",
+   "label": "Biosecurity (First Point of Entry—Cocos (Keeling) Islands Airport) Determination 2021",
+   "jurisdiction": "CTH",
+   "register_id": "F2021L00731",
+   "url": "https://www.legislation.gov.au/F2021L00731/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-biosecurity-first-point-of-entry-cocos-keeling-islands-port-determination-2022",
+   "type": "instrument",
+   "label": "Biosecurity (First Point of Entry—Cocos (Keeling) Islands Port) Determination 2022",
+   "jurisdiction": "CTH",
+   "register_id": "F2022L01551",
+   "url": "https://www.legislation.gov.au/F2022L01551/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-biosecurity-first-point-of-entry-coral-sea-marina-airlie-beach-determination-202",
+   "type": "instrument",
+   "label": "Biosecurity (First Point of Entry—Coral Sea Marina, Airlie Beach) Determination 2020",
+   "jurisdiction": "CTH",
+   "register_id": "F2020L00775",
+   "url": "https://www.legislation.gov.au/F2020L00775/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-biosecurity-first-point-of-entry-darwin-airport-and-royal-australian-air-force-b",
+   "type": "instrument",
+   "label": "Biosecurity (First Point of Entry—Darwin Airport and Royal Australian Air Force Base Darwin) Determination 2019",
+   "jurisdiction": "CTH",
+   "register_id": "F2019L00749",
+   "url": "https://www.legislation.gov.au/F2019L00749/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-biosecurity-first-point-of-entry-essendon-airport-determination-2019",
+   "type": "instrument",
+   "label": "Biosecurity (First Point of Entry—Essendon Airport) Determination 2019",
+   "jurisdiction": "CTH",
+   "register_id": "F2019L01550",
+   "url": "https://www.legislation.gov.au/F2019L01550/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-biosecurity-first-point-of-entry-gold-coast-airport-determination-2019",
+   "type": "instrument",
+   "label": "Biosecurity (First Point of Entry—Gold Coast Airport) Determination 2019",
+   "jurisdiction": "CTH",
+   "register_id": "F2019L00779",
+   "url": "https://www.legislation.gov.au/F2019L00779/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-biosecurity-first-point-of-entry-gold-coast-broadwater-determination-2019",
+   "type": "instrument",
+   "label": "Biosecurity (First Point of Entry—Gold Coast Broadwater) Determination 2019",
+   "jurisdiction": "CTH",
+   "register_id": "F2019L00771",
+   "url": "https://www.legislation.gov.au/F2019L00771/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-biosecurity-first-point-of-entry-hmas-albatross-naval-air-station-nowra-determin",
+   "type": "instrument",
+   "label": "Biosecurity (First Point of Entry—HMAS Albatross Naval Air Station Nowra) Determination 2019",
+   "jurisdiction": "CTH",
+   "register_id": "F2019L00773",
+   "url": "https://www.legislation.gov.au/F2019L00773/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-biosecurity-first-point-of-entry-hobart-airport-determination-2019",
+   "type": "instrument",
+   "label": "Biosecurity (First Point of Entry—Hobart Airport) Determination 2019",
+   "jurisdiction": "CTH",
+   "register_id": "F2019L00791",
+   "url": "https://www.legislation.gov.au/F2019L00791/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-biosecurity-first-point-of-entry-horn-island-airport-determination-2019",
+   "type": "instrument",
+   "label": "Biosecurity (First Point of Entry—Horn Island Airport) Determination 2019",
+   "jurisdiction": "CTH",
+   "register_id": "F2019L00750",
+   "url": "https://www.legislation.gov.au/F2019L00750/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-biosecurity-first-point-of-entry-melbourne-tullamarine-airport-determination-201",
+   "type": "instrument",
+   "label": "Biosecurity (First Point of Entry—Melbourne Tullamarine Airport) Determination 2019",
+   "jurisdiction": "CTH",
+   "register_id": "F2019L00753",
+   "url": "https://www.legislation.gov.au/F2019L00753/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-biosecurity-first-point-of-entry-norfolk-island-international-airport-determinat",
+   "type": "instrument",
+   "label": "Biosecurity (First Point of Entry—Norfolk Island International Airport) Determination 2023",
+   "jurisdiction": "CTH",
+   "register_id": "F2023L00194",
+   "url": "https://www.legislation.gov.au/F2023L00194/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-biosecurity-first-point-of-entry-perth-airport-determination-2019",
+   "type": "instrument",
+   "label": "Biosecurity (First Point of Entry—Perth Airport) Determination 2019",
+   "jurisdiction": "CTH",
+   "register_id": "F2019L00745",
+   "url": "https://www.legislation.gov.au/F2019L00745/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-biosecurity-first-point-of-entry-port-hedland-airport-determination-2019",
+   "type": "instrument",
+   "label": "Biosecurity (First Point of Entry—Port Hedland Airport) Determination 2019",
+   "jurisdiction": "CTH",
+   "register_id": "F2019L00752",
+   "url": "https://www.legislation.gov.au/F2019L00752/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-biosecurity-first-point-of-entry-port-of-albany-determination-2019",
+   "type": "instrument",
+   "label": "Biosecurity (First Point of Entry—Port of Albany) Determination 2019",
+   "jurisdiction": "CTH",
+   "register_id": "F2019L01593",
+   "url": "https://www.legislation.gov.au/F2019L01593/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-biosecurity-first-point-of-entry-port-of-ardrossan-determination-2019",
+   "type": "instrument",
+   "label": "Biosecurity (First Point of Entry—Port of Ardrossan) Determination 2019",
+   "jurisdiction": "CTH",
+   "register_id": "F2019L00797",
+   "url": "https://www.legislation.gov.au/F2019L00797/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-biosecurity-first-point-of-entry-port-of-bowen-abbot-point-determination-2019",
+   "type": "instrument",
+   "label": "Biosecurity (First Point of Entry—Port of Bowen (Abbot Point)) Determination 2019",
+   "jurisdiction": "CTH",
+   "register_id": "F2019L00804",
+   "url": "https://www.legislation.gov.au/F2019L00804/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-biosecurity-first-point-of-entry-port-of-brisbane-determination-2019",
+   "type": "instrument",
+   "label": "Biosecurity (First Point of Entry—Port of Brisbane) Determination 2019",
+   "jurisdiction": "CTH",
+   "register_id": "F2019L00757",
+   "url": "https://www.legislation.gov.au/F2019L00757/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-biosecurity-first-point-of-entry-port-of-broome-determination-2019",
+   "type": "instrument",
+   "label": "Biosecurity (First Point of Entry—Port of Broome) Determination 2019",
+   "jurisdiction": "CTH",
+   "register_id": "F2019L00767",
+   "url": "https://www.legislation.gov.au/F2019L00767/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-biosecurity-first-point-of-entry-port-of-bunbury-determination-2019",
+   "type": "instrument",
+   "label": "Biosecurity (First Point of Entry—Port of Bunbury) Determination 2019",
+   "jurisdiction": "CTH",
+   "register_id": "F2019L00755",
+   "url": "https://www.legislation.gov.au/F2019L00755/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-biosecurity-first-point-of-entry-port-of-bundaberg-determination-2019",
+   "type": "instrument",
+   "label": "Biosecurity (First Point of Entry—Port of Bundaberg) Determination 2019",
+   "jurisdiction": "CTH",
+   "register_id": "F2019L00758",
+   "url": "https://www.legislation.gov.au/F2019L00758/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-biosecurity-first-point-of-entry-port-of-burnie-determination-2019",
+   "type": "instrument",
+   "label": "Biosecurity (First Point of Entry—Port of Burnie) Determination 2019",
+   "jurisdiction": "CTH",
+   "register_id": "F2019L00772",
+   "url": "https://www.legislation.gov.au/F2019L00772/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-biosecurity-first-point-of-entry-port-of-cairns-determination-2019",
+   "type": "instrument",
+   "label": "Biosecurity (First Point of Entry—Port of Cairns) Determination 2019",
+   "jurisdiction": "CTH",
+   "register_id": "F2019L00777",
+   "url": "https://www.legislation.gov.au/F2019L00777/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-biosecurity-first-point-of-entry-port-of-christmas-island-determination-2022",
+   "type": "instrument",
+   "label": "Biosecurity (First Point of Entry—Port of Christmas Island) Determination 2022",
+   "jurisdiction": "CTH",
+   "register_id": "F2022L00317",
+   "url": "https://www.legislation.gov.au/F2022L00317/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-biosecurity-first-point-of-entry-port-of-coffs-harbour-determination-2019",
+   "type": "instrument",
+   "label": "Biosecurity (First Point of Entry—Port of Coffs Harbour) Determination 2019",
+   "jurisdiction": "CTH",
+   "register_id": "F2019L01556",
+   "url": "https://www.legislation.gov.au/F2019L01556/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-biosecurity-first-point-of-entry-port-of-dampier-determination-2019",
+   "type": "instrument",
+   "label": "Biosecurity (First Point of Entry—Port of Dampier) Determination 2019",
+   "jurisdiction": "CTH",
+   "register_id": "F2019L01551",
+   "url": "https://www.legislation.gov.au/F2019L01551/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-biosecurity-first-point-of-entry-port-of-darwin-determination-2019",
+   "type": "instrument",
+   "label": "Biosecurity (First Point of Entry—Port of Darwin) Determination 2019",
+   "jurisdiction": "CTH",
+   "register_id": "F2019L01560",
+   "url": "https://www.legislation.gov.au/F2019L01560/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-biosecurity-first-point-of-entry-port-of-devonport-determination-2019",
+   "type": "instrument",
+   "label": "Biosecurity (First Point of Entry—Port of Devonport) Determination 2019",
+   "jurisdiction": "CTH",
+   "register_id": "F2019L00760",
+   "url": "https://www.legislation.gov.au/F2019L00760/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-biosecurity-first-point-of-entry-port-of-eden-determination-2019",
+   "type": "instrument",
+   "label": "Biosecurity (First Point of Entry—Port of Eden) Determination 2019",
+   "jurisdiction": "CTH",
+   "register_id": "F2019L01547",
+   "url": "https://www.legislation.gov.au/F2019L01547/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-biosecurity-first-point-of-entry-port-of-esperance-determination-2019",
+   "type": "instrument",
+   "label": "Biosecurity (First Point of Entry—Port of Esperance) Determination 2019",
+   "jurisdiction": "CTH",
+   "register_id": "F2019L01549",
+   "url": "https://www.legislation.gov.au/F2019L01549/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-biosecurity-first-point-of-entry-port-of-fremantle-determination-2019",
+   "type": "instrument",
+   "label": "Biosecurity (First Point of Entry—Port of Fremantle) Determination 2019",
+   "jurisdiction": "CTH",
+   "register_id": "F2019L01545",
+   "url": "https://www.legislation.gov.au/F2019L01545/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-biosecurity-first-point-of-entry-port-of-geelong-determination-2019",
+   "type": "instrument",
+   "label": "Biosecurity (First Point of Entry—Port of Geelong) Determination 2019",
+   "jurisdiction": "CTH",
+   "register_id": "F2019L01559",
+   "url": "https://www.legislation.gov.au/F2019L01559/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-biosecurity-first-point-of-entry-port-of-geraldton-determination-2019",
+   "type": "instrument",
+   "label": "Biosecurity (First Point of Entry—Port of Geraldton) Determination 2019",
+   "jurisdiction": "CTH",
+   "register_id": "F2019L00765",
+   "url": "https://www.legislation.gov.au/F2019L00765/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-biosecurity-first-point-of-entry-port-of-gladstone-determination-2019",
+   "type": "instrument",
+   "label": "Biosecurity (First Point of Entry—Port of Gladstone) Determination 2019",
+   "jurisdiction": "CTH",
+   "register_id": "F2019L00768",
+   "url": "https://www.legislation.gov.au/F2019L00768/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-biosecurity-first-point-of-entry-port-of-hay-point-determination-2019",
+   "type": "instrument",
+   "label": "Biosecurity (First Point of Entry—Port of Hay Point) Determination 2019",
+   "jurisdiction": "CTH",
+   "register_id": "F2019L00781",
+   "url": "https://www.legislation.gov.au/F2019L00781/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-biosecurity-first-point-of-entry-port-of-hobart-determination-2019",
+   "type": "instrument",
+   "label": "Biosecurity (First Point of Entry—Port of Hobart) Determination 2019",
+   "jurisdiction": "CTH",
+   "register_id": "F2019L00799",
+   "url": "https://www.legislation.gov.au/F2019L00799/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-biosecurity-first-point-of-entry-port-of-launceston-bell-bay-determination-2019",
+   "type": "instrument",
+   "label": "Biosecurity (First Point of Entry—Port of Launceston (Bell Bay)) Determination 2019",
+   "jurisdiction": "CTH",
+   "register_id": "F2019L00800",
+   "url": "https://www.legislation.gov.au/F2019L00800/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-biosecurity-first-point-of-entry-port-of-lucinda-determination-2019",
+   "type": "instrument",
+   "label": "Biosecurity (First Point of Entry—Port of Lucinda) Determination 2019",
+   "jurisdiction": "CTH",
+   "register_id": "F2019L00807",
+   "url": "https://www.legislation.gov.au/F2019L00807/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-biosecurity-first-point-of-entry-port-of-mackay-determination-2019",
+   "type": "instrument",
+   "label": "Biosecurity (First Point of Entry—Port of Mackay) Determination 2019",
+   "jurisdiction": "CTH",
+   "register_id": "F2019L01544",
+   "url": "https://www.legislation.gov.au/F2019L01544/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-biosecurity-first-point-of-entry-port-of-melbourne-determination-2019",
+   "type": "instrument",
+   "label": "Biosecurity (First Point of Entry—Port of Melbourne) Determination 2019",
+   "jurisdiction": "CTH",
+   "register_id": "F2019L01555",
+   "url": "https://www.legislation.gov.au/F2019L01555/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-biosecurity-first-point-of-entry-port-of-melville-bay-determination-2019",
+   "type": "instrument",
+   "label": "Biosecurity (First Point of Entry—Port of Melville Bay) Determination 2019",
+   "jurisdiction": "CTH",
+   "register_id": "F2019L00774",
+   "url": "https://www.legislation.gov.au/F2019L00774/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-biosecurity-first-point-of-entry-port-of-milner-bay-determination-2019",
+   "type": "instrument",
+   "label": "Biosecurity (First Point of Entry—Port of Milner Bay) Determination 2019",
+   "jurisdiction": "CTH",
+   "register_id": "F2019L00788",
+   "url": "https://www.legislation.gov.au/F2019L00788/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-biosecurity-first-point-of-entry-port-of-mourilyan-determination-2019",
+   "type": "instrument",
+   "label": "Biosecurity (First Point of Entry—Port of Mourilyan) Determination 2019",
+   "jurisdiction": "CTH",
+   "register_id": "F2019L00792",
+   "url": "https://www.legislation.gov.au/F2019L00792/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-biosecurity-first-point-of-entry-port-of-newcastle-determination-2019",
+   "type": "instrument",
+   "label": "Biosecurity (First Point of Entry—Port of Newcastle) Determination 2019",
+   "jurisdiction": "CTH",
+   "register_id": "F2019L00789",
+   "url": "https://www.legislation.gov.au/F2019L00789/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-biosecurity-first-point-of-entry-port-of-norfolk-island-determination-2022",
+   "type": "instrument",
+   "label": "Biosecurity (First Point of Entry—Port of Norfolk Island) Determination 2022",
+   "jurisdiction": "CTH",
+   "register_id": "F2022L00319",
+   "url": "https://www.legislation.gov.au/F2022L00319/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-biosecurity-first-point-of-entry-port-of-port-adelaide-determination-2021",
+   "type": "instrument",
+   "label": "Biosecurity (First Point of Entry—Port of Port Adelaide) Determination 2021",
+   "jurisdiction": "CTH",
+   "register_id": "F2021L00718",
+   "url": "https://www.legislation.gov.au/F2021L00718/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-biosecurity-first-point-of-entry-port-of-port-alma-determination-2019",
+   "type": "instrument",
+   "label": "Biosecurity (First Point of Entry—Port of Port Alma) Determination 2019",
+   "jurisdiction": "CTH",
+   "register_id": "F2019L00794",
+   "url": "https://www.legislation.gov.au/F2019L00794/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-biosecurity-first-point-of-entry-port-of-port-bonython-determination-2019",
+   "type": "instrument",
+   "label": "Biosecurity (First Point of Entry—Port of Port Bonython) Determination 2019",
+   "jurisdiction": "CTH",
+   "register_id": "F2019L00798",
+   "url": "https://www.legislation.gov.au/F2019L00798/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-biosecurity-first-point-of-entry-port-of-port-botany-determination-2019",
+   "type": "instrument",
+   "label": "Biosecurity (First Point of Entry—Port of Port Botany) Determination 2019",
+   "jurisdiction": "CTH",
+   "register_id": "F2019L00805",
+   "url": "https://www.legislation.gov.au/F2019L00805/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-biosecurity-first-point-of-entry-port-of-port-giles-determination-2019",
+   "type": "instrument",
+   "label": "Biosecurity (First Point of Entry—Port of Port Giles) Determination 2019",
+   "jurisdiction": "CTH",
+   "register_id": "F2019L00812",
+   "url": "https://www.legislation.gov.au/F2019L00812/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-biosecurity-first-point-of-entry-port-of-port-hedland-determination-2019",
+   "type": "instrument",
+   "label": "Biosecurity (First Point of Entry—Port of Port Hedland) Determination 2019",
+   "jurisdiction": "CTH",
+   "register_id": "F2019L01557",
+   "url": "https://www.legislation.gov.au/F2019L01557/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-biosecurity-first-point-of-entry-port-of-port-kembla-determination-2019",
+   "type": "instrument",
+   "label": "Biosecurity (First Point of Entry—Port of Port Kembla) Determination 2019",
+   "jurisdiction": "CTH",
+   "register_id": "F2019L00790",
+   "url": "https://www.legislation.gov.au/F2019L00790/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-biosecurity-first-point-of-entry-port-of-port-kennedy-determination-2019",
+   "type": "instrument",
+   "label": "Biosecurity (First Point of Entry—Port of Port Kennedy) Determination 2019",
+   "jurisdiction": "CTH",
+   "register_id": "F2019L00795",
+   "url": "https://www.legislation.gov.au/F2019L00795/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-biosecurity-first-point-of-entry-port-of-port-latta-determination-2019",
+   "type": "instrument",
+   "label": "Biosecurity (First Point of Entry—Port of Port Latta) Determination 2019",
+   "jurisdiction": "CTH",
+   "register_id": "F2019L00801",
+   "url": "https://www.legislation.gov.au/F2019L00801/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-biosecurity-first-point-of-entry-port-of-port-lincoln-determination-2019",
+   "type": "instrument",
+   "label": "Biosecurity (First Point of Entry—Port of Port Lincoln) Determination 2019",
+   "jurisdiction": "CTH",
+   "register_id": "F2019L00806",
+   "url": "https://www.legislation.gov.au/F2019L00806/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-biosecurity-first-point-of-entry-port-of-port-pirie-determination-2019",
+   "type": "instrument",
+   "label": "Biosecurity (First Point of Entry—Port of Port Pirie) Determination 2019",
+   "jurisdiction": "CTH",
+   "register_id": "F2019L00808",
+   "url": "https://www.legislation.gov.au/F2019L00808/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-biosecurity-first-point-of-entry-port-of-port-walcott-determination-2019",
+   "type": "instrument",
+   "label": "Biosecurity (First Point of Entry—Port of Port Walcott) Determination 2019",
+   "jurisdiction": "CTH",
+   "register_id": "F2019L00809",
+   "url": "https://www.legislation.gov.au/F2019L00809/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-biosecurity-first-point-of-entry-port-of-portland-determination-2019",
+   "type": "instrument",
+   "label": "Biosecurity (First Point of Entry—Port of Portland) Determination 2019",
+   "jurisdiction": "CTH",
+   "register_id": "F2019L00802",
+   "url": "https://www.legislation.gov.au/F2019L00802/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-biosecurity-first-point-of-entry-port-of-sydney-determination-2019",
+   "type": "instrument",
+   "label": "Biosecurity (First Point of Entry—Port of Sydney) Determination 2019",
+   "jurisdiction": "CTH",
+   "register_id": "F2019L01558",
+   "url": "https://www.legislation.gov.au/F2019L01558/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-biosecurity-first-point-of-entry-port-of-townsville-determination-2019",
+   "type": "instrument",
+   "label": "Biosecurity (First Point of Entry—Port of Townsville) Determination 2019",
+   "jurisdiction": "CTH",
+   "register_id": "F2019L00787",
+   "url": "https://www.legislation.gov.au/F2019L00787/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-biosecurity-first-point-of-entry-port-of-wallaroo-determination-2019",
+   "type": "instrument",
+   "label": "Biosecurity (First Point of Entry—Port of Wallaroo) Determination 2019",
+   "jurisdiction": "CTH",
+   "register_id": "F2019L00793",
+   "url": "https://www.legislation.gov.au/F2019L00793/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-biosecurity-first-point-of-entry-port-of-weipa-determination-2019",
+   "type": "instrument",
+   "label": "Biosecurity (First Point of Entry—Port of Weipa) Determination 2019",
+   "jurisdiction": "CTH",
+   "register_id": "F2019L00810",
+   "url": "https://www.legislation.gov.au/F2019L00810/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-biosecurity-first-point-of-entry-port-of-westernport-determination-2019",
+   "type": "instrument",
+   "label": "Biosecurity (First Point of Entry—Port of Westernport) Determination 2019",
+   "jurisdiction": "CTH",
+   "register_id": "F2019L00811",
+   "url": "https://www.legislation.gov.au/F2019L00811/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-biosecurity-first-point-of-entry-port-of-whyalla-determination-2019",
+   "type": "instrument",
+   "label": "Biosecurity (First Point of Entry—Port of Whyalla) Determination 2019",
+   "jurisdiction": "CTH",
+   "register_id": "F2019L00762",
+   "url": "https://www.legislation.gov.au/F2019L00762/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-biosecurity-first-point-of-entry-port-of-wyndham-determination-2019",
+   "type": "instrument",
+   "label": "Biosecurity (First Point of Entry—Port of Wyndham) Determination 2019",
+   "jurisdiction": "CTH",
+   "register_id": "F2019L00763",
+   "url": "https://www.legislation.gov.au/F2019L00763/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-biosecurity-first-point-of-entry-port-of-yamba-determination-2019",
+   "type": "instrument",
+   "label": "Biosecurity (First Point of Entry—Port of Yamba) Determination 2019",
+   "jurisdiction": "CTH",
+   "register_id": "F2019L00803",
+   "url": "https://www.legislation.gov.au/F2019L00803/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-biosecurity-first-point-of-entry-royal-australian-air-force-base-amberley-determ",
+   "type": "instrument",
+   "label": "Biosecurity (First Point of Entry—Royal Australian Air Force Base Amberley) Determination 2019",
+   "jurisdiction": "CTH",
+   "register_id": "F2019L00746",
+   "url": "https://www.legislation.gov.au/F2019L00746/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-biosecurity-first-point-of-entry-royal-australian-air-force-base-edinburgh-deter",
+   "type": "instrument",
+   "label": "Biosecurity (First Point of Entry—Royal Australian Air Force Base Edinburgh) Determination 2019",
+   "jurisdiction": "CTH",
+   "register_id": "F2019L00744",
+   "url": "https://www.legislation.gov.au/F2019L00744/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-biosecurity-first-point-of-entry-royal-australian-air-force-base-learmonth-deter",
+   "type": "instrument",
+   "label": "Biosecurity (First Point of Entry—Royal Australian Air Force Base Learmonth) Determination 2019",
+   "jurisdiction": "CTH",
+   "register_id": "F2019L00770",
+   "url": "https://www.legislation.gov.au/F2019L00770/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-biosecurity-first-point-of-entry-royal-australian-air-force-base-pearce-determin",
+   "type": "instrument",
+   "label": "Biosecurity (First Point of Entry—Royal Australian Air Force Base Pearce) Determination 2019",
+   "jurisdiction": "CTH",
+   "register_id": "F2019L00764",
+   "url": "https://www.legislation.gov.au/F2019L00764/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-biosecurity-first-point-of-entry-royal-australian-air-force-base-richmond-determ",
+   "type": "instrument",
+   "label": "Biosecurity (First Point of Entry—Royal Australian Air Force Base Richmond) Determination 2019",
+   "jurisdiction": "CTH",
+   "register_id": "F2019L00748",
+   "url": "https://www.legislation.gov.au/F2019L00748/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-biosecurity-first-point-of-entry-royal-australian-air-force-base-tindal-determin",
+   "type": "instrument",
+   "label": "Biosecurity (First Point of Entry—Royal Australian Air Force Base Tindal) Determination 2019",
+   "jurisdiction": "CTH",
+   "register_id": "F2019L00759",
+   "url": "https://www.legislation.gov.au/F2019L00759/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-biosecurity-first-point-of-entry-sunshine-coast-airport-determination-2019",
+   "type": "instrument",
+   "label": "Biosecurity (First Point of Entry—Sunshine Coast Airport) Determination 2019",
+   "jurisdiction": "CTH",
+   "register_id": "F2019L00778",
+   "url": "https://www.legislation.gov.au/F2019L00778/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-biosecurity-first-point-of-entry-sydney-kingsford-smith-airport-determination-20",
+   "type": "instrument",
+   "label": "Biosecurity (First Point of Entry—Sydney Kingsford Smith Airport) Determination 2022",
+   "jurisdiction": "CTH",
+   "register_id": "F2022L01503",
+   "url": "https://www.legislation.gov.au/F2022L01503/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-biosecurity-prohibited-and-conditionally-non-prohibited-goods-christmas-island-d",
+   "type": "instrument",
+   "label": "Biosecurity (Prohibited and Conditionally Non-prohibited Goods—Christmas Island) Determination 2016",
+   "jurisdiction": "CTH",
+   "register_id": "F2016L01015",
+   "url": "https://www.legislation.gov.au/F2016L01015/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-biosecurity-prohibited-and-conditionally-non-prohibited-goods-cocos-keeling-isla",
+   "type": "instrument",
+   "label": "Biosecurity (Prohibited and Conditionally Non-prohibited Goods—Cocos (Keeling) Islands) Determination 2016",
+   "jurisdiction": "CTH",
+   "register_id": "F2016L01014",
+   "url": "https://www.legislation.gov.au/F2016L01014/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-biosecurity-prohibited-and-conditionally-non-prohibited-goods-norfolk-island-det",
+   "type": "instrument",
+   "label": "Biosecurity (Prohibited and Conditionally Non-prohibited Goods—Norfolk Island) Determination 2016",
+   "jurisdiction": "CTH",
+   "register_id": "F2016L01061",
+   "url": "https://www.legislation.gov.au/F2016L01061/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-biosecurity-prohibited-and-conditionally-non-prohibited-goods-torres-strait-dete",
+   "type": "instrument",
+   "label": "Biosecurity (Prohibited and Conditionally Non-prohibited Goods—Torres Strait) Determination 2016",
+   "jurisdiction": "CTH",
+   "register_id": "F2016L00909",
+   "url": "https://www.legislation.gov.au/F2016L00909/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-act-biosecurity-national-livestock-identification-system-regulation-2025",
+   "type": "instrument",
+   "label": "Biosecurity (National Livestock Identification System) Regulation 2025",
+   "jurisdiction": "ACT",
+   "register_id": "SL2025-2",
+   "url": "https://www.legislation.act.gov.au/sl/2025-2/",
+   "matched": "title"
+  },
+  {
+   "id": "law-act-biosecurity-regulation-2025",
+   "type": "instrument",
+   "label": "Biosecurity Regulation 2025",
+   "jurisdiction": "ACT",
+   "register_id": "SL2025-3",
+   "url": "https://www.legislation.act.gov.au/sl/2025-3/",
+   "matched": "title"
+  },
+  {
+   "id": "law-nsw-biosecurity-order-permitted-activities-2019",
+   "type": "instrument",
+   "label": "Biosecurity Order (Permitted Activities) 2019",
+   "jurisdiction": "NSW",
+   "register_id": "sl-2019-0605",
+   "url": "https://legislation.nsw.gov.au/view/whole/html/inforce/2025-03-10/sl-2019-0605",
+   "matched": "text"
+  },
+  {
+   "id": "law-nsw-biosecurity-regulation-2017",
+   "type": "instrument",
+   "label": "Biosecurity Regulation 2017",
+   "jurisdiction": "NSW",
+   "register_id": "sl-2017-0232",
+   "url": "https://legislation.nsw.gov.au/view/whole/html/inforce/2024-08-09/sl-2017-0232",
+   "matched": "text"
+  },
+  {
+   "id": "law-nt-livestock-regulations-2009",
+   "type": "instrument",
+   "label": "Livestock Regulations 2009",
+   "jurisdiction": "NT",
+   "register_id": "LIVESTOCK-REGULATIONS-2009",
+   "url": "https://legislation.nt.gov.au/en/Legislation/LIVESTOCK-REGULATIONS-2009",
+   "matched": "title"
+  },
+  {
+   "id": "law-tas-biosecurity-livestock-traceability-regulations-2024",
+   "type": "instrument",
+   "label": "Biosecurity (Livestock Traceability) Regulations 2024",
+   "jurisdiction": "TAS",
+   "register_id": "sr-2024-085",
+   "url": "https://www.legislation.tas.gov.au/view/whole/html/inforce/current/sr-2024-085",
+   "matched": "text"
+  },
+  {
+   "id": "law-tas-biosecurity-salmonid-biosecurity-zones-regulations-2022",
+   "type": "instrument",
+   "label": "Biosecurity (Salmonid Biosecurity Zones) Regulations 2022",
+   "jurisdiction": "TAS",
+   "register_id": "sr-2022-120",
+   "url": "https://www.legislation.tas.gov.au/view/whole/html/inforce/current/sr-2022-120",
+   "matched": "text"
+  },
+  {
+   "id": "law-tas-biosecurity-regulations-2022",
+   "type": "instrument",
+   "label": "Biosecurity Regulations 2022",
+   "jurisdiction": "TAS",
+   "register_id": "sr-2022-083",
+   "url": "https://www.legislation.tas.gov.au/view/whole/html/inforce/current/sr-2022-083",
+   "matched": "text"
+  },
+  {
+   "id": "law-vic-livestock-disease-control-regulations-2017",
+   "type": "instrument",
+   "label": "Livestock Disease Control Regulations 2017",
+   "jurisdiction": "VIC",
+   "register_id": "livestock-disease-control-regulations-2017",
+   "url": "https://www.legislation.vic.gov.au/in-force/statutory-rules/livestock-disease-control-regulations-2017",
+   "matched": "title"
+  }
+ ],
+ "links": [
+  {
+   "source": "regime-biosecurity",
+   "target": "law-cth-biosecurity-act-2015",
+   "relation": "principal-law",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Register item cth-biosecurity-act-2016"
+   }
+  },
+  {
+   "source": "regime-biosecurity",
+   "target": "law-act-biosecurity-act-2023",
+   "relation": "principal-law",
+   "jurisdiction": "ACT",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Requirement act-livestock-property-identification"
+   }
+  },
+  {
+   "source": "law-act-biosecurity-act-2023",
+   "target": "req-act-livestock-property-identification",
+   "relation": "imposes",
+   "jurisdiction": "ACT",
+   "basis": {
+    "source": "Biosecurity Act 2023"
+   }
+  },
+  {
+   "source": "law-cth-biosecurity-act-2015",
+   "target": "req-cth-biosecurity-import-conditions",
+   "relation": "imposes",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Biosecurity Act 2015",
+    "locator": "s 186(1) (compilation C2026C00403 from 2026-09-16)",
+    "quote": "186 Contravening conditions applying to conditionally non-prohibited goods brought or imported into Australian territory (1) A person contravenes this subsection if: (a) the person brings or imports goods into Australian territory; and (b) the goods are conditionally non-prohibited goods; and (c)…"
+   }
+  },
+  {
+   "source": "regime-biosecurity",
+   "target": "law-nsw-biosecurity-act-2015",
+   "relation": "principal-law",
+   "jurisdiction": "NSW",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Requirement nsw-livestock-property-identification"
+   }
+  },
+  {
+   "source": "law-nsw-biosecurity-act-2015",
+   "target": "law-nsw-biosecurity-national-livestock-identification-system-regulation-2017",
+   "relation": "made-under",
+   "jurisdiction": "NSW",
+   "basis": {
+    "source": "Biosecurity (National Livestock Identification System) Regulation 2017 (NSW)",
+    "url": "https://legislation.nsw.gov.au/view/html/inforce/current/sl-2017-0231",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "the Act means the Biosecurity Act 2015"
+   }
+  },
+  {
+   "source": "law-nsw-biosecurity-national-livestock-identification-system-regulation-2017",
+   "target": "req-nsw-livestock-property-identification",
+   "relation": "imposes",
+   "jurisdiction": "NSW",
+   "basis": {
+    "source": "Biosecurity (National Livestock Identification System) Regulation 2017",
+    "locator": "cl 7(1)"
+   }
+  },
+  {
+   "source": "regime-biosecurity",
+   "target": "law-nt-livestock-act-2008",
+   "relation": "principal-law",
+   "jurisdiction": "NT",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Requirement nt-livestock-property-identification"
+   }
+  },
+  {
+   "source": "law-nt-livestock-act-2008",
+   "target": "req-nt-livestock-property-identification",
+   "relation": "imposes",
+   "jurisdiction": "NT",
+   "basis": {
+    "source": "Livestock Act 2008",
+    "locator": "Description",
+    "quote": "You are required to have a Property Identification Code (PIC) if you keep any of the following livestock on your land: beehives bison buffalo and cattle camels crocodiles deer emu and ostriches goats horses, mules and donkeys pigs poultry and pigeons sheep."
+   }
+  },
+  {
+   "source": "regime-biosecurity",
+   "target": "law-qld-biosecurity-act-2014",
+   "relation": "principal-law",
+   "jurisdiction": "QLD",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Requirement qld-livestock-property-identification"
+   }
+  },
+  {
+   "source": "law-qld-biosecurity-act-2014",
+   "target": "req-qld-livestock-property-identification",
+   "relation": "imposes",
+   "jurisdiction": "QLD",
+   "basis": {
+    "source": "Biosecurity Act 2014",
+    "locator": "s 145(1)"
+   }
+  },
+  {
+   "source": "regime-biosecurity",
+   "target": "law-sa-livestock-act-1997",
+   "relation": "principal-law",
+   "jurisdiction": "SA",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Requirement sa-livestock-property-identification"
+   }
+  },
+  {
+   "source": "law-sa-livestock-act-1997",
+   "target": "law-sa-livestock-regulations-2013",
+   "relation": "made-under",
+   "jurisdiction": "SA",
+   "basis": {
+    "source": "Livestock Regulations 2013 (SA)",
+    "url": "https://www.legislation.sa.gov.au/__legislation/lz/c/r/livestock%20regulations%202013/current/2013.197.un.rtf",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Livestock Act 1997"
+   }
+  },
+  {
+   "source": "law-sa-livestock-regulations-2013",
+   "target": "req-sa-livestock-property-identification",
+   "relation": "imposes",
+   "jurisdiction": "SA",
+   "basis": {
+    "source": "Livestock Regulations 2013",
+    "locator": "reg 51(1)(a) (version of 2025-01-01)",
+    "quote": "51—Requirement to have current PIC (1) For the purposes of section 26A(3) of the Act— (a) the following persons are each guilty of an offence if the land on which 1 or more prescribed animals are kept does not have a current PIC:"
+   }
+  },
+  {
+   "source": "regime-biosecurity",
+   "target": "law-tas-biosecurity-act-2019",
+   "relation": "principal-law",
+   "jurisdiction": "TAS",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Requirement tas-livestock-property-identification"
+   }
+  },
+  {
+   "source": "law-tas-biosecurity-act-2019",
+   "target": "req-tas-livestock-property-identification",
+   "relation": "imposes",
+   "jurisdiction": "TAS",
+   "basis": {
+    "source": "Biosecurity Act 2019",
+    "locator": "Description",
+    "quote": "You will need to have a property identification code (PIC) if you own a property that runs livestock, including sheep, cattle, goats and pigs."
+   }
+  },
+  {
+   "source": "regime-biosecurity",
+   "target": "law-vic-livestock-disease-control-act-1994",
+   "relation": "principal-law",
+   "jurisdiction": "VIC",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Requirement vic-livestock-property-identification"
+   }
+  },
+  {
+   "source": "law-vic-livestock-disease-control-act-1994",
+   "target": "req-vic-livestock-property-identification",
+   "relation": "imposes",
+   "jurisdiction": "VIC",
+   "basis": {
+    "source": "Livestock Disease Control Act 1994",
+    "locator": "s 9B"
+   }
+  },
+  {
+   "source": "regime-biosecurity",
+   "target": "law-wa-biosecurity-and-agriculture-management-identification-and-movement-of-stock-and-",
+   "relation": "covers",
+   "jurisdiction": "WA",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Requirement wa-livestock-property-identification"
+   }
+  },
+  {
+   "source": "law-wa-biosecurity-and-agriculture-management-identification-and-movement-of-stock-and-",
+   "target": "req-wa-livestock-property-identification",
+   "relation": "imposes",
+   "jurisdiction": "WA",
+   "basis": {
+    "source": "Biosecurity and Agriculture Management (Identification and Movement of Stock and Apiaries) Regulations 2013",
+    "locator": "reg 7(1)"
+   }
+  },
+  {
+   "source": "law-cth-biosecurity-act-2015",
+   "target": "law-cth-biosecurity-ballast-water-and-sediment-determination-2017",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Biosecurity (Ballast Water and Sediment) Determination 2017 (CTH)",
+    "url": "https://www.legislation.gov.au/F2017L01123/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Biosecurity Act 2015"
+   }
+  },
+  {
+   "source": "law-cth-biosecurity-act-2015",
+   "target": "law-cth-biosecurity-biosecurity-activity-zones-determination-2021",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Biosecurity (Biosecurity Activity Zones) Determination 2021 (CTH)",
+    "url": "https://www.legislation.gov.au/F2021L01894/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Biosecurity Act 2015"
+   }
+  },
+  {
+   "source": "law-cth-biosecurity-act-2015",
+   "target": "law-cth-biosecurity-conditionally-non-prohibited-goods-determination-2021",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Biosecurity (Conditionally Non-prohibited Goods) Determination 2021 (CTH)",
+    "url": "https://www.legislation.gov.au/F2021L00258/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Biosecurity Act 2015"
+   }
+  },
+  {
+   "source": "law-cth-biosecurity-act-2015",
+   "target": "law-cth-biosecurity-electronic-decisions-determination-2023",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Biosecurity (Electronic Decisions) Determination 2023 (CTH)",
+    "url": "https://www.legislation.gov.au/F2023L01672/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Biosecurity Act 2015"
+   }
+  },
+  {
+   "source": "law-cth-biosecurity-act-2015",
+   "target": "law-cth-biosecurity-first-point-of-entry-port-of-thevenard-determination-2019",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Biosecurity (First Point of Entry–Port of Thevenard) Determination 2019 (CTH)",
+    "url": "https://www.legislation.gov.au/F2019L00785/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Biosecurity Act 2015"
+   }
+  },
+  {
+   "source": "law-cth-biosecurity-act-2015",
+   "target": "law-cth-biosecurity-first-point-of-entry-newcastle-airport-and-royal-australian-air-forc",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Biosecurity (First Point of Entry— Newcastle Airport and Royal Australian Air Force Base Williamtown) Determination 2019 (CTH)",
+    "url": "https://www.legislation.gov.au/F2019L00786/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Biosecurity Act 2015"
+   }
+  },
+  {
+   "source": "law-cth-biosecurity-act-2015",
+   "target": "law-cth-biosecurity-first-point-of-entry-townsville-airport-and-royal-australian-air-for",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Biosecurity (First Point of Entry— Townsville Airport and Royal Australian Air Force Base Townsville) Determination 2019 (CTH)",
+    "url": "https://www.legislation.gov.au/F2019L00775/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Biosecurity Act 2015"
+   }
+  },
+  {
+   "source": "law-cth-biosecurity-act-2015",
+   "target": "law-cth-biosecurity-first-point-of-entry-adelaide-airport-determination-2019",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Biosecurity (First Point of Entry—Adelaide Airport) Determination 2019 (CTH)",
+    "url": "https://www.legislation.gov.au/F2019L00742/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Biosecurity Act 2015"
+   }
+  },
+  {
+   "source": "law-cth-biosecurity-act-2015",
+   "target": "law-cth-biosecurity-first-point-of-entry-alice-springs-airport-determination-2021",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Biosecurity (First Point of Entry—Alice Springs Airport) Determination 2021 (CTH)",
+    "url": "https://www.legislation.gov.au/F2021L00726/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Biosecurity Act 2015"
+   }
+  },
+  {
+   "source": "law-cth-biosecurity-act-2015",
+   "target": "law-cth-biosecurity-first-point-of-entry-avalon-airport-determination-2019",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Biosecurity (First Point of Entry—Avalon Airport) Determination 2019 (CTH)",
+    "url": "https://www.legislation.gov.au/F2019L00776/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Biosecurity Act 2015"
+   }
+  },
+  {
+   "source": "law-cth-biosecurity-act-2015",
+   "target": "law-cth-biosecurity-first-point-of-entry-brisbane-airport-determination-2019",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Biosecurity (First Point of Entry—Brisbane Airport) Determination 2019 (CTH)",
+    "url": "https://www.legislation.gov.au/F2019L00751/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Biosecurity Act 2015"
+   }
+  },
+  {
+   "source": "law-cth-biosecurity-act-2015",
+   "target": "law-cth-biosecurity-first-point-of-entry-brisbane-west-wellcamp-airport-determination-20",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Biosecurity (First Point of Entry—Brisbane West Wellcamp Airport) Determination 2020 (CTH)",
+    "url": "https://www.legislation.gov.au/F2020L00170/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Biosecurity Act 2015"
+   }
+  },
+  {
+   "source": "law-cth-biosecurity-act-2015",
+   "target": "law-cth-biosecurity-first-point-of-entry-broome-international-airport-determination-2020",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Biosecurity (First Point of Entry—Broome International Airport) Determination 2020 (CTH)",
+    "url": "https://www.legislation.gov.au/F2020L00708/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Biosecurity Act 2015"
+   }
+  },
+  {
+   "source": "law-cth-biosecurity-act-2015",
+   "target": "law-cth-biosecurity-first-point-of-entry-cairns-airport-determination-2019",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Biosecurity (First Point of Entry—Cairns Airport) Determination 2019 (CTH)",
+    "url": "https://www.legislation.gov.au/F2019L00761/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Biosecurity Act 2015"
+   }
+  },
+  {
+   "source": "law-cth-biosecurity-act-2015",
+   "target": "law-cth-biosecurity-first-point-of-entry-canberra-airport-determination-2019",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Biosecurity (First Point of Entry—Canberra Airport) Determination 2019 (CTH)",
+    "url": "https://www.legislation.gov.au/F2019L00740/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Biosecurity Act 2015"
+   }
+  },
+  {
+   "source": "law-cth-biosecurity-act-2015",
+   "target": "law-cth-biosecurity-first-point-of-entry-christmas-island-international-airport-determin",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Biosecurity (First Point of Entry—Christmas Island International Airport) Determination 2021 (CTH)",
+    "url": "https://www.legislation.gov.au/F2021L00719/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Biosecurity Act 2015"
+   }
+  },
+  {
+   "source": "law-cth-biosecurity-act-2015",
+   "target": "law-cth-biosecurity-first-point-of-entry-cocos-keeling-islands-airport-determination-202",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Biosecurity (First Point of Entry—Cocos (Keeling) Islands Airport) Determination 2021 (CTH)",
+    "url": "https://www.legislation.gov.au/F2021L00731/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Biosecurity Act 2015"
+   }
+  },
+  {
+   "source": "law-cth-biosecurity-act-2015",
+   "target": "law-cth-biosecurity-first-point-of-entry-cocos-keeling-islands-port-determination-2022",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Biosecurity (First Point of Entry—Cocos (Keeling) Islands Port) Determination 2022 (CTH)",
+    "url": "https://www.legislation.gov.au/F2022L01551/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Biosecurity Act 2015"
+   }
+  },
+  {
+   "source": "law-cth-biosecurity-act-2015",
+   "target": "law-cth-biosecurity-first-point-of-entry-coral-sea-marina-airlie-beach-determination-202",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Biosecurity (First Point of Entry—Coral Sea Marina, Airlie Beach) Determination 2020 (CTH)",
+    "url": "https://www.legislation.gov.au/F2020L00775/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Biosecurity Act 2015"
+   }
+  },
+  {
+   "source": "law-cth-biosecurity-act-2015",
+   "target": "law-cth-biosecurity-first-point-of-entry-darwin-airport-and-royal-australian-air-force-b",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Biosecurity (First Point of Entry—Darwin Airport and Royal Australian Air Force Base Darwin) Determination 2019 (CTH)",
+    "url": "https://www.legislation.gov.au/F2019L00749/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Biosecurity Act 2015"
+   }
+  },
+  {
+   "source": "law-cth-biosecurity-act-2015",
+   "target": "law-cth-biosecurity-first-point-of-entry-essendon-airport-determination-2019",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Biosecurity (First Point of Entry—Essendon Airport) Determination 2019 (CTH)",
+    "url": "https://www.legislation.gov.au/F2019L01550/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Biosecurity Act 2015"
+   }
+  },
+  {
+   "source": "law-cth-biosecurity-act-2015",
+   "target": "law-cth-biosecurity-first-point-of-entry-gold-coast-airport-determination-2019",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Biosecurity (First Point of Entry—Gold Coast Airport) Determination 2019 (CTH)",
+    "url": "https://www.legislation.gov.au/F2019L00779/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Biosecurity Act 2015"
+   }
+  },
+  {
+   "source": "law-cth-biosecurity-act-2015",
+   "target": "law-cth-biosecurity-first-point-of-entry-gold-coast-broadwater-determination-2019",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Biosecurity (First Point of Entry—Gold Coast Broadwater) Determination 2019 (CTH)",
+    "url": "https://www.legislation.gov.au/F2019L00771/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Biosecurity Act 2015"
+   }
+  },
+  {
+   "source": "law-cth-biosecurity-act-2015",
+   "target": "law-cth-biosecurity-first-point-of-entry-hmas-albatross-naval-air-station-nowra-determin",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Biosecurity (First Point of Entry—HMAS Albatross Naval Air Station Nowra) Determination 2019 (CTH)",
+    "url": "https://www.legislation.gov.au/F2019L00773/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Biosecurity Act 2015"
+   }
+  },
+  {
+   "source": "law-cth-biosecurity-act-2015",
+   "target": "law-cth-biosecurity-first-point-of-entry-hobart-airport-determination-2019",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Biosecurity (First Point of Entry—Hobart Airport) Determination 2019 (CTH)",
+    "url": "https://www.legislation.gov.au/F2019L00791/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Biosecurity Act 2015"
+   }
+  },
+  {
+   "source": "law-cth-biosecurity-act-2015",
+   "target": "law-cth-biosecurity-first-point-of-entry-horn-island-airport-determination-2019",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Biosecurity (First Point of Entry—Horn Island Airport) Determination 2019 (CTH)",
+    "url": "https://www.legislation.gov.au/F2019L00750/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Biosecurity Act 2015"
+   }
+  },
+  {
+   "source": "law-cth-biosecurity-act-2015",
+   "target": "law-cth-biosecurity-first-point-of-entry-melbourne-tullamarine-airport-determination-201",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Biosecurity (First Point of Entry—Melbourne Tullamarine Airport) Determination 2019 (CTH)",
+    "url": "https://www.legislation.gov.au/F2019L00753/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Biosecurity Act 2015"
+   }
+  },
+  {
+   "source": "law-cth-biosecurity-act-2015",
+   "target": "law-cth-biosecurity-first-point-of-entry-norfolk-island-international-airport-determinat",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Biosecurity (First Point of Entry—Norfolk Island International Airport) Determination 2023 (CTH)",
+    "url": "https://www.legislation.gov.au/F2023L00194/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Biosecurity Act 2015"
+   }
+  },
+  {
+   "source": "law-cth-biosecurity-act-2015",
+   "target": "law-cth-biosecurity-first-point-of-entry-perth-airport-determination-2019",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Biosecurity (First Point of Entry—Perth Airport) Determination 2019 (CTH)",
+    "url": "https://www.legislation.gov.au/F2019L00745/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Biosecurity Act 2015"
+   }
+  },
+  {
+   "source": "law-cth-biosecurity-act-2015",
+   "target": "law-cth-biosecurity-first-point-of-entry-port-hedland-airport-determination-2019",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Biosecurity (First Point of Entry—Port Hedland Airport) Determination 2019 (CTH)",
+    "url": "https://www.legislation.gov.au/F2019L00752/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Biosecurity Act 2015"
+   }
+  },
+  {
+   "source": "law-cth-biosecurity-act-2015",
+   "target": "law-cth-biosecurity-first-point-of-entry-port-of-albany-determination-2019",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Biosecurity (First Point of Entry—Port of Albany) Determination 2019 (CTH)",
+    "url": "https://www.legislation.gov.au/F2019L01593/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Biosecurity Act 2015"
+   }
+  },
+  {
+   "source": "law-cth-biosecurity-act-2015",
+   "target": "law-cth-biosecurity-first-point-of-entry-port-of-ardrossan-determination-2019",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Biosecurity (First Point of Entry—Port of Ardrossan) Determination 2019 (CTH)",
+    "url": "https://www.legislation.gov.au/F2019L00797/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Biosecurity Act 2015"
+   }
+  },
+  {
+   "source": "law-cth-biosecurity-act-2015",
+   "target": "law-cth-biosecurity-first-point-of-entry-port-of-bowen-abbot-point-determination-2019",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Biosecurity (First Point of Entry—Port of Bowen (Abbot Point)) Determination 2019 (CTH)",
+    "url": "https://www.legislation.gov.au/F2019L00804/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Biosecurity Act 2015"
+   }
+  },
+  {
+   "source": "law-cth-biosecurity-act-2015",
+   "target": "law-cth-biosecurity-first-point-of-entry-port-of-brisbane-determination-2019",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Biosecurity (First Point of Entry—Port of Brisbane) Determination 2019 (CTH)",
+    "url": "https://www.legislation.gov.au/F2019L00757/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Biosecurity Act 2015"
+   }
+  },
+  {
+   "source": "law-cth-biosecurity-act-2015",
+   "target": "law-cth-biosecurity-first-point-of-entry-port-of-broome-determination-2019",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Biosecurity (First Point of Entry—Port of Broome) Determination 2019 (CTH)",
+    "url": "https://www.legislation.gov.au/F2019L00767/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Biosecurity Act 2015"
+   }
+  },
+  {
+   "source": "law-cth-biosecurity-act-2015",
+   "target": "law-cth-biosecurity-first-point-of-entry-port-of-bunbury-determination-2019",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Biosecurity (First Point of Entry—Port of Bunbury) Determination 2019 (CTH)",
+    "url": "https://www.legislation.gov.au/F2019L00755/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Biosecurity Act 2015"
+   }
+  },
+  {
+   "source": "law-cth-biosecurity-act-2015",
+   "target": "law-cth-biosecurity-first-point-of-entry-port-of-bundaberg-determination-2019",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Biosecurity (First Point of Entry—Port of Bundaberg) Determination 2019 (CTH)",
+    "url": "https://www.legislation.gov.au/F2019L00758/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Biosecurity Act 2015"
+   }
+  },
+  {
+   "source": "law-cth-biosecurity-act-2015",
+   "target": "law-cth-biosecurity-first-point-of-entry-port-of-burnie-determination-2019",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Biosecurity (First Point of Entry—Port of Burnie) Determination 2019 (CTH)",
+    "url": "https://www.legislation.gov.au/F2019L00772/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Biosecurity Act 2015"
+   }
+  },
+  {
+   "source": "law-cth-biosecurity-act-2015",
+   "target": "law-cth-biosecurity-first-point-of-entry-port-of-cairns-determination-2019",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Biosecurity (First Point of Entry—Port of Cairns) Determination 2019 (CTH)",
+    "url": "https://www.legislation.gov.au/F2019L00777/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Biosecurity Act 2015"
+   }
+  },
+  {
+   "source": "law-cth-biosecurity-act-2015",
+   "target": "law-cth-biosecurity-first-point-of-entry-port-of-christmas-island-determination-2022",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Biosecurity (First Point of Entry—Port of Christmas Island) Determination 2022 (CTH)",
+    "url": "https://www.legislation.gov.au/F2022L00317/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Biosecurity Act 2015"
+   }
+  },
+  {
+   "source": "law-cth-biosecurity-act-2015",
+   "target": "law-cth-biosecurity-first-point-of-entry-port-of-coffs-harbour-determination-2019",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Biosecurity (First Point of Entry—Port of Coffs Harbour) Determination 2019 (CTH)",
+    "url": "https://www.legislation.gov.au/F2019L01556/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Biosecurity Act 2015"
+   }
+  },
+  {
+   "source": "law-cth-biosecurity-act-2015",
+   "target": "law-cth-biosecurity-first-point-of-entry-port-of-dampier-determination-2019",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Biosecurity (First Point of Entry—Port of Dampier) Determination 2019 (CTH)",
+    "url": "https://www.legislation.gov.au/F2019L01551/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Biosecurity Act 2015"
+   }
+  },
+  {
+   "source": "law-cth-biosecurity-act-2015",
+   "target": "law-cth-biosecurity-first-point-of-entry-port-of-darwin-determination-2019",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Biosecurity (First Point of Entry—Port of Darwin) Determination 2019 (CTH)",
+    "url": "https://www.legislation.gov.au/F2019L01560/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Biosecurity Act 2015"
+   }
+  },
+  {
+   "source": "law-cth-biosecurity-act-2015",
+   "target": "law-cth-biosecurity-first-point-of-entry-port-of-devonport-determination-2019",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Biosecurity (First Point of Entry—Port of Devonport) Determination 2019 (CTH)",
+    "url": "https://www.legislation.gov.au/F2019L00760/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Biosecurity Act 2015"
+   }
+  },
+  {
+   "source": "law-cth-biosecurity-act-2015",
+   "target": "law-cth-biosecurity-first-point-of-entry-port-of-eden-determination-2019",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Biosecurity (First Point of Entry—Port of Eden) Determination 2019 (CTH)",
+    "url": "https://www.legislation.gov.au/F2019L01547/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Biosecurity Act 2015"
+   }
+  },
+  {
+   "source": "law-cth-biosecurity-act-2015",
+   "target": "law-cth-biosecurity-first-point-of-entry-port-of-esperance-determination-2019",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Biosecurity (First Point of Entry—Port of Esperance) Determination 2019 (CTH)",
+    "url": "https://www.legislation.gov.au/F2019L01549/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Biosecurity Act 2015"
+   }
+  },
+  {
+   "source": "law-cth-biosecurity-act-2015",
+   "target": "law-cth-biosecurity-first-point-of-entry-port-of-fremantle-determination-2019",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Biosecurity (First Point of Entry—Port of Fremantle) Determination 2019 (CTH)",
+    "url": "https://www.legislation.gov.au/F2019L01545/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Biosecurity Act 2015"
+   }
+  },
+  {
+   "source": "law-cth-biosecurity-act-2015",
+   "target": "law-cth-biosecurity-first-point-of-entry-port-of-geelong-determination-2019",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Biosecurity (First Point of Entry—Port of Geelong) Determination 2019 (CTH)",
+    "url": "https://www.legislation.gov.au/F2019L01559/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Biosecurity Act 2015"
+   }
+  },
+  {
+   "source": "law-cth-biosecurity-act-2015",
+   "target": "law-cth-biosecurity-first-point-of-entry-port-of-geraldton-determination-2019",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Biosecurity (First Point of Entry—Port of Geraldton) Determination 2019 (CTH)",
+    "url": "https://www.legislation.gov.au/F2019L00765/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Biosecurity Act 2015"
+   }
+  },
+  {
+   "source": "law-cth-biosecurity-act-2015",
+   "target": "law-cth-biosecurity-first-point-of-entry-port-of-gladstone-determination-2019",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Biosecurity (First Point of Entry—Port of Gladstone) Determination 2019 (CTH)",
+    "url": "https://www.legislation.gov.au/F2019L00768/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Biosecurity Act 2015"
+   }
+  },
+  {
+   "source": "law-cth-biosecurity-act-2015",
+   "target": "law-cth-biosecurity-first-point-of-entry-port-of-hay-point-determination-2019",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Biosecurity (First Point of Entry—Port of Hay Point) Determination 2019 (CTH)",
+    "url": "https://www.legislation.gov.au/F2019L00781/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Biosecurity Act 2015"
+   }
+  },
+  {
+   "source": "law-cth-biosecurity-act-2015",
+   "target": "law-cth-biosecurity-first-point-of-entry-port-of-hobart-determination-2019",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Biosecurity (First Point of Entry—Port of Hobart) Determination 2019 (CTH)",
+    "url": "https://www.legislation.gov.au/F2019L00799/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Biosecurity Act 2015"
+   }
+  },
+  {
+   "source": "law-cth-biosecurity-act-2015",
+   "target": "law-cth-biosecurity-first-point-of-entry-port-of-launceston-bell-bay-determination-2019",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Biosecurity (First Point of Entry—Port of Launceston (Bell Bay)) Determination 2019 (CTH)",
+    "url": "https://www.legislation.gov.au/F2019L00800/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Biosecurity Act 2015"
+   }
+  },
+  {
+   "source": "law-cth-biosecurity-act-2015",
+   "target": "law-cth-biosecurity-first-point-of-entry-port-of-lucinda-determination-2019",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Biosecurity (First Point of Entry—Port of Lucinda) Determination 2019 (CTH)",
+    "url": "https://www.legislation.gov.au/F2019L00807/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Biosecurity Act 2015"
+   }
+  },
+  {
+   "source": "law-cth-biosecurity-act-2015",
+   "target": "law-cth-biosecurity-first-point-of-entry-port-of-mackay-determination-2019",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Biosecurity (First Point of Entry—Port of Mackay) Determination 2019 (CTH)",
+    "url": "https://www.legislation.gov.au/F2019L01544/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Biosecurity Act 2015"
+   }
+  },
+  {
+   "source": "law-cth-biosecurity-act-2015",
+   "target": "law-cth-biosecurity-first-point-of-entry-port-of-melbourne-determination-2019",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Biosecurity (First Point of Entry—Port of Melbourne) Determination 2019 (CTH)",
+    "url": "https://www.legislation.gov.au/F2019L01555/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Biosecurity Act 2015"
+   }
+  },
+  {
+   "source": "law-cth-biosecurity-act-2015",
+   "target": "law-cth-biosecurity-first-point-of-entry-port-of-melville-bay-determination-2019",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Biosecurity (First Point of Entry—Port of Melville Bay) Determination 2019 (CTH)",
+    "url": "https://www.legislation.gov.au/F2019L00774/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Biosecurity Act 2015"
+   }
+  },
+  {
+   "source": "law-cth-biosecurity-act-2015",
+   "target": "law-cth-biosecurity-first-point-of-entry-port-of-milner-bay-determination-2019",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Biosecurity (First Point of Entry—Port of Milner Bay) Determination 2019 (CTH)",
+    "url": "https://www.legislation.gov.au/F2019L00788/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Biosecurity Act 2015"
+   }
+  },
+  {
+   "source": "law-cth-biosecurity-act-2015",
+   "target": "law-cth-biosecurity-first-point-of-entry-port-of-mourilyan-determination-2019",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Biosecurity (First Point of Entry—Port of Mourilyan) Determination 2019 (CTH)",
+    "url": "https://www.legislation.gov.au/F2019L00792/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Biosecurity Act 2015"
+   }
+  },
+  {
+   "source": "law-cth-biosecurity-act-2015",
+   "target": "law-cth-biosecurity-first-point-of-entry-port-of-newcastle-determination-2019",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Biosecurity (First Point of Entry—Port of Newcastle) Determination 2019 (CTH)",
+    "url": "https://www.legislation.gov.au/F2019L00789/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Biosecurity Act 2015"
+   }
+  },
+  {
+   "source": "law-cth-biosecurity-act-2015",
+   "target": "law-cth-biosecurity-first-point-of-entry-port-of-norfolk-island-determination-2022",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Biosecurity (First Point of Entry—Port of Norfolk Island) Determination 2022 (CTH)",
+    "url": "https://www.legislation.gov.au/F2022L00319/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Biosecurity Act 2015"
+   }
+  },
+  {
+   "source": "law-cth-biosecurity-act-2015",
+   "target": "law-cth-biosecurity-first-point-of-entry-port-of-port-adelaide-determination-2021",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Biosecurity (First Point of Entry—Port of Port Adelaide) Determination 2021 (CTH)",
+    "url": "https://www.legislation.gov.au/F2021L00718/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Biosecurity Act 2015"
+   }
+  },
+  {
+   "source": "law-cth-biosecurity-act-2015",
+   "target": "law-cth-biosecurity-first-point-of-entry-port-of-port-alma-determination-2019",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Biosecurity (First Point of Entry—Port of Port Alma) Determination 2019 (CTH)",
+    "url": "https://www.legislation.gov.au/F2019L00794/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Biosecurity Act 2015"
+   }
+  },
+  {
+   "source": "law-cth-biosecurity-act-2015",
+   "target": "law-cth-biosecurity-first-point-of-entry-port-of-port-bonython-determination-2019",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Biosecurity (First Point of Entry—Port of Port Bonython) Determination 2019 (CTH)",
+    "url": "https://www.legislation.gov.au/F2019L00798/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Biosecurity Act 2015"
+   }
+  },
+  {
+   "source": "law-cth-biosecurity-act-2015",
+   "target": "law-cth-biosecurity-first-point-of-entry-port-of-port-botany-determination-2019",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Biosecurity (First Point of Entry—Port of Port Botany) Determination 2019 (CTH)",
+    "url": "https://www.legislation.gov.au/F2019L00805/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Biosecurity Act 2015"
+   }
+  },
+  {
+   "source": "law-cth-biosecurity-act-2015",
+   "target": "law-cth-biosecurity-first-point-of-entry-port-of-port-giles-determination-2019",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Biosecurity (First Point of Entry—Port of Port Giles) Determination 2019 (CTH)",
+    "url": "https://www.legislation.gov.au/F2019L00812/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Biosecurity Act 2015"
+   }
+  },
+  {
+   "source": "law-cth-biosecurity-act-2015",
+   "target": "law-cth-biosecurity-first-point-of-entry-port-of-port-hedland-determination-2019",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Biosecurity (First Point of Entry—Port of Port Hedland) Determination 2019 (CTH)",
+    "url": "https://www.legislation.gov.au/F2019L01557/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Biosecurity Act 2015"
+   }
+  },
+  {
+   "source": "law-cth-biosecurity-act-2015",
+   "target": "law-cth-biosecurity-first-point-of-entry-port-of-port-kembla-determination-2019",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Biosecurity (First Point of Entry—Port of Port Kembla) Determination 2019 (CTH)",
+    "url": "https://www.legislation.gov.au/F2019L00790/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Biosecurity Act 2015"
+   }
+  },
+  {
+   "source": "law-cth-biosecurity-act-2015",
+   "target": "law-cth-biosecurity-first-point-of-entry-port-of-port-kennedy-determination-2019",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Biosecurity (First Point of Entry—Port of Port Kennedy) Determination 2019 (CTH)",
+    "url": "https://www.legislation.gov.au/F2019L00795/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Biosecurity Act 2015"
+   }
+  },
+  {
+   "source": "law-cth-biosecurity-act-2015",
+   "target": "law-cth-biosecurity-first-point-of-entry-port-of-port-latta-determination-2019",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Biosecurity (First Point of Entry—Port of Port Latta) Determination 2019 (CTH)",
+    "url": "https://www.legislation.gov.au/F2019L00801/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Biosecurity Act 2015"
+   }
+  },
+  {
+   "source": "law-cth-biosecurity-act-2015",
+   "target": "law-cth-biosecurity-first-point-of-entry-port-of-port-lincoln-determination-2019",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Biosecurity (First Point of Entry—Port of Port Lincoln) Determination 2019 (CTH)",
+    "url": "https://www.legislation.gov.au/F2019L00806/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Biosecurity Act 2015"
+   }
+  },
+  {
+   "source": "law-cth-biosecurity-act-2015",
+   "target": "law-cth-biosecurity-first-point-of-entry-port-of-port-pirie-determination-2019",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Biosecurity (First Point of Entry—Port of Port Pirie) Determination 2019 (CTH)",
+    "url": "https://www.legislation.gov.au/F2019L00808/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Biosecurity Act 2015"
+   }
+  },
+  {
+   "source": "law-cth-biosecurity-act-2015",
+   "target": "law-cth-biosecurity-first-point-of-entry-port-of-port-walcott-determination-2019",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Biosecurity (First Point of Entry—Port of Port Walcott) Determination 2019 (CTH)",
+    "url": "https://www.legislation.gov.au/F2019L00809/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Biosecurity Act 2015"
+   }
+  },
+  {
+   "source": "law-cth-biosecurity-act-2015",
+   "target": "law-cth-biosecurity-first-point-of-entry-port-of-portland-determination-2019",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Biosecurity (First Point of Entry—Port of Portland) Determination 2019 (CTH)",
+    "url": "https://www.legislation.gov.au/F2019L00802/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Biosecurity Act 2015"
+   }
+  },
+  {
+   "source": "law-cth-biosecurity-act-2015",
+   "target": "law-cth-biosecurity-first-point-of-entry-port-of-sydney-determination-2019",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Biosecurity (First Point of Entry—Port of Sydney) Determination 2019 (CTH)",
+    "url": "https://www.legislation.gov.au/F2019L01558/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Biosecurity Act 2015"
+   }
+  },
+  {
+   "source": "law-cth-biosecurity-act-2015",
+   "target": "law-cth-biosecurity-first-point-of-entry-port-of-townsville-determination-2019",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Biosecurity (First Point of Entry—Port of Townsville) Determination 2019 (CTH)",
+    "url": "https://www.legislation.gov.au/F2019L00787/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Biosecurity Act 2015"
+   }
+  },
+  {
+   "source": "law-cth-biosecurity-act-2015",
+   "target": "law-cth-biosecurity-first-point-of-entry-port-of-wallaroo-determination-2019",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Biosecurity (First Point of Entry—Port of Wallaroo) Determination 2019 (CTH)",
+    "url": "https://www.legislation.gov.au/F2019L00793/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Biosecurity Act 2015"
+   }
+  },
+  {
+   "source": "law-cth-biosecurity-act-2015",
+   "target": "law-cth-biosecurity-first-point-of-entry-port-of-weipa-determination-2019",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Biosecurity (First Point of Entry—Port of Weipa) Determination 2019 (CTH)",
+    "url": "https://www.legislation.gov.au/F2019L00810/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Biosecurity Act 2015"
+   }
+  },
+  {
+   "source": "law-cth-biosecurity-act-2015",
+   "target": "law-cth-biosecurity-first-point-of-entry-port-of-westernport-determination-2019",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Biosecurity (First Point of Entry—Port of Westernport) Determination 2019 (CTH)",
+    "url": "https://www.legislation.gov.au/F2019L00811/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Biosecurity Act 2015"
+   }
+  },
+  {
+   "source": "law-cth-biosecurity-act-2015",
+   "target": "law-cth-biosecurity-first-point-of-entry-port-of-whyalla-determination-2019",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Biosecurity (First Point of Entry—Port of Whyalla) Determination 2019 (CTH)",
+    "url": "https://www.legislation.gov.au/F2019L00762/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Biosecurity Act 2015"
+   }
+  },
+  {
+   "source": "law-cth-biosecurity-act-2015",
+   "target": "law-cth-biosecurity-first-point-of-entry-port-of-wyndham-determination-2019",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Biosecurity (First Point of Entry—Port of Wyndham) Determination 2019 (CTH)",
+    "url": "https://www.legislation.gov.au/F2019L00763/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Biosecurity Act 2015"
+   }
+  },
+  {
+   "source": "law-cth-biosecurity-act-2015",
+   "target": "law-cth-biosecurity-first-point-of-entry-port-of-yamba-determination-2019",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Biosecurity (First Point of Entry—Port of Yamba) Determination 2019 (CTH)",
+    "url": "https://www.legislation.gov.au/F2019L00803/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Biosecurity Act 2015"
+   }
+  },
+  {
+   "source": "law-cth-biosecurity-act-2015",
+   "target": "law-cth-biosecurity-first-point-of-entry-royal-australian-air-force-base-amberley-determ",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Biosecurity (First Point of Entry—Royal Australian Air Force Base Amberley) Determination 2019 (CTH)",
+    "url": "https://www.legislation.gov.au/F2019L00746/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Biosecurity Act 2015"
+   }
+  },
+  {
+   "source": "law-cth-biosecurity-act-2015",
+   "target": "law-cth-biosecurity-first-point-of-entry-royal-australian-air-force-base-edinburgh-deter",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Biosecurity (First Point of Entry—Royal Australian Air Force Base Edinburgh) Determination 2019 (CTH)",
+    "url": "https://www.legislation.gov.au/F2019L00744/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Biosecurity Act 2015"
+   }
+  },
+  {
+   "source": "law-cth-biosecurity-act-2015",
+   "target": "law-cth-biosecurity-first-point-of-entry-royal-australian-air-force-base-learmonth-deter",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Biosecurity (First Point of Entry—Royal Australian Air Force Base Learmonth) Determination 2019 (CTH)",
+    "url": "https://www.legislation.gov.au/F2019L00770/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Biosecurity Act 2015"
+   }
+  },
+  {
+   "source": "law-cth-biosecurity-act-2015",
+   "target": "law-cth-biosecurity-first-point-of-entry-royal-australian-air-force-base-pearce-determin",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Biosecurity (First Point of Entry—Royal Australian Air Force Base Pearce) Determination 2019 (CTH)",
+    "url": "https://www.legislation.gov.au/F2019L00764/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Biosecurity Act 2015"
+   }
+  },
+  {
+   "source": "law-cth-biosecurity-act-2015",
+   "target": "law-cth-biosecurity-first-point-of-entry-royal-australian-air-force-base-richmond-determ",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Biosecurity (First Point of Entry—Royal Australian Air Force Base Richmond) Determination 2019 (CTH)",
+    "url": "https://www.legislation.gov.au/F2019L00748/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Biosecurity Act 2015"
+   }
+  },
+  {
+   "source": "law-cth-biosecurity-act-2015",
+   "target": "law-cth-biosecurity-first-point-of-entry-royal-australian-air-force-base-tindal-determin",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Biosecurity (First Point of Entry—Royal Australian Air Force Base Tindal) Determination 2019 (CTH)",
+    "url": "https://www.legislation.gov.au/F2019L00759/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Biosecurity Act 2015"
+   }
+  },
+  {
+   "source": "law-cth-biosecurity-act-2015",
+   "target": "law-cth-biosecurity-first-point-of-entry-sunshine-coast-airport-determination-2019",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Biosecurity (First Point of Entry—Sunshine Coast Airport) Determination 2019 (CTH)",
+    "url": "https://www.legislation.gov.au/F2019L00778/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Biosecurity Act 2015"
+   }
+  },
+  {
+   "source": "law-cth-biosecurity-act-2015",
+   "target": "law-cth-biosecurity-first-point-of-entry-sydney-kingsford-smith-airport-determination-20",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Biosecurity (First Point of Entry—Sydney Kingsford Smith Airport) Determination 2022 (CTH)",
+    "url": "https://www.legislation.gov.au/F2022L01503/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Biosecurity Act 2015"
+   }
+  },
+  {
+   "source": "law-cth-biosecurity-act-2015",
+   "target": "law-cth-biosecurity-prohibited-and-conditionally-non-prohibited-goods-christmas-island-d",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Biosecurity (Prohibited and Conditionally Non-prohibited Goods—Christmas Island) Determination 2016 (CTH)",
+    "url": "https://www.legislation.gov.au/F2016L01015/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Biosecurity Act 2015"
+   }
+  },
+  {
+   "source": "law-cth-biosecurity-act-2015",
+   "target": "law-cth-biosecurity-prohibited-and-conditionally-non-prohibited-goods-cocos-keeling-isla",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Biosecurity (Prohibited and Conditionally Non-prohibited Goods—Cocos (Keeling) Islands) Determination 2016 (CTH)",
+    "url": "https://www.legislation.gov.au/F2016L01014/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Biosecurity Act 2015"
+   }
+  },
+  {
+   "source": "law-cth-biosecurity-act-2015",
+   "target": "law-cth-biosecurity-prohibited-and-conditionally-non-prohibited-goods-norfolk-island-det",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Biosecurity (Prohibited and Conditionally Non-prohibited Goods—Norfolk Island) Determination 2016 (CTH)",
+    "url": "https://www.legislation.gov.au/F2016L01061/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Biosecurity Act 2015"
+   }
+  },
+  {
+   "source": "law-cth-biosecurity-act-2015",
+   "target": "law-cth-biosecurity-prohibited-and-conditionally-non-prohibited-goods-torres-strait-dete",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Biosecurity (Prohibited and Conditionally Non-prohibited Goods—Torres Strait) Determination 2016 (CTH)",
+    "url": "https://www.legislation.gov.au/F2016L00909/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Biosecurity Act 2015"
+   }
+  },
+  {
+   "source": "law-act-biosecurity-act-2023",
+   "target": "law-act-biosecurity-national-livestock-identification-system-regulation-2025",
+   "relation": "made-under",
+   "jurisdiction": "ACT",
+   "basis": {
+    "source": "ACT legislation catalogue",
+    "locator": "Matched by name only: the instrument's text is not in the corpus, so the Act it is made under was not read"
+   }
+  },
+  {
+   "source": "law-act-biosecurity-act-2023",
+   "target": "law-act-biosecurity-regulation-2025",
+   "relation": "made-under",
+   "jurisdiction": "ACT",
+   "basis": {
+    "source": "ACT legislation catalogue",
+    "locator": "Matched by name only: the instrument's text is not in the corpus, so the Act it is made under was not read"
+   }
+  },
+  {
+   "source": "law-nsw-biosecurity-act-2015",
+   "target": "law-nsw-biosecurity-order-permitted-activities-2019",
+   "relation": "made-under",
+   "jurisdiction": "NSW",
+   "basis": {
+    "source": "Biosecurity Order (Permitted Activities) 2019 (NSW)",
+    "url": "https://legislation.nsw.gov.au/view/whole/html/inforce/2025-03-10/sl-2019-0605",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "the Act means the Biosecurity Act 2015"
+   }
+  },
+  {
+   "source": "law-nsw-biosecurity-act-2015",
+   "target": "law-nsw-biosecurity-regulation-2017",
+   "relation": "made-under",
+   "jurisdiction": "NSW",
+   "basis": {
+    "source": "Biosecurity Regulation 2017 (NSW)",
+    "url": "https://legislation.nsw.gov.au/view/whole/html/inforce/2024-08-09/sl-2017-0232",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "the Act means the Biosecurity Act 2015"
+   }
+  },
+  {
+   "source": "law-nt-livestock-act-2008",
+   "target": "law-nt-livestock-regulations-2009",
+   "relation": "made-under",
+   "jurisdiction": "NT",
+   "basis": {
+    "source": "NT legislation catalogue",
+    "locator": "Matched by name only: the instrument's text is not in the corpus, so the Act it is made under was not read"
+   }
+  },
+  {
+   "source": "law-tas-biosecurity-act-2019",
+   "target": "law-tas-biosecurity-livestock-traceability-regulations-2024",
+   "relation": "made-under",
+   "jurisdiction": "TAS",
+   "basis": {
+    "source": "Biosecurity (Livestock Traceability) Regulations 2024 (TAS)",
+    "url": "https://www.legislation.tas.gov.au/view/whole/html/inforce/current/sr-2024-085",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Biosecurity Act 2019"
+   }
+  },
+  {
+   "source": "law-tas-biosecurity-act-2019",
+   "target": "law-tas-biosecurity-salmonid-biosecurity-zones-regulations-2022",
+   "relation": "made-under",
+   "jurisdiction": "TAS",
+   "basis": {
+    "source": "Biosecurity (Salmonid Biosecurity Zones) Regulations 2022 (TAS)",
+    "url": "https://www.legislation.tas.gov.au/view/whole/html/inforce/current/sr-2022-120",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Biosecurity Act 2019"
+   }
+  },
+  {
+   "source": "law-tas-biosecurity-act-2019",
+   "target": "law-tas-biosecurity-regulations-2022",
+   "relation": "made-under",
+   "jurisdiction": "TAS",
+   "basis": {
+    "source": "Biosecurity Regulations 2022 (TAS)",
+    "url": "https://www.legislation.tas.gov.au/view/whole/html/inforce/current/sr-2022-083",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Biosecurity Act 2019"
+   }
+  },
+  {
+   "source": "law-vic-livestock-disease-control-act-1994",
+   "target": "law-vic-livestock-disease-control-regulations-2017",
+   "relation": "made-under",
+   "jurisdiction": "VIC",
+   "basis": {
+    "source": "VIC legislation catalogue",
+    "locator": "Matched by name only: the instrument's text is not in the corpus, so the Act it is made under was not read"
+   }
+  }
+ ]
+}

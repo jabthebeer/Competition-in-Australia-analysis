@@ -1,10 +1,10 @@
 # Regulatory maps beyond the National Construction Code
 
-*Methods note, 2 December 2026 (DECISIONS E-601). Builder: `alicia/scripts/regime_maps.py`. Page: `regulatory-map.html` (E-600). Data shape: [`plan_ncc_ingestion.md`](plan_ncc_ingestion.md), section 7.*
+*Methods note, 2 December 2026 (DECISIONS E-601); second batch and links between maps added 4 December 2026 (E-602). Builder: `alicia/scripts/regime_maps.py`. Page: `regulatory-map.html` (E-600). Data shape: [`plan_ncc_ingestion.md`](plan_ncc_ingestion.md), section 7.*
 
 ## What was added
 
-The regulatory map now has 5 more maps, one for each of these register regimes:
+The regulatory map now has 11 more maps, one for each of these register regimes. First batch (2 December 2026, E-601):
 
 | Map | Parts | Links | Principal laws | Instruments under them | Register requirements | Jurisdictions |
 |---|---|---|---|---|---|---|
@@ -13,6 +13,21 @@ The regulatory map now has 5 more maps, one for each of these register regimes:
 | Electricity and gas market regulation | 120 | 123 | 40 | 44 | 35 | All 9 |
 | Health practitioner registration and facility licensing | 146 | 150 | 34 | 83 instruments and 1 code of practice | 27 | All 9 |
 | Financial services, credit and prudential regulation | 277 | 279 | 27 | 217 | 32 | Cth, NSW, Qld, SA, Tas |
+
+### Second batch (4 December 2026, E-602)
+
+| Map | Parts | Links | Principal laws | Instruments under them | Register requirements | Jurisdictions with a principal law |
+|---|---|---|---|---|---|---|
+| Building licensing, approvals and the building code | 141 | 143 | 27 | 69 | 43 | All 9 |
+| Environment protection licences and approvals | 115 | 114 | 20 | 71 | 23 | All 9 |
+| Biosecurity | 124 | 123 | 8 | 106 | 9 | All but WA |
+| Therapeutic goods and poisons | 121 | 120 | 10 | 99 | 11 | All but Vic |
+| Tobacco and vape sales | 27 | 26 | 8 | 9 | 8 | All but Vic and ACT |
+| Fisheries and aquaculture | 113 | 113 | 13 | 83 | 16 | All but Vic |
+
+A jurisdiction is missing where the register does not yet cite its law for that area, not because it has none. The 5 maps of the first batch were rebuilt from the register as at 4 December 2026 and did not change.
+
+On the tobacco and vapes map, the Therapeutic Goods Act 1989 (which regulates vapes as medicines) appears with the register's requirements but without its 78 catalogue instruments: those are on the therapeutic goods map, reached through the link between maps (`EXPAND_ELSEWHERE` in the builder).
 
 Counts are from the built files (`data/processed/<regime>/regulatory_map.json`). They show how much of each area's law is mapped so far, not how heavy it is.
 
@@ -25,7 +40,7 @@ We ranked the register's 74 regimes by how deep their principal-law to instrumen
 - **Employment law:** the deepest Commonwealth structure in the register: the Fair Work Act 2009, its instruments and 122 modern awards, beside each state's long service leave law.
 - **Financial services:** the largest set of Commonwealth instruments (APRA prudential and reporting standards, ASIC and AUSTRAC rules) under a few Acts.
 
-Telecommunications and environment protection also scored high, but mostly from Commonwealth instruments the register does not yet tie to requirements. They can be added by naming them in `MAPS` in the builder and `REGIME_MAPS` in `menu/regmap.py`.
+The second batch (E-602) took the next 6 regimes by the same ranking whose laws differ between states: building licensing and approvals, environment protection, biosecurity, therapeutic goods and poisons, tobacco and vapes, and fisheries. Telecommunications and customs scored as high but are almost all Commonwealth instruments, so they were left for later. Any regime can be added by naming it in `MAPS` in the builder and `REGIME_MAPS` in `menu/regmap.py`.
 
 ## How each map is built
 
@@ -51,6 +66,10 @@ Each map has 5 kinds of part:
 
 A catalogue instrument whose text is in the corpus but never names the Act in these ways is left out, rather than linked by name.
 
+## Links between maps (E-602)
+
+When the page is built, `menu/regmap.py` (`cross_link`) finds every law or instrument that is on more than one map, including the National Construction Code map, and lists the other maps on the selected part under "Also on". Choosing one opens that map at the same law. Two parts are the same law when they have the same jurisdiction and register id, or, without a register id, the same jurisdiction and title. On 4 December 2026, 34 laws were on more than one map: 20 link the building licensing map to the code map (each state's building and planning Acts and regulations), and the rest link the code map to the energy, health, therapeutic goods, tobacco, work health and safety and environment maps. A page link can also open a map directly: `regulatory-map.html#map=<map id>&node=<part id>`.
+
 ## Limits
 
 - **Starts from the register.** A principal law the register does not cite yet is not on the map, and neither are its instruments. Maps will grow as the register grows.
@@ -67,7 +86,7 @@ From `alicia/`:
 
 ```bash
 uv run python scripts/fetch_oalc.py      # once per container, about 3 minutes; restores data/raw/oalc/
-uv run python scripts/regime_maps.py     # all 5 maps, or name regimes to build only those
+uv run python scripts/regime_maps.py     # all 11 maps, or name regimes to build only those
 ```
 
-`fetch_oalc.py` also rewrites `data/processed/legislation/oalc_laws.csv.gz` and `data/manifests/oalc.json`; restore them with `git checkout` if the corpus revision has not changed.
+A rebuild keeps a map's `built_on` date when nothing else in it has changed. `fetch_oalc.py` also rewrites `data/processed/legislation/oalc_laws.csv.gz` and `data/manifests/oalc.json`; restore them with `git checkout` if the corpus revision has not changed.

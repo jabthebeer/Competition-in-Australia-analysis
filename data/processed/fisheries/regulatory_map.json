@@ -1,0 +1,2395 @@
+{
+ "note": "Regulatory map for fisheries and aquaculture (beta). Each jurisdiction's fisheries and aquaculture laws, with the regulations, rules and notices made under them. Nodes are the regime, the principal laws the ALICIA register cites for it in each jurisdiction, the instruments made under them (regulations, rules, codes of practice and modern awards) and the register requirements they impose; links run from parent to child and are typed. Built by alicia/scripts/regime_maps.py from the register, the state and Commonwealth legislation catalogues and the Open Australian Legal Corpus (v7.1.0, CC BY 4.0; legislation sourced from each register at 10 March 2025). Victorian, ACT and NT instruments are matched by name only. Methods: docs/regime_maps.md.",
+ "built_on": "2026-12-04",
+ "node_types": [
+  "instrument",
+  "principal-law",
+  "regime",
+  "requirement"
+ ],
+ "relations": [
+  "cited-with",
+  "imposes",
+  "made-under",
+  "principal-law"
+ ],
+ "nodes": [
+  {
+   "id": "regime-fisheries",
+   "type": "regime",
+   "label": "Fisheries and aquaculture",
+   "jurisdiction": "national",
+   "what": "Hold a fishing or aquaculture licence from the government that manages those waters, and meet catch, gear and reporting rules.",
+   "consistency": "varies",
+   "source": {
+    "publisher": "Open Australian Legal Corpus v7.1.0 (Isaacus)",
+    "url": "https://huggingface.co/datasets/isaacus/open-australian-legal-corpus",
+    "licence": "CC BY 4.0",
+    "as_at": "2025-03-10"
+   }
+  },
+  {
+   "id": "law-act-fisheries-act-2000",
+   "type": "principal-law",
+   "label": "Fisheries Act 2000",
+   "jurisdiction": "ACT",
+   "register_id": "2000-38",
+   "url": "https://www.legislation.act.gov.au/DownloadFile/a/2000-38/current/PDF/2000-38.PDF",
+   "register_records": [
+    "act-aquaculture-authority"
+   ]
+  },
+  {
+   "id": "req-act-aquaculture-authority",
+   "type": "requirement",
+   "label": "Hold a licence for aquaculture above the capacity limit",
+   "jurisdiction": "ACT",
+   "register_records": [
+    "act-aquaculture-authority"
+   ],
+   "kind": "licence"
+  },
+  {
+   "id": "law-cth-antarctic-marine-living-resources-conservation-act-1981",
+   "type": "principal-law",
+   "label": "Antarctic Marine Living Resources Conservation Act 1981",
+   "jurisdiction": "CTH",
+   "register_id": "C2004A02408",
+   "url": "https://www.legislation.gov.au/C2004A02408/latest/text",
+   "register_records": [
+    "cth-antarctic-marine-harvesting-permit"
+   ]
+  },
+  {
+   "id": "req-cth-antarctic-marine-harvesting-permit",
+   "type": "requirement",
+   "label": "Hold a permit to harvest Antarctic marine living resources",
+   "jurisdiction": "CTH",
+   "register_records": [
+    "cth-antarctic-marine-harvesting-permit"
+   ],
+   "kind": "licence"
+  },
+  {
+   "id": "law-cth-fisheries-management-act-1991",
+   "type": "principal-law",
+   "label": "Fisheries Management Act 1991",
+   "jurisdiction": "CTH",
+   "register_id": "C2004A04237",
+   "url": "https://www.legislation.gov.au/C2004A04237/latest/text",
+   "register_records": [
+    "cth-commonwealth-fishing-concession"
+   ]
+  },
+  {
+   "id": "req-cth-commonwealth-fishing-concession",
+   "type": "requirement",
+   "label": "Hold a fishing concession to fish commercially in the AFZ",
+   "jurisdiction": "CTH",
+   "register_records": [
+    "cth-commonwealth-fishing-concession"
+   ],
+   "kind": "licence"
+  },
+  {
+   "id": "law-cth-torres-strait-fisheries-act-1984",
+   "type": "principal-law",
+   "label": "Torres Strait Fisheries Act 1984",
+   "jurisdiction": "CTH",
+   "register_id": "C2004A02887",
+   "url": "https://www.legislation.gov.au/C2004A02887/latest/text",
+   "register_records": [
+    "cth-torres-strait-fishing-licence"
+   ]
+  },
+  {
+   "id": "req-cth-torres-strait-fishing-licence",
+   "type": "requirement",
+   "label": "Use only licensed boats to fish in the Torres Strait",
+   "jurisdiction": "CTH",
+   "register_records": [
+    "cth-torres-strait-fishing-licence"
+   ],
+   "kind": "licence"
+  },
+  {
+   "id": "law-nsw-fisheries-management-act-1994",
+   "type": "principal-law",
+   "label": "Fisheries Management Act 1994",
+   "jurisdiction": "NSW",
+   "register_id": "act-1994-038",
+   "url": "https://legislation.nsw.gov.au/view/whole/html/inforce/2024-11-21/act-1994-038",
+   "register_records": [
+    "nsw-aquaculture-authority",
+    "nsw-commercial-fishing-licence"
+   ]
+  },
+  {
+   "id": "req-nsw-aquaculture-authority",
+   "type": "requirement",
+   "label": "Hold an aquaculture permit",
+   "jurisdiction": "NSW",
+   "register_records": [
+    "nsw-aquaculture-authority"
+   ],
+   "kind": "licence"
+  },
+  {
+   "id": "req-nsw-commercial-fishing-licence",
+   "type": "requirement",
+   "label": "Hold a commercial fishing licence",
+   "jurisdiction": "NSW",
+   "register_records": [
+    "nsw-commercial-fishing-licence"
+   ],
+   "kind": "licence"
+  },
+  {
+   "id": "law-nt-fisheries-act-1988",
+   "type": "principal-law",
+   "label": "Fisheries Act 1988",
+   "jurisdiction": "NT",
+   "register_id": "FISHERIES-ACT-1988",
+   "url": "https://legislation.nt.gov.au/api/sitecore/Act/PDF?id=11822",
+   "register_records": [
+    "nt-aquaculture-authority",
+    "nt-commercial-fishing-licence"
+   ]
+  },
+  {
+   "id": "req-nt-aquaculture-authority",
+   "type": "requirement",
+   "label": "Hold an aquaculture licence",
+   "jurisdiction": "NT",
+   "register_records": [
+    "nt-aquaculture-authority"
+   ],
+   "kind": "licence"
+  },
+  {
+   "id": "req-nt-commercial-fishing-licence",
+   "type": "requirement",
+   "label": "Hold a commercial fishing licence",
+   "jurisdiction": "NT",
+   "register_records": [
+    "nt-commercial-fishing-licence"
+   ],
+   "kind": "licence"
+  },
+  {
+   "id": "law-qld-fisheries-act-1994",
+   "type": "principal-law",
+   "label": "Fisheries Act 1994",
+   "jurisdiction": "QLD",
+   "register_id": "act-1994-037",
+   "url": "https://www.legislation.qld.gov.au/view/whole/html/inforce/current/act-1994-037",
+   "register_records": [
+    "qld-aquaculture-authority",
+    "qld-commercial-fishing-licence"
+   ]
+  },
+  {
+   "id": "req-qld-aquaculture-authority",
+   "type": "requirement",
+   "label": "Hold an authority for aquaculture",
+   "jurisdiction": "QLD",
+   "register_records": [
+    "qld-aquaculture-authority"
+   ],
+   "kind": "licence"
+  },
+  {
+   "id": "law-qld-fisheries-general-regulation-2019",
+   "type": "instrument",
+   "label": "Fisheries (General) Regulation 2019",
+   "jurisdiction": "QLD",
+   "register_id": "sl-2019-0179",
+   "url": "https://www.legislation.qld.gov.au/view/whole/html/inforce/current/sl-2019-0179",
+   "register_records": [
+    "qld-commercial-fishing-licence"
+   ],
+   "matched": "register"
+  },
+  {
+   "id": "req-qld-commercial-fishing-licence",
+   "type": "requirement",
+   "label": "Hold a commercial fishing licence",
+   "jurisdiction": "QLD",
+   "register_records": [
+    "qld-commercial-fishing-licence"
+   ],
+   "kind": "licence"
+  },
+  {
+   "id": "law-sa-aquaculture-act-2001",
+   "type": "principal-law",
+   "label": "Aquaculture Act 2001",
+   "jurisdiction": "SA",
+   "register_id": "2001.66.un",
+   "url": "https://www.legislation.sa.gov.au/__legislation/lz/c/a/aquaculture%20act%202001/current/2001.66.un.rtf",
+   "register_records": [
+    "sa-aquaculture-authority"
+   ]
+  },
+  {
+   "id": "req-sa-aquaculture-authority",
+   "type": "requirement",
+   "label": "Hold an aquaculture licence",
+   "jurisdiction": "SA",
+   "register_records": [
+    "sa-aquaculture-authority"
+   ],
+   "kind": "licence"
+  },
+  {
+   "id": "law-sa-fisheries-management-act-2007",
+   "type": "principal-law",
+   "label": "Fisheries Management Act 2007",
+   "jurisdiction": "SA",
+   "register_id": "2007.4.un",
+   "url": "https://www.legislation.sa.gov.au/__legislation/lz/c/a/fisheries%20management%20act%202007/current/2007.4.un.rtf",
+   "register_records": [
+    "sa-commercial-fishing-licence"
+   ]
+  },
+  {
+   "id": "req-sa-commercial-fishing-licence",
+   "type": "requirement",
+   "label": "Hold a commercial fishing licence",
+   "jurisdiction": "SA",
+   "register_records": [
+    "sa-commercial-fishing-licence"
+   ],
+   "kind": "licence"
+  },
+  {
+   "id": "law-tas-living-marine-resources-management-act-1995",
+   "type": "principal-law",
+   "label": "Living Marine Resources Management Act 1995",
+   "jurisdiction": "TAS",
+   "register_id": "act-1995-025",
+   "url": "https://www.legislation.tas.gov.au/view/whole/html/inforce/current/act-1995-025",
+   "register_records": [
+    "tas-aquaculture-authority",
+    "tas-commercial-fishing-licence"
+   ]
+  },
+  {
+   "id": "req-tas-aquaculture-authority",
+   "type": "requirement",
+   "label": "Hold a marine farming licence",
+   "jurisdiction": "TAS",
+   "register_records": [
+    "tas-aquaculture-authority"
+   ],
+   "kind": "licence"
+  },
+  {
+   "id": "law-tas-inland-fisheries-act-1995",
+   "type": "principal-law",
+   "label": "Inland Fisheries Act 1995",
+   "jurisdiction": "TAS",
+   "register_id": "act-1995-110",
+   "url": "https://www.legislation.tas.gov.au/view/whole/html/inforce/current/act-1995-110",
+   "register_records": [
+    "tas-commercial-fishing-licence"
+   ]
+  },
+  {
+   "id": "req-tas-commercial-fishing-licence",
+   "type": "requirement",
+   "label": "Hold a fishing licence",
+   "jurisdiction": "TAS",
+   "register_records": [
+    "tas-commercial-fishing-licence"
+   ],
+   "kind": "licence"
+  },
+  {
+   "id": "law-wa-fish-resources-management-act-1994",
+   "type": "principal-law",
+   "label": "Fish Resources Management Act 1994",
+   "jurisdiction": "WA",
+   "register_id": "law_a283",
+   "url": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/RedirectURL?OpenAgent&query=mrdoc_47133.docx",
+   "register_records": [
+    "wa-aquaculture-authority"
+   ]
+  },
+  {
+   "id": "req-wa-aquaculture-authority",
+   "type": "requirement",
+   "label": "Hold an aquaculture licence",
+   "jurisdiction": "WA",
+   "register_records": [
+    "wa-aquaculture-authority"
+   ],
+   "kind": "licence"
+  },
+  {
+   "id": "law-wa-pearling-act-1990",
+   "type": "principal-law",
+   "label": "Pearling Act 1990",
+   "jurisdiction": "WA",
+   "register_id": "mrdoc_45878",
+   "url": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/RedirectURL?OpenAgent&query=mrdoc_45878.docx",
+   "register_records": [
+    "wa-pearling-licence"
+   ]
+  },
+  {
+   "id": "req-wa-pearling-licence",
+   "type": "requirement",
+   "label": "Hold a pearling or hatchery licence",
+   "jurisdiction": "WA",
+   "register_records": [
+    "wa-pearling-licence"
+   ],
+   "kind": "licence"
+  },
+  {
+   "id": "law-act-fisheries-regulation-2001",
+   "type": "instrument",
+   "label": "Fisheries Regulation 2001",
+   "jurisdiction": "ACT",
+   "register_id": "SL2001-29",
+   "url": "https://www.legislation.act.gov.au/sl/2001-29/",
+   "matched": "title"
+  },
+  {
+   "id": "law-cth-antarctic-marine-living-resources-conservation-regulations-1994",
+   "type": "instrument",
+   "label": "Antarctic Marine Living Resources Conservation Regulations 1994",
+   "jurisdiction": "CTH",
+   "register_id": "F1996B00106",
+   "url": "https://www.legislation.gov.au/F1996B00106/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-fisheries-management-fish-receiver-permits-declaration-2018",
+   "type": "instrument",
+   "label": "Fisheries Management (Fish Receiver Permits) Declaration 2018",
+   "jurisdiction": "CTH",
+   "register_id": "F2018L01309",
+   "url": "https://www.legislation.gov.au/F2018L01309/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-fisheries-management-fishing-levy-collection-regulations-2018",
+   "type": "instrument",
+   "label": "Fisheries Management (Fishing Levy Collection) Regulations 2018",
+   "jurisdiction": "CTH",
+   "register_id": "F2018L01536",
+   "url": "https://www.legislation.gov.au/F2018L01536/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-fisheries-management-heard-island-and-mcdonald-islands-fishery-closures-directio",
+   "type": "instrument",
+   "label": "Fisheries Management (Heard Island and McDonald Islands Fishery) (Closures) Direction 2019",
+   "jurisdiction": "CTH",
+   "register_id": "F2019L00270",
+   "url": "https://www.legislation.gov.au/F2019L00270/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-fisheries-management-heard-island-and-mcdonald-islands-fishery-regulations-2002",
+   "type": "instrument",
+   "label": "Fisheries Management (Heard Island and McDonald Islands Fishery) Regulations 2002",
+   "jurisdiction": "CTH",
+   "register_id": "F2002B00116",
+   "url": "https://www.legislation.gov.au/F2002B00116/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-fisheries-management-international-agreements-regulations-2009",
+   "type": "instrument",
+   "label": "Fisheries Management (International Agreements) Regulations 2009",
+   "jurisdiction": "CTH",
+   "register_id": "F2009L03790",
+   "url": "https://www.legislation.gov.au/F2009L03790/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-fisheries-management-multiple-fishery-closures-direction-2024",
+   "type": "instrument",
+   "label": "Fisheries Management (Multiple Fishery Closures) Direction 2024",
+   "jurisdiction": "CTH",
+   "register_id": "F2024L00069",
+   "url": "https://www.legislation.gov.au/F2024L00069/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-fisheries-management-northern-prawn-fishery-gear-requirements-direction-2021",
+   "type": "instrument",
+   "label": "Fisheries Management (Northern Prawn Fishery Gear Requirements) Direction 2021",
+   "jurisdiction": "CTH",
+   "register_id": "F2021L00251",
+   "url": "https://www.legislation.gov.au/F2021L00251/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-fisheries-management-northern-prawn-fishery-limited-take-and-prohibited-take-spe",
+   "type": "instrument",
+   "label": "Fisheries Management (Northern Prawn Fishery Limited-take and Prohibited-take Species) Direction 2021",
+   "jurisdiction": "CTH",
+   "register_id": "F2021L00253",
+   "url": "https://www.legislation.gov.au/F2021L00253/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-fisheries-management-northern-prawn-fishery-permanent-closures-direction-2021",
+   "type": "instrument",
+   "label": "Fisheries Management (Northern Prawn Fishery Permanent Closures) Direction 2021",
+   "jurisdiction": "CTH",
+   "register_id": "F2021L00254",
+   "url": "https://www.legislation.gov.au/F2021L00254/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-fisheries-management-northern-prawn-fishery-seasonal-closures-direction-2021",
+   "type": "instrument",
+   "label": "Fisheries Management (Northern Prawn Fishery Seasonal Closures) Direction 2021",
+   "jurisdiction": "CTH",
+   "register_id": "F2021L00250",
+   "url": "https://www.legislation.gov.au/F2021L00250/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-fisheries-management-southern-and-eastern-scalefish-and-shark-fishery-and-small-",
+   "type": "instrument",
+   "label": "Fisheries Management (Southern and Eastern Scalefish and Shark Fishery and Small Pelagic Fishery Closures) Direction 2021",
+   "jurisdiction": "CTH",
+   "register_id": "F2021L00445",
+   "url": "https://www.legislation.gov.au/F2021L00445/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-fisheries-management-regulations-2019",
+   "type": "instrument",
+   "label": "Fisheries Management Regulations 2019",
+   "jurisdiction": "CTH",
+   "register_id": "F2019L00383",
+   "url": "https://www.legislation.gov.au/F2019L00383/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-torres-strait-fisheries-b-che-de-mer-management-instrument-2022",
+   "type": "instrument",
+   "label": "Torres Strait Fisheries (Bêche-de-mer) Management Instrument 2022",
+   "jurisdiction": "CTH",
+   "register_id": "F2022L00176",
+   "url": "https://www.legislation.gov.au/F2022L00176/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-torres-strait-fisheries-coral-and-live-rock-management-instrument-2020",
+   "type": "instrument",
+   "label": "Torres Strait Fisheries (Coral and Live Rock) Management Instrument 2020",
+   "jurisdiction": "CTH",
+   "register_id": "F2020L01215",
+   "url": "https://www.legislation.gov.au/F2020L01215/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-torres-strait-fisheries-finfish-management-instrument-2020",
+   "type": "instrument",
+   "label": "Torres Strait Fisheries (Finfish) Management Instrument 2020",
+   "jurisdiction": "CTH",
+   "register_id": "F2020L01216",
+   "url": "https://www.legislation.gov.au/F2020L01216/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-torres-strait-fisheries-furnishing-of-logbooks-instrument-2024",
+   "type": "instrument",
+   "label": "Torres Strait Fisheries (Furnishing of Logbooks) Instrument 2024",
+   "jurisdiction": "CTH",
+   "register_id": "F2024L01449",
+   "url": "https://www.legislation.gov.au/F2024L01449/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-torres-strait-fisheries-pearl-shell-instrument-2020",
+   "type": "instrument",
+   "label": "Torres Strait Fisheries (Pearl Shell) Instrument 2020",
+   "jurisdiction": "CTH",
+   "register_id": "F2020L01222",
+   "url": "https://www.legislation.gov.au/F2020L01222/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-torres-strait-fisheries-quotas-for-tropical-rock-lobster-kaiar-management-plan-2",
+   "type": "instrument",
+   "label": "Torres Strait Fisheries (Quotas for Tropical Rock Lobster (Kaiar)) Management Plan 2018",
+   "jurisdiction": "CTH",
+   "register_id": "F2018L01645",
+   "url": "https://www.legislation.gov.au/F2018L01645/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-torres-strait-fisheries-tropical-rock-lobster-management-instrument-2018",
+   "type": "instrument",
+   "label": "Torres Strait Fisheries (Tropical Rock Lobster) Management Instrument 2018",
+   "jurisdiction": "CTH",
+   "register_id": "F2018L01044",
+   "url": "https://www.legislation.gov.au/F2018L01044/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-cth-torres-strait-fisheries-regulations-1985",
+   "type": "instrument",
+   "label": "Torres Strait Fisheries Regulations 1985",
+   "jurisdiction": "CTH",
+   "register_id": "F1997B01836",
+   "url": "https://www.legislation.gov.au/F1997B01836/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-nsw-fisheries-management-abalone-share-management-plan-regulation-2000",
+   "type": "instrument",
+   "label": "Fisheries Management (Abalone Share Management Plan) Regulation 2000",
+   "jurisdiction": "NSW",
+   "register_id": "sl-2000-0047",
+   "url": "https://legislation.nsw.gov.au/view/whole/html/inforce/2023-07-01/sl-2000-0047",
+   "matched": "text"
+  },
+  {
+   "id": "law-nsw-fisheries-management-aquaculture-regulation-2024",
+   "type": "instrument",
+   "label": "Fisheries Management (Aquaculture) Regulation 2024",
+   "jurisdiction": "NSW",
+   "register_id": "sl-2024-0406",
+   "url": "https://legislation.nsw.gov.au/view/whole/html/inforce/2024-08-23/sl-2024-0406",
+   "matched": "text"
+  },
+  {
+   "id": "law-nsw-fisheries-management-estuary-general-share-management-plan-regulation-2006",
+   "type": "instrument",
+   "label": "Fisheries Management (Estuary General Share Management Plan) Regulation 2006",
+   "jurisdiction": "NSW",
+   "register_id": "sl-2006-0734",
+   "url": "https://legislation.nsw.gov.au/view/whole/html/inforce/2023-02-24/sl-2006-0734",
+   "matched": "text"
+  },
+  {
+   "id": "law-nsw-fisheries-management-estuary-prawn-trawl-share-management-plan-regulation-2006",
+   "type": "instrument",
+   "label": "Fisheries Management (Estuary Prawn Trawl Share Management Plan) Regulation 2006",
+   "jurisdiction": "NSW",
+   "register_id": "sl-2006-0735",
+   "url": "https://legislation.nsw.gov.au/view/whole/html/inforce/2023-02-24/sl-2006-0735",
+   "matched": "text"
+  },
+  {
+   "id": "law-nsw-fisheries-management-fishing-activities-in-lowland-darling-river-catchment-order",
+   "type": "instrument",
+   "label": "Fisheries Management (Fishing Activities in Lowland Darling River Catchment) Order 2011",
+   "jurisdiction": "NSW",
+   "register_id": "sl-2011-0654",
+   "url": "https://legislation.nsw.gov.au/view/whole/html/inforce/2011-12-14/sl-2011-0654",
+   "matched": "text"
+  },
+  {
+   "id": "law-nsw-fisheries-management-fishing-activities-in-lowland-lachlan-river-catchment-order",
+   "type": "instrument",
+   "label": "Fisheries Management (Fishing Activities in Lowland Lachlan River Catchment) Order 2011",
+   "jurisdiction": "NSW",
+   "register_id": "sl-2011-0655",
+   "url": "https://legislation.nsw.gov.au/view/whole/html/inforce/2011-12-14/sl-2011-0655",
+   "matched": "text"
+  },
+  {
+   "id": "law-nsw-fisheries-management-general-regulation-2019",
+   "type": "instrument",
+   "label": "Fisheries Management (General) Regulation 2019",
+   "jurisdiction": "NSW",
+   "register_id": "sl-2019-0407",
+   "url": "https://legislation.nsw.gov.au/view/whole/html/inforce/2025-02-14/sl-2019-0407",
+   "matched": "text"
+  },
+  {
+   "id": "law-nsw-fisheries-management-lobster-share-management-plan-regulation-2000",
+   "type": "instrument",
+   "label": "Fisheries Management (Lobster Share Management Plan) Regulation 2000",
+   "jurisdiction": "NSW",
+   "register_id": "sl-2000-0048",
+   "url": "https://legislation.nsw.gov.au/view/whole/html/inforce/2023-02-24/sl-2000-0048",
+   "matched": "text"
+  },
+  {
+   "id": "law-nsw-fisheries-management-murray-crayfish-order-2014",
+   "type": "instrument",
+   "label": "Fisheries Management (Murray Crayfish) Order 2014",
+   "jurisdiction": "NSW",
+   "register_id": "sl-2014-0310",
+   "url": "https://legislation.nsw.gov.au/view/whole/html/inforce/2014-05-30/sl-2014-0310",
+   "matched": "text"
+  },
+  {
+   "id": "law-nsw-fisheries-management-ocean-hauling-share-management-plan-regulation-2006",
+   "type": "instrument",
+   "label": "Fisheries Management (Ocean Hauling Share Management Plan) Regulation 2006",
+   "jurisdiction": "NSW",
+   "register_id": "sl-2006-0736",
+   "url": "https://legislation.nsw.gov.au/view/whole/html/inforce/2023-02-24/sl-2006-0736",
+   "matched": "text"
+  },
+  {
+   "id": "law-nsw-fisheries-management-ocean-trap-and-line-share-management-plan-regulation-2006",
+   "type": "instrument",
+   "label": "Fisheries Management (Ocean Trap and Line Share Management Plan) Regulation 2006",
+   "jurisdiction": "NSW",
+   "register_id": "sl-2006-0738",
+   "url": "https://legislation.nsw.gov.au/view/whole/html/inforce/2023-02-24/sl-2006-0738",
+   "matched": "text"
+  },
+  {
+   "id": "law-nsw-fisheries-management-ocean-trawl-share-management-plan-regulation-2006",
+   "type": "instrument",
+   "label": "Fisheries Management (Ocean Trawl Share Management Plan) Regulation 2006",
+   "jurisdiction": "NSW",
+   "register_id": "sl-2006-0737",
+   "url": "https://legislation.nsw.gov.au/view/whole/html/inforce/2023-01-20/sl-2006-0737",
+   "matched": "text"
+  },
+  {
+   "id": "law-nsw-fisheries-management-recreational-fishing-in-snowy-river-catchment-order-2016",
+   "type": "instrument",
+   "label": "Fisheries Management (Recreational Fishing in Snowy River Catchment) Order 2016",
+   "jurisdiction": "NSW",
+   "register_id": "sl-2016-0797",
+   "url": "https://legislation.nsw.gov.au/view/whole/html/inforce/2016-12-16/sl-2016-0797",
+   "matched": "text"
+  },
+  {
+   "id": "law-nsw-fisheries-management-southern-bluefin-tuna-order-2014",
+   "type": "instrument",
+   "label": "Fisheries Management (Southern Bluefin Tuna) Order 2014",
+   "jurisdiction": "NSW",
+   "register_id": "sl-2014-0740",
+   "url": "https://legislation.nsw.gov.au/view/whole/html/inforce/2014-11-21/sl-2014-0740",
+   "matched": "text"
+  },
+  {
+   "id": "law-nsw-fisheries-management-supporting-plan-regulation-2006",
+   "type": "instrument",
+   "label": "Fisheries Management (Supporting Plan) Regulation 2006",
+   "jurisdiction": "NSW",
+   "register_id": "sl-2006-0733",
+   "url": "https://legislation.nsw.gov.au/view/whole/html/inforce/2023-01-20/sl-2006-0733",
+   "matched": "text"
+  },
+  {
+   "id": "law-nt-fisheries-regulations-1992",
+   "type": "instrument",
+   "label": "Fisheries Regulations 1992",
+   "jurisdiction": "NT",
+   "register_id": "FISHERIES-REGULATIONS-1992",
+   "url": "https://legislation.nt.gov.au/en/Legislation/FISHERIES-REGULATIONS-1992",
+   "matched": "title"
+  },
+  {
+   "id": "law-sa-aquaculture-standard-lease-and-licence-conditions-policy-2022",
+   "type": "instrument",
+   "label": "Aquaculture (Standard Lease and Licence Conditions) Policy 2022",
+   "jurisdiction": "SA",
+   "register_id": "2022.-.un.rtf",
+   "url": "https://www.legislation.sa.gov.au/__legislation/lz/c/pol/aquaculture%20(standard%20lease%20and%20licence%20conditions)%20policy%202022/current/2022.-.un.rtf",
+   "matched": "text"
+  },
+  {
+   "id": "law-sa-aquaculture-zones-anxious-bay-policy-2007",
+   "type": "instrument",
+   "label": "Aquaculture (Zones—Anxious Bay) Policy 2007",
+   "jurisdiction": "SA",
+   "register_id": "2007.-.un.rtf",
+   "url": "https://www.legislation.sa.gov.au/__legislation/lz/c/pol/aquaculture%20(zones%20-%20anxious%20bay)%20policy%202007/current/2007.-.un.rtf",
+   "matched": "text"
+  },
+  {
+   "id": "law-sa-aquaculture-zones-arno-bay-policy-2011",
+   "type": "instrument",
+   "label": "Aquaculture (Zones—Arno Bay) Policy 2011",
+   "jurisdiction": "SA",
+   "register_id": "2011.-.un.rtf",
+   "url": "https://www.legislation.sa.gov.au/__legislation/lz/c/pol/aquaculture%20(zones%20-%20arno%20bay)%20policy%202011/current/2011.-.un.rtf",
+   "matched": "text"
+  },
+  {
+   "id": "law-sa-aquaculture-zones-coffin-bay-policy-2008",
+   "type": "instrument",
+   "label": "Aquaculture (Zones—Coffin Bay) Policy 2008",
+   "jurisdiction": "SA",
+   "register_id": "2008.-.un.rtf",
+   "url": "https://www.legislation.sa.gov.au/__legislation/lz/c/pol/aquaculture%20(zones%20-%20coffin%20bay)%20policy%202008/current/2008.-.un.rtf",
+   "matched": "text"
+  },
+  {
+   "id": "law-sa-aquaculture-zones-eastern-spencer-gulf-policy-2005",
+   "type": "instrument",
+   "label": "Aquaculture (Zones—Eastern Spencer Gulf) Policy 2005",
+   "jurisdiction": "SA",
+   "register_id": "2005.-.un.rtf",
+   "url": "https://www.legislation.sa.gov.au/__legislation/lz/c/pol/aquaculture%20(zones%20-%20eastern%20spencer%20gulf)%20policy%202005/current/2005.-.un.rtf",
+   "matched": "text"
+  },
+  {
+   "id": "law-sa-aquaculture-zones-fitzgerald-bay-policy-2008",
+   "type": "instrument",
+   "label": "Aquaculture (Zones—Fitzgerald Bay) Policy 2008",
+   "jurisdiction": "SA",
+   "register_id": "2008.-.un.rtf",
+   "url": "https://www.legislation.sa.gov.au/__legislation/lz/c/pol/aquaculture%20(zones%20-%20fitzgerald%20bay)%20policy%202008/current/2008.-.un.rtf",
+   "matched": "text"
+  },
+  {
+   "id": "law-sa-aquaculture-zones-port-neill-policy-2008",
+   "type": "instrument",
+   "label": "Aquaculture (Zones—Port Neill) Policy 2008",
+   "jurisdiction": "SA",
+   "register_id": "2008.-.un.rtf",
+   "url": "https://www.legislation.sa.gov.au/__legislation/lz/c/pol/aquaculture%20(zones%20-%20port%20neill)%20policy%202008/current/2008.-.un.rtf",
+   "matched": "text"
+  },
+  {
+   "id": "law-sa-aquaculture-zones-smoky-bay-policy-2007",
+   "type": "instrument",
+   "label": "Aquaculture (Zones—Smoky Bay) Policy 2007",
+   "jurisdiction": "SA",
+   "register_id": "2007.-.un.rtf",
+   "url": "https://www.legislation.sa.gov.au/__legislation/lz/c/pol/aquaculture%20(zones%20-%20smoky%20bay)%20policy%202007/current/2007.-.un.rtf",
+   "matched": "text"
+  },
+  {
+   "id": "law-sa-aquaculture-zones-streaky-bay-policy-2011",
+   "type": "instrument",
+   "label": "Aquaculture (Zones—Streaky Bay) Policy 2011",
+   "jurisdiction": "SA",
+   "register_id": "2011.-.un.rtf",
+   "url": "https://www.legislation.sa.gov.au/__legislation/lz/c/pol/aquaculture%20(zones%20-%20streaky%20bay)%20policy%202011/current/2011.-.un.rtf",
+   "matched": "text"
+  },
+  {
+   "id": "law-sa-aquaculture-regulations-2016",
+   "type": "instrument",
+   "label": "Aquaculture Regulations 2016",
+   "jurisdiction": "SA",
+   "register_id": "2016.180.un.rtf",
+   "url": "https://www.legislation.sa.gov.au/__legislation/lz/c/r/aquaculture%20regulations%202016/current/2016.180.un.rtf",
+   "matched": "text"
+  },
+  {
+   "id": "law-sa-fisheries-management-abalone-fisheries-regulations-2017",
+   "type": "instrument",
+   "label": "Fisheries Management (Abalone Fisheries) Regulations 2017",
+   "jurisdiction": "SA",
+   "register_id": "2017.220.un.rtf",
+   "url": "https://www.legislation.sa.gov.au/__legislation/lz/c/r/fisheries%20management%20(abalone%20fisheries)%20regulations%202017/current/2017.220.un.rtf",
+   "matched": "text"
+  },
+  {
+   "id": "law-sa-fisheries-management-aquatic-reserves-regulations-2016",
+   "type": "instrument",
+   "label": "Fisheries Management (Aquatic Reserves) Regulations 2016",
+   "jurisdiction": "SA",
+   "register_id": "2016.247.un.rtf",
+   "url": "https://www.legislation.sa.gov.au/__legislation/lz/c/r/fisheries%20management%20(aquatic%20reserves)%20regulations%202016/current/2016.247.un.rtf",
+   "matched": "text"
+  },
+  {
+   "id": "law-sa-fisheries-management-blue-crab-fishery-regulations-2013",
+   "type": "instrument",
+   "label": "Fisheries Management (Blue Crab Fishery) Regulations 2013",
+   "jurisdiction": "SA",
+   "register_id": "2013.214.un.rtf",
+   "url": "https://www.legislation.sa.gov.au/__legislation/lz/c/r/fisheries%20management%20(blue%20crab%20fishery)%20regulations%202013/current/2013.214.un.rtf",
+   "matched": "text"
+  },
+  {
+   "id": "law-sa-fisheries-management-charter-boat-fishery-regulations-2016",
+   "type": "instrument",
+   "label": "Fisheries Management (Charter Boat Fishery) Regulations 2016",
+   "jurisdiction": "SA",
+   "register_id": "2016.233.un.rtf",
+   "url": "https://www.legislation.sa.gov.au/__legislation/lz/c/r/fisheries%20management%20(charter%20boat%20fishery)%20regulations%202016/current/2016.233.un.rtf",
+   "matched": "text"
+  },
+  {
+   "id": "law-sa-fisheries-management-demerit-points-regulations-2017",
+   "type": "instrument",
+   "label": "Fisheries Management (Demerit Points) Regulations 2017",
+   "jurisdiction": "SA",
+   "register_id": "2017.223.un.rtf",
+   "url": "https://www.legislation.sa.gov.au/__legislation/lz/c/r/fisheries%20management%20(demerit%20points)%20regulations%202017/current/2017.223.un.rtf",
+   "matched": "text"
+  },
+  {
+   "id": "law-sa-fisheries-management-fish-processors-regulations-2017",
+   "type": "instrument",
+   "label": "Fisheries Management (Fish Processors) Regulations 2017",
+   "jurisdiction": "SA",
+   "register_id": "2017.225.un.rtf",
+   "url": "https://www.legislation.sa.gov.au/__legislation/lz/c/r/fisheries%20management%20(fish%20processors)%20regulations%202017/current/2017.225.un.rtf",
+   "matched": "text"
+  },
+  {
+   "id": "law-sa-fisheries-management-general-regulations-2017",
+   "type": "instrument",
+   "label": "Fisheries Management (General) Regulations 2017",
+   "jurisdiction": "SA",
+   "register_id": "2017.226.un.rtf",
+   "url": "https://www.legislation.sa.gov.au/__legislation/lz/c/r/fisheries%20management%20(general)%20regulations%202017/current/2017.226.un.rtf",
+   "matched": "text"
+  },
+  {
+   "id": "law-sa-fisheries-management-lakes-and-coorong-fishery-regulations-2024",
+   "type": "instrument",
+   "label": "Fisheries Management (Lakes and Coorong Fishery) Regulations 2024",
+   "jurisdiction": "SA",
+   "register_id": "2024.55.un.rtf",
+   "url": "https://www.legislation.sa.gov.au/__legislation/lz/c/r/fisheries%20management%20(lakes%20and%20coorong%20fishery)%20regulations%202024/current/2024.55.un.rtf",
+   "matched": "text"
+  },
+  {
+   "id": "law-sa-fisheries-management-marine-scalefish-fishery-regulations-2017",
+   "type": "instrument",
+   "label": "Fisheries Management (Marine Scalefish Fishery) Regulations 2017",
+   "jurisdiction": "SA",
+   "register_id": "2017.228.un.rtf",
+   "url": "https://www.legislation.sa.gov.au/__legislation/lz/c/r/fisheries%20management%20(marine%20scalefish%20fishery)%20regulations%202017/current/2017.228.un.rtf",
+   "matched": "text"
+  },
+  {
+   "id": "law-sa-fisheries-management-miscellaneous-broodstock-and-seedstock-fishery-regulations-",
+   "type": "instrument",
+   "label": "Fisheries Management (Miscellaneous Broodstock and Seedstock Fishery) Regulations 2013",
+   "jurisdiction": "SA",
+   "register_id": "2013.195.un.rtf",
+   "url": "https://www.legislation.sa.gov.au/__legislation/lz/c/r/fisheries%20management%20(miscellaneous%20broodstock%20and%20seedstock%20fishery)%20regulations%202013/current/2013.195.un.rtf",
+   "matched": "text"
+  },
+  {
+   "id": "law-sa-fisheries-management-miscellaneous-developmental-fishery-regulations-2013",
+   "type": "instrument",
+   "label": "Fisheries Management (Miscellaneous Developmental Fishery) Regulations 2013",
+   "jurisdiction": "SA",
+   "register_id": "2013.193.un.rtf",
+   "url": "https://www.legislation.sa.gov.au/__legislation/lz/c/r/fisheries%20management%20(miscellaneous%20developmental%20fishery)%20regulations%202013/current/2013.193.un.rtf",
+   "matched": "text"
+  },
+  {
+   "id": "law-sa-fisheries-management-miscellaneous-fishery-regulations-2015",
+   "type": "instrument",
+   "label": "Fisheries Management (Miscellaneous Fishery) Regulations 2015",
+   "jurisdiction": "SA",
+   "register_id": "2015.193.un.rtf",
+   "url": "https://www.legislation.sa.gov.au/__legislation/lz/c/r/fisheries%20management%20(miscellaneous%20fishery)%20regulations%202015/current/2015.193.un.rtf",
+   "matched": "text"
+  },
+  {
+   "id": "law-sa-fisheries-management-miscellaneous-research-fishery-regulations-2013",
+   "type": "instrument",
+   "label": "Fisheries Management (Miscellaneous Research Fishery) Regulations 2013",
+   "jurisdiction": "SA",
+   "register_id": "2013.194.un.rtf",
+   "url": "https://www.legislation.sa.gov.au/__legislation/lz/c/r/fisheries%20management%20(miscellaneous%20research%20fishery)%20regulations%202013/current/2013.194.un.rtf",
+   "matched": "text"
+  },
+  {
+   "id": "law-sa-fisheries-management-prawn-fisheries-regulations-2017",
+   "type": "instrument",
+   "label": "Fisheries Management (Prawn Fisheries) Regulations 2017",
+   "jurisdiction": "SA",
+   "register_id": "2017.233.un.rtf",
+   "url": "https://www.legislation.sa.gov.au/__legislation/lz/c/r/fisheries%20management%20(prawn%20fisheries)%20regulations%202017/current/2017.233.un.rtf",
+   "matched": "text"
+  },
+  {
+   "id": "law-sa-fisheries-management-river-fishery-regulations-2017",
+   "type": "instrument",
+   "label": "Fisheries Management (River Fishery) Regulations 2017",
+   "jurisdiction": "SA",
+   "register_id": "2017.234.un.rtf",
+   "url": "https://www.legislation.sa.gov.au/__legislation/lz/c/r/fisheries%20management%20(river%20fishery)%20regulations%202017/current/2017.234.un.rtf",
+   "matched": "text"
+  },
+  {
+   "id": "law-sa-fisheries-management-rock-lobster-fisheries-regulations-2017",
+   "type": "instrument",
+   "label": "Fisheries Management (Rock Lobster Fisheries) Regulations 2017",
+   "jurisdiction": "SA",
+   "register_id": "2017.235.un.rtf",
+   "url": "https://www.legislation.sa.gov.au/__legislation/lz/c/r/fisheries%20management%20(rock%20lobster%20fisheries)%20regulations%202017/current/2017.235.un.rtf",
+   "matched": "text"
+  },
+  {
+   "id": "law-sa-fisheries-management-sardine-fishery-regulations-2021",
+   "type": "instrument",
+   "label": "Fisheries Management (Sardine Fishery) Regulations 2021",
+   "jurisdiction": "SA",
+   "register_id": "2021.89.un.rtf",
+   "url": "https://www.legislation.sa.gov.au/__legislation/lz/c/r/fisheries%20management%20(sardine%20fishery)%20regulations%202021/current/2021.89.un.rtf",
+   "matched": "text"
+  },
+  {
+   "id": "law-sa-fisheries-management-vessel-monitoring-scheme-regulations-2017",
+   "type": "instrument",
+   "label": "Fisheries Management (Vessel Monitoring Scheme) Regulations 2017",
+   "jurisdiction": "SA",
+   "register_id": "2017.236.un.rtf",
+   "url": "https://www.legislation.sa.gov.au/__legislation/lz/c/r/fisheries%20management%20(vessel%20monitoring%20scheme)%20regulations%202017/current/2017.236.un.rtf",
+   "matched": "text"
+  },
+  {
+   "id": "law-sa-fisheries-management-vongole-fishery-regulations-2021",
+   "type": "instrument",
+   "label": "Fisheries Management (Vongole Fishery) Regulations 2021",
+   "jurisdiction": "SA",
+   "register_id": "2021.90.un.rtf",
+   "url": "https://www.legislation.sa.gov.au/__legislation/lz/c/r/fisheries%20management%20(vongole%20fishery)%20regulations%202021/current/2021.90.un.rtf",
+   "matched": "text"
+  },
+  {
+   "id": "law-tas-inland-fisheries-applicable-fish-order-1996",
+   "type": "instrument",
+   "label": "Inland Fisheries (Applicable Fish) Order 1996",
+   "jurisdiction": "TAS",
+   "register_id": "sr-1996-067",
+   "url": "https://www.legislation.tas.gov.au/view/whole/html/inforce/current/sr-1996-067",
+   "matched": "text"
+  },
+  {
+   "id": "law-tas-inland-fisheries-controlled-fish-order-2015",
+   "type": "instrument",
+   "label": "Inland Fisheries (Controlled Fish) Order 2015",
+   "jurisdiction": "TAS",
+   "register_id": "sr-2015-104",
+   "url": "https://www.legislation.tas.gov.au/view/whole/html/inforce/current/sr-2015-104",
+   "matched": "text"
+  },
+  {
+   "id": "law-tas-inland-fisheries-declared-fish-order-1996",
+   "type": "instrument",
+   "label": "Inland Fisheries (Declared Fish) Order 1996",
+   "jurisdiction": "TAS",
+   "register_id": "sr-1996-069",
+   "url": "https://www.legislation.tas.gov.au/view/whole/html/inforce/current/sr-1996-069",
+   "matched": "text"
+  },
+  {
+   "id": "law-tas-inland-fisheries-declared-freshwater-fish-order-2009",
+   "type": "instrument",
+   "label": "Inland Fisheries (Declared Freshwater Fish) Order 2009",
+   "jurisdiction": "TAS",
+   "register_id": "sr-2009-038",
+   "url": "https://www.legislation.tas.gov.au/view/whole/html/inforce/current/sr-2009-038",
+   "matched": "text"
+  },
+  {
+   "id": "law-tas-inland-fisheries-delay-or-prevention-of-spread-of-controlled-fish-order-2003",
+   "type": "instrument",
+   "label": "Inland Fisheries (Delay or Prevention of Spread of Controlled Fish) Order 2003",
+   "jurisdiction": "TAS",
+   "register_id": "sr-2003-124",
+   "url": "https://www.legislation.tas.gov.au/view/whole/html/inforce/current/sr-2003-124",
+   "matched": "text"
+  },
+  {
+   "id": "law-tas-inland-fisheries-destruction-of-controlled-fish-order-1996",
+   "type": "instrument",
+   "label": "Inland Fisheries (Destruction of Controlled Fish) Order 1996",
+   "jurisdiction": "TAS",
+   "register_id": "sr-1996-070",
+   "url": "https://www.legislation.tas.gov.au/view/whole/html/inforce/current/sr-1996-070",
+   "matched": "text"
+  },
+  {
+   "id": "law-tas-inland-fisheries-districts-order-1996",
+   "type": "instrument",
+   "label": "Inland Fisheries (Districts) Order 1996",
+   "jurisdiction": "TAS",
+   "register_id": "sr-1996-071",
+   "url": "https://www.legislation.tas.gov.au/view/whole/html/inforce/current/sr-1996-071",
+   "matched": "text"
+  },
+  {
+   "id": "law-tas-inland-fisheries-excepted-waters-order-1996",
+   "type": "instrument",
+   "label": "Inland Fisheries (Excepted Waters) Order 1996",
+   "jurisdiction": "TAS",
+   "register_id": "sr-1996-072",
+   "url": "https://www.legislation.tas.gov.au/view/whole/html/inforce/current/sr-1996-072",
+   "matched": "text"
+  },
+  {
+   "id": "law-tas-inland-fisheries-inland-waters-order-1997",
+   "type": "instrument",
+   "label": "Inland Fisheries (Inland Waters) Order 1997",
+   "jurisdiction": "TAS",
+   "register_id": "sr-1997-010",
+   "url": "https://www.legislation.tas.gov.au/view/whole/html/inforce/current/sr-1997-010",
+   "matched": "text"
+  },
+  {
+   "id": "law-tas-inland-fisheries-protected-fish-order-1996",
+   "type": "instrument",
+   "label": "Inland Fisheries (Protected Fish) Order 1996",
+   "jurisdiction": "TAS",
+   "register_id": "sr-1996-073",
+   "url": "https://www.legislation.tas.gov.au/view/whole/html/inforce/current/sr-1996-073",
+   "matched": "text"
+  },
+  {
+   "id": "law-tas-inland-fisheries-protected-fish-order-1997",
+   "type": "instrument",
+   "label": "Inland Fisheries (Protected Fish) Order 1997",
+   "jurisdiction": "TAS",
+   "register_id": "sr-1997-170",
+   "url": "https://www.legislation.tas.gov.au/view/whole/html/inforce/current/sr-1997-170",
+   "matched": "text"
+  },
+  {
+   "id": "law-tas-inland-fisheries-protected-fish-order-2019",
+   "type": "instrument",
+   "label": "Inland Fisheries (Protected Fish) Order 2019",
+   "jurisdiction": "TAS",
+   "register_id": "sr-2019-064",
+   "url": "https://www.legislation.tas.gov.au/view/whole/html/inforce/current/sr-2019-064",
+   "matched": "text"
+  },
+  {
+   "id": "law-tas-inland-fisheries-seasons-and-waters-order-1996",
+   "type": "instrument",
+   "label": "Inland Fisheries (Seasons and Waters) Order 1996",
+   "jurisdiction": "TAS",
+   "register_id": "sr-1996-074",
+   "url": "https://www.legislation.tas.gov.au/view/whole/html/inforce/current/sr-1996-074",
+   "matched": "text"
+  },
+  {
+   "id": "law-tas-inland-fisheries-seaward-limits-order-2004",
+   "type": "instrument",
+   "label": "Inland Fisheries (Seaward Limits) Order 2004",
+   "jurisdiction": "TAS",
+   "register_id": "sr-2004-009",
+   "url": "https://www.legislation.tas.gov.au/view/whole/html/inforce/current/sr-2004-009",
+   "matched": "text"
+  },
+  {
+   "id": "law-tas-inland-fisheries-regulations-2019",
+   "type": "instrument",
+   "label": "Inland Fisheries Regulations 2019",
+   "jurisdiction": "TAS",
+   "register_id": "sr-2019-070",
+   "url": "https://www.legislation.tas.gov.au/view/whole/html/inforce/current/sr-2019-070",
+   "matched": "text"
+  }
+ ],
+ "links": [
+  {
+   "source": "regime-fisheries",
+   "target": "law-act-fisheries-act-2000",
+   "relation": "principal-law",
+   "jurisdiction": "ACT",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Requirement act-aquaculture-authority"
+   }
+  },
+  {
+   "source": "law-act-fisheries-act-2000",
+   "target": "req-act-aquaculture-authority",
+   "relation": "imposes",
+   "jurisdiction": "ACT",
+   "basis": {
+    "source": "Fisheries Act 2000",
+    "locator": "s 49(2)"
+   }
+  },
+  {
+   "source": "regime-fisheries",
+   "target": "law-cth-antarctic-marine-living-resources-conservation-act-1981",
+   "relation": "principal-law",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Requirement cth-antarctic-marine-harvesting-permit"
+   }
+  },
+  {
+   "source": "law-cth-antarctic-marine-living-resources-conservation-act-1981",
+   "target": "req-cth-antarctic-marine-harvesting-permit",
+   "relation": "imposes",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Antarctic Marine Living Resources Conservation Act 1981",
+    "locator": "s 8 (compilation C2024C00429 from 2024-10-14)",
+    "quote": "8 Harvesting, and research with respect to, marine organisms prohibited (1A) Subject to section 7 and subsection (2) of this section, if, otherwise than in accordance with a permit: (a) a person in the Convention area engages in conduct; and (b) the conduct causes the harvesting of any marine…"
+   }
+  },
+  {
+   "source": "regime-fisheries",
+   "target": "law-cth-fisheries-management-act-1991",
+   "relation": "principal-law",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Requirement cth-commonwealth-fishing-concession"
+   }
+  },
+  {
+   "source": "law-cth-fisheries-management-act-1991",
+   "target": "req-cth-commonwealth-fishing-concession",
+   "relation": "imposes",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Fisheries Management Act 1991",
+    "locator": "s 95(1)(a) (compilation C2024C00591 from 2024-10-14)",
+    "quote": "95 Offences (1) A person must not: (a) at a place in the AFZ, engage in commercial fishing unless: (i) the person is, or is acting on behalf of, the holder of a fishing concession, or a scientific permit, that is in force authorising commercial fishing at that place;"
+   }
+  },
+  {
+   "source": "regime-fisheries",
+   "target": "law-cth-torres-strait-fisheries-act-1984",
+   "relation": "principal-law",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Requirement cth-torres-strait-fishing-licence"
+   }
+  },
+  {
+   "source": "law-cth-torres-strait-fisheries-act-1984",
+   "target": "req-cth-torres-strait-fishing-licence",
+   "relation": "imposes",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Torres Strait Fisheries Act 1984",
+    "locator": "s 51(1) (compilation C2024C00644 from 2024-10-14)",
+    "quote": "51 Having boat equipped for fishing—general (1) A person shall not, in an area of Australian jurisdiction, have in his or her possession or under his or her control, an unlicensed boat equipped for taking fish."
+   }
+  },
+  {
+   "source": "regime-fisheries",
+   "target": "law-nsw-fisheries-management-act-1994",
+   "relation": "principal-law",
+   "jurisdiction": "NSW",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Requirement nsw-aquaculture-authority"
+   }
+  },
+  {
+   "source": "law-nsw-fisheries-management-act-1994",
+   "target": "req-nsw-aquaculture-authority",
+   "relation": "imposes",
+   "jurisdiction": "NSW",
+   "basis": {
+    "source": "Fisheries Management Act 1994",
+    "locator": "s 144(1) (version of 2024-11-21)",
+    "quote": "A person must not undertake aquaculture except under the authority of an aquaculture permit"
+   }
+  },
+  {
+   "source": "law-nsw-fisheries-management-act-1994",
+   "target": "req-nsw-commercial-fishing-licence",
+   "relation": "imposes",
+   "jurisdiction": "NSW",
+   "basis": {
+    "source": "Fisheries Management Act 1994",
+    "locator": "s 102(1) (version of 2024-11-21)",
+    "quote": "A person must not take fish for sale from waters to which this Act applies unless the person is authorised to do so by a commercial fishing licence."
+   }
+  },
+  {
+   "source": "regime-fisheries",
+   "target": "law-nt-fisheries-act-1988",
+   "relation": "principal-law",
+   "jurisdiction": "NT",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Requirement nt-aquaculture-authority"
+   }
+  },
+  {
+   "source": "law-nt-fisheries-act-1988",
+   "target": "req-nt-aquaculture-authority",
+   "relation": "imposes",
+   "jurisdiction": "NT",
+   "basis": {
+    "source": "Fisheries Act 1988",
+    "locator": "s 10(3) (current reprint)",
+    "quote": "A person commits an offence if the person: (a) intentionally undertakes aquaculture; and (b) is not authorised by a licence to do so"
+   }
+  },
+  {
+   "source": "law-nt-fisheries-act-1988",
+   "target": "req-nt-commercial-fishing-licence",
+   "relation": "imposes",
+   "jurisdiction": "NT",
+   "basis": {
+    "source": "Fisheries Act 1988",
+    "locator": "s 10(1)(a) (current reprint)",
+    "quote": "A licence may authorise a person to do one or more of the following things: (a) take fish or aquatic life: (i) for sale"
+   }
+  },
+  {
+   "source": "regime-fisheries",
+   "target": "law-qld-fisheries-act-1994",
+   "relation": "principal-law",
+   "jurisdiction": "QLD",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Requirement qld-aquaculture-authority"
+   }
+  },
+  {
+   "source": "law-qld-fisheries-act-1994",
+   "target": "req-qld-aquaculture-authority",
+   "relation": "imposes",
+   "jurisdiction": "QLD",
+   "basis": {
+    "source": "Fisheries Act 1994",
+    "locator": "s 88C (current)",
+    "quote": "A person must not carry out prescribed aquaculture development unless the person holds an aquaculture authority"
+   }
+  },
+  {
+   "source": "law-qld-fisheries-act-1994",
+   "target": "law-qld-fisheries-general-regulation-2019",
+   "relation": "cited-with",
+   "jurisdiction": "QLD",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Requirement qld-commercial-fishing-licence cites both laws"
+   }
+  },
+  {
+   "source": "law-qld-fisheries-general-regulation-2019",
+   "target": "req-qld-commercial-fishing-licence",
+   "relation": "imposes",
+   "jurisdiction": "QLD",
+   "basis": {
+    "source": "Fisheries (General) Regulation 2019",
+    "locator": "s 20, sch 1"
+   }
+  },
+  {
+   "source": "regime-fisheries",
+   "target": "law-sa-aquaculture-act-2001",
+   "relation": "principal-law",
+   "jurisdiction": "SA",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Requirement sa-aquaculture-authority"
+   }
+  },
+  {
+   "source": "law-sa-aquaculture-act-2001",
+   "target": "req-sa-aquaculture-authority",
+   "relation": "imposes",
+   "jurisdiction": "SA",
+   "basis": {
+    "source": "Aquaculture Act 2001",
+    "locator": "s 17 (version of 2023-12-09)",
+    "quote": "A person must not carry on aquaculture unless authorised to do so by an aquaculture licence"
+   }
+  },
+  {
+   "source": "regime-fisheries",
+   "target": "law-sa-fisheries-management-act-2007",
+   "relation": "principal-law",
+   "jurisdiction": "SA",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Requirement sa-commercial-fishing-licence"
+   }
+  },
+  {
+   "source": "law-sa-fisheries-management-act-2007",
+   "target": "req-sa-commercial-fishing-licence",
+   "relation": "imposes",
+   "jurisdiction": "SA",
+   "basis": {
+    "source": "Fisheries Management Act 2007",
+    "locator": "s 52 (version of 2021-03-19)",
+    "quote": "A person must not, for a commercial purpose, engage in a fishing activity of a class that constitutes a fishery unless— (a) the person holds a licence or permit in respect of the fishery;"
+   }
+  },
+  {
+   "source": "regime-fisheries",
+   "target": "law-tas-living-marine-resources-management-act-1995",
+   "relation": "principal-law",
+   "jurisdiction": "TAS",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Requirement tas-aquaculture-authority"
+   }
+  },
+  {
+   "source": "law-tas-living-marine-resources-management-act-1995",
+   "target": "req-tas-aquaculture-authority",
+   "relation": "imposes",
+   "jurisdiction": "TAS",
+   "basis": {
+    "source": "Living Marine Resources Management Act 1995",
+    "locator": "s 64(1) (current)",
+    "quote": "A person without a marine farming licence must not – (a) carry out any marine farming in State waters"
+   }
+  },
+  {
+   "source": "regime-fisheries",
+   "target": "law-tas-inland-fisheries-act-1995",
+   "relation": "principal-law",
+   "jurisdiction": "TAS",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Requirement tas-commercial-fishing-licence"
+   }
+  },
+  {
+   "source": "law-tas-living-marine-resources-management-act-1995",
+   "target": "req-tas-commercial-fishing-licence",
+   "relation": "imposes",
+   "jurisdiction": "TAS",
+   "basis": {
+    "source": "Living Marine Resources Management Act 1995",
+    "locator": "s 60(1) (current)",
+    "quote": "A person without a fishing licence must not in State waters – (a) participate in fishing; or (b) take fish"
+   }
+  },
+  {
+   "source": "law-tas-inland-fisheries-act-1995",
+   "target": "req-tas-commercial-fishing-licence",
+   "relation": "imposes",
+   "jurisdiction": "TAS",
+   "basis": {
+    "source": "Inland Fisheries Act 1995",
+    "locator": "s 21(1)"
+   }
+  },
+  {
+   "source": "regime-fisheries",
+   "target": "law-wa-fish-resources-management-act-1994",
+   "relation": "principal-law",
+   "jurisdiction": "WA",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Requirement wa-aquaculture-authority"
+   }
+  },
+  {
+   "source": "law-wa-fish-resources-management-act-1994",
+   "target": "req-wa-aquaculture-authority",
+   "relation": "imposes",
+   "jurisdiction": "WA",
+   "basis": {
+    "source": "Fish Resources Management Act 1994",
+    "locator": "s 90 (version of mrdoc_47133)",
+    "quote": "Except as provided in section 91, a person must not — (a) engage in aquaculture"
+   }
+  },
+  {
+   "source": "regime-fisheries",
+   "target": "law-wa-pearling-act-1990",
+   "relation": "principal-law",
+   "jurisdiction": "WA",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Requirement wa-pearling-licence"
+   }
+  },
+  {
+   "source": "law-wa-pearling-act-1990",
+   "target": "req-wa-pearling-licence",
+   "relation": "imposes",
+   "jurisdiction": "WA",
+   "basis": {
+    "source": "Pearling Act 1990",
+    "locator": "s 7(1) (version of mrdoc_45878)",
+    "quote": "In the State and in Western Australian waters, a person shall not carry out — (a) pearling except under a pearling licence or pearling permit; or (b) hatchery activities except under a hatchery licence or hatchery permit"
+   }
+  },
+  {
+   "source": "law-act-fisheries-act-2000",
+   "target": "law-act-fisheries-regulation-2001",
+   "relation": "made-under",
+   "jurisdiction": "ACT",
+   "basis": {
+    "source": "ACT legislation catalogue",
+    "locator": "Matched by name only: the instrument's text is not in the corpus, so the Act it is made under was not read"
+   }
+  },
+  {
+   "source": "law-cth-antarctic-marine-living-resources-conservation-act-1981",
+   "target": "law-cth-antarctic-marine-living-resources-conservation-regulations-1994",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Antarctic Marine Living Resources Conservation Regulations 1994 (CTH)",
+    "url": "https://www.legislation.gov.au/F1996B00106/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "the Act means the Antarctic Marine Living Resources Conservation Act 1981"
+   }
+  },
+  {
+   "source": "law-cth-fisheries-management-act-1991",
+   "target": "law-cth-fisheries-management-fish-receiver-permits-declaration-2018",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Fisheries Management (Fish Receiver Permits) Declaration 2018 (CTH)",
+    "url": "https://www.legislation.gov.au/F2018L01309/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Fisheries Management Act 1991"
+   }
+  },
+  {
+   "source": "law-cth-fisheries-management-act-1991",
+   "target": "law-cth-fisheries-management-fishing-levy-collection-regulations-2018",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Fisheries Management (Fishing Levy Collection) Regulations 2018 (CTH)",
+    "url": "https://www.legislation.gov.au/F2018L01536/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Fisheries Management Act 1991"
+   }
+  },
+  {
+   "source": "law-cth-fisheries-management-act-1991",
+   "target": "law-cth-fisheries-management-heard-island-and-mcdonald-islands-fishery-closures-directio",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Fisheries Management (Heard Island and McDonald Islands Fishery) (Closures) Direction 2019 (CTH)",
+    "url": "https://www.legislation.gov.au/F2019L00270/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Fisheries Management Act 1991"
+   }
+  },
+  {
+   "source": "law-cth-fisheries-management-act-1991",
+   "target": "law-cth-fisheries-management-heard-island-and-mcdonald-islands-fishery-regulations-2002",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Fisheries Management (Heard Island and McDonald Islands Fishery) Regulations 2002 (CTH)",
+    "url": "https://www.legislation.gov.au/F2002B00116/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Fisheries Management Act 1991"
+   }
+  },
+  {
+   "source": "law-cth-fisheries-management-act-1991",
+   "target": "law-cth-fisheries-management-international-agreements-regulations-2009",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Fisheries Management (International Agreements) Regulations 2009 (CTH)",
+    "url": "https://www.legislation.gov.au/F2009L03790/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Fisheries Management Act 1991"
+   }
+  },
+  {
+   "source": "law-cth-fisheries-management-act-1991",
+   "target": "law-cth-fisheries-management-multiple-fishery-closures-direction-2024",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Fisheries Management (Multiple Fishery Closures) Direction 2024 (CTH)",
+    "url": "https://www.legislation.gov.au/F2024L00069/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Fisheries Management Act 1991"
+   }
+  },
+  {
+   "source": "law-cth-fisheries-management-act-1991",
+   "target": "law-cth-fisheries-management-northern-prawn-fishery-gear-requirements-direction-2021",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Fisheries Management (Northern Prawn Fishery Gear Requirements) Direction 2021 (CTH)",
+    "url": "https://www.legislation.gov.au/F2021L00251/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Fisheries Management Act 1991"
+   }
+  },
+  {
+   "source": "law-cth-fisheries-management-act-1991",
+   "target": "law-cth-fisheries-management-northern-prawn-fishery-limited-take-and-prohibited-take-spe",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Fisheries Management (Northern Prawn Fishery Limited-take and Prohibited-take Species) Direction 2021 (CTH)",
+    "url": "https://www.legislation.gov.au/F2021L00253/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Fisheries Management Act 1991"
+   }
+  },
+  {
+   "source": "law-cth-fisheries-management-act-1991",
+   "target": "law-cth-fisheries-management-northern-prawn-fishery-permanent-closures-direction-2021",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Fisheries Management (Northern Prawn Fishery Permanent Closures) Direction 2021 (CTH)",
+    "url": "https://www.legislation.gov.au/F2021L00254/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Fisheries Management Act 1991"
+   }
+  },
+  {
+   "source": "law-cth-fisheries-management-act-1991",
+   "target": "law-cth-fisheries-management-northern-prawn-fishery-seasonal-closures-direction-2021",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Fisheries Management (Northern Prawn Fishery Seasonal Closures) Direction 2021 (CTH)",
+    "url": "https://www.legislation.gov.au/F2021L00250/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Fisheries Management Act 1991"
+   }
+  },
+  {
+   "source": "law-cth-fisheries-management-act-1991",
+   "target": "law-cth-fisheries-management-southern-and-eastern-scalefish-and-shark-fishery-and-small-",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Fisheries Management (Southern and Eastern Scalefish and Shark Fishery and Small Pelagic Fishery Closures) Direction 2021 (CTH)",
+    "url": "https://www.legislation.gov.au/F2021L00445/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Fisheries Management Act 1991"
+   }
+  },
+  {
+   "source": "law-cth-fisheries-management-act-1991",
+   "target": "law-cth-fisheries-management-regulations-2019",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Fisheries Management Regulations 2019 (CTH)",
+    "url": "https://www.legislation.gov.au/F2019L00383/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Fisheries Management Act 1991"
+   }
+  },
+  {
+   "source": "law-cth-torres-strait-fisheries-act-1984",
+   "target": "law-cth-torres-strait-fisheries-b-che-de-mer-management-instrument-2022",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Torres Strait Fisheries (Bêche-de-mer) Management Instrument 2022 (CTH)",
+    "url": "https://www.legislation.gov.au/F2022L00176/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Torres Strait Fisheries Act 1984"
+   }
+  },
+  {
+   "source": "law-cth-torres-strait-fisheries-act-1984",
+   "target": "law-cth-torres-strait-fisheries-coral-and-live-rock-management-instrument-2020",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Torres Strait Fisheries (Coral and Live Rock) Management Instrument 2020 (CTH)",
+    "url": "https://www.legislation.gov.au/F2020L01215/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Torres Strait Fisheries Act 1984"
+   }
+  },
+  {
+   "source": "law-cth-torres-strait-fisheries-act-1984",
+   "target": "law-cth-torres-strait-fisheries-finfish-management-instrument-2020",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Torres Strait Fisheries (Finfish) Management Instrument 2020 (CTH)",
+    "url": "https://www.legislation.gov.au/F2020L01216/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Torres Strait Fisheries Act 1984"
+   }
+  },
+  {
+   "source": "law-cth-torres-strait-fisheries-act-1984",
+   "target": "law-cth-torres-strait-fisheries-furnishing-of-logbooks-instrument-2024",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Torres Strait Fisheries (Furnishing of Logbooks) Instrument 2024 (CTH)",
+    "url": "https://www.legislation.gov.au/F2024L01449/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Torres Strait Fisheries Act 1984"
+   }
+  },
+  {
+   "source": "law-cth-torres-strait-fisheries-act-1984",
+   "target": "law-cth-torres-strait-fisheries-pearl-shell-instrument-2020",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Torres Strait Fisheries (Pearl Shell) Instrument 2020 (CTH)",
+    "url": "https://www.legislation.gov.au/F2020L01222/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Torres Strait Fisheries Act 1984"
+   }
+  },
+  {
+   "source": "law-cth-torres-strait-fisheries-act-1984",
+   "target": "law-cth-torres-strait-fisheries-quotas-for-tropical-rock-lobster-kaiar-management-plan-2",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Torres Strait Fisheries (Quotas for Tropical Rock Lobster (Kaiar)) Management Plan 2018 (CTH)",
+    "url": "https://www.legislation.gov.au/F2018L01645/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Torres Strait Fisheries Act 1984"
+   }
+  },
+  {
+   "source": "law-cth-torres-strait-fisheries-act-1984",
+   "target": "law-cth-torres-strait-fisheries-tropical-rock-lobster-management-instrument-2018",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Torres Strait Fisheries (Tropical Rock Lobster) Management Instrument 2018 (CTH)",
+    "url": "https://www.legislation.gov.au/F2018L01044/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Torres Strait Fisheries Act 1984"
+   }
+  },
+  {
+   "source": "law-cth-torres-strait-fisheries-act-1984",
+   "target": "law-cth-torres-strait-fisheries-regulations-1985",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Torres Strait Fisheries Regulations 1985 (CTH)",
+    "url": "https://www.legislation.gov.au/F1997B01836/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "the Act means the Torres Strait Fisheries Act 1984"
+   }
+  },
+  {
+   "source": "law-nsw-fisheries-management-act-1994",
+   "target": "law-nsw-fisheries-management-abalone-share-management-plan-regulation-2000",
+   "relation": "made-under",
+   "jurisdiction": "NSW",
+   "basis": {
+    "source": "Fisheries Management (Abalone Share Management Plan) Regulation 2000 (NSW)",
+    "url": "https://legislation.nsw.gov.au/view/whole/html/inforce/2023-07-01/sl-2000-0047",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "the Act means the Fisheries Management Act 1994"
+   }
+  },
+  {
+   "source": "law-nsw-fisheries-management-act-1994",
+   "target": "law-nsw-fisheries-management-aquaculture-regulation-2024",
+   "relation": "made-under",
+   "jurisdiction": "NSW",
+   "basis": {
+    "source": "Fisheries Management (Aquaculture) Regulation 2024 (NSW)",
+    "url": "https://legislation.nsw.gov.au/view/whole/html/inforce/2024-08-23/sl-2024-0406",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "the Act means the Fisheries Management Act 1994"
+   }
+  },
+  {
+   "source": "law-nsw-fisheries-management-act-1994",
+   "target": "law-nsw-fisheries-management-estuary-general-share-management-plan-regulation-2006",
+   "relation": "made-under",
+   "jurisdiction": "NSW",
+   "basis": {
+    "source": "Fisheries Management (Estuary General Share Management Plan) Regulation 2006 (NSW)",
+    "url": "https://legislation.nsw.gov.au/view/whole/html/inforce/2023-02-24/sl-2006-0734",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "the Act means the Fisheries Management Act 1994"
+   }
+  },
+  {
+   "source": "law-nsw-fisheries-management-act-1994",
+   "target": "law-nsw-fisheries-management-estuary-prawn-trawl-share-management-plan-regulation-2006",
+   "relation": "made-under",
+   "jurisdiction": "NSW",
+   "basis": {
+    "source": "Fisheries Management (Estuary Prawn Trawl Share Management Plan) Regulation 2006 (NSW)",
+    "url": "https://legislation.nsw.gov.au/view/whole/html/inforce/2023-02-24/sl-2006-0735",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "the Act means the Fisheries Management Act 1994"
+   }
+  },
+  {
+   "source": "law-nsw-fisheries-management-act-1994",
+   "target": "law-nsw-fisheries-management-fishing-activities-in-lowland-darling-river-catchment-order",
+   "relation": "made-under",
+   "jurisdiction": "NSW",
+   "basis": {
+    "source": "Fisheries Management (Fishing Activities in Lowland Darling River Catchment) Order 2011 (NSW)",
+    "url": "https://legislation.nsw.gov.au/view/whole/html/inforce/2011-12-14/sl-2011-0654",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "fishing regulatory controls means requirements imposed by or under the Fisheries Management Act 1994"
+   }
+  },
+  {
+   "source": "law-nsw-fisheries-management-act-1994",
+   "target": "law-nsw-fisheries-management-fishing-activities-in-lowland-lachlan-river-catchment-order",
+   "relation": "made-under",
+   "jurisdiction": "NSW",
+   "basis": {
+    "source": "Fisheries Management (Fishing Activities in Lowland Lachlan River Catchment) Order 2011 (NSW)",
+    "url": "https://legislation.nsw.gov.au/view/whole/html/inforce/2011-12-14/sl-2011-0655",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "fishing regulatory controls means requirements imposed by or under the Fisheries Management Act 1994"
+   }
+  },
+  {
+   "source": "law-nsw-fisheries-management-act-1994",
+   "target": "law-nsw-fisheries-management-general-regulation-2019",
+   "relation": "made-under",
+   "jurisdiction": "NSW",
+   "basis": {
+    "source": "Fisheries Management (General) Regulation 2019 (NSW)",
+    "url": "https://legislation.nsw.gov.au/view/whole/html/inforce/2025-02-14/sl-2019-0407",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "the Act means the Fisheries Management Act 1994"
+   }
+  },
+  {
+   "source": "law-nsw-fisheries-management-act-1994",
+   "target": "law-nsw-fisheries-management-lobster-share-management-plan-regulation-2000",
+   "relation": "made-under",
+   "jurisdiction": "NSW",
+   "basis": {
+    "source": "Fisheries Management (Lobster Share Management Plan) Regulation 2000 (NSW)",
+    "url": "https://legislation.nsw.gov.au/view/whole/html/inforce/2023-02-24/sl-2000-0048",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "the Act means the Fisheries Management Act 1994"
+   }
+  },
+  {
+   "source": "law-nsw-fisheries-management-act-1994",
+   "target": "law-nsw-fisheries-management-murray-crayfish-order-2014",
+   "relation": "made-under",
+   "jurisdiction": "NSW",
+   "basis": {
+    "source": "Fisheries Management (Murray Crayfish) Order 2014 (NSW)",
+    "url": "https://legislation.nsw.gov.au/view/whole/html/inforce/2014-05-30/sl-2014-0310",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "to compliance with any requirements imposed by or under the Fisheries Management Act 1994"
+   }
+  },
+  {
+   "source": "law-nsw-fisheries-management-act-1994",
+   "target": "law-nsw-fisheries-management-ocean-hauling-share-management-plan-regulation-2006",
+   "relation": "made-under",
+   "jurisdiction": "NSW",
+   "basis": {
+    "source": "Fisheries Management (Ocean Hauling Share Management Plan) Regulation 2006 (NSW)",
+    "url": "https://legislation.nsw.gov.au/view/whole/html/inforce/2023-02-24/sl-2006-0736",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "the Act means the Fisheries Management Act 1994"
+   }
+  },
+  {
+   "source": "law-nsw-fisheries-management-act-1994",
+   "target": "law-nsw-fisheries-management-ocean-trap-and-line-share-management-plan-regulation-2006",
+   "relation": "made-under",
+   "jurisdiction": "NSW",
+   "basis": {
+    "source": "Fisheries Management (Ocean Trap and Line Share Management Plan) Regulation 2006 (NSW)",
+    "url": "https://legislation.nsw.gov.au/view/whole/html/inforce/2023-02-24/sl-2006-0738",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "the Act means the Fisheries Management Act 1994"
+   }
+  },
+  {
+   "source": "law-nsw-fisheries-management-act-1994",
+   "target": "law-nsw-fisheries-management-ocean-trawl-share-management-plan-regulation-2006",
+   "relation": "made-under",
+   "jurisdiction": "NSW",
+   "basis": {
+    "source": "Fisheries Management (Ocean Trawl Share Management Plan) Regulation 2006 (NSW)",
+    "url": "https://legislation.nsw.gov.au/view/whole/html/inforce/2023-01-20/sl-2006-0737",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "the Act means the Fisheries Management Act 1994"
+   }
+  },
+  {
+   "source": "law-nsw-fisheries-management-act-1994",
+   "target": "law-nsw-fisheries-management-recreational-fishing-in-snowy-river-catchment-order-2016",
+   "relation": "made-under",
+   "jurisdiction": "NSW",
+   "basis": {
+    "source": "Fisheries Management (Recreational Fishing in Snowy River Catchment) Order 2016 (NSW)",
+    "url": "https://legislation.nsw.gov.au/view/whole/html/inforce/2016-12-16/sl-2016-0797",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "fishing regulatory controls means requirements imposed by or under the Fisheries Management Act 1994"
+   }
+  },
+  {
+   "source": "law-nsw-fisheries-management-act-1994",
+   "target": "law-nsw-fisheries-management-southern-bluefin-tuna-order-2014",
+   "relation": "made-under",
+   "jurisdiction": "NSW",
+   "basis": {
+    "source": "Fisheries Management (Southern Bluefin Tuna) Order 2014 (NSW)",
+    "url": "https://legislation.nsw.gov.au/view/whole/html/inforce/2014-11-21/sl-2014-0740",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "to compliance with any requirements imposed by or under the Fisheries Management Act 1994"
+   }
+  },
+  {
+   "source": "law-nsw-fisheries-management-act-1994",
+   "target": "law-nsw-fisheries-management-supporting-plan-regulation-2006",
+   "relation": "made-under",
+   "jurisdiction": "NSW",
+   "basis": {
+    "source": "Fisheries Management (Supporting Plan) Regulation 2006 (NSW)",
+    "url": "https://legislation.nsw.gov.au/view/whole/html/inforce/2023-01-20/sl-2006-0733",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "the Act means the Fisheries Management Act 1994"
+   }
+  },
+  {
+   "source": "law-nt-fisheries-act-1988",
+   "target": "law-nt-fisheries-regulations-1992",
+   "relation": "made-under",
+   "jurisdiction": "NT",
+   "basis": {
+    "source": "NT legislation catalogue",
+    "locator": "Matched by name only: the instrument's text is not in the corpus, so the Act it is made under was not read"
+   }
+  },
+  {
+   "source": "law-sa-aquaculture-act-2001",
+   "target": "law-sa-aquaculture-standard-lease-and-licence-conditions-policy-2022",
+   "relation": "made-under",
+   "jurisdiction": "SA",
+   "basis": {
+    "source": "Aquaculture (Standard Lease and Licence Conditions) Policy 2022 (SA)",
+    "url": "https://www.legislation.sa.gov.au/__legislation/lz/c/pol/aquaculture%20(standard%20lease%20and%20licence%20conditions)%20policy%202022/current/2022.-.un.rtf",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Aquaculture Act 2001"
+   }
+  },
+  {
+   "source": "law-sa-aquaculture-act-2001",
+   "target": "law-sa-aquaculture-zones-anxious-bay-policy-2007",
+   "relation": "made-under",
+   "jurisdiction": "SA",
+   "basis": {
+    "source": "Aquaculture (Zones—Anxious Bay) Policy 2007 (SA)",
+    "url": "https://www.legislation.sa.gov.au/__legislation/lz/c/pol/aquaculture%20(zones%20-%20anxious%20bay)%20policy%202007/current/2007.-.un.rtf",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Aquaculture Act 2001"
+   }
+  },
+  {
+   "source": "law-sa-aquaculture-act-2001",
+   "target": "law-sa-aquaculture-zones-arno-bay-policy-2011",
+   "relation": "made-under",
+   "jurisdiction": "SA",
+   "basis": {
+    "source": "Aquaculture (Zones—Arno Bay) Policy 2011 (SA)",
+    "url": "https://www.legislation.sa.gov.au/__legislation/lz/c/pol/aquaculture%20(zones%20-%20arno%20bay)%20policy%202011/current/2011.-.un.rtf",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Aquaculture Act 2001"
+   }
+  },
+  {
+   "source": "law-sa-aquaculture-act-2001",
+   "target": "law-sa-aquaculture-zones-coffin-bay-policy-2008",
+   "relation": "made-under",
+   "jurisdiction": "SA",
+   "basis": {
+    "source": "Aquaculture (Zones—Coffin Bay) Policy 2008 (SA)",
+    "url": "https://www.legislation.sa.gov.au/__legislation/lz/c/pol/aquaculture%20(zones%20-%20coffin%20bay)%20policy%202008/current/2008.-.un.rtf",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Aquaculture Act 2001"
+   }
+  },
+  {
+   "source": "law-sa-aquaculture-act-2001",
+   "target": "law-sa-aquaculture-zones-eastern-spencer-gulf-policy-2005",
+   "relation": "made-under",
+   "jurisdiction": "SA",
+   "basis": {
+    "source": "Aquaculture (Zones—Eastern Spencer Gulf) Policy 2005 (SA)",
+    "url": "https://www.legislation.sa.gov.au/__legislation/lz/c/pol/aquaculture%20(zones%20-%20eastern%20spencer%20gulf)%20policy%202005/current/2005.-.un.rtf",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Aquaculture Act 2001"
+   }
+  },
+  {
+   "source": "law-sa-aquaculture-act-2001",
+   "target": "law-sa-aquaculture-zones-fitzgerald-bay-policy-2008",
+   "relation": "made-under",
+   "jurisdiction": "SA",
+   "basis": {
+    "source": "Aquaculture (Zones—Fitzgerald Bay) Policy 2008 (SA)",
+    "url": "https://www.legislation.sa.gov.au/__legislation/lz/c/pol/aquaculture%20(zones%20-%20fitzgerald%20bay)%20policy%202008/current/2008.-.un.rtf",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Aquaculture Act 2001"
+   }
+  },
+  {
+   "source": "law-sa-aquaculture-act-2001",
+   "target": "law-sa-aquaculture-zones-port-neill-policy-2008",
+   "relation": "made-under",
+   "jurisdiction": "SA",
+   "basis": {
+    "source": "Aquaculture (Zones—Port Neill) Policy 2008 (SA)",
+    "url": "https://www.legislation.sa.gov.au/__legislation/lz/c/pol/aquaculture%20(zones%20-%20port%20neill)%20policy%202008/current/2008.-.un.rtf",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Aquaculture Act 2001"
+   }
+  },
+  {
+   "source": "law-sa-aquaculture-act-2001",
+   "target": "law-sa-aquaculture-zones-smoky-bay-policy-2007",
+   "relation": "made-under",
+   "jurisdiction": "SA",
+   "basis": {
+    "source": "Aquaculture (Zones—Smoky Bay) Policy 2007 (SA)",
+    "url": "https://www.legislation.sa.gov.au/__legislation/lz/c/pol/aquaculture%20(zones%20-%20smoky%20bay)%20policy%202007/current/2007.-.un.rtf",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Aquaculture Act 2001"
+   }
+  },
+  {
+   "source": "law-sa-aquaculture-act-2001",
+   "target": "law-sa-aquaculture-zones-streaky-bay-policy-2011",
+   "relation": "made-under",
+   "jurisdiction": "SA",
+   "basis": {
+    "source": "Aquaculture (Zones—Streaky Bay) Policy 2011 (SA)",
+    "url": "https://www.legislation.sa.gov.au/__legislation/lz/c/pol/aquaculture%20(zones%20-%20streaky%20bay)%20policy%202011/current/2011.-.un.rtf",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Aquaculture Act 2001"
+   }
+  },
+  {
+   "source": "law-sa-aquaculture-act-2001",
+   "target": "law-sa-aquaculture-regulations-2016",
+   "relation": "made-under",
+   "jurisdiction": "SA",
+   "basis": {
+    "source": "Aquaculture Regulations 2016 (SA)",
+    "url": "https://www.legislation.sa.gov.au/__legislation/lz/c/r/aquaculture%20regulations%202016/current/2016.180.un.rtf",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Aquaculture Act 2001"
+   }
+  },
+  {
+   "source": "law-sa-fisheries-management-act-2007",
+   "target": "law-sa-fisheries-management-abalone-fisheries-regulations-2017",
+   "relation": "made-under",
+   "jurisdiction": "SA",
+   "basis": {
+    "source": "Fisheries Management (Abalone Fisheries) Regulations 2017 (SA)",
+    "url": "https://www.legislation.sa.gov.au/__legislation/lz/c/r/fisheries%20management%20(abalone%20fisheries)%20regulations%202017/current/2017.220.un.rtf",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Fisheries Management Act 2007"
+   }
+  },
+  {
+   "source": "law-sa-fisheries-management-act-2007",
+   "target": "law-sa-fisheries-management-aquatic-reserves-regulations-2016",
+   "relation": "made-under",
+   "jurisdiction": "SA",
+   "basis": {
+    "source": "Fisheries Management (Aquatic Reserves) Regulations 2016 (SA)",
+    "url": "https://www.legislation.sa.gov.au/__legislation/lz/c/r/fisheries%20management%20(aquatic%20reserves)%20regulations%202016/current/2016.247.un.rtf",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Fisheries Management Act 2007"
+   }
+  },
+  {
+   "source": "law-sa-fisheries-management-act-2007",
+   "target": "law-sa-fisheries-management-blue-crab-fishery-regulations-2013",
+   "relation": "made-under",
+   "jurisdiction": "SA",
+   "basis": {
+    "source": "Fisheries Management (Blue Crab Fishery) Regulations 2013 (SA)",
+    "url": "https://www.legislation.sa.gov.au/__legislation/lz/c/r/fisheries%20management%20(blue%20crab%20fishery)%20regulations%202013/current/2013.214.un.rtf",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Fisheries Management Act 2007"
+   }
+  },
+  {
+   "source": "law-sa-fisheries-management-act-2007",
+   "target": "law-sa-fisheries-management-charter-boat-fishery-regulations-2016",
+   "relation": "made-under",
+   "jurisdiction": "SA",
+   "basis": {
+    "source": "Fisheries Management (Charter Boat Fishery) Regulations 2016 (SA)",
+    "url": "https://www.legislation.sa.gov.au/__legislation/lz/c/r/fisheries%20management%20(charter%20boat%20fishery)%20regulations%202016/current/2016.233.un.rtf",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Fisheries Management Act 2007"
+   }
+  },
+  {
+   "source": "law-sa-fisheries-management-act-2007",
+   "target": "law-sa-fisheries-management-demerit-points-regulations-2017",
+   "relation": "made-under",
+   "jurisdiction": "SA",
+   "basis": {
+    "source": "Fisheries Management (Demerit Points) Regulations 2017 (SA)",
+    "url": "https://www.legislation.sa.gov.au/__legislation/lz/c/r/fisheries%20management%20(demerit%20points)%20regulations%202017/current/2017.223.un.rtf",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Fisheries Management Act 2007"
+   }
+  },
+  {
+   "source": "law-sa-fisheries-management-act-2007",
+   "target": "law-sa-fisheries-management-fish-processors-regulations-2017",
+   "relation": "made-under",
+   "jurisdiction": "SA",
+   "basis": {
+    "source": "Fisheries Management (Fish Processors) Regulations 2017 (SA)",
+    "url": "https://www.legislation.sa.gov.au/__legislation/lz/c/r/fisheries%20management%20(fish%20processors)%20regulations%202017/current/2017.225.un.rtf",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Fisheries Management Act 2007"
+   }
+  },
+  {
+   "source": "law-sa-fisheries-management-act-2007",
+   "target": "law-sa-fisheries-management-general-regulations-2017",
+   "relation": "made-under",
+   "jurisdiction": "SA",
+   "basis": {
+    "source": "Fisheries Management (General) Regulations 2017 (SA)",
+    "url": "https://www.legislation.sa.gov.au/__legislation/lz/c/r/fisheries%20management%20(general)%20regulations%202017/current/2017.226.un.rtf",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Fisheries Management Act 2007"
+   }
+  },
+  {
+   "source": "law-sa-fisheries-management-act-2007",
+   "target": "law-sa-fisheries-management-lakes-and-coorong-fishery-regulations-2024",
+   "relation": "made-under",
+   "jurisdiction": "SA",
+   "basis": {
+    "source": "Fisheries Management (Lakes and Coorong Fishery) Regulations 2024 (SA)",
+    "url": "https://www.legislation.sa.gov.au/__legislation/lz/c/r/fisheries%20management%20(lakes%20and%20coorong%20fishery)%20regulations%202024/current/2024.55.un.rtf",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Fisheries Management Act 2007"
+   }
+  },
+  {
+   "source": "law-sa-fisheries-management-act-2007",
+   "target": "law-sa-fisheries-management-marine-scalefish-fishery-regulations-2017",
+   "relation": "made-under",
+   "jurisdiction": "SA",
+   "basis": {
+    "source": "Fisheries Management (Marine Scalefish Fishery) Regulations 2017 (SA)",
+    "url": "https://www.legislation.sa.gov.au/__legislation/lz/c/r/fisheries%20management%20(marine%20scalefish%20fishery)%20regulations%202017/current/2017.228.un.rtf",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Fisheries Management Act 2007"
+   }
+  },
+  {
+   "source": "law-sa-fisheries-management-act-2007",
+   "target": "law-sa-fisheries-management-miscellaneous-broodstock-and-seedstock-fishery-regulations-",
+   "relation": "made-under",
+   "jurisdiction": "SA",
+   "basis": {
+    "source": "Fisheries Management (Miscellaneous Broodstock and Seedstock Fishery) Regulations 2013 (SA)",
+    "url": "https://www.legislation.sa.gov.au/__legislation/lz/c/r/fisheries%20management%20(miscellaneous%20broodstock%20and%20seedstock%20fishery)%20regulations%202013/current/2013.195.un.rtf",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Fisheries Management Act 2007"
+   }
+  },
+  {
+   "source": "law-sa-fisheries-management-act-2007",
+   "target": "law-sa-fisheries-management-miscellaneous-developmental-fishery-regulations-2013",
+   "relation": "made-under",
+   "jurisdiction": "SA",
+   "basis": {
+    "source": "Fisheries Management (Miscellaneous Developmental Fishery) Regulations 2013 (SA)",
+    "url": "https://www.legislation.sa.gov.au/__legislation/lz/c/r/fisheries%20management%20(miscellaneous%20developmental%20fishery)%20regulations%202013/current/2013.193.un.rtf",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Fisheries Management Act 2007"
+   }
+  },
+  {
+   "source": "law-sa-fisheries-management-act-2007",
+   "target": "law-sa-fisheries-management-miscellaneous-fishery-regulations-2015",
+   "relation": "made-under",
+   "jurisdiction": "SA",
+   "basis": {
+    "source": "Fisheries Management (Miscellaneous Fishery) Regulations 2015 (SA)",
+    "url": "https://www.legislation.sa.gov.au/__legislation/lz/c/r/fisheries%20management%20(miscellaneous%20fishery)%20regulations%202015/current/2015.193.un.rtf",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Fisheries Management Act 2007"
+   }
+  },
+  {
+   "source": "law-sa-fisheries-management-act-2007",
+   "target": "law-sa-fisheries-management-miscellaneous-research-fishery-regulations-2013",
+   "relation": "made-under",
+   "jurisdiction": "SA",
+   "basis": {
+    "source": "Fisheries Management (Miscellaneous Research Fishery) Regulations 2013 (SA)",
+    "url": "https://www.legislation.sa.gov.au/__legislation/lz/c/r/fisheries%20management%20(miscellaneous%20research%20fishery)%20regulations%202013/current/2013.194.un.rtf",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Fisheries Management Act 2007"
+   }
+  },
+  {
+   "source": "law-sa-fisheries-management-act-2007",
+   "target": "law-sa-fisheries-management-prawn-fisheries-regulations-2017",
+   "relation": "made-under",
+   "jurisdiction": "SA",
+   "basis": {
+    "source": "Fisheries Management (Prawn Fisheries) Regulations 2017 (SA)",
+    "url": "https://www.legislation.sa.gov.au/__legislation/lz/c/r/fisheries%20management%20(prawn%20fisheries)%20regulations%202017/current/2017.233.un.rtf",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Fisheries Management Act 2007"
+   }
+  },
+  {
+   "source": "law-sa-fisheries-management-act-2007",
+   "target": "law-sa-fisheries-management-river-fishery-regulations-2017",
+   "relation": "made-under",
+   "jurisdiction": "SA",
+   "basis": {
+    "source": "Fisheries Management (River Fishery) Regulations 2017 (SA)",
+    "url": "https://www.legislation.sa.gov.au/__legislation/lz/c/r/fisheries%20management%20(river%20fishery)%20regulations%202017/current/2017.234.un.rtf",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Fisheries Management Act 2007"
+   }
+  },
+  {
+   "source": "law-sa-fisheries-management-act-2007",
+   "target": "law-sa-fisheries-management-rock-lobster-fisheries-regulations-2017",
+   "relation": "made-under",
+   "jurisdiction": "SA",
+   "basis": {
+    "source": "Fisheries Management (Rock Lobster Fisheries) Regulations 2017 (SA)",
+    "url": "https://www.legislation.sa.gov.au/__legislation/lz/c/r/fisheries%20management%20(rock%20lobster%20fisheries)%20regulations%202017/current/2017.235.un.rtf",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Fisheries Management Act 2007"
+   }
+  },
+  {
+   "source": "law-sa-fisheries-management-act-2007",
+   "target": "law-sa-fisheries-management-sardine-fishery-regulations-2021",
+   "relation": "made-under",
+   "jurisdiction": "SA",
+   "basis": {
+    "source": "Fisheries Management (Sardine Fishery) Regulations 2021 (SA)",
+    "url": "https://www.legislation.sa.gov.au/__legislation/lz/c/r/fisheries%20management%20(sardine%20fishery)%20regulations%202021/current/2021.89.un.rtf",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Fisheries Management Act 2007"
+   }
+  },
+  {
+   "source": "law-sa-fisheries-management-act-2007",
+   "target": "law-sa-fisheries-management-vessel-monitoring-scheme-regulations-2017",
+   "relation": "made-under",
+   "jurisdiction": "SA",
+   "basis": {
+    "source": "Fisheries Management (Vessel Monitoring Scheme) Regulations 2017 (SA)",
+    "url": "https://www.legislation.sa.gov.au/__legislation/lz/c/r/fisheries%20management%20(vessel%20monitoring%20scheme)%20regulations%202017/current/2017.236.un.rtf",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Fisheries Management Act 2007"
+   }
+  },
+  {
+   "source": "law-sa-fisheries-management-act-2007",
+   "target": "law-sa-fisheries-management-vongole-fishery-regulations-2021",
+   "relation": "made-under",
+   "jurisdiction": "SA",
+   "basis": {
+    "source": "Fisheries Management (Vongole Fishery) Regulations 2021 (SA)",
+    "url": "https://www.legislation.sa.gov.au/__legislation/lz/c/r/fisheries%20management%20(vongole%20fishery)%20regulations%202021/current/2021.90.un.rtf",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Fisheries Management Act 2007"
+   }
+  },
+  {
+   "source": "law-tas-inland-fisheries-act-1995",
+   "target": "law-tas-inland-fisheries-applicable-fish-order-1996",
+   "relation": "made-under",
+   "jurisdiction": "TAS",
+   "basis": {
+    "source": "Inland Fisheries (Applicable Fish) Order 1996 (TAS)",
+    "url": "https://www.legislation.tas.gov.au/view/whole/html/inforce/current/sr-1996-067",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Inland Fisheries Act 1995"
+   }
+  },
+  {
+   "source": "law-tas-inland-fisheries-act-1995",
+   "target": "law-tas-inland-fisheries-controlled-fish-order-2015",
+   "relation": "made-under",
+   "jurisdiction": "TAS",
+   "basis": {
+    "source": "Inland Fisheries (Controlled Fish) Order 2015 (TAS)",
+    "url": "https://www.legislation.tas.gov.au/view/whole/html/inforce/current/sr-2015-104",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Inland Fisheries Act 1995"
+   }
+  },
+  {
+   "source": "law-tas-inland-fisheries-act-1995",
+   "target": "law-tas-inland-fisheries-declared-fish-order-1996",
+   "relation": "made-under",
+   "jurisdiction": "TAS",
+   "basis": {
+    "source": "Inland Fisheries (Declared Fish) Order 1996 (TAS)",
+    "url": "https://www.legislation.tas.gov.au/view/whole/html/inforce/current/sr-1996-069",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Inland Fisheries Act 1995"
+   }
+  },
+  {
+   "source": "law-tas-inland-fisheries-act-1995",
+   "target": "law-tas-inland-fisheries-declared-freshwater-fish-order-2009",
+   "relation": "made-under",
+   "jurisdiction": "TAS",
+   "basis": {
+    "source": "Inland Fisheries (Declared Freshwater Fish) Order 2009 (TAS)",
+    "url": "https://www.legislation.tas.gov.au/view/whole/html/inforce/current/sr-2009-038",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Fish) Order 2009 I make the following order under section 4(1)(b) of the Inland Fisheries Act 1995"
+   }
+  },
+  {
+   "source": "law-tas-inland-fisheries-act-1995",
+   "target": "law-tas-inland-fisheries-delay-or-prevention-of-spread-of-controlled-fish-order-2003",
+   "relation": "made-under",
+   "jurisdiction": "TAS",
+   "basis": {
+    "source": "Inland Fisheries (Delay or Prevention of Spread of Controlled Fish) Order 2003 (TAS)",
+    "url": "https://www.legislation.tas.gov.au/view/whole/html/inforce/current/sr-2003-124",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Fish) Order 2003 I make the following order under section 152 of the Inland Fisheries Act 1995"
+   }
+  },
+  {
+   "source": "law-tas-inland-fisheries-act-1995",
+   "target": "law-tas-inland-fisheries-destruction-of-controlled-fish-order-1996",
+   "relation": "made-under",
+   "jurisdiction": "TAS",
+   "basis": {
+    "source": "Inland Fisheries (Destruction of Controlled Fish) Order 1996 (TAS)",
+    "url": "https://www.legislation.tas.gov.au/view/whole/html/inforce/current/sr-1996-070",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Fish) Order 1996 I make the following order under section 152 of the Inland Fisheries Act 1995"
+   }
+  },
+  {
+   "source": "law-tas-inland-fisheries-act-1995",
+   "target": "law-tas-inland-fisheries-districts-order-1996",
+   "relation": "made-under",
+   "jurisdiction": "TAS",
+   "basis": {
+    "source": "Inland Fisheries (Districts) Order 1996 (TAS)",
+    "url": "https://www.legislation.tas.gov.au/view/whole/html/inforce/current/sr-1996-071",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Inland Fisheries Act 1995"
+   }
+  },
+  {
+   "source": "law-tas-inland-fisheries-act-1995",
+   "target": "law-tas-inland-fisheries-excepted-waters-order-1996",
+   "relation": "made-under",
+   "jurisdiction": "TAS",
+   "basis": {
+    "source": "Inland Fisheries (Excepted Waters) Order 1996 (TAS)",
+    "url": "https://www.legislation.tas.gov.au/view/whole/html/inforce/current/sr-1996-072",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Waters) Order 1996 I make the following order under section 8 of the Inland Fisheries Act 1995"
+   }
+  },
+  {
+   "source": "law-tas-inland-fisheries-act-1995",
+   "target": "law-tas-inland-fisheries-inland-waters-order-1997",
+   "relation": "made-under",
+   "jurisdiction": "TAS",
+   "basis": {
+    "source": "Inland Fisheries (Inland Waters) Order 1997 (TAS)",
+    "url": "https://www.legislation.tas.gov.au/view/whole/html/inforce/current/sr-1997-010",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Waters) Order 1997 I make the following order under section 5 of the Inland Fisheries Act 1995"
+   }
+  },
+  {
+   "source": "law-tas-inland-fisheries-act-1995",
+   "target": "law-tas-inland-fisheries-protected-fish-order-1996",
+   "relation": "made-under",
+   "jurisdiction": "TAS",
+   "basis": {
+    "source": "Inland Fisheries (Protected Fish) Order 1996 (TAS)",
+    "url": "https://www.legislation.tas.gov.au/view/whole/html/inforce/current/sr-1996-073",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Inland Fisheries Act 1995"
+   }
+  },
+  {
+   "source": "law-tas-inland-fisheries-act-1995",
+   "target": "law-tas-inland-fisheries-protected-fish-order-1997",
+   "relation": "made-under",
+   "jurisdiction": "TAS",
+   "basis": {
+    "source": "Inland Fisheries (Protected Fish) Order 1997 (TAS)",
+    "url": "https://www.legislation.tas.gov.au/view/whole/html/inforce/current/sr-1997-170",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Inland Fisheries Act 1995"
+   }
+  },
+  {
+   "source": "law-tas-inland-fisheries-act-1995",
+   "target": "law-tas-inland-fisheries-protected-fish-order-2019",
+   "relation": "made-under",
+   "jurisdiction": "TAS",
+   "basis": {
+    "source": "Inland Fisheries (Protected Fish) Order 2019 (TAS)",
+    "url": "https://www.legislation.tas.gov.au/view/whole/html/inforce/current/sr-2019-064",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means Inland Fisheries Act 1995"
+   }
+  },
+  {
+   "source": "law-tas-inland-fisheries-act-1995",
+   "target": "law-tas-inland-fisheries-seasons-and-waters-order-1996",
+   "relation": "made-under",
+   "jurisdiction": "TAS",
+   "basis": {
+    "source": "Inland Fisheries (Seasons and Waters) Order 1996 (TAS)",
+    "url": "https://www.legislation.tas.gov.au/view/whole/html/inforce/current/sr-1996-074",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Inland Fisheries Act 1995"
+   }
+  },
+  {
+   "source": "law-tas-inland-fisheries-act-1995",
+   "target": "law-tas-inland-fisheries-seaward-limits-order-2004",
+   "relation": "made-under",
+   "jurisdiction": "TAS",
+   "basis": {
+    "source": "Inland Fisheries (Seaward Limits) Order 2004 (TAS)",
+    "url": "https://www.legislation.tas.gov.au/view/whole/html/inforce/current/sr-2004-009",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Inland Fisheries Act 1995"
+   }
+  },
+  {
+   "source": "law-tas-inland-fisheries-act-1995",
+   "target": "law-tas-inland-fisheries-regulations-2019",
+   "relation": "made-under",
+   "jurisdiction": "TAS",
+   "basis": {
+    "source": "Inland Fisheries Regulations 2019 (TAS)",
+    "url": "https://www.legislation.tas.gov.au/view/whole/html/inforce/current/sr-2019-070",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Inland Fisheries Act 1995"
+   }
+  }
+ ]
+}

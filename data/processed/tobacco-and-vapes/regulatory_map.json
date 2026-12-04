@@ -1,0 +1,578 @@
+{
+ "note": "Regulatory map for tobacco and vape sales (beta). Each state's tobacco and vaping retail laws and the Commonwealth's tobacco and vaping laws, with the instruments made under them. Nodes are the regime, the principal laws the ALICIA register cites for it in each jurisdiction, the instruments made under them (regulations, rules, codes of practice and modern awards) and the register requirements they impose; links run from parent to child and are typed. Built by alicia/scripts/regime_maps.py from the register, the state and Commonwealth legislation catalogues and the Open Australian Legal Corpus (v7.1.0, CC BY 4.0; legislation sourced from each register at 10 March 2025). Victorian, ACT and NT instruments are matched by name only. Methods: docs/regime_maps.md.",
+ "built_on": "2026-12-04",
+ "node_types": [
+  "amending-law",
+  "instrument",
+  "principal-law",
+  "regime",
+  "requirement"
+ ],
+ "relations": [
+  "amended-by",
+  "imposes",
+  "made-under",
+  "principal-law"
+ ],
+ "nodes": [
+  {
+   "id": "regime-tobacco-and-vapes",
+   "type": "regime",
+   "label": "Tobacco and vape sales",
+   "jurisdiction": "national",
+   "what": "Meet each state's rules for selling tobacco (licensing or notification, display and smoke-free laws) and Commonwealth rules restricting vapes to pharmacies.",
+   "consistency": "varies",
+   "source": {
+    "publisher": "Open Australian Legal Corpus v7.1.0 (Isaacus)",
+    "url": "https://huggingface.co/datasets/isaacus/open-australian-legal-corpus",
+    "licence": "CC BY 4.0",
+    "as_at": "2025-03-10"
+   }
+  },
+  {
+   "id": "law-cth-therapeutic-goods-act-1989",
+   "type": "principal-law",
+   "label": "Therapeutic Goods Act 1989",
+   "jurisdiction": "CTH",
+   "register_id": "C2004A03952",
+   "url": "https://www.legislation.gov.au/C2004A03952/latest/text",
+   "register_records": [
+    "cth-vape-supply-pharmacy-only",
+    "cth-vaping-reforms-2024"
+   ]
+  },
+  {
+   "id": "law-cth-therapeutic-goods-and-other-legislation-amendment-vaping-reforms-act-2024",
+   "type": "amending-law",
+   "label": "Therapeutic Goods and Other Legislation Amendment (Vaping Reforms) Act 2024",
+   "jurisdiction": "CTH",
+   "register_records": [
+    "cth-vaping-reforms-2024"
+   ]
+  },
+  {
+   "id": "law-cth-public-health-tobacco-and-other-products-act-2023",
+   "type": "principal-law",
+   "label": "Public Health (Tobacco and Other Products) Act 2023",
+   "jurisdiction": "CTH",
+   "register_id": "C2023A00118",
+   "url": "https://www.legislation.gov.au/C2023A00118/latest/text",
+   "register_records": [
+    "cth-tobacco-retail-packaging"
+   ]
+  },
+  {
+   "id": "req-cth-tobacco-retail-packaging",
+   "type": "requirement",
+   "label": "Sell tobacco products only in compliant retail packaging",
+   "jurisdiction": "CTH",
+   "register_records": [
+    "cth-tobacco-retail-packaging"
+   ],
+   "kind": "standard"
+  },
+  {
+   "id": "req-cth-vape-supply-pharmacy-only",
+   "type": "requirement",
+   "label": "Supply vapes only as a pharmacist, under the therapeutic goods exceptions",
+   "jurisdiction": "CTH",
+   "register_records": [
+    "cth-vape-supply-pharmacy-only"
+   ],
+   "kind": "other"
+  },
+  {
+   "id": "law-nsw-public-health-tobacco-act-2008",
+   "type": "principal-law",
+   "label": "Public Health (Tobacco) Act 2008",
+   "jurisdiction": "NSW",
+   "register_id": "act-2008-094",
+   "url": "https://legislation.nsw.gov.au/view/whole/html/inforce/2024-12-02/act-2008-094",
+   "register_records": [
+    "nsw-tobacco-retail-notification"
+   ]
+  },
+  {
+   "id": "req-nsw-tobacco-retail-notification",
+   "type": "requirement",
+   "label": "Notify before selling tobacco",
+   "jurisdiction": "NSW",
+   "register_records": [
+    "nsw-tobacco-retail-notification"
+   ],
+   "kind": "notification"
+  },
+  {
+   "id": "law-nt-tobacco-control-act-2002",
+   "type": "principal-law",
+   "label": "Tobacco Control Act 2002",
+   "jurisdiction": "NT",
+   "register_id": "TOBACCO-CONTROL-ACT-2002",
+   "url": "https://legislation.nt.gov.au/api/sitecore/Act/PDF?id=12220",
+   "register_records": [
+    "nt-tobacco-retail-notification"
+   ]
+  },
+  {
+   "id": "req-nt-tobacco-retail-notification",
+   "type": "requirement",
+   "label": "Hold a tobacco retail licence",
+   "jurisdiction": "NT",
+   "register_records": [
+    "nt-tobacco-retail-notification"
+   ],
+   "kind": "licence"
+  },
+  {
+   "id": "law-qld-tobacco-and-other-smoking-products-act-1998",
+   "type": "principal-law",
+   "label": "Tobacco and Other Smoking Products Act 1998",
+   "jurisdiction": "QLD",
+   "register_id": "act-1998-001",
+   "url": "https://www.legislation.qld.gov.au/view/whole/html/inforce/current/act-1998-001",
+   "register_records": [
+    "qld-tobacco-retail-notification"
+   ]
+  },
+  {
+   "id": "req-qld-tobacco-retail-notification",
+   "type": "requirement",
+   "label": "Hold a licence to sell smoking products",
+   "jurisdiction": "QLD",
+   "register_records": [
+    "qld-tobacco-retail-notification"
+   ],
+   "kind": "licence"
+  },
+  {
+   "id": "law-sa-tobacco-and-e-cigarette-products-act-1997",
+   "type": "principal-law",
+   "label": "Tobacco and E-Cigarette Products Act 1997",
+   "jurisdiction": "SA",
+   "register_id": "1997.26.un",
+   "url": "https://www.legislation.sa.gov.au/__legislation/lz/c/a/tobacco%20and%20e-cigarette%20products%20act%201997/current/1997.26.un.rtf",
+   "register_records": [
+    "sa-tobacco-retail-notification"
+   ]
+  },
+  {
+   "id": "req-sa-tobacco-retail-notification",
+   "type": "requirement",
+   "label": "Hold a tobacco retail licence",
+   "jurisdiction": "SA",
+   "register_records": [
+    "sa-tobacco-retail-notification"
+   ],
+   "kind": "licence"
+  },
+  {
+   "id": "law-tas-public-health-act-1997",
+   "type": "principal-law",
+   "label": "Public Health Act 1997",
+   "jurisdiction": "TAS",
+   "register_id": "act-1997-086",
+   "url": "https://www.legislation.tas.gov.au/view/whole/html/inforce/current/act-1997-086",
+   "register_records": [
+    "tas-tobacco-retail-notification"
+   ]
+  },
+  {
+   "id": "req-tas-tobacco-retail-notification",
+   "type": "requirement",
+   "label": "Hold a smoking product licence",
+   "jurisdiction": "TAS",
+   "register_records": [
+    "tas-tobacco-retail-notification"
+   ],
+   "kind": "licence"
+  },
+  {
+   "id": "law-wa-tobacco-products-control-act-2006",
+   "type": "principal-law",
+   "label": "Tobacco Products Control Act 2006",
+   "jurisdiction": "WA",
+   "register_id": "law_a143206",
+   "url": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/RedirectURL?OpenAgent&query=mrdoc_45891.docx",
+   "register_records": [
+    "wa-tobacco-retail-notification"
+   ]
+  },
+  {
+   "id": "req-wa-tobacco-retail-notification",
+   "type": "requirement",
+   "label": "Hold a tobacco retailer's or wholesaler's licence",
+   "jurisdiction": "WA",
+   "register_records": [
+    "wa-tobacco-retail-notification"
+   ],
+   "kind": "licence"
+  },
+  {
+   "id": "law-cth-public-health-tobacco-and-other-products-regulations-2024",
+   "type": "instrument",
+   "label": "Public Health (Tobacco and Other Products) Regulations 2024",
+   "jurisdiction": "CTH",
+   "register_id": "F2024L00415",
+   "url": "https://www.legislation.gov.au/F2024L00415/latest/text",
+   "matched": "text"
+  },
+  {
+   "id": "law-nsw-public-health-tobacco-regulation-2022",
+   "type": "instrument",
+   "label": "Public Health (Tobacco) Regulation 2022",
+   "jurisdiction": "NSW",
+   "register_id": "sl-2022-0469",
+   "url": "https://legislation.nsw.gov.au/view/whole/html/inforce/2024-12-02/sl-2022-0469",
+   "matched": "text"
+  },
+  {
+   "id": "law-nt-tobacco-control-regulations-2002",
+   "type": "instrument",
+   "label": "Tobacco Control Regulations 2002",
+   "jurisdiction": "NT",
+   "register_id": "TOBACCO-CONTROL-REGULATIONS-2002",
+   "url": "https://legislation.nt.gov.au/en/Legislation/TOBACCO-CONTROL-REGULATIONS-2002",
+   "matched": "title"
+  },
+  {
+   "id": "law-sa-tobacco-and-e-cigarette-products-regulations-2019",
+   "type": "instrument",
+   "label": "Tobacco and E-Cigarette Products Regulations 2019",
+   "jurisdiction": "SA",
+   "register_id": "2019.8.un.rtf",
+   "url": "https://www.legislation.sa.gov.au/__legislation/lz/c/r/tobacco%20and%20e-cigarette%20products%20regulations%202019/current/2019.8.un.rtf",
+   "matched": "text"
+  },
+  {
+   "id": "law-tas-public-health-exemption-order-2000",
+   "type": "instrument",
+   "label": "Public Health (Exemption) Order 2000",
+   "jurisdiction": "TAS",
+   "register_id": "sr-2000-027",
+   "url": "https://www.legislation.tas.gov.au/view/whole/html/inforce/current/sr-2000-027",
+   "matched": "text"
+  },
+  {
+   "id": "law-tas-public-health-exemption-order-2001",
+   "type": "instrument",
+   "label": "Public Health (Exemption) Order 2001",
+   "jurisdiction": "TAS",
+   "register_id": "sr-2001-016",
+   "url": "https://www.legislation.tas.gov.au/view/whole/html/inforce/current/sr-2001-016",
+   "matched": "text"
+  },
+  {
+   "id": "law-tas-public-health-infringement-notices-regulations-2022",
+   "type": "instrument",
+   "label": "Public Health (Infringement Notices) Regulations 2022",
+   "jurisdiction": "TAS",
+   "register_id": "sr-2022-015",
+   "url": "https://www.legislation.tas.gov.au/view/whole/html/inforce/current/sr-2022-015",
+   "matched": "text"
+  },
+  {
+   "id": "law-tas-public-health-smoke-free-areas-regulations-2024",
+   "type": "instrument",
+   "label": "Public Health (Smoke-free Areas) Regulations 2024",
+   "jurisdiction": "TAS",
+   "register_id": "sr-2024-002",
+   "url": "https://www.legislation.tas.gov.au/view/whole/html/inforce/current/sr-2024-002",
+   "matched": "text"
+  },
+  {
+   "id": "law-tas-public-health-smoking-product-licence-regulations-2019",
+   "type": "instrument",
+   "label": "Public Health (Smoking Product Licence) Regulations 2019",
+   "jurisdiction": "TAS",
+   "register_id": "sr-2019-066",
+   "url": "https://www.legislation.tas.gov.au/view/whole/html/inforce/current/sr-2019-066",
+   "matched": "text"
+  }
+ ],
+ "links": [
+  {
+   "source": "regime-tobacco-and-vapes",
+   "target": "law-cth-therapeutic-goods-act-1989",
+   "relation": "principal-law",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Register item cth-vaping-reforms-2024"
+   }
+  },
+  {
+   "source": "law-cth-therapeutic-goods-act-1989",
+   "target": "law-cth-therapeutic-goods-and-other-legislation-amendment-vaping-reforms-act-2024",
+   "relation": "amended-by",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Register item cth-vaping-reforms-2024"
+   }
+  },
+  {
+   "source": "regime-tobacco-and-vapes",
+   "target": "law-cth-public-health-tobacco-and-other-products-act-2023",
+   "relation": "principal-law",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Requirement cth-tobacco-retail-packaging"
+   }
+  },
+  {
+   "source": "law-cth-public-health-tobacco-and-other-products-act-2023",
+   "target": "req-cth-tobacco-retail-packaging",
+   "relation": "imposes",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Public Health (Tobacco and Other Products) Act 2023",
+    "locator": "s 96(1) (compilation C2025C00521 from 2025-09-05)",
+    "quote": "96 Possessing tobacco products in non-compliant retail packaging (1) A person contravenes this subsection if: (a) the person possesses a tobacco product; and (b) at the time of possession, the product is in retail packaging; and (c) the retail packaging does not comply with a tobacco product…"
+   }
+  },
+  {
+   "source": "law-cth-therapeutic-goods-act-1989",
+   "target": "req-cth-vape-supply-pharmacy-only",
+   "relation": "imposes",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Therapeutic Goods Act 1989",
+    "locator": "s 41QB(1) (compilation C2025C00525 from 2025-09-05)",
+    "quote": "(1) A person commits an offence if the person supplies vaping goods in Australia. Penalty: Imprisonment for 7 years or 5,000 penalty units, or both."
+   }
+  },
+  {
+   "source": "regime-tobacco-and-vapes",
+   "target": "law-nsw-public-health-tobacco-act-2008",
+   "relation": "principal-law",
+   "jurisdiction": "NSW",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Requirement nsw-tobacco-retail-notification"
+   }
+  },
+  {
+   "source": "law-nsw-public-health-tobacco-act-2008",
+   "target": "req-nsw-tobacco-retail-notification",
+   "relation": "imposes",
+   "jurisdiction": "NSW",
+   "basis": {
+    "source": "Public Health (Tobacco) Act 2008",
+    "locator": "s 39(1) (version of 2024-12-02)",
+    "quote": "A person must not engage in tobacco retailing unless the person has notified the Secretary, in accordance with this section, that the person intends to engage in tobacco retailing"
+   }
+  },
+  {
+   "source": "regime-tobacco-and-vapes",
+   "target": "law-nt-tobacco-control-act-2002",
+   "relation": "principal-law",
+   "jurisdiction": "NT",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Requirement nt-tobacco-retail-notification"
+   }
+  },
+  {
+   "source": "law-nt-tobacco-control-act-2002",
+   "target": "req-nt-tobacco-retail-notification",
+   "relation": "imposes",
+   "jurisdiction": "NT",
+   "basis": {
+    "source": "Tobacco Control Act 2002",
+    "locator": "s 28 (current reprint)",
+    "quote": "A person must not sell a tobacco product by retail unless: (a) the person sells the tobacco product in, on or from premises specified in a tobacco retail licence; and"
+   }
+  },
+  {
+   "source": "regime-tobacco-and-vapes",
+   "target": "law-qld-tobacco-and-other-smoking-products-act-1998",
+   "relation": "principal-law",
+   "jurisdiction": "QLD",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Requirement qld-tobacco-retail-notification"
+   }
+  },
+  {
+   "source": "law-qld-tobacco-and-other-smoking-products-act-1998",
+   "target": "req-qld-tobacco-retail-notification",
+   "relation": "imposes",
+   "jurisdiction": "QLD",
+   "basis": {
+    "source": "Tobacco and Other Smoking Products Act 1998",
+    "locator": "s 65(1) (current)",
+    "quote": "A supplier must not sell a smoking product unless the supplier holds a retail or wholesale licence that authorises that type of sale"
+   }
+  },
+  {
+   "source": "regime-tobacco-and-vapes",
+   "target": "law-sa-tobacco-and-e-cigarette-products-act-1997",
+   "relation": "principal-law",
+   "jurisdiction": "SA",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Requirement sa-tobacco-retail-notification"
+   }
+  },
+  {
+   "source": "law-sa-tobacco-and-e-cigarette-products-act-1997",
+   "target": "req-sa-tobacco-retail-notification",
+   "relation": "imposes",
+   "jurisdiction": "SA",
+   "basis": {
+    "source": "Tobacco and E-Cigarette Products Act 1997",
+    "locator": "s 6(1) (version of 2024-12-13)",
+    "quote": "A person must not— (a) carry on the business of selling tobacco products by retail; or (b) hold themself out as carrying on such a business, unless the person holds a retail licence"
+   }
+  },
+  {
+   "source": "regime-tobacco-and-vapes",
+   "target": "law-tas-public-health-act-1997",
+   "relation": "principal-law",
+   "jurisdiction": "TAS",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Requirement tas-tobacco-retail-notification"
+   }
+  },
+  {
+   "source": "law-tas-public-health-act-1997",
+   "target": "req-tas-tobacco-retail-notification",
+   "relation": "imposes",
+   "jurisdiction": "TAS",
+   "basis": {
+    "source": "Public Health Act 1997",
+    "locator": "s 74A(1) (current)",
+    "quote": "A person must not sell a smoking product unless – (a) [Section 74A Amended by No. 42 of 2017, s. 20, Applied:29 Nov 2017] the person is authorised by a smoking product licence to sell the smoking product;"
+   }
+  },
+  {
+   "source": "regime-tobacco-and-vapes",
+   "target": "law-wa-tobacco-products-control-act-2006",
+   "relation": "principal-law",
+   "jurisdiction": "WA",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Requirement wa-tobacco-retail-notification"
+   }
+  },
+  {
+   "source": "law-wa-tobacco-products-control-act-2006",
+   "target": "req-wa-tobacco-retail-notification",
+   "relation": "imposes",
+   "jurisdiction": "WA",
+   "basis": {
+    "source": "Tobacco Products Control Act 2006",
+    "locator": "s 16(1) (version of mrdoc_45891)",
+    "quote": "A person must not sell a tobacco product by way of retail sale except under the authority of a retailer's licence"
+   }
+  },
+  {
+   "source": "law-cth-public-health-tobacco-and-other-products-act-2023",
+   "target": "law-cth-public-health-tobacco-and-other-products-regulations-2024",
+   "relation": "made-under",
+   "jurisdiction": "CTH",
+   "basis": {
+    "source": "Public Health (Tobacco and Other Products) Regulations 2024 (CTH)",
+    "url": "https://www.legislation.gov.au/F2024L00415/latest/text",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Public Health (Tobacco and Other Products) Act 2023"
+   }
+  },
+  {
+   "source": "law-nsw-public-health-tobacco-act-2008",
+   "target": "law-nsw-public-health-tobacco-regulation-2022",
+   "relation": "made-under",
+   "jurisdiction": "NSW",
+   "basis": {
+    "source": "Public Health (Tobacco) Regulation 2022 (NSW)",
+    "url": "https://legislation.nsw.gov.au/view/whole/html/inforce/2024-12-02/sl-2022-0469",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "the Act means the Public Health (Tobacco) Act 2008"
+   }
+  },
+  {
+   "source": "law-nt-tobacco-control-act-2002",
+   "target": "law-nt-tobacco-control-regulations-2002",
+   "relation": "made-under",
+   "jurisdiction": "NT",
+   "basis": {
+    "source": "NT legislation catalogue",
+    "locator": "Matched by name only: the instrument's text is not in the corpus, so the Act it is made under was not read"
+   }
+  },
+  {
+   "source": "law-sa-tobacco-and-e-cigarette-products-act-1997",
+   "target": "law-sa-tobacco-and-e-cigarette-products-regulations-2019",
+   "relation": "made-under",
+   "jurisdiction": "SA",
+   "basis": {
+    "source": "Tobacco and E-Cigarette Products Regulations 2019 (SA)",
+    "url": "https://www.legislation.sa.gov.au/__legislation/lz/c/r/tobacco%20and%20e-cigarette%20products%20regulations%202019/current/2019.8.un.rtf",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Tobacco and E-Cigarette Products Act 1997"
+   }
+  },
+  {
+   "source": "law-tas-public-health-act-1997",
+   "target": "law-tas-public-health-exemption-order-2000",
+   "relation": "made-under",
+   "jurisdiction": "TAS",
+   "basis": {
+    "source": "Public Health (Exemption) Order 2000 (TAS)",
+    "url": "https://www.legislation.tas.gov.au/view/whole/html/inforce/current/sr-2000-027",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Public Health Act 1997"
+   }
+  },
+  {
+   "source": "law-tas-public-health-act-1997",
+   "target": "law-tas-public-health-exemption-order-2001",
+   "relation": "made-under",
+   "jurisdiction": "TAS",
+   "basis": {
+    "source": "Public Health (Exemption) Order 2001 (TAS)",
+    "url": "https://www.legislation.tas.gov.au/view/whole/html/inforce/current/sr-2001-016",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Public Health Act 1997"
+   }
+  },
+  {
+   "source": "law-tas-public-health-act-1997",
+   "target": "law-tas-public-health-infringement-notices-regulations-2022",
+   "relation": "made-under",
+   "jurisdiction": "TAS",
+   "basis": {
+    "source": "Public Health (Infringement Notices) Regulations 2022 (TAS)",
+    "url": "https://www.legislation.tas.gov.au/view/whole/html/inforce/current/sr-2022-015",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Public Health Act 1997"
+   }
+  },
+  {
+   "source": "law-tas-public-health-act-1997",
+   "target": "law-tas-public-health-smoke-free-areas-regulations-2024",
+   "relation": "made-under",
+   "jurisdiction": "TAS",
+   "basis": {
+    "source": "Public Health (Smoke-free Areas) Regulations 2024 (TAS)",
+    "url": "https://www.legislation.tas.gov.au/view/whole/html/inforce/current/sr-2024-002",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Public Health Act 1997"
+   }
+  },
+  {
+   "source": "law-tas-public-health-act-1997",
+   "target": "law-tas-public-health-smoking-product-licence-regulations-2019",
+   "relation": "made-under",
+   "jurisdiction": "TAS",
+   "basis": {
+    "source": "Public Health (Smoking Product Licence) Regulations 2019 (TAS)",
+    "url": "https://www.legislation.tas.gov.au/view/whole/html/inforce/current/sr-2019-066",
+    "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
+    "quote": "Act means the Public Health Act 1997"
+   }
+  }
+ ]
+}
