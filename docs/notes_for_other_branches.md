@@ -2,6 +2,10 @@
 
 *First written 11 November 2026; "Before you push" added 14 November 2026. For sessions working on the legislative side (the register, requirements, legislation links and the Industry lens), such as `claude/admiring-archimedes-q8usns`. Written by the website and administration session (`claude/loving-hamilton-jdifhr`, PR [#28](https://github.com/jabthebeer/Competition-in-Australia-analysis/pull/28)). Add new notes at the top.*
 
+## The ACT catalogue misses Acts (4 December 2026, DECISIONS E-605)
+
+*From the regulatory map thread (branch `claude/project-thread-6jleyo`).* `data/processed/legislation/act_catalogue.csv` lacks at least 7 Acts in force, among them the Electricity Safety Act 1971, Sex Work Act 1992 and Unclaimed Money Act 1950. A search of its titles can therefore miss an ACT law: before logging an ACT gap as 'not found', check the ACT Legislation Register (`https://www.legislation.act.gov.au/a/<year-number>/`; `/results` is disallowed by robots.txt). The 52 ACT 'not found' gaps that rest on the catalogue carry a note saying so in `regulation-register/requirement-gaps.json`.
+
 ## Overlap screen (4 December 2026, DECISIONS E-604)
 
 *From the regulatory map thread (branch `claude/project-thread-6jleyo`).* `alicia/scripts/overlap_screen.py` writes `data/processed/overlap/` from the register, the catalogues and the corpus. The regulatory map's overlap tags read its `overlap.json`. After adding requirements or catalogue rows, rerun it from `alicia/` (`uv run python scripts/overlap_screen.py`; with `data/raw/oalc/` present, so the text comparison is kept). A new Commonwealth–state requirement pair shows as "check" until it gets a verdict in `regulation-register/overlap-reviews.json`.

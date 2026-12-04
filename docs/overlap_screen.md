@@ -42,8 +42,8 @@ The counts are as at 4 December 2026 and change as the register grows; the CSV f
 
 **Repeated across the states.**
 
-- 167 of the register's 518 requirement families are drafted for 2 or more jurisdictions. 20 are in all 8 states and territories.
-- In 114 of the 167, the gap log records at least one jurisdiction where the requirement was searched for and not found. So most repeated requirements also vary in who has them.
+- 167 of the register's 519 requirement families are drafted for 2 or more jurisdictions. 20 are in all 8 states and territories.
+- In 113 of the 167, the gap log records at least one jurisdiction where the requirement was searched for and not found. So most repeated requirements also vary in who has them.
 
 **Same law names.**
 
