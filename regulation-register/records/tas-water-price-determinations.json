@@ -1,0 +1,95 @@
+{
+  "id": "tas-water-price-determinations",
+  "kind": "setting",
+  "family": null,
+  "title": "Regulator's water and sewerage price determinations (Tasmania)",
+  "jurisdiction": "TAS",
+  "summary": "The Water and Sewerage Industry Act 2008 (Tas) requires the Regulator to make price determinations for regulated water and sewerage services (s 66), on pricing principles (s 68) and after considering the entity's price and service plan (s 65).",
+  "instruments": [
+    {
+      "title": "Water and Sewerage Industry Act 2008 (Tas)",
+      "register_url": "https://www.legislation.tas.gov.au/view/whole/html/inforce/current/act-2008-013",
+      "register_id": "act-2008-013",
+      "role": "principal",
+      "provisions": "ss 65, 66, 68"
+    }
+  ],
+  "dates": {
+    "announced": {
+      "date": null,
+      "source": null
+    },
+    "assent_or_made": {
+      "date": null,
+      "source": null
+    },
+    "commenced": []
+  },
+  "direction": "mixed",
+  "direction_rationale": "Price regulation of a monopoly water supplier, which restrains monopoly pricing but replaces prices the supplier would set.",
+  "direction_sources": [
+    "https://www.legislation.tas.gov.au/view/whole/html/inforce/current/act-2008-013"
+  ],
+  "channels": [
+    "prices-market-share"
+  ],
+  "industries": [
+    {
+      "anzsic": "2811",
+      "name": "Water Supply",
+      "exposure": "direct"
+    },
+    {
+      "anzsic": "2812",
+      "name": "Sewerage and Drainage Services",
+      "exposure": "direct"
+    }
+  ],
+  "comparison": null,
+  "confounders": [],
+  "price_series": null,
+  "notes": null,
+  "verified": {
+    "dates": false,
+    "notes": "An existing setting: no dates. The provisions are read from the current Act (ss 65, 66, 68)."
+  },
+  "review": {
+    "status": "draft",
+    "by": null,
+    "on": null,
+    "notes": "Drafted by AI-assisted desk research on 4 December 2026 (phase 6 of the levers re-evaluation, batch 5) from the law quoted. Not yet checked: verify the description, industries and assessment before use."
+  },
+  "assessment": {
+    "summary": "Tasmania's Economic Regulator sets the prices TasWater may charge for water and sewerage services through periodic price determinations.",
+    "marks": [
+      {
+        "driver": "prices-taxes",
+        "mark": 1,
+        "reason": "An independent regulator sets or reviews the prices of a monopoly supplier."
+      },
+      {
+        "driver": "burden",
+        "mark": -1,
+        "reason": "The utility must take part in periodic price reviews."
+      }
+    ],
+    "main_driver": "prices-taxes",
+    "reach": "narrow",
+    "confidence": "low",
+    "confidence_note": "The price power is read from the law. Its effect depends on how the regulator sets prices, which is not assessed.",
+    "evidence": [
+      "https://www.legislation.tas.gov.au/view/whole/html/inforce/current/act-2008-013"
+    ],
+    "framework": "1.0",
+    "assessed_on": "2026-12-04"
+  },
+  "responsible": [
+    {
+      "body": "tas-dtf",
+      "role": "administers",
+      "source": "https://www.legislation.tas.gov.au/view/whole/html/inforce/current/sr-2025-039",
+      "note": "Not re-checked against the 2025 arrangements order."
+    }
+  ],
+  "history": []
+}

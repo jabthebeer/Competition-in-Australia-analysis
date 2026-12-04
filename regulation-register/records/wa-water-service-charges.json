@@ -1,0 +1,90 @@
+{
+  "id": "wa-water-service-charges",
+  "kind": "setting",
+  "family": null,
+  "title": "Water service charges set by regulation (Western Australia)",
+  "jurisdiction": "WA",
+  "summary": "The Water Services Act 2012 (WA) lets licensees impose fees and charges for water services (s 123) and lets regulations set statutory water service charges (s 124).",
+  "instruments": [
+    {
+      "title": "Water Services Act 2012 (WA)",
+      "register_url": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/RedirectURL?OpenAgent&query=mrdoc_48881.docx",
+      "register_id": "law_a146899",
+      "role": "principal",
+      "provisions": "ss 123, 124"
+    }
+  ],
+  "dates": {
+    "announced": {
+      "date": null,
+      "source": null
+    },
+    "assent_or_made": {
+      "date": null,
+      "source": null
+    },
+    "commenced": []
+  },
+  "direction": "mixed",
+  "direction_rationale": "Price regulation of a monopoly water supplier, which restrains monopoly pricing but replaces prices the supplier would set.",
+  "direction_sources": [
+    "https://www.legislation.wa.gov.au/legislation/statutes.nsf/RedirectURL?OpenAgent&query=mrdoc_48881.docx"
+  ],
+  "channels": [
+    "prices-market-share"
+  ],
+  "industries": [
+    {
+      "anzsic": "2811",
+      "name": "Water Supply",
+      "exposure": "direct"
+    },
+    {
+      "anzsic": "2812",
+      "name": "Sewerage and Drainage Services",
+      "exposure": "direct"
+    }
+  ],
+  "comparison": null,
+  "confounders": [],
+  "price_series": null,
+  "notes": null,
+  "verified": {
+    "dates": false,
+    "notes": "An existing setting: no dates. The provisions are read from the current Act (ss 123, 124)."
+  },
+  "review": {
+    "status": "draft",
+    "by": null,
+    "on": null,
+    "notes": "Drafted by AI-assisted desk research on 4 December 2026 (phase 6 of the levers re-evaluation, batch 5) from the law quoted. Not yet checked: verify the description, industries and assessment before use."
+  },
+  "assessment": {
+    "summary": "Western Australia sets the charges of the Water Corporation and other licensees in regulations made by the Government, rather than through an independent price review.",
+    "marks": [
+      {
+        "driver": "prices-taxes",
+        "mark": -1,
+        "reason": "Charges are set by the Government in regulations, with no independent price review."
+      }
+    ],
+    "main_driver": "prices-taxes",
+    "reach": "narrow",
+    "confidence": "low",
+    "confidence_note": "The price power is read from the law. Its effect depends on how the regulator sets prices, which is not assessed.",
+    "evidence": [
+      "https://www.legislation.wa.gov.au/legislation/statutes.nsf/RedirectURL?OpenAgent&query=mrdoc_48881.docx"
+    ],
+    "framework": "1.0",
+    "assessed_on": "2026-12-04"
+  },
+  "responsible": [
+    {
+      "body": "wa-dwer",
+      "role": "administers",
+      "source": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a146899.html",
+      "note": "The WA register's page for the Act lists this department."
+    }
+  ],
+  "history": []
+}
