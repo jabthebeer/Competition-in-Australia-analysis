@@ -51,6 +51,27 @@
    ]
   },
   {
+   "id": "law-act-tobacco-and-other-smoking-products-act-1927",
+   "type": "principal-law",
+   "label": "Tobacco and Other Smoking Products Act 1927",
+   "jurisdiction": "ACT",
+   "register_id": "A1927-14",
+   "url": "https://www.legislation.act.gov.au/a/1927-14/",
+   "register_records": [
+    "act-tobacco-retail-notification"
+   ]
+  },
+  {
+   "id": "req-act-tobacco-retail-notification",
+   "type": "requirement",
+   "label": "Hold a retail tobacconist's licence",
+   "jurisdiction": "ACT",
+   "register_records": [
+    "act-tobacco-retail-notification"
+   ],
+   "kind": "licence"
+  },
+  {
    "id": "law-cth-public-health-tobacco-and-other-products-act-2023",
    "type": "principal-law",
    "label": "Public Health (Tobacco and Other Products) Act 2023",
@@ -187,6 +208,27 @@
    "kind": "licence"
   },
   {
+   "id": "law-vic-tobacco-act-1987",
+   "type": "principal-law",
+   "label": "Tobacco Act 1987",
+   "jurisdiction": "VIC",
+   "register_id": "81/1987",
+   "url": "https://www.legislation.vic.gov.au/in-force/acts/tobacco-act-1987",
+   "register_records": [
+    "vic-tobacco-retail-notification"
+   ]
+  },
+  {
+   "id": "req-vic-tobacco-retail-notification",
+   "type": "requirement",
+   "label": "Hold a tobacco licence",
+   "jurisdiction": "VIC",
+   "register_records": [
+    "vic-tobacco-retail-notification"
+   ],
+   "kind": "licence"
+  },
+  {
    "id": "law-wa-tobacco-products-control-act-2006",
    "type": "principal-law",
    "label": "Tobacco Products Control Act 2006",
@@ -215,6 +257,15 @@
    "register_id": "F2024L00415",
    "url": "https://www.legislation.gov.au/F2024L00415/latest/text",
    "matched": "text"
+  },
+  {
+   "id": "law-act-tobacco-and-other-smoking-products-regulation-2018",
+   "type": "instrument",
+   "label": "Tobacco and Other Smoking Products Regulation 2018",
+   "jurisdiction": "ACT",
+   "register_id": "SL2018-18",
+   "url": "https://www.legislation.act.gov.au/sl/2018-18/",
+   "matched": "title"
   },
   {
    "id": "law-nsw-public-health-tobacco-regulation-2022",
@@ -287,6 +338,24 @@
    "register_id": "sr-2019-066",
    "url": "https://www.legislation.tas.gov.au/view/whole/html/inforce/current/sr-2019-066",
    "matched": "text"
+  },
+  {
+   "id": "law-vic-tobacco-victorian-health-promotion-foundation-regulations-2020",
+   "type": "instrument",
+   "label": "Tobacco (Victorian Health Promotion Foundation) Regulations 2020",
+   "jurisdiction": "VIC",
+   "register_id": "tobacco-victorian-health-promotion-foundation-regulations-2020",
+   "url": "https://www.legislation.vic.gov.au/in-force/statutory-rules/tobacco-victorian-health-promotion-foundation-regulations-2020",
+   "matched": "title"
+  },
+  {
+   "id": "law-vic-tobacco-regulations-2017",
+   "type": "instrument",
+   "label": "Tobacco Regulations 2017",
+   "jurisdiction": "VIC",
+   "register_id": "tobacco-regulations-2017",
+   "url": "https://www.legislation.vic.gov.au/in-force/statutory-rules/tobacco-regulations-2017",
+   "matched": "title"
   }
  ],
  "links": [
@@ -308,6 +377,26 @@
    "basis": {
     "source": "ALICIA register",
     "locator": "Register item cth-vaping-reforms-2024"
+   }
+  },
+  {
+   "source": "regime-tobacco-and-vapes",
+   "target": "law-act-tobacco-and-other-smoking-products-act-1927",
+   "relation": "principal-law",
+   "jurisdiction": "ACT",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Requirement act-tobacco-retail-notification"
+   }
+  },
+  {
+   "source": "law-act-tobacco-and-other-smoking-products-act-1927",
+   "target": "req-act-tobacco-retail-notification",
+   "relation": "imposes",
+   "jurisdiction": "ACT",
+   "basis": {
+    "source": "Tobacco and Other Smoking Products Act 1927",
+    "locator": "ss 47, 63"
    }
   },
   {
@@ -449,6 +538,25 @@
   },
   {
    "source": "regime-tobacco-and-vapes",
+   "target": "law-vic-tobacco-act-1987",
+   "relation": "principal-law",
+   "jurisdiction": "VIC",
+   "basis": {
+    "source": "ALICIA register",
+    "locator": "Requirement vic-tobacco-retail-notification"
+   }
+  },
+  {
+   "source": "law-vic-tobacco-act-1987",
+   "target": "req-vic-tobacco-retail-notification",
+   "relation": "imposes",
+   "jurisdiction": "VIC",
+   "basis": {
+    "source": "Tobacco Act 1987"
+   }
+  },
+  {
+   "source": "regime-tobacco-and-vapes",
    "target": "law-wa-tobacco-products-control-act-2006",
    "relation": "principal-law",
    "jurisdiction": "WA",
@@ -478,6 +586,16 @@
     "url": "https://www.legislation.gov.au/F2024L00415/latest/text",
     "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
     "quote": "Act means the Public Health (Tobacco and Other Products) Act 2023"
+   }
+  },
+  {
+   "source": "law-act-tobacco-and-other-smoking-products-act-1927",
+   "target": "law-act-tobacco-and-other-smoking-products-regulation-2018",
+   "relation": "made-under",
+   "jurisdiction": "ACT",
+   "basis": {
+    "source": "ACT legislation catalogue",
+    "locator": "Matched by name only: the instrument's text is not in the corpus, so the Act it is made under was not read"
    }
   },
   {
@@ -572,6 +690,26 @@
     "url": "https://www.legislation.tas.gov.au/view/whole/html/inforce/current/sr-2019-066",
     "locator": "The instrument's opening provisions (Open Australian Legal Corpus v7.1.0)",
     "quote": "Act means the Public Health Act 1997"
+   }
+  },
+  {
+   "source": "law-vic-tobacco-act-1987",
+   "target": "law-vic-tobacco-victorian-health-promotion-foundation-regulations-2020",
+   "relation": "made-under",
+   "jurisdiction": "VIC",
+   "basis": {
+    "source": "VIC legislation catalogue",
+    "locator": "Matched by name only: the instrument's text is not in the corpus, so the Act it is made under was not read"
+   }
+  },
+  {
+   "source": "law-vic-tobacco-act-1987",
+   "target": "law-vic-tobacco-regulations-2017",
+   "relation": "made-under",
+   "jurisdiction": "VIC",
+   "basis": {
+    "source": "VIC legislation catalogue",
+    "locator": "Matched by name only: the instrument's text is not in the corpus, so the Act it is made under was not read"
    }
   }
  ]

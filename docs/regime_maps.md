@@ -22,10 +22,10 @@ The regulatory map now has 11 more maps, one for each of these register regimes.
 | Environment protection licences and approvals | 115 | 114 | 20 | 71 | 23 | All 9 |
 | Biosecurity | 124 | 123 | 8 | 106 | 9 | All but WA |
 | Therapeutic goods and poisons | 121 | 120 | 10 | 99 | 11 | All but Vic |
-| Tobacco and vape sales | 27 | 26 | 8 | 9 | 8 | All but Vic and ACT |
+| Tobacco and vape sales | 34 | 33 | 10 | 12 | 10 | All 9 (ACT and Vic added 4 December 2026, E-603) |
 | Fisheries and aquaculture | 113 | 113 | 13 | 83 | 16 | All but Vic |
 
-A jurisdiction is missing where the register does not yet cite its law for that area, not because it has none. The 5 maps of the first batch were rebuilt from the register as at 4 December 2026 and did not change.
+A jurisdiction is missing where the register does not yet cite its law for that area, not because it has none. The ACT's tobacco law was first missed this way: the ACT catalogue (built from lists saved from the register) does not include the Tobacco and Other Smoking Products Act 1927, so the gap log recorded "not found". E-603 drafted the ACT requirement from the Act and removed that gap. Victoria's was drafted the same day from Tobacco Licensing Victoria's pages (CC BY 4.0), without quoting the Act; its section number waits on the Act's text. The 5 maps of the first batch were rebuilt from the register as at 4 December 2026 and did not change.
 
 On the tobacco and vapes map, the Therapeutic Goods Act 1989 (which regulates vapes as medicines) appears with the register's requirements but without its 78 catalogue instruments: those are on the therapeutic goods map, reached through the link between maps (`EXPAND_ELSEWHERE` in the builder).
 
