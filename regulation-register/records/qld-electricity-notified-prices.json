@@ -1,0 +1,91 @@
+{
+  "id": "qld-electricity-notified-prices",
+  "kind": "setting",
+  "family": null,
+  "title": "Notified electricity prices for standard contract customers (Queensland)",
+  "jurisdiction": "QLD",
+  "summary": "The Electricity Act 1994 (Qld) requires retailers to charge standard contract customers the notified prices fixed by the Minister or the Queensland Competition Authority.",
+  "instruments": [
+    {
+      "title": "Electricity Act 1994 (Qld)",
+      "register_url": "https://www.legislation.qld.gov.au/view/whole/html/inforce/current/act-1994-064",
+      "register_id": "act-1994-064",
+      "role": "principal",
+      "provisions": "ss 89A, 90, 90AB, 91A"
+    }
+  ],
+  "dates": {
+    "announced": {
+      "date": null,
+      "source": null
+    },
+    "assent_or_made": {
+      "date": null,
+      "source": null
+    },
+    "commenced": []
+  },
+  "direction": "weakening",
+  "direction_rationale": "A regulated retail price for small customers, which outside south-east Queensland leaves little room for retail competition.",
+  "direction_sources": [
+    "https://www.legislation.qld.gov.au/view/whole/html/inforce/current/act-1994-064"
+  ],
+  "channels": [
+    "prices-market-share",
+    "barriers"
+  ],
+  "industries": [
+    {
+      "anzsic": "2640",
+      "name": "On Selling Electricity and Electricity Market Operation",
+      "exposure": "direct"
+    }
+  ],
+  "comparison": null,
+  "confounders": [],
+  "price_series": null,
+  "notes": null,
+  "verified": {
+    "dates": false,
+    "notes": "An existing setting: no dates. The provision is read from the current law's text."
+  },
+  "review": {
+    "status": "draft",
+    "by": null,
+    "on": null,
+    "notes": "Drafted by AI-assisted desk research on 4 December 2026 (phase 6 of the levers re-evaluation, batch 3) from the law quoted. Not yet checked: verify the description, industries and assessment before use."
+  },
+  "assessment": {
+    "summary": "Queensland fixes the prices retailers must charge standard contract customers, which outside south-east Queensland covers most households and small businesses. A regulated tariff for most small customers leaves entrants little room to compete on price.",
+    "marks": [
+      {
+        "driver": "prices-taxes",
+        "mark": -1,
+        "reason": "The Minister, or the Queensland Competition Authority, fixes the price small customers pay, in place of prices set by retailers."
+      },
+      {
+        "driver": "entry-exit",
+        "mark": -1,
+        "reason": "A regulated price set below what an entrant could match leaves little room for new retailers to win customers."
+      }
+    ],
+    "main_driver": "prices-taxes",
+    "reach": "sector",
+    "confidence": "medium",
+    "confidence_note": "The price power and the duty to charge the regulated price are quoted from the current law. How far the regulated price sits below cost, and whether retail competition is open, are not shown by the law alone.",
+    "evidence": [
+      "https://www.legislation.qld.gov.au/view/whole/html/inforce/current/act-1994-064"
+    ],
+    "framework": "1.0",
+    "assessed_on": "2026-12-04"
+  },
+  "responsible": [
+    {
+      "body": "qld-treasury",
+      "role": "administers",
+      "source": "https://www.qld.gov.au/__data/assets/pdf_file/0023/908411/administrative-arrangements-order-no.-1-2026.pdf",
+      "note": "As for the register's other Queensland electricity items."
+    }
+  ],
+  "history": []
+}

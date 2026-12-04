@@ -1,0 +1,91 @@
+{
+  "id": "nt-electricity-pricing-order",
+  "kind": "setting",
+  "family": null,
+  "title": "Electricity pricing order (Northern Territory)",
+  "jurisdiction": "NT",
+  "summary": "The Electricity Reform Act 2000 (NT) lets the Minister issue an electricity pricing order regulating prices for sales to prescribed classes of customers, including maximum prices.",
+  "instruments": [
+    {
+      "title": "Electricity Reform Act 2000 (NT)",
+      "register_url": "https://legislation.nt.gov.au/api/sitecore/Act/PDF?id=11781",
+      "register_id": "ELECTRICITY-REFORM-ACT-2000",
+      "role": "principal",
+      "provisions": "s 44"
+    }
+  ],
+  "dates": {
+    "announced": {
+      "date": null,
+      "source": null
+    },
+    "assent_or_made": {
+      "date": null,
+      "source": null
+    },
+    "commenced": []
+  },
+  "direction": "weakening",
+  "direction_rationale": "A regulated retail price for prescribed customers, which leaves little room for retail competition.",
+  "direction_sources": [
+    "https://legislation.nt.gov.au/api/sitecore/Act/PDF?id=11781"
+  ],
+  "channels": [
+    "prices-market-share",
+    "barriers"
+  ],
+  "industries": [
+    {
+      "anzsic": "2640",
+      "name": "On Selling Electricity and Electricity Market Operation",
+      "exposure": "direct"
+    }
+  ],
+  "comparison": null,
+  "confounders": [],
+  "price_series": null,
+  "notes": null,
+  "verified": {
+    "dates": false,
+    "notes": "An existing setting: no dates. The provision is read from the current law's text."
+  },
+  "review": {
+    "status": "draft",
+    "by": null,
+    "on": null,
+    "notes": "Drafted by AI-assisted desk research on 4 December 2026 (phase 6 of the levers re-evaluation, batch 3) from the law quoted. Not yet checked: verify the description, industries and assessment before use."
+  },
+  "assessment": {
+    "summary": "The Northern Territory Minister may fix the prices retailers charge prescribed classes of customers through an electricity pricing order. A regulated tariff leaves entrants little room to compete on price for those customers.",
+    "marks": [
+      {
+        "driver": "prices-taxes",
+        "mark": -1,
+        "reason": "The Minister's electricity pricing order fixes the price small customers pay, in place of prices set by retailers."
+      },
+      {
+        "driver": "entry-exit",
+        "mark": -1,
+        "reason": "A regulated price set below what an entrant could match leaves little room for new retailers to win customers."
+      }
+    ],
+    "main_driver": "prices-taxes",
+    "reach": "sector",
+    "confidence": "medium",
+    "confidence_note": "The price power and the duty to charge the regulated price are quoted from the current law. How far the regulated price sits below cost, and whether retail competition is open, are not shown by the law alone.",
+    "evidence": [
+      "https://legislation.nt.gov.au/api/sitecore/Act/PDF?id=11781"
+    ],
+    "framework": "1.0",
+    "assessed_on": "2026-12-04"
+  },
+  "responsible": [
+    {
+      "body": "nt-dtf",
+      "role": "administers",
+      "source": "https://legislation.nt.gov.au/Legislation/ELECTRICITY-REFORM-ACT-2000",
+      "note": "The NT legislation page lists the Department of Treasury and Finance for the provisions about price regulation."
+    }
+  ],
+  "history": []
+}

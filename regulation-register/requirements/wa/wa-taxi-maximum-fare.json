@@ -1,0 +1,128 @@
+{
+  "id": "wa-taxi-maximum-fare",
+  "family": "taxi-maximum-fare",
+  "jurisdiction": "WA",
+  "tier": "state",
+  "lga": null,
+  "lga_name": null,
+  "regime": "passenger-transport",
+  "title": "Charge no more than the scheduled fare for a rank or hail trip",
+  "kind": "other",
+  "what": "For a rank or hail vehicle operating mainly in the Perth metropolitan region, the fare, surcharges and fees must not be more than those set out in Schedule 4 of the regulations. Schedule 5 sets fares for the regions.",
+  "laws": [
+    {
+      "title": "Transport (Road Passenger Services) Regulations 2020 (WA)",
+      "jurisdiction": "WA",
+      "kind": "regulation",
+      "register_id": "law_s52106",
+      "register_url": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/RedirectURL?OpenAgent&query=mrdoc_49843.docx",
+      "provisions": "reg 116, Schs 4, 5",
+      "applied": false
+    }
+  ],
+  "sources": [
+    {
+      "title": "Transport (Road Passenger Services) Regulations 2020 (WA)",
+      "publisher": "WA Legislation",
+      "url": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/RedirectURL?OpenAgent&query=mrdoc_49843.docx",
+      "locator": "reg 116(1) (current)",
+      "quote": "A relevant person in relation to an on-demand rank or hail vehicle that primarily operates in the metropolitan region must ensure that the fare, and any surcharge and fee of a kind set out in Schedule 4, inclusive of GST, for using the vehicle to provide an on-demand passenger transport service are not more than those set out in Schedule 4.",
+      "accessed": "2026-12-04",
+      "checked": "document",
+      "corpus_version_id": null
+    }
+  ],
+  "administered_by": [],
+  "administered_by_councils": false,
+  "administration": [
+    {
+      "function": "sets-rules",
+      "who": "Governor, by regulations under the Transport (Road Passenger Services) Act 2018 (WA)",
+      "bodies": [],
+      "tier": "state",
+      "jurisdictions": [],
+      "note": null,
+      "sources": [
+        {
+          "title": "Transport (Road Passenger Services) Regulations 2020 (WA)",
+          "publisher": "WA Legislation",
+          "url": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/RedirectURL?OpenAgent&query=mrdoc_49843.docx",
+          "locator": "reg 116(1), words naming the body (found 4 Dec 2026) (current)",
+          "quote": "A relevant person in relation to an on-demand rank or hail vehicle that primarily operates in the metropolitan region must ensure that the fare, and any surcharge and fee of a kind set out in Schedule 4, inclusive of GST, for using the vehicle to provide an on-demand passenger transport service are not more than those set out in Schedule 4.",
+          "accessed": "2026-12-04",
+          "checked": "document",
+          "corpus_version_id": null
+        }
+      ]
+    }
+  ],
+  "triggers": [
+    {
+      "type": "ongoing",
+      "test": null,
+      "value": null,
+      "unit": null,
+      "as_at": null,
+      "note": null,
+      "sources": []
+    }
+  ],
+  "reach": [
+    {
+      "scope": "listed",
+      "classes": [
+        "4623"
+      ],
+      "exclude": [],
+      "activities": [],
+      "condition": "on-demand rank or hail vehicles",
+      "legal_forms": [],
+      "in_states": [],
+      "note": null,
+      "sources": [
+        {
+          "title": "Transport (Road Passenger Services) Regulations 2020 (WA)",
+          "publisher": "WA Legislation",
+          "url": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/RedirectURL?OpenAgent&query=mrdoc_49843.docx",
+          "locator": "reg 116(1) (current)",
+          "quote": "A relevant person in relation to an on-demand rank or hail vehicle that primarily operates in the metropolitan region must ensure that the fare, and any surcharge and fee of a kind set out in Schedule 4, inclusive of GST, for using the vehicle to provide an on-demand passenger transport service are not more than those set out in Schedule 4.",
+          "accessed": "2026-12-04",
+          "checked": "document",
+          "corpus_version_id": null
+        }
+      ]
+    }
+  ],
+  "confidence": "high",
+  "confidence_note": "Quoted from the current law.",
+  "records": [
+    "wa-taxi-maximum-fares"
+  ],
+  "ablis": [],
+  "assessment": {
+    "summary": "Western Australia, in regulations, caps the fares taxis may charge. A cap protects people who hail a taxi or take one from a rank and cannot compare prices, but it stops operators setting their own fares; booked rideshare trips are not capped.",
+    "marks": [
+      {
+        "driver": "prices-taxes",
+        "mark": -1,
+        "reason": "Caps the fares taxis may charge, in place of fares set by operators."
+      }
+    ],
+    "main_driver": "prices-taxes",
+    "reach": "narrow",
+    "confidence": "high",
+    "confidence_note": "The fare cap and the duty to keep to it are quoted from the current law. Whether the cap binds, or sits above what operators would charge, depends on the fares set, which are not assessed here.",
+    "evidence": [
+      "https://www.legislation.wa.gov.au/legislation/statutes.nsf/RedirectURL?OpenAgent&query=mrdoc_49843.docx"
+    ],
+    "framework": "1.0",
+    "assessed_on": "2026-12-04"
+  },
+  "drafted_on": "2026-12-04",
+  "review": {
+    "status": "draft",
+    "by": null,
+    "on": null,
+    "notes": null
+  }
+}

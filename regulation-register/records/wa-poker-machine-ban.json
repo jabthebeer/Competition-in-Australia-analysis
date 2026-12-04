@@ -1,0 +1,101 @@
+{
+  "id": "wa-poker-machine-ban",
+  "kind": "setting",
+  "family": null,
+  "title": "Poker machines banned outside the casino (Western Australia)",
+  "jurisdiction": "WA",
+  "summary": "The Gaming and Wagering Commission Act 1987 (WA) makes gaming on poker machines unlawful except on machines authorised for the licensed casino or under a permit or written law.",
+  "instruments": [
+    {
+      "title": "Gaming and Wagering Commission Act 1987 (WA)",
+      "register_url": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/RedirectURL?OpenAgent&query=mrdoc_48284.docx",
+      "register_id": "law_a311",
+      "role": "principal",
+      "provisions": "s 85"
+    }
+  ],
+  "dates": {
+    "announced": {
+      "date": null,
+      "source": null
+    },
+    "assent_or_made": {
+      "date": null,
+      "source": null
+    },
+    "commenced": []
+  },
+  "direction": "weakening",
+  "direction_rationale": "A ban on poker machines in hotels and clubs, which leaves the casino as the only venue offering them.",
+  "direction_sources": [
+    "https://www.legislation.wa.gov.au/legislation/statutes.nsf/RedirectURL?OpenAgent&query=mrdoc_48284.docx"
+  ],
+  "channels": [
+    "barriers",
+    "number-or-type"
+  ],
+  "industries": [
+    {
+      "anzsic": "4520",
+      "name": "Pubs, Taverns and Bars",
+      "exposure": "direct"
+    },
+    {
+      "anzsic": "4530",
+      "name": "Clubs (Hospitality)",
+      "exposure": "direct"
+    },
+    {
+      "anzsic": "9201",
+      "name": "Casino Operation",
+      "exposure": "direct"
+    }
+  ],
+  "comparison": null,
+  "confounders": [],
+  "price_series": null,
+  "notes": null,
+  "verified": {
+    "dates": false,
+    "notes": "An existing setting: no dates. The provision is read from the current law's text."
+  },
+  "review": {
+    "status": "draft",
+    "by": null,
+    "on": null,
+    "notes": "Drafted by AI-assisted desk research on 4 December 2026 (phase 6 of the levers re-evaluation, batch 3) from the law quoted. Not yet checked: verify the description, industries and assessment before use."
+  },
+  "assessment": {
+    "summary": "Western Australia bans poker machines everywhere but the one licensed casino. A cap of zero for hotels and clubs, set to limit gambling harm, which also leaves the casino as the only venue offering them.",
+    "marks": [
+      {
+        "driver": "entry-exit",
+        "mark": -2,
+        "reason": "Hotels and clubs cannot offer poker machines at all."
+      },
+      {
+        "driver": "competition",
+        "mark": -1,
+        "reason": "The licensed casino is the only venue in the State that may offer them."
+      }
+    ],
+    "main_driver": "entry-exit",
+    "reach": "narrow",
+    "confidence": "high",
+    "confidence_note": "The ban is explicit in the Act. The harm-minimisation benefit is not weighed here.",
+    "evidence": [
+      "https://www.legislation.wa.gov.au/legislation/statutes.nsf/RedirectURL?OpenAgent&query=mrdoc_48284.docx"
+    ],
+    "framework": "1.0",
+    "assessed_on": "2026-12-04"
+  },
+  "responsible": [
+    {
+      "body": "wa-lgirs",
+      "role": "administers",
+      "source": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a696.html",
+      "note": "Racing, gaming and liquor sit in this department."
+    }
+  ],
+  "history": []
+}

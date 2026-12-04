@@ -1,0 +1,143 @@
+{
+  "id": "tas-regulated-retail-electricity-price",
+  "family": "regulated-retail-electricity-price",
+  "jurisdiction": "TAS",
+  "tier": "state",
+  "lga": null,
+  "lga_name": null,
+  "regime": "energy-markets",
+  "title": "Sell to small customers at the regulated standing offer prices",
+  "kind": "other",
+  "what": "The Regulator determines the maximum prices a regulated offer retailer may charge small customers under standard retail contracts. Outside a market retail contract, the retailer must not sell to a small customer, or charge it, except at those standing offer prices.",
+  "laws": [
+    {
+      "title": "Electricity Supply Industry Act 1995 (Tas)",
+      "jurisdiction": "TAS",
+      "kind": "act",
+      "register_id": "act-1995-058",
+      "register_url": "https://www.legislation.tas.gov.au/view/whole/html/inforce/current/act-1995-058",
+      "provisions": "ss 40, 40AA",
+      "applied": false
+    }
+  ],
+  "sources": [
+    {
+      "title": "Electricity Supply Industry Act 1995 (Tas)",
+      "publisher": "Tasmanian Legislation",
+      "url": "https://www.legislation.tas.gov.au/view/whole/html/inforce/current/act-1995-058",
+      "locator": "s 40(2) (current)",
+      "quote": "Except under a market retail contract, a regulated offer retailer must not – (a) sell, or offer to sell, electricity to a small customer at a price; or (b) require payment of a charge – unless the price or charge is a standing offer price fixed under subsection (1) or a standing offer price as amended under subsection (4) .",
+      "accessed": "2026-12-04",
+      "checked": "register-text",
+      "corpus_version_id": null
+    },
+    {
+      "title": "Electricity Supply Industry Act 1995 (Tas)",
+      "publisher": "Tasmanian Legislation",
+      "url": "https://www.legislation.tas.gov.au/view/whole/html/inforce/current/act-1995-058",
+      "locator": "s 40AA(1)(a) (current)",
+      "quote": "The Regulator must determine – (a) the maximum prices that may be charged by a regulated offer retailer under standard retail contracts in respect of small customers;",
+      "accessed": "2026-12-04",
+      "checked": "register-text",
+      "corpus_version_id": null
+    }
+  ],
+  "administered_by": [],
+  "administered_by_councils": false,
+  "administration": [
+    {
+      "function": "sets-rules",
+      "who": "Tasmanian Economic Regulator",
+      "bodies": [],
+      "tier": "state",
+      "jurisdictions": [],
+      "note": null,
+      "sources": [
+        {
+          "title": "Electricity Supply Industry Act 1995 (Tas)",
+          "publisher": "Tasmanian Legislation",
+          "url": "https://www.legislation.tas.gov.au/view/whole/html/inforce/current/act-1995-058",
+          "locator": "s 40AA(1), words naming the body (found 4 Dec 2026) (current)",
+          "quote": "The Regulator must determine – (a) the maximum prices that may be charged by a regulated offer retailer under standard retail contracts in respect of small customers;",
+          "accessed": "2026-12-04",
+          "checked": "register-text",
+          "corpus_version_id": null
+        }
+      ]
+    }
+  ],
+  "triggers": [
+    {
+      "type": "ongoing",
+      "test": null,
+      "value": null,
+      "unit": null,
+      "as_at": null,
+      "note": null,
+      "sources": []
+    }
+  ],
+  "reach": [
+    {
+      "scope": "listed",
+      "classes": [
+        "2640"
+      ],
+      "exclude": [],
+      "activities": [],
+      "condition": "regulated offer retailers selling to small customers",
+      "legal_forms": [],
+      "in_states": [],
+      "note": null,
+      "sources": [
+        {
+          "title": "Electricity Supply Industry Act 1995 (Tas)",
+          "publisher": "Tasmanian Legislation",
+          "url": "https://www.legislation.tas.gov.au/view/whole/html/inforce/current/act-1995-058",
+          "locator": "s 40(2) (current)",
+          "quote": "Except under a market retail contract, a regulated offer retailer must not – (a) sell, or offer to sell, electricity to a small customer at a price; or (b) require payment of a charge – unless the price or charge is a standing offer price fixed under subsection (1) or a standing offer price as amended under subsection (4) .",
+          "accessed": "2026-12-04",
+          "checked": "register-text",
+          "corpus_version_id": null
+        }
+      ]
+    }
+  ],
+  "confidence": "high",
+  "confidence_note": "Quoted from the current law.",
+  "records": [
+    "tas-electricity-standing-offer-prices"
+  ],
+  "ablis": [],
+  "assessment": {
+    "summary": "Tasmania's Regulator sets the maximum prices the regulated offer retailer may charge small customers on standard contracts. Where most small customers are with the State-owned retailer, the regulated price in effect sets the market price.",
+    "marks": [
+      {
+        "driver": "prices-taxes",
+        "mark": -1,
+        "reason": "The Regulator fixes the price small customers pay, in place of prices set by retailers."
+      },
+      {
+        "driver": "entry-exit",
+        "mark": -1,
+        "reason": "A regulated price set below what an entrant could match leaves little room for new retailers to win customers."
+      }
+    ],
+    "main_driver": "prices-taxes",
+    "reach": "sector",
+    "confidence": "medium",
+    "confidence_note": "The price power and the duty to charge the regulated price are quoted from the current law. How far the regulated price sits below cost, and whether retail competition is open, are not shown by the law alone.",
+    "evidence": [
+      "https://www.legislation.tas.gov.au/view/whole/html/inforce/current/act-1995-058"
+    ],
+    "framework": "1.0",
+    "assessed_on": "2026-12-04"
+  },
+  "drafted_on": "2026-12-04",
+  "review": {
+    "status": "draft",
+    "by": null,
+    "on": null,
+    "notes": null
+  }
+}
