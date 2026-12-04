@@ -1,0 +1,85 @@
+{
+  "id": "sa-accident-towing-fee-scale",
+  "kind": "setting",
+  "family": null,
+  "title": "Prescribed scale of accident towing fees (South Australia)",
+  "jurisdiction": "SA",
+  "summary": "The Motor Vehicles (Accident Towing Roster Scheme) Regulations 2015 (SA) prescribe, as the scale of fees for accident towing, the scale in a Prices Order made under the Prices Act 1948.",
+  "instruments": [
+    {
+      "title": "Motor Vehicles (Accident Towing Roster Scheme) Regulations 2015 (SA)",
+      "register_url": "https://www.legislation.sa.gov.au/__legislation/lz/c/r/motor%20vehicles%20(accident%20towing%20roster%20scheme)%20regulations%202015/current/2015.202.un.rtf",
+      "register_id": "2015.202.un",
+      "role": "principal",
+      "provisions": "reg 41"
+    }
+  ],
+  "dates": {
+    "announced": {
+      "date": null,
+      "source": null
+    },
+    "assent_or_made": {
+      "date": null,
+      "source": null
+    },
+    "commenced": []
+  },
+  "direction": "mixed",
+  "direction_rationale": "A cap on towing fees where the vehicle's owner does not choose the operator; it guards against overcharging but fixes prices.",
+  "direction_sources": [
+    "https://www.legislation.sa.gov.au/__legislation/lz/c/r/motor%20vehicles%20(accident%20towing%20roster%20scheme)%20regulations%202015/current/2015.202.un.rtf"
+  ],
+  "channels": [
+    "prices-market-share"
+  ],
+  "industries": [
+    {
+      "anzsic": "4610",
+      "name": "Road Freight Transport",
+      "exposure": "direct"
+    }
+  ],
+  "comparison": null,
+  "confounders": [],
+  "price_series": null,
+  "notes": null,
+  "verified": {
+    "dates": false,
+    "notes": "An existing setting: no dates. The provision is read from the current law's text."
+  },
+  "review": {
+    "status": "draft",
+    "by": null,
+    "on": null,
+    "notes": "Drafted by AI-assisted desk research on 4 December 2026 (phase 6 of the levers re-evaluation, batch 4) from the law quoted. Not yet checked: verify the description, industries and assessment before use."
+  },
+  "assessment": {
+    "summary": "South Australia, through a Prices Order, caps what tow truck operators may charge for recovering, towing and storing a vehicle after an accident. The owner of the vehicle does not choose the operator and cannot compare prices, so a cap guards against overcharging, but it also stops operators setting their own prices.",
+    "marks": [
+      {
+        "driver": "prices-taxes",
+        "mark": -1,
+        "reason": "Caps what towing operators may charge, in place of prices they set."
+      }
+    ],
+    "main_driver": "prices-taxes",
+    "reach": "narrow",
+    "confidence": "high",
+    "confidence_note": "The cap and the duty to keep to it are quoted from the law. Whether the capped fees sit above or below cost is not assessed.",
+    "evidence": [
+      "https://www.legislation.sa.gov.au/__legislation/lz/c/r/motor%20vehicles%20(accident%20towing%20roster%20scheme)%20regulations%202015/current/2015.202.un.rtf"
+    ],
+    "framework": "1.0",
+    "assessed_on": "2026-12-04"
+  },
+  "responsible": [
+    {
+      "body": "sa-dit",
+      "role": "administers",
+      "source": "https://dit.sa.gov.au/point-to-point-transport/passenger-transport-act",
+      "note": "The Department for Infrastructure and Transport administers motor vehicle registration and towing; not re-checked, because SA sites refuse automated requests."
+    }
+  ],
+  "history": []
+}

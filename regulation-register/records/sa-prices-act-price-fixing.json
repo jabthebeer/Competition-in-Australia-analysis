@@ -1,0 +1,92 @@
+{
+  "id": "sa-prices-act-price-fixing",
+  "kind": "setting",
+  "family": null,
+  "title": "General power to fix maximum prices (South Australia)",
+  "jurisdiction": "SA",
+  "summary": "The Prices Act 1948 (SA) lets the Governor declare goods and services (s 19) and the Minister fix their maximum prices (s 21), and bars selling above a fixed maximum (s 25). Accident towing fees are set by a Prices Order under it.",
+  "instruments": [
+    {
+      "title": "Prices Act 1948 (SA)",
+      "register_url": "https://www.legislation.sa.gov.au/__legislation/lz/c/a/prices%20act%201948/current/1948.2.un.rtf",
+      "register_id": "1948.2.un",
+      "role": "principal",
+      "provisions": "ss 19, 21, 25"
+    },
+    {
+      "title": "Motor Vehicles (Accident Towing Roster Scheme) Regulations 2015 (SA)",
+      "register_url": "https://www.legislation.sa.gov.au/__legislation/lz/c/r/motor%20vehicles%20(accident%20towing%20roster%20scheme)%20regulations%202015/current/2015.202.un.rtf",
+      "register_id": "2015.202.un",
+      "role": "regulation",
+      "provisions": "reg 41"
+    }
+  ],
+  "dates": {
+    "announced": {
+      "date": null,
+      "source": null
+    },
+    "assent_or_made": {
+      "date": null,
+      "source": null
+    },
+    "commenced": []
+  },
+  "direction": "weakening",
+  "direction_rationale": "A general power to fix maximum prices, in use for accident towing fees.",
+  "direction_sources": [
+    "https://www.legislation.sa.gov.au/__legislation/lz/c/a/prices%20act%201948/current/1948.2.un.rtf"
+  ],
+  "channels": [
+    "prices-market-share"
+  ],
+  "industries": [
+    {
+      "anzsic": "4610",
+      "name": "Road Freight Transport",
+      "exposure": "direct"
+    }
+  ],
+  "comparison": null,
+  "confounders": [],
+  "price_series": null,
+  "notes": null,
+  "verified": {
+    "dates": false,
+    "notes": "An existing setting: no dates. The provisions are read from the corpus copy of July 2020 and the SA register's current towing regulations."
+  },
+  "review": {
+    "status": "draft",
+    "by": null,
+    "on": null,
+    "notes": "Drafted by AI-assisted desk research on 4 December 2026 (phase 6 of the levers re-evaluation, batch 4) from the law quoted. Not yet checked: verify the description, industries and assessment before use."
+  },
+  "assessment": {
+    "summary": "South Australia's Prices Act lets the Governor declare goods and services and the Minister fix their maximum prices, and makes charging more an offence. A general price-fixing power; it is used for accident towing fees, which the towing regulations take from a Prices Order.",
+    "marks": [
+      {
+        "driver": "prices-taxes",
+        "mark": -1,
+        "reason": "A standing power to fix maximum prices, with an offence for charging more once it is used."
+      }
+    ],
+    "main_driver": "prices-taxes",
+    "reach": "narrow",
+    "confidence": "low",
+    "confidence_note": "The power and the offence are read from the law. The towing regulations show one Prices Order in use; whether other goods or services are declared today was not checked.",
+    "evidence": [
+      "https://www.legislation.sa.gov.au/__legislation/lz/c/a/prices%20act%201948/current/1948.2.un.rtf"
+    ],
+    "framework": "1.0",
+    "assessed_on": "2026-12-04"
+  },
+  "responsible": [
+    {
+      "body": "sa-cbs",
+      "role": "administers",
+      "source": "https://www.cbs.sa.gov.au/about-us",
+      "note": "Assumed from its consumer affairs role; not re-checked, because SA sites refuse automated requests."
+    }
+  ],
+  "history": []
+}
