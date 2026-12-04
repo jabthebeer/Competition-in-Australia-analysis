@@ -4,6 +4,7 @@ Usage (in alicia/):
   uv run python scripts/qld_local_laws.py crawl [council ...]  # find local-laws pages and their documents
   uv run python scripts/qld_local_laws.py fetch     # cache each local law's text (law_text.fetch_doc)
   uv run python scripts/qld_local_laws.py build     # write data/processed/legislation/qld_local_laws.csv
+  uv run python scripts/qld_local_laws.py activities  # business activities each council prescribes (step Q-2)
 
 Each council's own website is read, starting from its home page and following links whose address or words name
 local laws, up to 30 pages for each council. Sites that refuse automated requests are recorded as blocked and are
@@ -322,9 +323,128 @@ def build() -> None:
         print(" ", st, len({x["council"] for x in rows if x["site_status"].startswith(st)}))
 
 
+# ---------------------------------------------------------------- step Q-2: prescribed activities
+
+ACTIVITIES = OUT.parent / "qld_prescribed_activities.csv"
+# Model activity names (Local Law No. 1 (Administration), sch 2 pt 1) that bind businesses, with the register family.
+# Residents' activities (temporary homes, alterations to council land, keeping animals, cemeteries, parking) are left
+# out; works on roads is a state approval (Local Government Act 2009 s 75), so it is not filed per council.
+BUSINESS = [
+    ("council-street-trading-permit", r"commercial use of local government controlled areas(?: and roads)?"),
+    ("council-advertising-sign-approval", r"installation of (?:temporary |moveable )?advertising devices"),
+    ("council-temporary-event-approval", r"operation of temporary entertainment events"),
+    ("council-caravan-park-approval", r"operation of (?:caravan|tourist) parks"),
+    ("council-camping-ground-approval", r"operation of camping grounds"),
+    ("council-public-pool-approval", r"operation of public swimming pools"),
+    ("council-shared-accommodation-approval", r"operation of (?:shared facility|budget|short stay) accommodation"),
+    ("council-cane-railway-approval", r"operation of cane railways"),
+    (
+        "council-loading-zone-permit",
+        r"parking in a loading zone by displaying a commercial vehicle identification label",
+    ),
+    ("council-animal-business-approval", r"operation of a pet shop, cattery or kennel"),
+    ("council-nature-tourism-approval", r"operation of nature[- ]based tourism facilities"),
+    ("council-saleyard-approval", r"operation of (?:a )?saleyards?|sale or consignment of stock at a saleyard"),
+]
+OFFENCE = re.compile(  # capital "A": the clause itself, not a note that paraphrases it
+    r"(?-i:A) person must not undertake (?:a|the) prescribed activity without (?:a current|an) approval granted by the"
+    r" local government",
+    re.I,
+)
+SECTION = re.compile(r"(\d+)\.?\s+Offence to undertake (?:a )?(?:local law )?prescribed activity", re.I)
+LISTS = [
+    (
+        "sch, pt 1 (prescribed activities)",
+        re.compile(r"Part 1\s*[—–-]?\s*Prescribed activities\s+(.{20,2500}?)Part 2", re.I),
+    ),
+    (
+        "sch, item 1 (prescribed activity)",
+        re.compile(r"\b1\s+Prescribed activity\s+(.{5,240}?)\s+2\s+Activities", re.I),
+    ),
+]
+
+
+def flat(url: str) -> str:
+    p = law_text.CACHE / f"{key(url)}.txt"
+    return " ".join(p.read_text("utf-8").split()) if p.exists() else ""
+
+
+def repealed(law: dict, mine: list[dict]) -> bool:
+    """Whether a later local law of the council says this Local Law No. 1 is repealed (Moreton Bay's 2023 laws do)."""
+    n = re.escape(law["year"])
+    rx = re.compile(
+        rf"(?<!Subordinate )(?<!Subordinate Local Law and )(?:Council )?Local Law No\.? ?1 \(Administration\) {n}"
+        rf"(?:,[^.]{{0,40}})? (?:is|are) repealed|repealed (?:\w+ ){{0,4}}Local Law No\.? ?1 \(Administration\) {n}"
+    )
+    return any(r["year"] > law["year"] and rx.search(flat(r["url"])) for r in mine)
+
+
+def activities() -> None:
+    """For each council, the business activities its local laws prescribe, with the offence clause and the list."""
+    rows = [r for r in csv.DictReader(OUT.open(encoding="utf-8")) if r["role"] == "law" and r["fetched"] == "yes"]
+    rows.sort(key=lambda r: (r["consolidated"] == "yes", r["year"]), reverse=True)  # consolidated and newest first
+    out = []
+    for council in sorted({r["council"] for r in rows}):
+        mine = [r for r in rows if r["council"] == council]
+        offence = None
+        for r in mine:
+            t = flat(r["url"])
+            m = OFFENCE.search(t)
+            if m and r["kind"] == "local law":
+                secs = SECTION.findall(t[: m.start()])
+                where = f"s {secs[-1]}(2)" if secs else "offence for undertaking a prescribed activity without approval"
+                offence = (r, m.group(0), where)
+                break
+        if offence and repealed(offence[0], mine):
+            print(f"{council}: {offence[0]['title']} is repealed by a later local law; read the new laws instead")
+            continue
+        for fam, rx in BUSINESS:
+            hit = None
+            for r in mine:
+                t = flat(r["url"])
+                for where, lst in LISTS:
+                    for m in lst.finditer(t):
+                        a = re.search(rx, m.group(1), re.I)
+                        if a:
+                            sch = re.findall(r"\bSchedule (\d+)\b", t[: m.start()])
+                            hit = (r, where.replace("sch,", f"sch {sch[-1]}," if sch else "sch,"), a.group(0))
+                            break
+                    if hit:
+                        break
+                if hit:
+                    break
+            if not hit:
+                continue
+            r, where, phrase = hit
+            out.append(
+                dict(
+                    council=council,
+                    lga=r["lga"],
+                    family=fam,
+                    activity=phrase,
+                    listed_in=r["title"],
+                    listed_url=r["url"],
+                    listed_where=where,
+                    offence_in=offence[0]["title"] if offence else "",
+                    offence_url=offence[0]["url"] if offence else "",
+                    offence_text=offence[1] if offence else "",
+                    offence_locator=offence[2] if offence else "",
+                )
+            )
+    with ACTIVITIES.open("w", newline="", encoding="utf-8") as f:
+        w = csv.DictWriter(f, fieldnames=list(out[0]))
+        w.writeheader()
+        w.writerows(out)
+    print(
+        f"{len(out)} business activities in {len({x['council'] for x in out})} councils;",
+        sum(1 for x in out if x["offence_text"]),
+        "with the offence clause read",
+    )
+
+
 if __name__ == "__main__":
     cmd = sys.argv[1] if len(sys.argv) > 1 else "build"
     if cmd == "crawl":
         crawl(sys.argv[2:] or None)
     else:
-        {"fetch": fetch, "build": build}[cmd]()
+        {"fetch": fetch, "build": build, "activities": activities}[cmd]()
