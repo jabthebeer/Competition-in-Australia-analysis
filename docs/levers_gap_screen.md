@@ -187,3 +187,64 @@ Batch 3 covers price controls (regulated retail electricity prices and maximum t
 - **Monopolies.** The three items have no requirement, because the law binds a State body rather than a business. The SA item does not cover any agreement under which a private operator runs the Commission's lotteries.
 - **Responsible bodies** come from the register's existing entries for each state; the NT electricity body comes from the NT register's page for the Act.
 - **Victoria** waits on the owner's uploads.
+
+## Batch 4
+
+*4 December 2026. Draft by Claude Code, for the owner to check (DECISIONS E-402). Drafted by AI-assisted desk research; not yet checked by a person.*
+
+Batch 4 takes up the price controls that batch 3's screen found but could not yet log, because each needed a new family. Laws were read in their current text on the state's register. NSW laws come from the corpus copy (August 2024), and so do the SA Prices Act (July 2020) and the SA Gas Act (March 2024), because their register copies carry link codes that break quotes. The SA towing regulations were read on the SA register.
+
+| Item | Law | What it does | Requirement inside |
+|---|---|---|---|
+| `wa-synergy-small-customer-franchise` | Electricity Corporations Act 2005 (WA) s 54; SWIS Prescribed Customers Order 2023 cl 3 | Western Power may not carry electricity to households or customers using under 50 MWh a year for any retailer but Synergy | `wa-electricity-retail-franchise` (new) |
+| `nsw-accident-towing-fee-caps` | Tow Truck Industry Regulation 2020 (NSW) cll 44–47; Tow Truck Industry Act 1998 (NSW) s 20(2)(h) | Maximum fees for accident towing | `nsw-towing-fee-cap` (new) |
+| `qld-towing-fee-caps` | Tow Truck Regulation 2024 (Qld) ss 69–75, sch 2 | Capped charges for incident, seizure and private property towing | `qld-towing-fee-cap` (new) |
+| `wa-private-property-towing-fee-caps` | Road Traffic (Towing of Vehicles) Regulations 2020 (WA) regs 17, 19, 20 | $150 towing cap and daily storage caps for towing from private premises | `wa-towing-fee-cap` (new) |
+| `sa-accident-towing-fee-scale` | Motor Vehicles (Accident Towing Roster Scheme) Regulations 2015 (SA) reg 41 | Accident towing fees set by a Prices Order | `sa-towing-fee-cap` (new) |
+| `sa-prices-act-price-fixing` | Prices Act 1948 (SA) ss 19, 21, 25 | General power to fix maximum prices; used for accident towing | none (a power, not a duty) |
+| `qld-gas-notified-prices-power` | Gas Supply Act 2003 (Qld) ss 228, 228A, 231 | Reserve power to fix retail gas prices | none |
+| `sa-gas-price-determination-power` | Gas Act 1997 (SA) s 33 | Reserve power to regulate retail gas prices | none |
+| `wa-petroleum-maximum-price-power` | Petroleum Products Pricing Act 1983 (WA) ss 12, 14 | Reserve power to fix maximum fuel prices | none |
+| `act-fuel-price-determination-power` | Fair Trading (Fuel Prices) Act 1993 (ACT) ss 4, 5 | Reserve power to fix maximum wholesale and retail fuel prices and margins | none |
+| `nsw-rice-vesting` | Rice Marketing Act 1983 (NSW) ss 51, 51A, 56 | Vesting of NSW rice; exports only by an approved buyer, which may be promised exclusivity | none |
+
+**Marks.**
+
+- The WA franchise marks −2 on entry and exit, −2 on competition and −1 on prices.
+- Towing caps mark −1 on prices, with direction mixed, as the taxi fare caps do: the vehicle's owner does not choose the operator.
+- The reserve powers mark −1 on prices, with low confidence, because whether any price is fixed under them today was not checked.
+- Rice vesting marks −2 on entry and exit and −1 on competition, as the exclusive licences do.
+
+**Coverage gaps logged** in `requirement-gaps.json`:
+
+- **Electricity retail franchise:**
+  - Not found in NSW, SA, the ACT, Tasmania and Queensland: these have full retail contestability, which the register already records. For Queensland, the note says why regional customers stay with Ergon Energy.
+  - Victoria blocked.
+  - NT not searched.
+- **Towing fee caps:**
+  - Victoria blocked (Accident Towing Services Act 2007).
+  - Tasmania not found, from a search of corpus titles only.
+  - The ACT and the NT not searched.
+
+**Still to draft (a later batch):**
+
+- Water price determinations, for Tasmania, Queensland and the other states' regulators.
+- Medical and other provider fee caps in workers' compensation schemes.
+- Emergency fuel powers in Queensland (Liquid Fuel Supply Act 1984) and Tasmania. They ration supply rather than fix prices, so they may not belong with price controls.
+
+**Proposed coding for the website session** (for `rule-coding.json`):
+
+| Item | Kind | When | Bound | Note |
+|---|---|---|---|---|
+| `wa-synergy-small-customer-franchise` | ban | entry | some | Only Synergy may supply small customers on the main grid (s 54(2)) |
+| towing items (4) | price-control | operating | some | Capped towing fees where the owner does not choose the operator |
+| `sa-prices-act-price-fixing` | price-control | operating | some | General maximum price power, used for towing |
+| reserve price powers (4) | price-control | operating | some | Unused or occasionally used powers to fix prices |
+| `nsw-rice-vesting` | cap | entry | some | Exports only by an approved buyer, which may be exclusive (s 51A) |
+
+**Limits.**
+
+- **Reserve powers.** Whether any price is fixed under the Queensland and SA gas powers, the WA and ACT fuel powers, or the SA Prices Act (apart from towing) today was not checked.
+- **Rice.** Whether a vesting proclamation is in force now, and to when, was not checked.
+- **Responsible bodies.** The SA and ACT bodies come from the register's existing entries and were not re-checked. NSW's Department of Primary Industries and Regional Development is a new entry in `bodies.json`.
+- **Victoria** waits on the owner's uploads.

@@ -1,0 +1,90 @@
+{
+  "id": "wa-petroleum-maximum-price-power",
+  "kind": "setting",
+  "family": null,
+  "title": "Power to fix maximum fuel prices (Western Australia)",
+  "jurisdiction": "WA",
+  "summary": "The Petroleum Products Pricing Act 1983 (WA) lets the Commissioner fix maximum prices for declared petroleum products by order (s 12) and makes selling above them an offence (s 14).",
+  "instruments": [
+    {
+      "title": "Petroleum Products Pricing Act 1983 (WA)",
+      "register_url": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/RedirectURL?OpenAgent&query=mrdoc_50025.docx",
+      "register_id": "law_a598",
+      "role": "principal",
+      "provisions": "ss 10, 12, 14"
+    }
+  ],
+  "dates": {
+    "announced": {
+      "date": null,
+      "source": null
+    },
+    "assent_or_made": {
+      "date": null,
+      "source": null
+    },
+    "commenced": []
+  },
+  "direction": "weakening",
+  "direction_rationale": "A reserve power to fix maximum fuel prices.",
+  "direction_sources": [
+    "https://www.legislation.wa.gov.au/legislation/statutes.nsf/RedirectURL?OpenAgent&query=mrdoc_50025.docx"
+  ],
+  "channels": [
+    "prices-market-share"
+  ],
+  "industries": [
+    {
+      "anzsic": "4000",
+      "name": "Fuel Retailing",
+      "exposure": "direct"
+    },
+    {
+      "anzsic": "3321",
+      "name": "Petroleum Product Wholesaling",
+      "exposure": "direct"
+    }
+  ],
+  "comparison": null,
+  "confounders": [],
+  "price_series": null,
+  "notes": null,
+  "verified": {
+    "dates": false,
+    "notes": "An existing setting: no dates. The provisions are read from the current Act (ss 12, 14)."
+  },
+  "review": {
+    "status": "draft",
+    "by": null,
+    "on": null,
+    "notes": "Drafted by AI-assisted desk research on 4 December 2026 (phase 6 of the levers re-evaluation, batch 4) from the law quoted. Not yet checked: verify the description, industries and assessment before use."
+  },
+  "assessment": {
+    "summary": "Western Australia's Prices Commissioner may fix maximum prices for declared petroleum products and services, and selling above a fixed maximum is an offence. A reserve power over fuel prices, alongside the FuelWatch rules made under the same Act.",
+    "marks": [
+      {
+        "driver": "prices-taxes",
+        "mark": -1,
+        "reason": "A standing power to fix maximum prices, with an offence for charging more once it is used."
+      }
+    ],
+    "main_driver": "prices-taxes",
+    "reach": "narrow",
+    "confidence": "low",
+    "confidence_note": "The power and the offence are read from the law. Whether any price is fixed under it today was not checked; if none is, its effect is only the possibility of use.",
+    "evidence": [
+      "https://www.legislation.wa.gov.au/legislation/statutes.nsf/RedirectURL?OpenAgent&query=mrdoc_50025.docx"
+    ],
+    "framework": "1.0",
+    "assessed_on": "2026-12-04"
+  },
+  "responsible": [
+    {
+      "body": "wa-lgirs",
+      "role": "administers",
+      "source": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a696.html",
+      "note": "Consumer Protection, which runs FuelWatch, sits in this department."
+    }
+  ],
+  "history": []
+}

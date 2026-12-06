@@ -1,0 +1,91 @@
+{
+  "id": "nsw-rice-vesting",
+  "kind": "setting",
+  "family": null,
+  "title": "Rice vesting and the single export licence (New South Wales)",
+  "jurisdiction": "NSW",
+  "summary": "The Rice Marketing Act 1983 (NSW) lets the Governor vest NSW rice in the Rice Marketing Board (s 56), and limits exports by authorised buyers to those the Board approves, with power to promise one buyer exclusivity for a period (s 51A).",
+  "instruments": [
+    {
+      "title": "Rice Marketing Act 1983 (NSW)",
+      "register_url": "https://legislation.nsw.gov.au/view/whole/html/inforce/2024-08-15/act-1983-176",
+      "register_id": "act-1983-176",
+      "role": "principal",
+      "provisions": "ss 51, 51A, 56"
+    }
+  ],
+  "dates": {
+    "announced": {
+      "date": null,
+      "source": null
+    },
+    "assent_or_made": {
+      "date": null,
+      "source": null
+    },
+    "commenced": []
+  },
+  "direction": "weakening",
+  "direction_rationale": "A single-desk export arrangement for NSW rice.",
+  "direction_sources": [
+    "https://legislation.nsw.gov.au/view/whole/html/inforce/2024-08-15/act-1983-176"
+  ],
+  "channels": [
+    "barriers",
+    "number-or-type"
+  ],
+  "industries": [
+    {
+      "anzsic": "0146",
+      "name": "Rice Growing",
+      "exposure": "direct"
+    }
+  ],
+  "comparison": null,
+  "confounders": [],
+  "price_series": null,
+  "notes": null,
+  "verified": {
+    "dates": false,
+    "notes": "An existing setting: no dates. The provisions are read from the corpus copy of August 2024."
+  },
+  "review": {
+    "status": "draft",
+    "by": null,
+    "on": null,
+    "notes": "Drafted by AI-assisted desk research on 4 December 2026 (phase 6 of the levers re-evaluation, batch 4) from the law quoted. Not yet checked: verify the description, industries and assessment before use."
+  },
+  "assessment": {
+    "summary": "NSW rice can be vested in the Rice Marketing Board, which appoints authorised buyers; an authorised buyer may export only with the Board's approval, and the Board may undertake not to approve any other exporter for a period. A single-desk export arrangement for NSW rice.",
+    "marks": [
+      {
+        "driver": "entry-exit",
+        "mark": -2,
+        "reason": "Only a buyer the Board approves may export NSW rice, and the Board may promise one buyer that no other will be approved."
+      },
+      {
+        "driver": "competition",
+        "mark": -1,
+        "reason": "Growers face one exporter rather than rival buyers for export."
+      }
+    ],
+    "main_driver": "entry-exit",
+    "reach": "narrow",
+    "confidence": "medium",
+    "confidence_note": "The vesting power, the export approval and the exclusive undertaking are read from the Act (corpus copy of August 2024). Whether a vesting proclamation is in force now, and to when, was not checked.",
+    "evidence": [
+      "https://legislation.nsw.gov.au/view/whole/html/inforce/2024-08-15/act-1983-176"
+    ],
+    "framework": "1.0",
+    "assessed_on": "2026-12-04"
+  },
+  "responsible": [
+    {
+      "body": "nsw-dpird",
+      "role": "administers",
+      "source": "https://www.nsw.gov.au/departments-and-agencies",
+      "note": "Agriculture sits in this department."
+    }
+  ],
+  "history": []
+}
