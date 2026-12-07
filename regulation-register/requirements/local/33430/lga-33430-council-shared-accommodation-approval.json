@@ -1,0 +1,145 @@
+{
+  "id": "lga-33430-council-shared-accommodation-approval",
+  "family": "council-shared-accommodation-approval",
+  "jurisdiction": "QLD",
+  "tier": "local",
+  "lga": "33430",
+  "lga_name": "Gold Coast",
+  "regime": null,
+  "title": "Get a licence to provide rental accommodation",
+  "kind": "licence",
+  "what": "Get the council's licence before providing accommodation for payment, such as a motel, hostel or bed and breakfast, unless the subordinate local law exempts it.",
+  "laws": [
+    {
+      "title": "Local Law No. 16 (Licensing) 2008",
+      "jurisdiction": "QLD",
+      "kind": "local-law",
+      "register_id": null,
+      "register_url": "https://www.goldcoast.qld.gov.au/files/sharedassets/public/v/7/pdfs/local-laws/ll-16-lic-2008.pdf",
+      "provisions": "s 5(1)(a), sch 1",
+      "applied": false
+    }
+  ],
+  "sources": [
+    {
+      "title": "Local Law No. 16 (Licensing) 2008",
+      "publisher": "City of Gold Coast",
+      "url": "https://www.goldcoast.qld.gov.au/files/sharedassets/public/v/7/pdfs/local-laws/ll-16-lic-2008.pdf",
+      "locator": "s 5(1)(a)",
+      "quote": "A person must not— (a) operate a regulated activity on premises within the local government area unless authorised by a licence granted under section 7(2) of this local law;",
+      "accessed": "2026-12-02",
+      "checked": "document",
+      "corpus_version_id": null
+    },
+    {
+      "title": "Local Law No. 16 (Licensing) 2008",
+      "publisher": "City of Gold Coast",
+      "url": "https://www.goldcoast.qld.gov.au/files/sharedassets/public/v/7/pdfs/local-laws/ll-16-lic-2008.pdf",
+      "locator": "sch 1 s 1, table 1",
+      "quote": "Table 1 - Regulated activities advertising device aircraft operations amplified music venue camping area entertainment venue film production licensable swimming pool rental accommodation saleyard",
+      "accessed": "2026-12-02",
+      "checked": "document",
+      "corpus_version_id": null
+    },
+    {
+      "title": "Local Law No. 16 (Licensing) 2008",
+      "publisher": "City of Gold Coast",
+      "url": "https://www.goldcoast.qld.gov.au/files/sharedassets/public/v/7/pdfs/local-laws/ll-16-lic-2008.pdf",
+      "locator": "sch 1 s 2",
+      "quote": "rental accommodation means accommodation on premises provided for payment but does not include— (a) a residential service; or (b) employer provided accommodation; or (c) accommodation specified in a subordinate local law.",
+      "accessed": "2026-12-02",
+      "checked": "document",
+      "corpus_version_id": null
+    }
+  ],
+  "administered_by": [],
+  "administered_by_councils": false,
+  "administration": [
+    {
+      "function": "licenses",
+      "who": "Gold Coast",
+      "bodies": [],
+      "tier": "local",
+      "jurisdictions": [],
+      "note": null,
+      "sources": [
+        {
+          "title": "Local Law No. 16 (Licensing) 2008",
+          "publisher": "City of Gold Coast",
+          "url": "https://www.goldcoast.qld.gov.au/files/sharedassets/public/v/7/pdfs/local-laws/ll-16-lic-2008.pdf",
+          "locator": "s 5(1)(a)",
+          "quote": "A person must not— (a) operate a regulated activity on premises within the local government area unless authorised by a licence granted under section 7(2) of this local law;",
+          "accessed": "2026-12-02",
+          "checked": "document",
+          "corpus_version_id": null
+        }
+      ]
+    }
+  ],
+  "triggers": [
+    {
+      "type": "activity",
+      "test": null,
+      "value": null,
+      "unit": null,
+      "as_at": null,
+      "note": "provides accommodation for payment",
+      "sources": []
+    }
+  ],
+  "reach": [
+    {
+      "scope": "listed",
+      "classes": [
+        "4400"
+      ],
+      "exclude": [],
+      "activities": [],
+      "condition": "if it provides accommodation for payment",
+      "legal_forms": [],
+      "in_states": [],
+      "note": null,
+      "sources": [
+        {
+          "title": "Local Law No. 16 (Licensing) 2008",
+          "publisher": "City of Gold Coast",
+          "url": "https://www.goldcoast.qld.gov.au/files/sharedassets/public/v/7/pdfs/local-laws/ll-16-lic-2008.pdf",
+          "locator": "sch 1 s 2",
+          "quote": "rental accommodation means accommodation on premises provided for payment but does not include— (a) a residential service; or (b) employer provided accommodation; or (c) accommodation specified in a subordinate local law.",
+          "accessed": "2026-12-02",
+          "checked": "document",
+          "corpus_version_id": null
+        }
+      ]
+    }
+  ],
+  "confidence": "high",
+  "confidence_note": "Quotes the council's consolidated copy of the local law. The council's subordinate local law may exempt some activities or set conditions; those were not read. Found by reading each council's local laws (E-375, part 2).",
+  "records": [],
+  "ablis": [],
+  "assessment": {
+    "summary": "Rental accommodation needs the council's licence unless exempt.",
+    "marks": [
+      {
+        "driver": "burden",
+        "mark": -1,
+        "reason": "A licence, fees and conditions.",
+        "positions": []
+      }
+    ],
+    "main_driver": "burden",
+    "reach": "narrow",
+    "confidence": "low",
+    "confidence_note": "Economic reasoning and desk research only; no evaluation of this requirement found. Drafted 7 Dec 2026, not yet checked.",
+    "evidence": [],
+    "framework": "1.0",
+    "assessed_on": "2026-12-07"
+  },
+  "drafted_on": "2026-12-07",
+  "review": {
+    "status": "draft",
+    "by": null,
+    "on": null,
+    "notes": null
+  }
+}

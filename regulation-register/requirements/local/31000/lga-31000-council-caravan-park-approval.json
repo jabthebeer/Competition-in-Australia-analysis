@@ -1,0 +1,135 @@
+{
+  "id": "lga-31000-council-caravan-park-approval",
+  "family": "council-caravan-park-approval",
+  "jurisdiction": "QLD",
+  "tier": "local",
+  "lga": "31000",
+  "lga_name": "Brisbane",
+  "regime": null,
+  "title": "Get a permit to run a caravan park or relocatable home park",
+  "kind": "approval",
+  "what": "Get the council's permit before operating a caravan park or relocatable home park.",
+  "laws": [
+    {
+      "title": "Local Law (Caravan Parks and Relocatable Home Parks) 2000",
+      "jurisdiction": "QLD",
+      "kind": "local-law",
+      "register_id": null,
+      "register_url": "https://www.brisbane.qld.gov.au/content/dam/brisbanecitycouncil/corpwebsite/laws-and-permits-/documents/local-law-caravan-park-and-relocatable-home-parks-2000.pdf",
+      "provisions": "s 5",
+      "applied": false
+    }
+  ],
+  "sources": [
+    {
+      "title": "Local Law (Caravan Parks and Relocatable Home Parks) 2000",
+      "publisher": "Brisbane City Council",
+      "url": "https://www.brisbane.qld.gov.au/content/dam/brisbanecitycouncil/corpwebsite/laws-and-permits-/documents/local-law-caravan-park-and-relocatable-home-parks-2000.pdf",
+      "locator": "s 5",
+      "quote": "A person shall not operate or cause or permit a Residential Park to be operated unless the person is the holder of a permit issued by Council under this Part.",
+      "accessed": "2026-12-02",
+      "checked": "document",
+      "corpus_version_id": null
+    },
+    {
+      "title": "Local Law (Caravan Parks and Relocatable Home Parks) 2000",
+      "publisher": "Brisbane City Council",
+      "url": "https://www.brisbane.qld.gov.au/content/dam/brisbanecitycouncil/corpwebsite/laws-and-permits-/documents/local-law-caravan-park-and-relocatable-home-parks-2000.pdf",
+      "locator": "s 3, definition of Residential Park",
+      "quote": "\"Residential Park\" means a caravan Park or a relocatable home Park or a Residential Park that partly meets both definitions,",
+      "accessed": "2026-12-02",
+      "checked": "document",
+      "corpus_version_id": null
+    }
+  ],
+  "administered_by": [],
+  "administered_by_councils": false,
+  "administration": [
+    {
+      "function": "approves",
+      "who": "Brisbane",
+      "bodies": [],
+      "tier": "local",
+      "jurisdictions": [],
+      "note": null,
+      "sources": [
+        {
+          "title": "Local Law (Caravan Parks and Relocatable Home Parks) 2000",
+          "publisher": "Brisbane City Council",
+          "url": "https://www.brisbane.qld.gov.au/content/dam/brisbanecitycouncil/corpwebsite/laws-and-permits-/documents/local-law-caravan-park-and-relocatable-home-parks-2000.pdf",
+          "locator": "s 5",
+          "quote": "A person shall not operate or cause or permit a Residential Park to be operated unless the person is the holder of a permit issued by Council under this Part.",
+          "accessed": "2026-12-02",
+          "checked": "document",
+          "corpus_version_id": null
+        }
+      ]
+    }
+  ],
+  "triggers": [
+    {
+      "type": "activity",
+      "test": null,
+      "value": null,
+      "unit": null,
+      "as_at": null,
+      "note": "operates a caravan park or relocatable home park",
+      "sources": []
+    }
+  ],
+  "reach": [
+    {
+      "scope": "listed",
+      "classes": [
+        "4400"
+      ],
+      "exclude": [],
+      "activities": [],
+      "condition": "if it operates a caravan park or relocatable home park",
+      "legal_forms": [],
+      "in_states": [],
+      "note": null,
+      "sources": [
+        {
+          "title": "Local Law (Caravan Parks and Relocatable Home Parks) 2000",
+          "publisher": "Brisbane City Council",
+          "url": "https://www.brisbane.qld.gov.au/content/dam/brisbanecitycouncil/corpwebsite/laws-and-permits-/documents/local-law-caravan-park-and-relocatable-home-parks-2000.pdf",
+          "locator": "s 3, definition of Residential Park",
+          "quote": "\"Residential Park\" means a caravan Park or a relocatable home Park or a Residential Park that partly meets both definitions,",
+          "accessed": "2026-12-02",
+          "checked": "document",
+          "corpus_version_id": null
+        }
+      ]
+    }
+  ],
+  "confidence": "medium",
+  "confidence_note": "Quotes the council's own copy of the local law; the council does not mark it as a consolidated version, so later amendments may not be shown. The council's subordinate local law may exempt some activities or set conditions; those were not read. Found by reading each council's local laws (E-375, part 2).",
+  "records": [],
+  "ablis": [],
+  "assessment": {
+    "summary": "Residential parks need the council's permit, on top of any planning approval.",
+    "marks": [
+      {
+        "driver": "burden",
+        "mark": -1,
+        "reason": "A permit, conditions and facility standards.",
+        "positions": []
+      }
+    ],
+    "main_driver": "burden",
+    "reach": "narrow",
+    "confidence": "low",
+    "confidence_note": "Economic reasoning and desk research only; no evaluation of this requirement found. Drafted 7 Dec 2026, not yet checked.",
+    "evidence": [],
+    "framework": "1.0",
+    "assessed_on": "2026-12-07"
+  },
+  "drafted_on": "2026-12-07",
+  "review": {
+    "status": "draft",
+    "by": null,
+    "on": null,
+    "notes": null
+  }
+}

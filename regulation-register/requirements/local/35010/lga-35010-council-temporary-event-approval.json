@@ -1,0 +1,137 @@
+{
+  "id": "lga-35010-council-temporary-event-approval",
+  "family": "council-temporary-event-approval",
+  "jurisdiction": "QLD",
+  "tier": "local",
+  "lga": "35010",
+  "lga_name": "Moreton Bay",
+  "regime": null,
+  "title": "Get approval to run an event",
+  "kind": "approval",
+  "what": "Get the council's approval before running a temporary event on public land or a road, or on private land open to the public, other than a small gathering.",
+  "laws": [
+    {
+      "title": "Events Local Law 2023",
+      "jurisdiction": "QLD",
+      "kind": "local-law",
+      "register_id": null,
+      "register_url": "https://www.moretonbay.qld.gov.au/files/assets/public/v/3/services/local-laws/events-local-law-2023.pdf",
+      "provisions": "ss 5, 28",
+      "applied": false
+    }
+  ],
+  "sources": [
+    {
+      "title": "Events Local Law 2023",
+      "publisher": "City of Moreton Bay",
+      "url": "https://www.moretonbay.qld.gov.au/files/assets/public/v/3/services/local-laws/events-local-law-2023.pdf",
+      "locator": "s 28(1)",
+      "quote": "A person must not operate an event without an approval.",
+      "accessed": "2026-12-02",
+      "checked": "document",
+      "corpus_version_id": null
+    },
+    {
+      "title": "Events Local Law 2023",
+      "publisher": "City of Moreton Bay",
+      "url": "https://www.moretonbay.qld.gov.au/files/assets/public/v/3/services/local-laws/events-local-law-2023.pdf",
+      "locator": "s 5",
+      "quote": "An event means a temporary event, other than a small gathering, that is—",
+      "accessed": "2026-12-02",
+      "checked": "document",
+      "corpus_version_id": null
+    }
+  ],
+  "administered_by": [],
+  "administered_by_councils": false,
+  "administration": [
+    {
+      "function": "approves",
+      "who": "Moreton Bay",
+      "bodies": [],
+      "tier": "local",
+      "jurisdictions": [],
+      "note": null,
+      "sources": [
+        {
+          "title": "Events Local Law 2023",
+          "publisher": "City of Moreton Bay",
+          "url": "https://www.moretonbay.qld.gov.au/files/assets/public/v/3/services/local-laws/events-local-law-2023.pdf",
+          "locator": "s 28(1)",
+          "quote": "A person must not operate an event without an approval.",
+          "accessed": "2026-12-02",
+          "checked": "document",
+          "corpus_version_id": null
+        }
+      ]
+    }
+  ],
+  "triggers": [
+    {
+      "type": "activity",
+      "test": null,
+      "value": null,
+      "unit": null,
+      "as_at": null,
+      "note": "runs a temporary event",
+      "sources": []
+    }
+  ],
+  "reach": [
+    {
+      "scope": "listed",
+      "classes": [
+        "7299",
+        "9003",
+        "9139"
+      ],
+      "exclude": [],
+      "activities": [],
+      "condition": "if it runs a temporary event",
+      "legal_forms": [],
+      "in_states": [],
+      "note": null,
+      "sources": [
+        {
+          "title": "Events Local Law 2023",
+          "publisher": "City of Moreton Bay",
+          "url": "https://www.moretonbay.qld.gov.au/files/assets/public/v/3/services/local-laws/events-local-law-2023.pdf",
+          "locator": "s 5",
+          "quote": "An event means a temporary event, other than a small gathering, that is—",
+          "accessed": "2026-12-02",
+          "checked": "document",
+          "corpus_version_id": null
+        }
+      ]
+    }
+  ],
+  "confidence": "medium",
+  "confidence_note": "Quotes the council's own copy of the local law; the council does not mark it as a consolidated version, so later amendments may not be shown. The council's subordinate local law may exempt some activities or set conditions; those were not read. Found by reading each council's local laws (E-375, part 2).",
+  "records": [],
+  "ablis": [],
+  "assessment": {
+    "summary": "Events need the council's approval, with plans and conditions.",
+    "marks": [
+      {
+        "driver": "burden",
+        "mark": -1,
+        "reason": "An approval with event plans and conditions.",
+        "positions": []
+      }
+    ],
+    "main_driver": "burden",
+    "reach": "narrow",
+    "confidence": "low",
+    "confidence_note": "Economic reasoning and desk research only; no evaluation of this requirement found. Drafted 7 Dec 2026, not yet checked.",
+    "evidence": [],
+    "framework": "1.0",
+    "assessed_on": "2026-12-07"
+  },
+  "drafted_on": "2026-12-07",
+  "review": {
+    "status": "draft",
+    "by": null,
+    "on": null,
+    "notes": null
+  }
+}
