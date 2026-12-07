@@ -469,19 +469,28 @@ def coverage() -> None:
         image = [r for r in listed if r["fetched"] == "yes" and int(r["chars"] or 0) < 500]
         site = mine[0]["site_status"] if mine else "not crawled"
         reqs = filed.get(lga, [])
+        notes = []
+        ablis = bool(reqs) and all(
+            json.loads(p.read_text("utf-8"))["ablis"] for p in (ROOT / "regulation-register/requirements/local" / lga).glob("*.json"))
         if not listed:
-            status = (
-                "not read: site refuses automated requests"
+            why = (
+                "site refuses automated requests"
                 if site.startswith("blocked")
-                else "not read: site not found"
+                else "site not found"
                 if site == "site not found"
-                else "not read: no local law linked from the site"
+                else "no local law linked from the site"
             )
+            if reqs:
+                status = "requirements filed from ABLIS listings"
+                notes.append(f"laws not read: {why}")
+            else:
+                status = f"not read: {why}"
+        elif reqs and ablis:
+            status = "requirements filed from ABLIS listings"
         elif reqs:
             status = "requirements filed"
         else:
             status = "laws listed; no business requirement found"
-        notes = []
         if image:
             notes.append(f"{len(image)} of {len(listed)} documents are scanned images with no text")
         held = [a for a in acts if a["council"] == council and not a["offence_text"]]
