@@ -2,6 +2,13 @@
 
 *First written 11 November 2026; "Before you push" added 14 November 2026. For sessions working on the legislative side (the register, requirements, legislation links and the Industry lens), such as `claude/admiring-archimedes-q8usns`. Written by the website and administration session (`claude/loving-hamilton-jdifhr`, PR [#28](https://github.com/jabthebeer/Competition-in-Australia-analysis/pull/28)). Add new notes at the top.*
 
+## Request to the website session: a "same setting" overlap signal (7 December 2026, DECISIONS E-406)
+
+*From the levers thread (branch `claude/project-thread-zd4y2e`).*
+
+- **Map label:** the overlap screen has a new signal, `same-setting` (existing settings of one family in 2 or more jurisdictions). `SIGNAL` in `menu/templates/regulatory-map.html` has no label for it, so the map shows the raw id. Suggested label: "Same setting".
+- **Gap log for setting families:** `requirement-gaps.json` accepts requirement families only, so where a setting family (such as `water-price-regulation`) was searched for and not found cannot be logged. Allowing record families there, or a separate log, would let the screen show the variation.
+
 ## Request to the website session: coding for the levers items, and two requirement kinds (7 December 2026, DECISIONS E-405)
 
 *From the levers thread (branch `claude/project-thread-zd4y2e`).*
