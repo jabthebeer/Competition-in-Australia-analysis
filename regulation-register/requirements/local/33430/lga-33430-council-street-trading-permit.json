@@ -1,0 +1,146 @@
+{
+  "id": "lga-33430-council-street-trading-permit",
+  "family": "council-street-trading-permit",
+  "jurisdiction": "QLD",
+  "tier": "local",
+  "lga": "33430",
+  "lga_name": "Gold Coast",
+  "regime": null,
+  "title": "Get a permit for roadside vending",
+  "kind": "approval",
+  "what": "Get the council's permit before selling goods or services on a road as roadside vending.",
+  "laws": [
+    {
+      "title": "Local Law No. 11 (Roads and Malls) 2008",
+      "jurisdiction": "QLD",
+      "kind": "local-law",
+      "register_id": null,
+      "register_url": "https://www.goldcoast.qld.gov.au/files/sharedassets/public/v/2/pdfs/local-laws/ll11-roads-malls.pdf",
+      "provisions": "s 11",
+      "applied": false
+    }
+  ],
+  "sources": [
+    {
+      "title": "Local Law No. 11 (Roads and Malls) 2008",
+      "publisher": "City of Gold Coast",
+      "url": "https://www.goldcoast.qld.gov.au/files/sharedassets/public/v/2/pdfs/local-laws/ll11-roads-malls.pdf",
+      "locator": "s 11(1)",
+      "quote": "A person, other than the local government, must not operate a regulated activity unless authorised by— (a) this local law; or (b) a permit granted under section 13 (Grant of a permit) of this local law.",
+      "accessed": "2026-12-02",
+      "checked": "document",
+      "corpus_version_id": null
+    },
+    {
+      "title": "Local Law No. 11 (Roads and Malls) 2008",
+      "publisher": "City of Gold Coast",
+      "url": "https://www.goldcoast.qld.gov.au/files/sharedassets/public/v/2/pdfs/local-laws/ll11-roads-malls.pdf",
+      "locator": "s 11(2)",
+      "quote": "A regulated activity means— (a) interference with a road; or (b) roadside dining; or (c) roadside vending; or (d) conducting a busking performance.",
+      "accessed": "2026-12-02",
+      "checked": "document",
+      "corpus_version_id": null
+    },
+    {
+      "title": "Local Law No. 11 (Roads and Malls) 2008",
+      "publisher": "City of Gold Coast",
+      "url": "https://www.goldcoast.qld.gov.au/files/sharedassets/public/v/2/pdfs/local-laws/ll11-roads-malls.pdf",
+      "locator": "sch 2, dictionary",
+      "quote": "roadside vending means the operation of an activity on a road defined as roadside vending in the Transport Operations (Road Use Management) Act 1995",
+      "accessed": "2026-12-02",
+      "checked": "document",
+      "corpus_version_id": null
+    }
+  ],
+  "administered_by": [],
+  "administered_by_councils": false,
+  "administration": [
+    {
+      "function": "approves",
+      "who": "Gold Coast",
+      "bodies": [],
+      "tier": "local",
+      "jurisdictions": [],
+      "note": null,
+      "sources": [
+        {
+          "title": "Local Law No. 11 (Roads and Malls) 2008",
+          "publisher": "City of Gold Coast",
+          "url": "https://www.goldcoast.qld.gov.au/files/sharedassets/public/v/2/pdfs/local-laws/ll11-roads-malls.pdf",
+          "locator": "s 11(1)",
+          "quote": "A person, other than the local government, must not operate a regulated activity unless authorised by— (a) this local law; or (b) a permit granted under section 13 (Grant of a permit) of this local law.",
+          "accessed": "2026-12-02",
+          "checked": "document",
+          "corpus_version_id": null
+        }
+      ]
+    }
+  ],
+  "triggers": [
+    {
+      "type": "activity",
+      "test": null,
+      "value": null,
+      "unit": null,
+      "as_at": null,
+      "note": "sells goods or services on a road",
+      "sources": []
+    }
+  ],
+  "reach": [
+    {
+      "scope": "listed",
+      "classes": [
+        "4512",
+        "4310"
+      ],
+      "exclude": [],
+      "activities": [],
+      "condition": "if it sells goods or services on a road",
+      "legal_forms": [],
+      "in_states": [],
+      "note": null,
+      "sources": [
+        {
+          "title": "Local Law No. 11 (Roads and Malls) 2008",
+          "publisher": "City of Gold Coast",
+          "url": "https://www.goldcoast.qld.gov.au/files/sharedassets/public/v/2/pdfs/local-laws/ll11-roads-malls.pdf",
+          "locator": "sch 2, dictionary",
+          "quote": "roadside vending means the operation of an activity on a road defined as roadside vending in the Transport Operations (Road Use Management) Act 1995",
+          "accessed": "2026-12-02",
+          "checked": "document",
+          "corpus_version_id": null
+        }
+      ]
+    }
+  ],
+  "confidence": "high",
+  "confidence_note": "Quotes the council's consolidated copy of the local law. The council's subordinate local law may exempt some activities or set conditions; those were not read. Found by reading each council's local laws (E-375, part 2).",
+  "records": [],
+  "ablis": [],
+  "assessment": {
+    "summary": "Roadside vending needs the council's permit.",
+    "marks": [
+      {
+        "driver": "burden",
+        "mark": -1,
+        "reason": "An approval, fees and conditions.",
+        "positions": []
+      }
+    ],
+    "main_driver": "burden",
+    "reach": "narrow",
+    "confidence": "low",
+    "confidence_note": "Economic reasoning and desk research only; no evaluation of this requirement found. Drafted 7 Dec 2026, not yet checked.",
+    "evidence": [],
+    "framework": "1.0",
+    "assessed_on": "2026-12-07"
+  },
+  "drafted_on": "2026-12-07",
+  "review": {
+    "status": "draft",
+    "by": null,
+    "on": null,
+    "notes": null
+  }
+}

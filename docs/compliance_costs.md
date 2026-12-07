@@ -37,14 +37,14 @@ In a steady state every entrant pays the start-up hours once, so this is the fra
 | Kind | Requirements | Costed | Task costed | Hours to start | Hours each year | Basis |
 |---|---:|---:|---|---|---|---|
 | Register | 137 | 129 | Register, then keep the details up to date | 1 (0.5 to 3) | 0.5 (0.25 to 1) | Assumed: most registrations are a short online form; updating details is occasional. |
-| Hold a licence, permit or accreditation | 978 | 435 | Apply for the licence, then renew it | 4 (2 to 8) | 1 (0.5 to 2) | Assumed, as for the licence costs (E-175): an application means gathering identity, qualification and insurance documents and completing the form; a renewal, taken as yearly, is mostly an online payment. |
-| Get an approval for premises, a project or a product | 357 | 48 | Prepare and lodge an application for approval | 0 (0 to 0) | 10 (4 to 40) | Assumed: an approval is sought for each project, premises or product, so it is counted as one application a year for each business bound. Plans, reports and fees paid to consultants are not counted. |
+| Hold a licence, permit or accreditation | 999 | 435 | Apply for the licence, then renew it | 4 (2 to 8) | 1 (0.5 to 2) | Assumed, as for the licence costs (E-175): an application means gathering identity, qualification and insurance documents and completing the form; a renewal, taken as yearly, is mostly an online payment. |
+| Get an approval for premises, a project or a product | 382 | 48 | Prepare and lodge an application for approval | 0 (0 to 0) | 10 (4 to 40) | Assumed: an approval is sought for each project, premises or product, so it is counted as one application a year for each business bound. Plans, reports and fees paid to consultants are not counted. |
 | Notify a regulator | 22 | 9 | Notify the regulator | 0 (0 to 0) | 0.5 (0.25 to 2) | Assumed: one notice a year, mostly a short form. |
 | Pay a tax, levy or fee | 90 | 69 | Work out and pay the tax, levy or fee (the time, not the amount) | 0 (0 to 0) | 4 (1 to 12) | Assumed: from one yearly payment to a monthly or quarterly return. The amount paid is a transfer to government and is left out (Regulatory Burden Measurement Framework, p. 4). |
 | Hold insurance | 16 | 16 | Arrange and renew the insurance (the time, not the premium) | 0 (0 to 0) | 2 (1 to 4) | Assumed: a yearly renewal. The premium is a substantive cost and is not counted. |
 | Report or lodge | 37 | 27 | Prepare and lodge a report or return | 0 (0 to 0) | 8 (2 to 40) | Assumed: one report or return a year. Reports the law requires more often, or audited reports, cost more. |
 | Keep records | 4 | 3 | Keep the records the law requires | 0 (0 to 0) | 12 (5 to 26) | Assumed: about an hour a month (central), from 5 hours to half an hour a week. |
-| Meet a standard or code | 304 | 266 | Learn the standard and check the business meets it (paperwork and checking only) | 0 (0 to 0) | 8 (2 to 20) | Assumed: keeping up with the standard and checking against it. The cost of meeting it (equipment, building work, training) is not counted. |
+| Meet a standard or code | 310 | 266 | Learn the standard and check the business meets it (paperwork and checking only) | 0 (0 to 0) | 8 (2 to 20) | Assumed: keeping up with the standard and checking against it. The cost of meeting it (equipment, building work, training) is not counted. |
 | Other | 68 | 0 | Not costed: the obligation varies too much to assume hours | – | – | No default: hours are assumed only where the obligation's kind says what the business does. |
 
 ## Costings taken from a source
@@ -232,7 +232,7 @@ The laws behind the 40 largest exact costs (as ranked on 29 November 2026) were 
 
 ## Totals
 
-Of 2,013 requirements, 1,002 are costed: 389 exactly and 613 as upper bounds. 176 are not counted because their upper bound covers a quarter or more of their jurisdiction's businesses, and 835 are councils' rules or of kind other.
+Of 2,065 requirements, 1,002 are costed: 389 exactly and 613 as upper bounds. 176 are not counted because their upper bound covers a quarter or more of their jurisdiction's businesses, and 887 are councils' rules or of kind other.
 
 | | Low | Central | High |
 |---|---|---|---|
