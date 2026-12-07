@@ -1,0 +1,133 @@
+{
+  "id": "lga-35010-council-advertising-sign-approval",
+  "family": "council-advertising-sign-approval",
+  "jurisdiction": "QLD",
+  "tier": "local",
+  "lga": "35010",
+  "lga_name": "Moreton Bay",
+  "regime": null,
+  "title": "Get approval for an advertising sign",
+  "kind": "approval",
+  "what": "Get the council's approval before installing or displaying a licensable sign on private or public land. Self-assessable signs that meet the minimum conditions need no approval.",
+  "laws": [
+    {
+      "title": "Signs Local Law 2023 (consolidated version)",
+      "jurisdiction": "QLD",
+      "kind": "local-law",
+      "register_id": null,
+      "register_url": "https://www.moretonbay.qld.gov.au/files/assets/public/v/7/services/local-laws/signs-local-law-2023.pdf",
+      "provisions": "ss 7, 27",
+      "applied": false
+    }
+  ],
+  "sources": [
+    {
+      "title": "Signs Local Law 2023 (consolidated version)",
+      "publisher": "City of Moreton Bay",
+      "url": "https://www.moretonbay.qld.gov.au/files/assets/public/v/7/services/local-laws/signs-local-law-2023.pdf",
+      "locator": "s 27(1)",
+      "quote": "A person must not install or display a licensable sign on private land or public land without an approval.",
+      "accessed": "2026-12-02",
+      "checked": "document",
+      "corpus_version_id": null
+    },
+    {
+      "title": "Signs Local Law 2023 (consolidated version)",
+      "publisher": "City of Moreton Bay",
+      "url": "https://www.moretonbay.qld.gov.au/files/assets/public/v/7/services/local-laws/signs-local-law-2023.pdf",
+      "locator": "s 7",
+      "quote": "A licensable sign means a regulated sign that is not a self-assessable sign.",
+      "accessed": "2026-12-02",
+      "checked": "document",
+      "corpus_version_id": null
+    }
+  ],
+  "administered_by": [],
+  "administered_by_councils": false,
+  "administration": [
+    {
+      "function": "approves",
+      "who": "Moreton Bay",
+      "bodies": [],
+      "tier": "local",
+      "jurisdictions": [],
+      "note": null,
+      "sources": [
+        {
+          "title": "Signs Local Law 2023 (consolidated version)",
+          "publisher": "City of Moreton Bay",
+          "url": "https://www.moretonbay.qld.gov.au/files/assets/public/v/7/services/local-laws/signs-local-law-2023.pdf",
+          "locator": "s 27(1)",
+          "quote": "A person must not install or display a licensable sign on private land or public land without an approval.",
+          "accessed": "2026-12-02",
+          "checked": "document",
+          "corpus_version_id": null
+        }
+      ]
+    }
+  ],
+  "triggers": [
+    {
+      "type": "activity",
+      "test": null,
+      "value": null,
+      "unit": null,
+      "as_at": null,
+      "note": "installs or displays a sign",
+      "sources": []
+    }
+  ],
+  "reach": [
+    {
+      "scope": "all",
+      "classes": [],
+      "exclude": [],
+      "activities": [],
+      "condition": "if it installs or displays a licensable sign",
+      "legal_forms": [],
+      "in_states": [],
+      "note": null,
+      "sources": [
+        {
+          "title": "Signs Local Law 2023 (consolidated version)",
+          "publisher": "City of Moreton Bay",
+          "url": "https://www.moretonbay.qld.gov.au/files/assets/public/v/7/services/local-laws/signs-local-law-2023.pdf",
+          "locator": "s 7",
+          "quote": "A licensable sign means a regulated sign that is not a self-assessable sign.",
+          "accessed": "2026-12-02",
+          "checked": "document",
+          "corpus_version_id": null
+        }
+      ]
+    }
+  ],
+  "confidence": "high",
+  "confidence_note": "Quotes the council's consolidated copy of the local law. The council's subordinate local law may exempt some activities or set conditions; those were not read. Found by reading each council's local laws (E-375, part 2).",
+  "records": [],
+  "ablis": [],
+  "assessment": {
+    "summary": "Signs need the council's approval unless they are self-assessable.",
+    "marks": [
+      {
+        "driver": "burden",
+        "mark": -1,
+        "reason": "An approval, fees and design rules for signs.",
+        "positions": []
+      }
+    ],
+    "main_driver": "burden",
+    "reach": "multi-sector",
+    "confidence": "low",
+    "confidence_note": "Economic reasoning and desk research only; no evaluation of this requirement found. Drafted 7 Dec 2026, not yet checked.",
+    "evidence": [],
+    "framework": "1.0",
+    "assessed_on": "2026-12-07"
+  },
+  "drafted_on": "2026-12-07",
+  "review": {
+    "status": "draft",
+    "by": null,
+    "on": null,
+    "notes": null
+  }
+}

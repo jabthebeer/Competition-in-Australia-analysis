@@ -6,6 +6,13 @@
 
 *From the regulatory map thread (branch `claude/project-thread-6jleyo`).* `data/processed/legislation/act_catalogue.csv` lacks 13 Acts in force, listed with a call each in `act_catalogue_missing.csv` (rebuilt by `alicia/scripts/act_catalogue_check.py`). Many ACT duties also sit in a disallowable instrument made under an Act, not in the Act: a public health risk activity declaration and its code of practice under the Public Health Act 1997, for example, licenses community pharmacies and drinking water utilities and registers cooling towers. Before logging an ACT gap as 'not found', search `act_catalogue_missing.csv` and the instrument titles in `act_instruments.csv` as well as the catalogue, and check a law's register page (`https://www.legislation.act.gov.au/a/<year-number>/`, or `/di/` and `/sl/`; `/results` is disallowed by robots.txt), since the tables' repeal marks are out of date. The 52 ACT gaps that rested on the catalogue were rechecked in E-606.
 
+## Request to the website session: coding for the levers items, and two requirement kinds (7 December 2026, DECISIONS E-405)
+
+*From the levers thread (branch `claude/project-thread-zd4y2e`).*
+
+- **Coding:** `docs/review/rule_coding_proposals_levers.json` proposes `rule-coding.json` entries (kind, when, bound, note) for the 51 levers items added in phase 6 and not yet coded. It replaces the tables in `docs/levers_gap_screen.md`, whose `ban` and `conduct` kinds are not coding kinds. `docs/review/levers_phase7_classes.csv` shows the class each item would get. Coding the gaming machine caps lifts 6 items to Major, narrow.
+- **Requirement kinds:** `RequirementKind` has no `cap` or `price-control`, though the coding kinds do. The cap and price-control requirements (towing, provider fee, premium and electricity price caps; gaming machine caps; exclusive licences; the Synergy franchise) are filed as `licence` or `other`. If the kinds are added, this branch will re-file them.
+
 ## Overlap screen (4 December 2026, DECISIONS E-604)
 
 *From the regulatory map thread (branch `claude/project-thread-6jleyo`).* `alicia/scripts/overlap_screen.py` writes `data/processed/overlap/` from the register, the catalogues and the corpus. The regulatory map's overlap tags read its `overlap.json`. After adding requirements or catalogue rows, rerun it from `alicia/` (`uv run python scripts/overlap_screen.py`; with `data/raw/oalc/` present, so the text comparison is kept). A new Commonwealth–state requirement pair shows as "check" until it gets a verdict in `regulation-register/overlap-reviews.json`.

@@ -1,0 +1,95 @@
+{
+  "id": "nsw-workers-comp-health-provider-fees",
+  "kind": "setting",
+  "family": null,
+  "title": "Maximum fees for health service providers in workers compensation (New South Wales)",
+  "jurisdiction": "NSW",
+  "summary": "The Workplace Injury Management and Workers Compensation Act 1998 (NSW) lets the Authority fix maximum fees for providers' reports and appearances (s 339) and for medical practitioners' medico-legal reports and court appearances (s 114), and bars recovering more.",
+  "instruments": [
+    {
+      "title": "Workplace Injury Management and Workers Compensation Act 1998 (NSW)",
+      "register_url": "https://legislation.nsw.gov.au/view/whole/html/inforce/2024-07-01/act-1998-086",
+      "register_id": "act-1998-086",
+      "role": "principal",
+      "provisions": "ss 114, 339"
+    }
+  ],
+  "dates": {
+    "announced": {
+      "date": null,
+      "source": null
+    },
+    "assent_or_made": {
+      "date": null,
+      "source": null
+    },
+    "commenced": []
+  },
+  "direction": "mixed",
+  "direction_rationale": "A cap on providers' fees for scheme work, which holds down scheme costs but fixes prices.",
+  "direction_sources": [
+    "https://legislation.nsw.gov.au/view/whole/html/inforce/2024-07-01/act-1998-086"
+  ],
+  "channels": [
+    "prices-market-share"
+  ],
+  "industries": [
+    {
+      "anzsic": "8511",
+      "name": "General Practice Medical Services",
+      "exposure": "direct"
+    },
+    {
+      "anzsic": "8512",
+      "name": "Specialist Medical Services",
+      "exposure": "direct"
+    },
+    {
+      "anzsic": "8533",
+      "name": "Physiotherapy Services",
+      "exposure": "direct"
+    }
+  ],
+  "comparison": null,
+  "confounders": [],
+  "price_series": null,
+  "notes": null,
+  "verified": {
+    "dates": false,
+    "notes": "An existing setting: no dates. The provision is read from the current law's text."
+  },
+  "review": {
+    "status": "draft",
+    "by": null,
+    "on": null,
+    "notes": "Drafted by AI-assisted desk research on 4 December 2026 (phase 6 of the levers re-evaluation, batch 5) from the law quoted. Not yet checked: verify the description, industries and assessment before use."
+  },
+  "assessment": {
+    "summary": "NSW caps what doctors and other health service providers may charge for reports and court appearances in workers compensation claims. It holds down scheme costs, but providers cannot set their own fees for this work.",
+    "marks": [
+      {
+        "driver": "prices-taxes",
+        "mark": -1,
+        "reason": "Caps what providers may charge for services to injured workers, in place of fees they set."
+      }
+    ],
+    "main_driver": "prices-taxes",
+    "reach": "narrow",
+    "confidence": "high",
+    "confidence_note": "The cap and the duty to keep to it are quoted from the corpus copy of the Act. Whether the scheduled fees sit below what providers charge private patients is not assessed.",
+    "evidence": [
+      "https://legislation.nsw.gov.au/view/whole/html/inforce/2024-07-01/act-1998-086"
+    ],
+    "framework": "1.0",
+    "assessed_on": "2026-12-04"
+  },
+  "responsible": [
+    {
+      "body": "nsw-sira",
+      "role": "administers",
+      "source": "https://www.sira.nsw.gov.au/__data/assets/pdf_file/0003/1292529/SIRA_Regulatory_Framework_Policy.pdf",
+      "note": null
+    }
+  ],
+  "history": []
+}

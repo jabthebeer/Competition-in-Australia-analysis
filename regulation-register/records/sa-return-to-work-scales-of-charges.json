@@ -1,0 +1,95 @@
+{
+  "id": "sa-return-to-work-scales-of-charges",
+  "kind": "setting",
+  "family": null,
+  "title": "Scales of charges for services to injured workers (South Australia)",
+  "jurisdiction": "SA",
+  "summary": "The Return to Work Act 2014 (SA) provides for published scales of charges for medical services (s 33) and recovery and return to work services (s 28), and bars providers from charging more.",
+  "instruments": [
+    {
+      "title": "Return to Work Act 2014 (SA)",
+      "register_url": "https://www.legislation.sa.gov.au/__legislation/lz/c/a/return%20to%20work%20act%202014/current/2014.16.un.rtf",
+      "register_id": "2014.16.un",
+      "role": "principal",
+      "provisions": "ss 28, 33"
+    }
+  ],
+  "dates": {
+    "announced": {
+      "date": null,
+      "source": null
+    },
+    "assent_or_made": {
+      "date": null,
+      "source": null
+    },
+    "commenced": []
+  },
+  "direction": "mixed",
+  "direction_rationale": "A cap on providers' fees for scheme work, which holds down scheme costs but fixes prices.",
+  "direction_sources": [
+    "https://www.legislation.sa.gov.au/__legislation/lz/c/a/return%20to%20work%20act%202014/current/2014.16.un.rtf"
+  ],
+  "channels": [
+    "prices-market-share"
+  ],
+  "industries": [
+    {
+      "anzsic": "8511",
+      "name": "General Practice Medical Services",
+      "exposure": "direct"
+    },
+    {
+      "anzsic": "8512",
+      "name": "Specialist Medical Services",
+      "exposure": "direct"
+    },
+    {
+      "anzsic": "8533",
+      "name": "Physiotherapy Services",
+      "exposure": "direct"
+    }
+  ],
+  "comparison": null,
+  "confounders": [],
+  "price_series": null,
+  "notes": null,
+  "verified": {
+    "dates": false,
+    "notes": "An existing setting: no dates. The provision is read from the current law's text."
+  },
+  "review": {
+    "status": "draft",
+    "by": null,
+    "on": null,
+    "notes": "Drafted by AI-assisted desk research on 4 December 2026 (phase 6 of the levers re-evaluation, batch 5) from the law quoted. Not yet checked: verify the description, industries and assessment before use."
+  },
+  "assessment": {
+    "summary": "South Australia caps what doctors and other providers may charge for services to injured workers at published scales, generally based on the average charge to private patients. It holds down scheme costs, but providers cannot set their own fees for this work.",
+    "marks": [
+      {
+        "driver": "prices-taxes",
+        "mark": -1,
+        "reason": "Caps what providers may charge for services to injured workers, in place of fees they set."
+      }
+    ],
+    "main_driver": "prices-taxes",
+    "reach": "narrow",
+    "confidence": "high",
+    "confidence_note": "The cap and the duty to keep to it are quoted from the corpus copy of the Act. Whether the scheduled fees sit below what providers charge private patients is not assessed.",
+    "evidence": [
+      "https://www.legislation.sa.gov.au/__legislation/lz/c/a/return%20to%20work%20act%202014/current/2014.16.un.rtf"
+    ],
+    "framework": "1.0",
+    "assessed_on": "2026-12-04"
+  },
+  "responsible": [
+    {
+      "body": "sa-rtwsa",
+      "role": "administers",
+      "source": "https://www.rtwsa.com/",
+      "note": "ReturnToWorkSA, the Corporation under the Act, recommends the scales."
+    }
+  ],
+  "history": []
+}

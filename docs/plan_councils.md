@@ -159,6 +159,7 @@ E-2 and E-3 can start straight away. E-5 and E-6 depend on reaching council webs
 - **Sydney fix done 2 Dec 2026 (E-373).** Sydney's busking, filming and outdoor dining permits are now NSW state requirements (methods rule 7), with 2 more s 68 approvals: selling from a stall or vehicle in a public place, and operating a caravan park.
 - **Queensland Q-1 done 2 Dec 2026 (E-374).** 1,241 local laws listed for 59 of 77 councils.
 - **Queensland Q-2 part 1 done 3 Dec 2026 (E-375).** 288 Queensland council requirements filed in 38 councils, from the activities each Local Law No. 1 prescribes. The register now holds 767 local requirements.
+- **Queensland Q-2 part 2 and Q-3 done 7 Dec 2026 (E-376).** 52 more: 340 Queensland council requirements in 46 councils, 819 local requirements in all. A coverage list shows what was read for each of the 77 councils.
 
 ## Limits
 

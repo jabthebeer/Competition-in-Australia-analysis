@@ -5,6 +5,7 @@ Usage (in alicia/):
   uv run python scripts/qld_local_laws.py fetch     # cache each local law's text (law_text.fetch_doc)
   uv run python scripts/qld_local_laws.py build     # write data/processed/legislation/qld_local_laws.csv
   uv run python scripts/qld_local_laws.py activities  # business activities each council prescribes (step Q-2)
+  uv run python scripts/qld_local_laws.py coverage    # what was read and filed for each of the 77 councils
 
 Each council's own website is read, starting from its home page and following links whose address or words name
 local laws, up to 30 pages for each council. Sites that refuse automated requests are recorded as blocked and are
@@ -15,6 +16,7 @@ Government Gazette PDFs. Crawl results go in data/raw/qld_local_laws/crawl.json 
 
 from __future__ import annotations
 
+import collections
 import concurrent.futures as cf
 import csv
 import hashlib
@@ -357,6 +359,10 @@ LISTS = [
         "sch, pt 1 (prescribed activities)",
         re.compile(r"Part 1\s*[—–-]?\s*Prescribed activities\s+(.{20,2500}?)Part 2", re.I),
     ),
+    (  # Boulia, Bundaberg, Somerset: "Schedule 2 Prescribed activities Section 5 Prescribed activities Part 1 ..."
+        "sch, pt 1 (prescribed activities)",
+        re.compile(r"Prescribed activities\s+Section \d+\s+Prescribed activities\s+Part 1\s+(.{20,2500}?)Part 2", re.I),
+    ),
     (
         "sch, item 1 (prescribed activity)",
         re.compile(r"\b1\s+Prescribed activity\s+(.{5,240}?)\s+2\s+Activities", re.I),
@@ -392,6 +398,9 @@ def activities() -> None:
             m = OFFENCE.search(t)
             if m and r["kind"] == "local law":
                 secs = SECTION.findall(t[: m.start()])
+                if secs and int(secs[-1]) < 5:  # ss 1-4 are preliminary: a page number sat between "6" and "Offence"
+                    two = re.findall(r"(\d+)\s+\d+\s+" + SECTION.pattern.split(r"\s+", 1)[1], t[: m.start()], re.I)
+                    secs = two or secs
                 where = f"s {secs[-1]}(2)" if secs else "offence for undertaking a prescribed activity without approval"
                 offence = (r, m.group(0), where)
                 break
@@ -404,7 +413,7 @@ def activities() -> None:
                 t = flat(r["url"])
                 for where, lst in LISTS:
                     for m in lst.finditer(t):
-                        a = re.search(rx, m.group(1), re.I)
+                        a = re.search(rx.replace(" ", r"\s*"), m.group(1), re.I)  # some texts lose spaces
                         if a:
                             sch = re.findall(r"\bSchedule (\d+)\b", t[: m.start()])
                             hit = (r, where.replace("sch,", f"sch {sch[-1]}," if sch else "sch,"), a.group(0))
@@ -442,9 +451,55 @@ def activities() -> None:
     )
 
 
+COVERAGE = OUT.parent / "qld_council_coverage.csv"
+HELD = {"Boulia": "the offence clause is split by the page layout"}
+
+
+def coverage() -> None:
+    """One row for each of the 77 councils: what was read and what was filed, so gaps are visible (step Q-2)."""
+    laws = list(csv.DictReader(OUT.open(encoding="utf-8")))
+    acts = list(csv.DictReader(ACTIVITIES.open(encoding="utf-8")))
+    filed: dict[str, list[str]] = {}
+    for p in sorted((ROOT / "regulation-register/requirements/local").glob("*/*.json")):
+        filed.setdefault(p.parent.name, []).append(json.loads(p.read_text("utf-8"))["family"])
+    out = []
+    for council, lga in sorted(councils().items()):
+        mine = [r for r in laws if r["council"] == council]
+        listed = [r for r in mine if r["role"] == "law"]
+        image = [r for r in listed if r["fetched"] == "yes" and int(r["chars"] or 0) < 500]
+        site = mine[0]["site_status"] if mine else "not crawled"
+        reqs = filed.get(lga, [])
+        if not listed:
+            status = (
+                "not read: site refuses automated requests"
+                if site.startswith("blocked")
+                else "not read: site not found"
+                if site == "site not found"
+                else "not read: no local law linked from the site"
+            )
+        elif reqs:
+            status = "requirements filed"
+        else:
+            status = "laws listed; no business requirement found"
+        notes = []
+        if image:
+            notes.append(f"{len(image)} of {len(listed)} documents are scanned images with no text")
+        held = [a for a in acts if a["council"] == council and not a["offence_text"]]
+        if held:
+            notes.append(f"{len(held)} activities held: {HELD.get(council, 'offence clause not read')}")
+        out.append(dict(council=council, lga=lga, site=site, laws_listed=len(listed), activities_read=sum(
+            1 for a in acts if a["council"] == council), requirements=len(reqs), families=" ".join(sorted(set(reqs))),
+            status=status, notes="; ".join(notes)))
+    with COVERAGE.open("w", newline="", encoding="utf-8") as f:
+        w = csv.DictWriter(f, fieldnames=list(out[0]))
+        w.writeheader()
+        w.writerows(out)
+    print(collections.Counter(r["status"] for r in out))
+
+
 if __name__ == "__main__":
     cmd = sys.argv[1] if len(sys.argv) > 1 else "build"
     if cmd == "crawl":
         crawl(sys.argv[2:] or None)
     else:
-        {"fetch": fetch, "build": build, "activities": activities}[cmd]()
+        {"fetch": fetch, "build": build, "activities": activities, "coverage": coverage}[cmd]()
