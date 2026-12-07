@@ -1,0 +1,85 @@
+{
+  "id": "act-workers-comp-premium-maximum-rates",
+  "kind": "setting",
+  "family": null,
+  "title": "Maximum workers compensation premium rates (ACT)",
+  "jurisdiction": "ACT",
+  "summary": "The Workers Compensation Act 1951 (ACT) bars licensed insurers from charging premiums for compulsory policies above the maximum rates prescribed by regulation (s 176).",
+  "instruments": [
+    {
+      "title": "Workers Compensation Act 1951 (ACT)",
+      "register_url": "https://www.legislation.act.gov.au/DownloadFile/a/1951-2/current/PDF/1951-2.PDF",
+      "register_id": "A1951-2",
+      "role": "principal",
+      "provisions": "s 176"
+    }
+  ],
+  "dates": {
+    "announced": {
+      "date": null,
+      "source": null
+    },
+    "assent_or_made": {
+      "date": null,
+      "source": null
+    },
+    "commenced": []
+  },
+  "direction": "mixed",
+  "direction_rationale": "A cap on insurers' premiums in a privately underwritten scheme; insurers compete below it.",
+  "direction_sources": [
+    "https://www.legislation.act.gov.au/DownloadFile/a/1951-2/current/PDF/1951-2.PDF"
+  ],
+  "channels": [
+    "prices-market-share"
+  ],
+  "industries": [
+    {
+      "anzsic": "6322",
+      "name": "General Insurance",
+      "exposure": "direct"
+    }
+  ],
+  "comparison": null,
+  "confounders": [],
+  "price_series": null,
+  "notes": null,
+  "verified": {
+    "dates": false,
+    "notes": "An existing setting: no dates. The provision is read from the current law's text."
+  },
+  "review": {
+    "status": "draft",
+    "by": null,
+    "on": null,
+    "notes": "Drafted by AI-assisted desk research on 4 December 2026 (phase 6 of the levers re-evaluation, batch 6) from the law quoted. Not yet checked: verify the description, industries and assessment before use."
+  },
+  "assessment": {
+    "summary": "The ACT caps the premiums that licensed private insurers may charge employers for compulsory workers compensation cover, at maximum rates set by regulation. Insurers compete below the cap, but cannot price risk above it.",
+    "marks": [
+      {
+        "driver": "prices-taxes",
+        "mark": -1,
+        "reason": "Caps the premiums insurers may charge, in place of premiums they set."
+      }
+    ],
+    "main_driver": "prices-taxes",
+    "reach": "narrow",
+    "confidence": "high",
+    "confidence_note": "The cap is quoted from the current republication (R89). The prescribed maximum rates, and whether they bind, are not assessed.",
+    "evidence": [
+      "https://www.legislation.act.gov.au/DownloadFile/a/1951-2/current/PDF/1951-2.PDF"
+    ],
+    "framework": "1.0",
+    "assessed_on": "2026-12-04"
+  },
+  "responsible": [
+    {
+      "body": "act-cmtedd",
+      "role": "administers",
+      "source": "https://www.legislation.act.gov.au/ni/2026-407/",
+      "note": "Workplace safety and workers compensation policy; not re-checked against the 2026 arrangements."
+    }
+  ],
+  "history": []
+}

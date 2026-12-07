@@ -290,3 +290,38 @@ Water price regulation has no requirement, so it has no row in the gap file. In 
 
 - **How the price is set.** The water items record who sets prices and under what power. They do not record how the prices are set or what level they sit at.
 - **Responsible bodies.** These come from the register's existing entries or the registers' pages for each Act, and some were not re-checked. ReturnToWorkSA is a new entry in `bodies.json`.
+
+## Batch 6
+
+*7 December 2026. Draft by Claude Code, for the owner to check (DECISIONS E-404). Drafted by AI-assisted desk research; not yet checked by a person.*
+
+Batch 6 covers the two price caps that batch 5 left over.
+
+| Item | Law | What it does | Requirement inside |
+|---|---|---|---|
+| `act-workers-comp-premium-maximum-rates` | Workers Compensation Act 1951 (ACT) s 176 | Licensed insurers must not charge premiums above the prescribed maximum rates | `act-workers-comp-premium-cap` (new family `workers-comp-premium-cap`) |
+| `nsw-workers-comp-health-provider-fees` (existing, extended) | Workplace Injury Management and Workers Compensation Act 1998 (NSW) s 114 | Maximum fees for medical practitioners' medico-legal reports and court appearances | `nsw-workers-comp-provider-fee-cap` (now cites ss 114 and 339) |
+
+**Marks.**
+
+- The premium cap marks −1 on prices, with direction mixed, because insurers still compete below the cap.
+- The NSW item keeps its marks.
+
+**Sources.**
+
+- The ACT quote is from the current republication (R89, 14 November 2026).
+- The NSW quote is from the corpus copy of July 2024.
+
+**Coverage gaps logged** for premium caps:
+
+- **Not found in WA, Tasmania and the NT.** These states have private insurers, and the regulator only recommends or suggests premium rates. In WA, an employer may seek a review of a premium that is at least 75% above the recommended rate (s 255), which is a soft limit, not a cap.
+- **Not searched in NSW, Queensland and SA.** In these states a single public insurer sets premiums. Whether a premium set by that insurer should count as a cap was not decided.
+- **Victoria blocked.**
+
+**Proposed coding** for `rule-coding.json`:
+
+| Item | Kind | When | Bound | Note |
+|---|---|---|---|---|
+| `act-workers-comp-premium-maximum-rates` | price-control | operating | some | Premiums capped at prescribed maximum rates (s 176) |
+
+**Limits.** The prescribed ACT maximum rates are in a regulation, which is not quoted, and were not checked for whether they bind.
