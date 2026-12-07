@@ -2,9 +2,9 @@
 
 *First written 11 November 2026; "Before you push" added 14 November 2026. For sessions working on the legislative side (the register, requirements, legislation links and the Industry lens), such as `claude/admiring-archimedes-q8usns`. Written by the website and administration session (`claude/loving-hamilton-jdifhr`, PR [#28](https://github.com/jabthebeer/Competition-in-Australia-analysis/pull/28)). Add new notes at the top.*
 
-## The ACT catalogue misses Acts (4 December 2026, DECISIONS E-605)
+## The ACT catalogue misses Acts; search ACT instruments too (7 December 2026, DECISIONS E-605, E-606)
 
-*From the regulatory map thread (branch `claude/project-thread-6jleyo`).* `data/processed/legislation/act_catalogue.csv` lacks at least 7 Acts in force, among them the Electricity Safety Act 1971, Sex Work Act 1992 and Unclaimed Money Act 1950. A search of its titles can therefore miss an ACT law: before logging an ACT gap as 'not found', check the ACT Legislation Register (`https://www.legislation.act.gov.au/a/<year-number>/`; `/results` is disallowed by robots.txt). The 52 ACT 'not found' gaps that rest on the catalogue carry a note saying so in `regulation-register/requirement-gaps.json`.
+*From the regulatory map thread (branch `claude/project-thread-6jleyo`).* `data/processed/legislation/act_catalogue.csv` lacks 13 Acts in force, listed with a call each in `act_catalogue_missing.csv` (rebuilt by `alicia/scripts/act_catalogue_check.py`). Many ACT duties also sit in a disallowable instrument made under an Act, not in the Act: a public health risk activity declaration and its code of practice under the Public Health Act 1997, for example, licenses community pharmacies and drinking water utilities and registers cooling towers. Before logging an ACT gap as 'not found', search `act_catalogue_missing.csv` and the instrument titles in `act_instruments.csv` as well as the catalogue, and check a law's register page (`https://www.legislation.act.gov.au/a/<year-number>/`, or `/di/` and `/sl/`; `/results` is disallowed by robots.txt), since the tables' repeal marks are out of date. The 52 ACT gaps that rested on the catalogue were rechecked in E-606.
 
 ## Overlap screen (4 December 2026, DECISIONS E-604)
 
