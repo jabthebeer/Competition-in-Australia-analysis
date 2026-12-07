@@ -1704,6 +1704,13 @@
    ],
    "detail": "In 8 jurisdictions"
   },
+  "workers-comp-provider-fee-cap": {
+   "jurisdictions": [
+    "NSW",
+    "SA"
+   ],
+   "detail": "In 2 jurisdictions; not found in ACT, NT, QLD, TAS, WA; not yet checked in VIC"
+  },
   "workers-compensation-insurance": {
    "jurisdictions": [
     "NSW",
@@ -7652,6 +7659,24 @@
    "laws_named": 17,
    "cth_laws_named": 0
   },
+  "workers-compensation": {
+   "regime": "workers-compensation",
+   "name": "Workers' compensation",
+   "consistency": "varies",
+   "same-requirement": 2,
+   "same-law-name": 2,
+   "both-tiers-same-function": 0,
+   "shared-administration": 0,
+   "register-issue": 0,
+   "cth-state-pair": 1,
+   "source-says-duplication": 0,
+   "cth_state_overlaps": 0,
+   "cth_state_to_check": 0,
+   "cth_and_state_signals": 0,
+   "all_signals": 5,
+   "laws_named": 13,
+   "cth_laws_named": 1
+  },
   "firearms-and-weapons": {
    "regime": "firearms-and-weapons",
    "name": "Firearms and weapons",
@@ -7705,24 +7730,6 @@
    "all_signals": 4,
    "laws_named": 8,
    "cth_laws_named": 0
-  },
-  "workers-compensation": {
-   "regime": "workers-compensation",
-   "name": "Workers' compensation",
-   "consistency": "varies",
-   "same-requirement": 1,
-   "same-law-name": 2,
-   "both-tiers-same-function": 0,
-   "shared-administration": 0,
-   "register-issue": 0,
-   "cth-state-pair": 1,
-   "source-says-duplication": 0,
-   "cth_state_overlaps": 0,
-   "cth_state_to_check": 0,
-   "cth_and_state_signals": 0,
-   "all_signals": 4,
-   "laws_named": 11,
-   "cth_laws_named": 1
   },
   "container-deposits-and-packaging": {
    "regime": "container-deposits-and-packaging",
@@ -10706,6 +10713,15 @@
     "jurisdictions": "NSW VIC ACT",
     "cth_and_state": "",
     "detail": "Text not compared",
+    "url": ""
+   },
+   {
+    "signal": "same-requirement",
+    "item": "workers-comp-provider-fee-cap",
+    "label": "Charge no more than the maximum fee for workers compensation reports and appearances",
+    "jurisdictions": "NSW SA",
+    "cth_and_state": "",
+    "detail": "In 2 jurisdictions; not found in ACT, NT, QLD, TAS, WA; not yet checked in VIC",
     "url": ""
    },
    {
