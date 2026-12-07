@@ -15,15 +15,15 @@ The register already held some of this, in the regimes' issue tags (10 duplicati
 
 | Signal | What it is | Source | Rows |
 |---|---|---|---|
-| Same requirement | A register requirement family is drafted for 2 or more jurisdictions | Register requirements | 167 |
+| Same requirement | A register requirement family is drafted for 2 or more jurisdictions | Register requirements | 168 |
 | Same law name | An Act or regulation of the same name is in force in 2 or more jurisdictions, and at least one is business-relevant | The 9 legislation catalogues, compared with the text in the Open Australian Legal Corpus | 283 (269 names) |
 | Both tiers, same function | A regime's layers say a Commonwealth body and a state body both license, approve, inspect or set rules | Register regimes | 24 (21 regimes) |
 | Shared administration | One requirement whose same function is done by both a Commonwealth and a state body | `requirement_agencies.csv` (E-148) | 7 |
 | Register issue | The regime's sourced issues tag it duplicative, Commonwealth–state overlap or multi-agency | Register regimes | 18 |
-| Commonwealth–state pair | A Commonwealth requirement and state requirements of the same kind in the same regime, reviewed | Register requirements and `overlap-reviews.json` | 96 |
+| Commonwealth–state pair | A Commonwealth requirement and state requirements of the same kind in the same regime, reviewed | Register requirements and `overlap-reviews.json` | 97 |
 | A source says duplication | A register record, recommendation or evaluation whose sourced text describes duplication | Register | 9 |
 
-The counts are as at 4 December 2026 and change as the register grows; the CSV files hold the current figures.
+The counts are as at 7 December 2026 and change as the register grows; the CSV files hold the current figures.
 
 ## The files
 
@@ -42,8 +42,8 @@ The counts are as at 4 December 2026 and change as the register grows; the CSV f
 
 **Repeated across the states.**
 
-- 167 of the register's 519 requirement families are drafted for 2 or more jurisdictions. 20 are in all 8 states and territories.
-- In 113 of the 167, the gap log records at least one jurisdiction where the requirement was searched for and not found. So most repeated requirements also vary in who has them.
+- 168 of the register's 521 requirement families are drafted for 2 or more jurisdictions. 20 are in all 8 states and territories.
+- In 114 of the 168, the gap log records at least one jurisdiction where the requirement was searched for and not found. So most repeated requirements also vary in who has them.
 
 **Same law names.**
 
@@ -58,10 +58,10 @@ The counts are as at 4 December 2026 and change as the register grows; the CSV f
 - 35 law names are in force in both the Commonwealth and at least one state.
 - In 21 regimes, Commonwealth and state bodies do the same function.
 - 7 requirements have the same function shared between tiers, such as consumer law enforcement by the ACCC and the state fair trading offices.
-- Of the 69 Commonwealth–state pairs that the wording alone could not settle, the review found:
+- Of the 70 Commonwealth–state pairs that the wording alone could not settle, the review found:
   - 3 **overlaps**: Premises Standards and NCC access rules; National Employment Standards and state long service leave; PBS approval and state pharmacy premises approval.
   - 6 **partial overlaps**: medicine making and wholesale; wagering levies and state point of consumption tax; fuel reporting; embryo research and fertility clinic licences.
-  - 5 **splits by coverage**, and 55 different activities.
+  - 6 **splits by coverage**, and 55 different activities.
 
 **Regimes with the most overlap signals that span the Commonwealth and a state.** In order: consumer law, gambling, mining and petroleum titles, hazardous chemicals and dangerous goods, work health and safety, and therapeutic goods and poisons (`regime_overlap.csv`).
 

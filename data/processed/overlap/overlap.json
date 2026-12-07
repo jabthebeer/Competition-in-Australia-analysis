@@ -1201,6 +1201,15 @@
    ],
    "detail": "In 4 jurisdictions; not found in ACT, NT, TAS; not yet checked in VIC"
   },
+  "towing-fee-cap": {
+   "jurisdictions": [
+    "NSW",
+    "QLD",
+    "WA",
+    "SA"
+   ],
+   "detail": "In 4 jurisdictions; not found in TAS; not yet checked in ACT, NT, VIC"
+  },
   "bus-operator-accreditation": {
    "jurisdictions": [
     "NSW",
@@ -7072,17 +7081,17 @@
    "name": "Electricity and gas market regulation",
    "consistency": "harmonised",
    "same-requirement": 6,
-   "same-law-name": 6,
+   "same-law-name": 7,
    "both-tiers-same-function": 2,
    "shared-administration": 0,
    "register-issue": 0,
-   "cth-state-pair": 5,
+   "cth-state-pair": 6,
    "source-says-duplication": 0,
    "cth_state_overlaps": 0,
    "cth_state_to_check": 0,
    "cth_and_state_signals": 2,
-   "all_signals": 19,
-   "laws_named": 41,
+   "all_signals": 21,
+   "laws_named": 45,
    "cth_laws_named": 2
   },
   "building-licensing-and-approvals": {
@@ -7589,6 +7598,24 @@
    "laws_named": 19,
    "cth_laws_named": 0
   },
+  "motor-dealers-and-repairers": {
+   "regime": "motor-dealers-and-repairers",
+   "name": "Motor vehicle dealers and repairers",
+   "consistency": "varies",
+   "same-requirement": 4,
+   "same-law-name": 1,
+   "both-tiers-same-function": 0,
+   "shared-administration": 0,
+   "register-issue": 0,
+   "cth-state-pair": 0,
+   "source-says-duplication": 0,
+   "cth_state_overlaps": 0,
+   "cth_state_to_check": 0,
+   "cth_and_state_signals": 0,
+   "all_signals": 5,
+   "laws_named": 18,
+   "cth_laws_named": 0
+  },
   "passenger-transport": {
    "regime": "passenger-transport",
    "name": "Passenger transport accreditation",
@@ -7659,24 +7686,6 @@
    "cth_and_state_signals": 0,
    "all_signals": 4,
    "laws_named": 13,
-   "cth_laws_named": 0
-  },
-  "motor-dealers-and-repairers": {
-   "regime": "motor-dealers-and-repairers",
-   "name": "Motor vehicle dealers and repairers",
-   "consistency": "varies",
-   "same-requirement": 3,
-   "same-law-name": 1,
-   "both-tiers-same-function": 0,
-   "shared-administration": 0,
-   "register-issue": 0,
-   "cth-state-pair": 0,
-   "source-says-duplication": 0,
-   "cth_state_overlaps": 0,
-   "cth_state_to_check": 0,
-   "cth_and_state_signals": 0,
-   "all_signals": 4,
-   "laws_named": 14,
    "cth_laws_named": 0
   },
   "security-of-payment": {
@@ -8812,6 +8821,15 @@
    },
    {
     "signal": "cth-state-pair",
+    "item": "default-market-offer-cap|electricity-retail-franchise",
+    "label": "Keep standing offer prices within the Default Market Offer / Supply small electricity customers in the south-west only if you are Synergy",
+    "jurisdictions": "CTH WA",
+    "cth_and_state": "yes",
+    "detail": "split by coverage: The Default Market Offer covers regions of the national electricity market; Western Australia is outside it, and its small customers in the south-west are kept with Synergy.",
+    "url": ""
+   },
+   {
+    "signal": "cth-state-pair",
     "item": "default-market-offer-cap|regulated-retail-electricity-price",
     "label": "Keep standing offer prices within the Default Market Offer / Sell electricity to prescribed customers at the electricity pricing order prices",
     "jurisdictions": "CTH QLD WA TAS NT",
@@ -8860,6 +8878,15 @@
     "item": "electricity act",
     "label": "Electricity Act 1994",
     "jurisdictions": "QLD WA SA",
+    "cth_and_state": "",
+    "detail": "Text written separately (median 0% of passages shared)",
+    "url": ""
+   },
+   {
+    "signal": "same-law-name",
+    "item": "electricity corporations act",
+    "label": "Electricity Corporations Act 2005",
+    "jurisdictions": "WA SA",
     "cth_and_state": "",
     "detail": "Text written separately (median 0% of passages shared)",
     "url": ""
@@ -11233,15 +11260,6 @@
    },
    {
     "signal": "same-law-name",
-    "item": "electricity corporations act",
-    "label": "Electricity Corporations Act 2005",
-    "jurisdictions": "WA SA",
-    "cth_and_state": "",
-    "detail": "Text written separately (median 0% of passages shared)",
-    "url": ""
-   },
-   {
-    "signal": "same-law-name",
     "item": "electricity regulation",
     "label": "Electricity Regulation 2006",
     "jurisdictions": "QLD WA",
@@ -13135,6 +13153,15 @@
     "jurisdictions": "NSW QLD WA SA",
     "cth_and_state": "",
     "detail": "In 4 jurisdictions; not found in ACT, NT, TAS; not yet checked in VIC",
+    "url": ""
+   },
+   {
+    "signal": "same-requirement",
+    "item": "towing-fee-cap",
+    "label": "Charge no more than the maximum fees for accident towing",
+    "jurisdictions": "NSW QLD WA SA",
+    "cth_and_state": "",
+    "detail": "In 4 jurisdictions; not found in TAS; not yet checked in ACT, NT, VIC",
     "url": ""
    }
   ],
