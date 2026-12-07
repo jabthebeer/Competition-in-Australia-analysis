@@ -1,0 +1,137 @@
+{
+  "id": "lga-35010-council-street-trading-permit",
+  "family": "council-street-trading-permit",
+  "jurisdiction": "QLD",
+  "tier": "local",
+  "lga": "35010",
+  "lga_name": "Moreton Bay",
+  "regime": null,
+  "title": "Get approval to trade on council land or roads",
+  "kind": "approval",
+  "what": "Get the council's approval before selling goods or services for profit on public land or a road, unless the council's self-assessment system covers it.",
+  "laws": [
+    {
+      "title": "Commercial Use of Public Land and Roads Local Law 2023 (consolidated version)",
+      "jurisdiction": "QLD",
+      "kind": "local-law",
+      "register_id": null,
+      "register_url": "https://www.moretonbay.qld.gov.au/files/assets/public/v/4/services/local-laws/commercial-use-of-public-land-and-roads-local-law-2023.pdf",
+      "provisions": "ss 5, 29",
+      "applied": false
+    }
+  ],
+  "sources": [
+    {
+      "title": "Commercial Use of Public Land and Roads Local Law 2023 (consolidated version)",
+      "publisher": "City of Moreton Bay",
+      "url": "https://www.moretonbay.qld.gov.au/files/assets/public/v/4/services/local-laws/commercial-use-of-public-land-and-roads-local-law-2023.pdf",
+      "locator": "s 29(1)",
+      "quote": "A person must not undertake a commercial use of public land and roads without an approval granted by the local government.",
+      "accessed": "2026-12-02",
+      "checked": "document",
+      "corpus_version_id": null
+    },
+    {
+      "title": "Commercial Use of Public Land and Roads Local Law 2023 (consolidated version)",
+      "publisher": "City of Moreton Bay",
+      "url": "https://www.moretonbay.qld.gov.au/files/assets/public/v/4/services/local-laws/commercial-use-of-public-land-and-roads-local-law-2023.pdf",
+      "locator": "s 5(1)",
+      "quote": "A commercial use of public land and roads means the use of public land or road for soliciting or carrying on the supply of goods and services for profit, but does not include an excluded business.",
+      "accessed": "2026-12-02",
+      "checked": "document",
+      "corpus_version_id": null
+    }
+  ],
+  "administered_by": [],
+  "administered_by_councils": false,
+  "administration": [
+    {
+      "function": "approves",
+      "who": "Moreton Bay",
+      "bodies": [],
+      "tier": "local",
+      "jurisdictions": [],
+      "note": null,
+      "sources": [
+        {
+          "title": "Commercial Use of Public Land and Roads Local Law 2023 (consolidated version)",
+          "publisher": "City of Moreton Bay",
+          "url": "https://www.moretonbay.qld.gov.au/files/assets/public/v/4/services/local-laws/commercial-use-of-public-land-and-roads-local-law-2023.pdf",
+          "locator": "s 29(1)",
+          "quote": "A person must not undertake a commercial use of public land and roads without an approval granted by the local government.",
+          "accessed": "2026-12-02",
+          "checked": "document",
+          "corpus_version_id": null
+        }
+      ]
+    }
+  ],
+  "triggers": [
+    {
+      "type": "activity",
+      "test": null,
+      "value": null,
+      "unit": null,
+      "as_at": null,
+      "note": "sells goods or services for profit on public land or a road",
+      "sources": []
+    }
+  ],
+  "reach": [
+    {
+      "scope": "listed",
+      "classes": [
+        "4512",
+        "4310",
+        "4511"
+      ],
+      "exclude": [],
+      "activities": [],
+      "condition": "if it sells goods, food or drink on public land or a road",
+      "legal_forms": [],
+      "in_states": [],
+      "note": null,
+      "sources": [
+        {
+          "title": "Commercial Use of Public Land and Roads Local Law 2023 (consolidated version)",
+          "publisher": "City of Moreton Bay",
+          "url": "https://www.moretonbay.qld.gov.au/files/assets/public/v/4/services/local-laws/commercial-use-of-public-land-and-roads-local-law-2023.pdf",
+          "locator": "s 5(1)",
+          "quote": "A commercial use of public land and roads means the use of public land or road for soliciting or carrying on the supply of goods and services for profit, but does not include an excluded business.",
+          "accessed": "2026-12-02",
+          "checked": "document",
+          "corpus_version_id": null
+        }
+      ]
+    }
+  ],
+  "confidence": "high",
+  "confidence_note": "Quotes the council's consolidated copy of the local law. The council's subordinate local law may exempt some activities or set conditions; those were not read. Found by reading each council's local laws (E-375, part 2).",
+  "records": [],
+  "ablis": [],
+  "assessment": {
+    "summary": "Trading on public land or roads needs the council's approval, with fees and conditions.",
+    "marks": [
+      {
+        "driver": "burden",
+        "mark": -1,
+        "reason": "An approval, fees and conditions to trade on public land or roads.",
+        "positions": []
+      }
+    ],
+    "main_driver": "burden",
+    "reach": "narrow",
+    "confidence": "low",
+    "confidence_note": "Economic reasoning and desk research only; no evaluation of this requirement found. Drafted 7 Dec 2026, not yet checked.",
+    "evidence": [],
+    "framework": "1.0",
+    "assessed_on": "2026-12-07"
+  },
+  "drafted_on": "2026-12-07",
+  "review": {
+    "status": "draft",
+    "by": null,
+    "on": null,
+    "notes": null
+  }
+}
