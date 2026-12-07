@@ -248,3 +248,45 @@ Batch 4 takes up the price controls that batch 3's screen found but could not ye
 - **Rice.** Whether a vesting proclamation is in force now, and to when, was not checked.
 - **Responsible bodies.** The SA and ACT bodies come from the register's existing entries and were not re-checked. NSW's Department of Primary Industries and Regional Development is a new entry in `bodies.json`.
 - **Victoria** waits on the owner's uploads.
+
+## Batch 5
+
+*4 December 2026. Draft by Claude Code, for the owner to check (DECISIONS E-403). Drafted by AI-assisted desk research; not yet checked by a person.*
+
+Batch 5 covers the last two kinds of price control found in batch 3's screen: water price regulation and fee caps for providers in workers' compensation schemes. Laws were read in their current text on the state's register. The NSW and SA laws come from the corpus copies (NSW, July and August 2024; SA Return to Work Act, December 2024; SA Water Industry Act, July 2020).
+
+| Item | Law | What it does | Requirement inside |
+|---|---|---|---|
+| `nsw-workers-comp-health-provider-fees` | Workplace Injury Management and Workers Compensation Act 1998 (NSW) s 339 | Maximum fees for providers' reports and appearances; providers may not recover more | `nsw-workers-comp-provider-fee-cap` (new) |
+| `sa-return-to-work-scales-of-charges` | Return to Work Act 2014 (SA) ss 28, 33 | Providers may not charge more than the published scales | `sa-workers-comp-provider-fee-cap` (new) |
+| `nsw-ipart-water-price-determinations` | Independent Pricing and Regulatory Tribunal Act 1992 (NSW) ss 11, 18 | IPART maximum prices for government monopoly services | none (binds government monopolies) |
+| `sa-escosa-water-price-determinations` | Water Industry Act 2012 (SA) s 35 | Regulator's price determinations for retail water services | none |
+| `tas-water-price-determinations` | Water and Sewerage Industry Act 2008 (Tas) ss 65, 66, 68 | Regulator's price determinations for TasWater | none |
+| `act-icrc-water-price-directions` | Independent Competition and Regulatory Commission Act 1997 (ACT) pts 3, 4B | ICRC price directions for Icon Water | none |
+| `nt-water-pricing-orders` | Water Supply and Sewerage Services Act 2000 (NT) s 60 | Pricing orders for water and sewerage services | none |
+| `wa-water-service-charges` | Water Services Act 2012 (WA) ss 123, 124 | Water service charges set by regulation | none |
+
+**Marks.**
+
+- Provider fee caps mark −1 on prices, with direction mixed: they hold down scheme costs but fix providers' fees.
+- Independent water price regulation marks +1 on prices, because it restrains a monopoly supplier's prices, and −1 on burden, for the price reviews.
+- WA, where the Government sets charges in regulations with no independent review, marks −1 on prices.
+- All water items have low confidence, because their effect depends on how prices are set.
+
+**Coverage gaps logged** for provider fee caps:
+
+- **Not found in Queensland and WA.** A scale or table of costs limits what the insurer pays or what is compensable, but no duty on providers was found.
+- **Not found in Tasmania, the NT and the ACT,** searching by pattern.
+- **Victoria blocked.**
+
+Water price regulation has no requirement, so it has no row in the gap file. In Queensland, councils set their own water prices and no state price determination for retail water was found. Victoria waits on the owner's uploads.
+
+**Also found:**
+
+- **ACT insurer premium caps.** The ACT caps the premiums licensed workers' compensation insurers may charge (Workers Compensation Act 1951 s 176). It is a candidate for a later item.
+- **Medico-legal and legal costs.** NSW also caps doctors' medico-legal fees (s 114) and legal costs, which this batch does not draft.
+
+**Limits.**
+
+- **How the price is set.** The water items record who sets prices and under what power. They do not record how the prices are set or what level they sit at.
+- **Responsible bodies.** These come from the register's existing entries or the registers' pages for each Act, and some were not re-checked. ReturnToWorkSA is a new entry in `bodies.json`.
