@@ -470,8 +470,8 @@ def coverage() -> None:
         site = mine[0]["site_status"] if mine else "not crawled"
         reqs = filed.get(lga, [])
         notes = []
-        ablis = bool(reqs) and all(
-            json.loads(p.read_text("utf-8"))["ablis"] for p in (ROOT / "regulation-register/requirements/local" / lga).glob("*.json"))
+        folder = ROOT / "regulation-register/requirements/local" / lga
+        ablis = bool(reqs) and all(json.loads(p.read_text("utf-8"))["ablis"] for p in folder.glob("*.json"))
         if not listed:
             why = (
                 "site refuses automated requests"
