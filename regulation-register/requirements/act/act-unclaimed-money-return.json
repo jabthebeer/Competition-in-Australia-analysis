@@ -1,0 +1,133 @@
+{
+  "id": "act-unclaimed-money-return",
+  "family": "unclaimed-money-return",
+  "jurisdiction": "ACT",
+  "tier": "state",
+  "lga": null,
+  "lga_name": null,
+  "regime": null,
+  "title": "Register unclaimed money, notify it and pay it to the Public Trustee and Guardian",
+  "kind": "reporting",
+  "what": "As a company, enter each year's unclaimed amounts in a register by 31 January, give the Public Trustee and Guardian a verified notice of them by 31 March, and pay any amount still unclaimed a year later to the Public Trustee and Guardian.",
+  "laws": [
+    {
+      "title": "Unclaimed Money Act 1950 (ACT)",
+      "jurisdiction": "ACT",
+      "kind": "act",
+      "register_id": "A1950-15",
+      "register_url": "https://www.legislation.act.gov.au/a/1950-15/",
+      "provisions": "ss 7, 8, 10",
+      "applied": false
+    }
+  ],
+  "sources": [
+    {
+      "title": "Unclaimed Money Act 1950 (ACT)",
+      "publisher": "ACT Legislation Register",
+      "url": "https://www.legislation.act.gov.au/DownloadFile/a/1950-15/current/PDF/1950-15.PDF",
+      "locator": "s 7(1) (current republication (R19, effective 5 January 2026))",
+      "quote": "If, in a year, any amounts payable by a company have become unclaimed amounts, the company must, not later than 31 January in the next year, enter particulars of the amounts in an alphabetical register",
+      "accessed": "2026-12-04",
+      "checked": "document",
+      "corpus_version_id": null
+    },
+    {
+      "title": "Unclaimed Money Act 1950 (ACT)",
+      "publisher": "ACT Legislation Register",
+      "url": "https://www.legislation.act.gov.au/DownloadFile/a/1950-15/current/PDF/1950-15.PDF",
+      "locator": "s 10(2) (current republication (R19, effective 5 January 2026))",
+      "quote": "The company must pay the amount to the public trustee and guardian not later than 1 month after the end of the 1-year period.",
+      "accessed": "2026-12-04",
+      "checked": "document",
+      "corpus_version_id": null
+    }
+  ],
+  "administered_by": [],
+  "administered_by_councils": false,
+  "administration": [
+    {
+      "function": "collects",
+      "who": "Public Trustee and Guardian (ACT)",
+      "bodies": [],
+      "tier": "state",
+      "jurisdictions": [],
+      "note": null,
+      "sources": [
+        {
+          "title": "Unclaimed Money Act 1950 (ACT)",
+          "publisher": "ACT Legislation Register",
+          "url": "https://www.legislation.act.gov.au/DownloadFile/a/1950-15/current/PDF/1950-15.PDF",
+          "locator": "s 10(2) (current republication (R19, effective 5 January 2026))",
+          "quote": "The company must pay the amount to the public trustee and guardian not later than 1 month after the end of the 1-year period.",
+          "accessed": "2026-12-04",
+          "checked": "document",
+          "corpus_version_id": null
+        }
+      ]
+    }
+  ],
+  "triggers": [
+    {
+      "type": "ongoing",
+      "test": null,
+      "value": null,
+      "unit": null,
+      "as_at": null,
+      "note": null,
+      "sources": []
+    }
+  ],
+  "reach": [
+    {
+      "scope": "all",
+      "classes": [],
+      "exclude": [],
+      "activities": [],
+      "condition": "if it holds unclaimed money (such as unpresented cheques or unclaimed customer credits) at 30 June",
+      "legal_forms": [],
+      "in_states": [],
+      "note": null,
+      "sources": [
+        {
+          "title": "Unclaimed Money Act 1950 (ACT)",
+          "publisher": "ACT Legislation Register",
+          "url": "https://www.legislation.act.gov.au/DownloadFile/a/1950-15/current/PDF/1950-15.PDF",
+          "locator": "s 7(1) (current republication (R19, effective 5 January 2026))",
+          "quote": "If, in a year, any amounts payable by a company have become unclaimed amounts, the company must, not later than 31 January in the next year, enter particulars of the amounts in an alphabetical register",
+          "accessed": "2026-12-04",
+          "checked": "document",
+          "corpus_version_id": null
+        }
+      ]
+    }
+  ],
+  "confidence": "medium",
+  "confidence_note": "Quoted from the register's current republication (R19), read on 4 Dec 2026. The duty applies to companies (Corporations Act companies, foreign companies, co-operatives and incorporated associations); reach and framework marks follow the NSW requirement for this family; to check. The ACT catalogue does not list the Unclaimed Money Act 1950 (found missing on 4 Dec 2026, DECISIONS E-605).",
+  "records": [],
+  "ablis": [],
+  "assessment": {
+    "summary": "As a company, enter each year's unclaimed amounts in a register by 31 January, give the Public Trustee and Guardian a verified notice of them by 31 March, and pay any amount still unclaimed a year later to the Public Trustee and Guardian.",
+    "marks": [
+      {
+        "driver": "burden",
+        "mark": -1,
+        "reason": "A yearly return, and payment of the unclaimed money.",
+        "positions": []
+      }
+    ],
+    "main_driver": "burden",
+    "reach": "sector",
+    "confidence": "low",
+    "confidence_note": "Marked from the requirement's design against the framework's guide; no evaluation was found.",
+    "evidence": [],
+    "framework": "1.0",
+    "assessed_on": "2026-12-04"
+  },
+  "drafted_on": "2026-12-04",
+  "review": {
+    "status": "draft",
+    "by": null,
+    "on": null,
+    "notes": null
+  }
+}

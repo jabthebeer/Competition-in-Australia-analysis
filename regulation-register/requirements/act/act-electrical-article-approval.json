@@ -1,0 +1,132 @@
+{
+  "id": "act-electrical-article-approval",
+  "family": "electrical-article-approval",
+  "jurisdiction": "ACT",
+  "tier": "state",
+  "lga": null,
+  "lga_name": null,
+  "regime": "product-standards",
+  "title": "Register a declaration of compliance before selling a prescribed electrical article",
+  "kind": "approval",
+  "what": "As the manufacturer or importer (approved first seller) of a prescribed article of electrical equipment, sell or install it only once a declaration of compliance for it is registered under the relevant safety standard or a corresponding state law.",
+  "laws": [
+    {
+      "title": "Electricity Safety Act 1971 (ACT)",
+      "jurisdiction": "ACT",
+      "kind": "act",
+      "register_id": "A1971-30",
+      "register_url": "https://www.legislation.act.gov.au/a/1971-30/",
+      "provisions": "ss 9, 11A, 12",
+      "applied": false
+    }
+  ],
+  "sources": [
+    {
+      "title": "Electricity Safety Act 1971 (ACT)",
+      "publisher": "ACT Legislation Register",
+      "url": "https://www.legislation.act.gov.au/DownloadFile/a/1971-30/current/PDF/1971-30.PDF",
+      "locator": "s 12(1) (current republication (R34, effective 16 December 2025))",
+      "quote": "An approved first seller commits an offence if— (a) the seller— (i) sells a prescribed article of electrical equipment … and (b) … (i) a declaration of compliance in relation to the article is not registered in accordance with a relevant safety standard or corresponding law",
+      "accessed": "2026-12-04",
+      "checked": "document",
+      "corpus_version_id": null
+    }
+  ],
+  "administered_by": [],
+  "administered_by_councils": false,
+  "administration": [
+    {
+      "function": "licenses",
+      "who": "Construction occupations registrar (ACT); national register of the Electrical Equipment Safety System",
+      "bodies": [],
+      "tier": "state",
+      "jurisdictions": [],
+      "note": "The registrar declares which articles are prescribed (s 11A); registration of a declaration of compliance is under the relevant safety standard or a corresponding law (s 12).",
+      "sources": [
+        {
+          "title": "Electricity Safety Act 1971 (ACT)",
+          "publisher": "ACT Legislation Register",
+          "url": "https://www.legislation.act.gov.au/DownloadFile/a/1971-30/current/PDF/1971-30.PDF",
+          "locator": "s 11A(1) (current republication (R34, effective 16 December 2025))",
+          "quote": "The construction occupations registrar may declare that an article of electrical equipment is a prescribed article of electrical equipment.",
+          "accessed": "2026-12-04",
+          "checked": "document",
+          "corpus_version_id": null
+        }
+      ]
+    }
+  ],
+  "triggers": [
+    {
+      "type": "activity",
+      "test": null,
+      "value": null,
+      "unit": null,
+      "as_at": null,
+      "note": null,
+      "sources": []
+    }
+  ],
+  "reach": [
+    {
+      "scope": "listed",
+      "classes": [
+        "4221",
+        "3494"
+      ],
+      "exclude": [],
+      "activities": [],
+      "condition": "if it sells declared electrical articles",
+      "legal_forms": [],
+      "in_states": [],
+      "note": null,
+      "sources": [
+        {
+          "title": "Electricity Safety Act 1971 (ACT)",
+          "publisher": "ACT Legislation Register",
+          "url": "https://www.legislation.act.gov.au/DownloadFile/a/1971-30/current/PDF/1971-30.PDF",
+          "locator": "s 12(1) (current republication (R34, effective 16 December 2025))",
+          "quote": "An approved first seller commits an offence if— (a) the seller— (i) sells a prescribed article of electrical equipment … and (b) … (i) a declaration of compliance in relation to the article is not registered in accordance with a relevant safety standard or corresponding law",
+          "accessed": "2026-12-04",
+          "checked": "document",
+          "corpus_version_id": null
+        }
+      ]
+    }
+  ],
+  "confidence": "medium",
+  "confidence_note": "Quoted from the register's current republication (R34), read on 4 Dec 2026. Reach and framework marks follow the Queensland requirement for this family; to check. The ACT catalogue does not list the Electricity Safety Act 1971 (found missing on 4 Dec 2026, DECISIONS E-605), which is why the gap log had recorded this as not found.",
+  "records": [],
+  "ablis": [],
+  "assessment": {
+    "summary": "As the manufacturer or importer (approved first seller) of a prescribed article of electrical equipment, sell or install it only once a declaration of compliance for it is registered under the relevant safety standard or a corresponding state law.",
+    "marks": [
+      {
+        "driver": "entry-exit",
+        "mark": -1,
+        "reason": "Each model of a declared article needs approval before it can be sold.",
+        "positions": []
+      },
+      {
+        "driver": "burden",
+        "mark": -1,
+        "reason": "Conditions, records and fees add ongoing cost.",
+        "positions": []
+      }
+    ],
+    "main_driver": "entry-exit",
+    "reach": "sector",
+    "confidence": "low",
+    "confidence_note": "Marked from the requirement's design against the framework's guide; no evaluation was found.",
+    "evidence": [],
+    "framework": "1.0",
+    "assessed_on": "2026-12-04"
+  },
+  "drafted_on": "2026-12-04",
+  "review": {
+    "status": "draft",
+    "by": null,
+    "on": null,
+    "notes": null
+  }
+}
