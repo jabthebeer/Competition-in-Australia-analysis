@@ -896,20 +896,23 @@
   "exclusive-lottery-licence": {
    "jurisdictions": [
     "NSW",
-    "QLD"
+    "QLD",
+    "WA",
+    "SA"
    ],
-   "detail": "In 2 jurisdictions; not found in ACT, NT, SA, TAS, WA; not yet checked in VIC"
+   "detail": "In 4 jurisdictions; in WA, SA as a setting with no business duty drafted; not found in ACT, NT, TAS; not yet checked in VIC"
   },
   "exclusive-wagering-licence": {
    "jurisdictions": [
     "NSW",
     "QLD",
+    "WA",
     "SA",
     "TAS",
     "ACT",
     "NT"
    ],
-   "detail": "In 6 jurisdictions; not found in WA; not yet checked in VIC"
+   "detail": "In 7 jurisdictions; in WA as a setting with no business duty drafted; not yet checked in VIC"
   },
   "gaming-machine-authorisation": {
    "jurisdictions": [
@@ -1736,6 +1739,108 @@
     "NT"
    ],
    "detail": "In 8 jurisdictions"
+  },
+  "reserve-price-power": {
+   "jurisdictions": [
+    "QLD",
+    "WA",
+    "SA",
+    "ACT"
+   ],
+   "detail": "In 4 jurisdictions as an existing setting"
+  },
+  "casino-licence-cap": {
+   "jurisdictions": [
+    "NSW",
+    "SA",
+    "TAS",
+    "ACT"
+   ],
+   "detail": "In 4 jurisdictions as an existing setting"
+  },
+  "payroll-tax": {
+   "jurisdictions": [
+    "NSW",
+    "VIC",
+    "QLD",
+    "WA",
+    "SA",
+    "TAS",
+    "ACT",
+    "NT"
+   ],
+   "detail": "In 8 jurisdictions as an existing setting"
+  },
+  "pharmacy-ownership": {
+   "jurisdictions": [
+    "NSW",
+    "VIC",
+    "WA",
+    "SA",
+    "TAS"
+   ],
+   "detail": "In 5 jurisdictions as an existing setting"
+  },
+  "planning-zoning": {
+   "jurisdictions": [
+    "NSW",
+    "VIC",
+    "QLD",
+    "WA",
+    "SA",
+    "TAS",
+    "ACT",
+    "NT"
+   ],
+   "detail": "In 8 jurisdictions as an existing setting"
+  },
+  "occupational-licensing": {
+   "jurisdictions": [
+    "NSW",
+    "VIC",
+    "QLD",
+    "WA",
+    "SA",
+    "TAS",
+    "ACT",
+    "NT"
+   ],
+   "detail": "In 8 jurisdictions as an existing setting"
+  },
+  "insurance-duty": {
+   "jurisdictions": [
+    "NSW",
+    "VIC",
+    "QLD",
+    "WA",
+    "SA",
+    "TAS",
+    "NT"
+   ],
+   "detail": "In 7 jurisdictions as an existing setting"
+  },
+  "residential-transfer-duty": {
+   "jurisdictions": [
+    "NSW",
+    "VIC",
+    "QLD",
+    "WA",
+    "SA",
+    "TAS",
+    "NT"
+   ],
+   "detail": "In 7 jurisdictions as an existing setting"
+  },
+  "water-price-regulation": {
+   "jurisdictions": [
+    "NSW",
+    "WA",
+    "SA",
+    "TAS",
+    "ACT",
+    "NT"
+   ],
+   "detail": "In 6 jurisdictions as an existing setting"
   }
  },
  "laws": {
@@ -6926,6 +7031,7 @@
    "name": "Australian Consumer Law",
    "consistency": "national",
    "same-requirement": 2,
+   "same-setting": 0,
    "same-law-name": 1,
    "both-tiers-same-function": 1,
    "shared-administration": 5,
@@ -6944,6 +7050,7 @@
    "name": "Gambling and wagering",
    "consistency": "varies",
    "same-requirement": 11,
+   "same-setting": 1,
    "same-law-name": 9,
    "both-tiers-same-function": 1,
    "shared-administration": 0,
@@ -6953,8 +7060,8 @@
    "cth_state_overlaps": 2,
    "cth_state_to_check": 0,
    "cth_and_state_signals": 4,
-   "all_signals": 25,
-   "laws_named": 54,
+   "all_signals": 26,
+   "laws_named": 58,
    "cth_laws_named": 3
   },
   "mining-and-petroleum-titles": {
@@ -6962,6 +7069,7 @@
    "name": "Mining and petroleum titles and approvals",
    "consistency": "varies",
    "same-requirement": 5,
+   "same-setting": 0,
    "same-law-name": 5,
    "both-tiers-same-function": 1,
    "shared-administration": 0,
@@ -6980,6 +7088,7 @@
    "name": "Hazardous chemicals and dangerous goods",
    "consistency": "harmonised",
    "same-requirement": 3,
+   "same-setting": 0,
    "same-law-name": 4,
    "both-tiers-same-function": 1,
    "shared-administration": 0,
@@ -6998,6 +7107,7 @@
    "name": "Work health and safety",
    "consistency": "harmonised",
    "same-requirement": 4,
+   "same-setting": 0,
    "same-law-name": 2,
    "both-tiers-same-function": 2,
    "shared-administration": 0,
@@ -7016,6 +7126,7 @@
    "name": "Therapeutic goods and poisons",
    "consistency": "varies",
    "same-requirement": 1,
+   "same-setting": 0,
    "same-law-name": 3,
    "both-tiers-same-function": 1,
    "shared-administration": 0,
@@ -7034,6 +7145,7 @@
    "name": "Employment law and awards",
    "consistency": "national",
    "same-requirement": 2,
+   "same-setting": 0,
    "same-law-name": 3,
    "both-tiers-same-function": 1,
    "shared-administration": 0,
@@ -7052,6 +7164,7 @@
    "name": "Fisheries and aquaculture",
    "consistency": "varies",
    "same-requirement": 2,
+   "same-setting": 0,
    "same-law-name": 3,
    "both-tiers-same-function": 1,
    "shared-administration": 0,
@@ -7070,6 +7183,7 @@
    "name": "Vocational and higher education providers",
    "consistency": "national",
    "same-requirement": 1,
+   "same-setting": 0,
    "same-law-name": 0,
    "both-tiers-same-function": 1,
    "shared-administration": 1,
@@ -7088,6 +7202,7 @@
    "name": "Electricity and gas market regulation",
    "consistency": "harmonised",
    "same-requirement": 6,
+   "same-setting": 1,
    "same-law-name": 7,
    "both-tiers-same-function": 2,
    "shared-administration": 0,
@@ -7097,8 +7212,8 @@
    "cth_state_overlaps": 0,
    "cth_state_to_check": 0,
    "cth_and_state_signals": 2,
-   "all_signals": 21,
-   "laws_named": 45,
+   "all_signals": 22,
+   "laws_named": 49,
    "cth_laws_named": 2
   },
   "building-licensing-and-approvals": {
@@ -7106,6 +7221,7 @@
    "name": "Building licensing, approvals and the building code",
    "consistency": "harmonised",
    "same-requirement": 7,
+   "same-setting": 0,
    "same-law-name": 4,
    "both-tiers-same-function": 1,
    "shared-administration": 0,
@@ -7124,6 +7240,7 @@
    "name": "Health practitioner registration and facility licensing",
    "consistency": "national",
    "same-requirement": 3,
+   "same-setting": 0,
    "same-law-name": 7,
    "both-tiers-same-function": 0,
    "shared-administration": 0,
@@ -7142,6 +7259,7 @@
    "name": "Fuel retailing",
    "consistency": "varies",
    "same-requirement": 3,
+   "same-setting": 0,
    "same-law-name": 0,
    "both-tiers-same-function": 1,
    "shared-administration": 0,
@@ -7160,6 +7278,7 @@
    "name": "Environment protection licences and approvals",
    "consistency": "varies",
    "same-requirement": 2,
+   "same-setting": 0,
    "same-law-name": 3,
    "both-tiers-same-function": 0,
    "shared-administration": 1,
@@ -7178,6 +7297,7 @@
    "name": "Mandatory product standards and labelling",
    "consistency": "harmonised",
    "same-requirement": 1,
+   "same-setting": 0,
    "same-law-name": 4,
    "both-tiers-same-function": 1,
    "shared-administration": 0,
@@ -7196,6 +7316,7 @@
    "name": "Biosecurity",
    "consistency": "varies",
    "same-requirement": 1,
+   "same-setting": 0,
    "same-law-name": 4,
    "both-tiers-same-function": 1,
    "shared-administration": 0,
@@ -7214,6 +7335,7 @@
    "name": "Aviation and airports",
    "consistency": "cth",
    "same-requirement": 0,
+   "same-setting": 0,
    "same-law-name": 2,
    "both-tiers-same-function": 0,
    "shared-administration": 0,
@@ -7232,6 +7354,7 @@
    "name": "Native vegetation and land clearing",
    "consistency": "varies",
    "same-requirement": 0,
+   "same-setting": 0,
    "same-law-name": 0,
    "both-tiers-same-function": 1,
    "shared-administration": 0,
@@ -7250,6 +7373,7 @@
    "name": "Primary production food safety and export controls",
    "consistency": "varies",
    "same-requirement": 0,
+   "same-setting": 0,
    "same-law-name": 0,
    "both-tiers-same-function": 2,
    "shared-administration": 0,
@@ -7268,6 +7392,7 @@
    "name": "Hairdressing, beauty and skin penetration",
    "consistency": "varies",
    "same-requirement": 3,
+   "same-setting": 0,
    "same-law-name": 4,
    "both-tiers-same-function": 0,
    "shared-administration": 0,
@@ -7286,6 +7411,7 @@
    "name": "Radiation and nuclear safety",
    "consistency": "varies",
    "same-requirement": 1,
+   "same-setting": 0,
    "same-law-name": 2,
    "both-tiers-same-function": 1,
    "shared-administration": 0,
@@ -7304,6 +7430,7 @@
    "name": "Water access and use",
    "consistency": "varies",
    "same-requirement": 2,
+   "same-setting": 0,
    "same-law-name": 2,
    "both-tiers-same-function": 0,
    "shared-administration": 0,
@@ -7322,6 +7449,7 @@
    "name": "Aged care",
    "consistency": "cth",
    "same-requirement": 0,
+   "same-setting": 0,
    "same-law-name": 0,
    "both-tiers-same-function": 1,
    "shared-administration": 0,
@@ -7340,6 +7468,7 @@
    "name": "Financial services, credit and prudential regulation",
    "consistency": "cth",
    "same-requirement": 1,
+   "same-setting": 0,
    "same-law-name": 2,
    "both-tiers-same-function": 0,
    "shared-administration": 0,
@@ -7353,11 +7482,31 @@
    "laws_named": 9,
    "cth_laws_named": 2
   },
+  "pharmacy": {
+   "regime": "pharmacy",
+   "name": "Pharmacy ownership, premises and PBS approval",
+   "consistency": "varies",
+   "same-requirement": 2,
+   "same-setting": 1,
+   "same-law-name": 0,
+   "both-tiers-same-function": 0,
+   "shared-administration": 0,
+   "register-issue": 0,
+   "cth-state-pair": 1,
+   "source-says-duplication": 0,
+   "cth_state_overlaps": 1,
+   "cth_state_to_check": 0,
+   "cth_and_state_signals": 1,
+   "all_signals": 4,
+   "laws_named": 12,
+   "cth_laws_named": 1
+  },
   "rail": {
    "regime": "rail",
    "name": "Rail safety and access",
    "consistency": "national",
    "same-requirement": 1,
+   "same-setting": 0,
    "same-law-name": 1,
    "both-tiers-same-function": 1,
    "shared-administration": 0,
@@ -7376,6 +7525,7 @@
    "name": "Disability services (NDIS)",
    "consistency": "national",
    "same-requirement": 0,
+   "same-setting": 0,
    "same-law-name": 0,
    "both-tiers-same-function": 1,
    "shared-administration": 0,
@@ -7389,29 +7539,12 @@
    "laws_named": 0,
    "cth_laws_named": 0
   },
-  "pharmacy": {
-   "regime": "pharmacy",
-   "name": "Pharmacy ownership, premises and PBS approval",
-   "consistency": "varies",
-   "same-requirement": 2,
-   "same-law-name": 0,
-   "both-tiers-same-function": 0,
-   "shared-administration": 0,
-   "register-issue": 0,
-   "cth-state-pair": 1,
-   "source-says-duplication": 0,
-   "cth_state_overlaps": 1,
-   "cth_state_to_check": 0,
-   "cth_and_state_signals": 1,
-   "all_signals": 3,
-   "laws_named": 7,
-   "cth_laws_named": 1
-  },
   "tobacco-and-vapes": {
    "regime": "tobacco-and-vapes",
    "name": "Tobacco and vape sales",
    "consistency": "varies",
    "same-requirement": 1,
+   "same-setting": 0,
    "same-law-name": 2,
    "both-tiers-same-function": 0,
    "shared-administration": 0,
@@ -7430,6 +7563,7 @@
    "name": "Business and tax registration",
    "consistency": "cth",
    "same-requirement": 0,
+   "same-setting": 0,
    "same-law-name": 1,
    "both-tiers-same-function": 0,
    "shared-administration": 0,
@@ -7448,6 +7582,7 @@
    "name": "Company reporting and disclosure",
    "consistency": "cth",
    "same-requirement": 0,
+   "same-setting": 0,
    "same-law-name": 1,
    "both-tiers-same-function": 0,
    "shared-administration": 0,
@@ -7466,6 +7601,7 @@
    "name": "Maritime safety and ports",
    "consistency": "national",
    "same-requirement": 0,
+   "same-setting": 0,
    "same-law-name": 0,
    "both-tiers-same-function": 1,
    "shared-administration": 0,
@@ -7484,6 +7620,7 @@
    "name": "Property agents and residential tenancies",
    "consistency": "varies",
    "same-requirement": 8,
+   "same-setting": 0,
    "same-law-name": 6,
    "both-tiers-same-function": 0,
    "shared-administration": 0,
@@ -7502,6 +7639,7 @@
    "name": "Food safety",
    "consistency": "harmonised",
    "same-requirement": 3,
+   "same-setting": 0,
    "same-law-name": 2,
    "both-tiers-same-function": 0,
    "shared-administration": 0,
@@ -7515,11 +7653,31 @@
    "laws_named": 25,
    "cth_laws_named": 1
   },
+  "planning-and-development": {
+   "regime": "planning-and-development",
+   "name": "Planning and development approval",
+   "consistency": "varies",
+   "same-requirement": 3,
+   "same-setting": 1,
+   "same-law-name": 2,
+   "both-tiers-same-function": 0,
+   "shared-administration": 0,
+   "register-issue": 1,
+   "cth-state-pair": 0,
+   "source-says-duplication": 0,
+   "cth_state_overlaps": 0,
+   "cth_state_to_check": 0,
+   "cth_and_state_signals": 0,
+   "all_signals": 7,
+   "laws_named": 25,
+   "cth_laws_named": 0
+  },
   "electrical-plumbing-gas-licensing": {
    "regime": "electrical-plumbing-gas-licensing",
    "name": "Electrical, plumbing and gas licensing and equipment safety",
    "consistency": "recognised",
    "same-requirement": 3,
+   "same-setting": 0,
    "same-law-name": 3,
    "both-tiers-same-function": 0,
    "shared-administration": 0,
@@ -7533,29 +7691,12 @@
    "laws_named": 20,
    "cth_laws_named": 0
   },
-  "planning-and-development": {
-   "regime": "planning-and-development",
-   "name": "Planning and development approval",
-   "consistency": "varies",
-   "same-requirement": 3,
-   "same-law-name": 2,
-   "both-tiers-same-function": 0,
-   "shared-administration": 0,
-   "register-issue": 1,
-   "cth-state-pair": 0,
-   "source-says-duplication": 0,
-   "cth_state_overlaps": 0,
-   "cth_state_to_check": 0,
-   "cth_and_state_signals": 0,
-   "all_signals": 6,
-   "laws_named": 17,
-   "cth_laws_named": 0
-  },
   "waste-management": {
    "regime": "waste-management",
    "name": "Waste management and levies",
    "consistency": "varies",
    "same-requirement": 2,
+   "same-setting": 0,
    "same-law-name": 2,
    "both-tiers-same-function": 0,
    "shared-administration": 0,
@@ -7569,11 +7710,31 @@
    "laws_named": 20,
    "cth_laws_named": 2
   },
+  "water-utilities": {
+   "regime": "water-utilities",
+   "name": "Water and sewerage utility regulation",
+   "consistency": "varies",
+   "same-requirement": 2,
+   "same-setting": 1,
+   "same-law-name": 3,
+   "both-tiers-same-function": 0,
+   "shared-administration": 0,
+   "register-issue": 0,
+   "cth-state-pair": 0,
+   "source-says-duplication": 0,
+   "cth_state_overlaps": 0,
+   "cth_state_to_check": 0,
+   "cth_and_state_signals": 0,
+   "all_signals": 6,
+   "laws_named": 19,
+   "cth_laws_named": 0
+  },
   "agvet-chemicals": {
    "regime": "agvet-chemicals",
    "name": "Agricultural and veterinary chemicals",
    "consistency": "varies",
    "same-requirement": 3,
+   "same-setting": 0,
    "same-law-name": 2,
    "both-tiers-same-function": 0,
    "shared-administration": 0,
@@ -7592,6 +7753,7 @@
    "name": "Animal welfare and livestock",
    "consistency": "varies",
    "same-requirement": 3,
+   "same-setting": 0,
    "same-law-name": 2,
    "both-tiers-same-function": 0,
    "shared-administration": 0,
@@ -7610,6 +7772,7 @@
    "name": "Motor vehicle dealers and repairers",
    "consistency": "varies",
    "same-requirement": 4,
+   "same-setting": 0,
    "same-law-name": 1,
    "both-tiers-same-function": 0,
    "shared-administration": 0,
@@ -7628,6 +7791,7 @@
    "name": "Passenger transport accreditation",
    "consistency": "varies",
    "same-requirement": 3,
+   "same-setting": 0,
    "same-law-name": 2,
    "both-tiers-same-function": 0,
    "shared-administration": 0,
@@ -7641,12 +7805,13 @@
    "laws_named": 18,
    "cth_laws_named": 0
   },
-  "water-utilities": {
-   "regime": "water-utilities",
-   "name": "Water and sewerage utility regulation",
+  "state-duties": {
+   "regime": "state-duties",
+   "name": "Transfer and insurance duty",
    "consistency": "varies",
    "same-requirement": 2,
-   "same-law-name": 3,
+   "same-setting": 2,
+   "same-law-name": 1,
    "both-tiers-same-function": 0,
    "shared-administration": 0,
    "register-issue": 0,
@@ -7664,6 +7829,7 @@
    "name": "Workers' compensation",
    "consistency": "varies",
    "same-requirement": 2,
+   "same-setting": 0,
    "same-law-name": 2,
    "both-tiers-same-function": 0,
    "shared-administration": 0,
@@ -7682,6 +7848,7 @@
    "name": "Firearms and weapons",
    "consistency": "varies",
    "same-requirement": 3,
+   "same-setting": 0,
    "same-law-name": 1,
    "both-tiers-same-function": 0,
    "shared-administration": 0,
@@ -7700,6 +7867,7 @@
    "name": "Liquor licensing",
    "consistency": "varies",
    "same-requirement": 1,
+   "same-setting": 0,
    "same-law-name": 3,
    "both-tiers-same-function": 0,
    "shared-administration": 0,
@@ -7713,11 +7881,31 @@
    "laws_named": 13,
    "cth_laws_named": 0
   },
+  "security-industry": {
+   "regime": "security-industry",
+   "name": "Security industry licensing",
+   "consistency": "recognised",
+   "same-requirement": 1,
+   "same-setting": 1,
+   "same-law-name": 2,
+   "both-tiers-same-function": 0,
+   "shared-administration": 0,
+   "register-issue": 0,
+   "cth-state-pair": 0,
+   "source-says-duplication": 0,
+   "cth_state_overlaps": 0,
+   "cth_state_to_check": 0,
+   "cth_and_state_signals": 0,
+   "all_signals": 4,
+   "laws_named": 18,
+   "cth_laws_named": 0
+  },
   "security-of-payment": {
    "regime": "security-of-payment",
    "name": "Security of payment in construction",
    "consistency": "varies",
    "same-requirement": 2,
+   "same-setting": 0,
    "same-law-name": 2,
    "both-tiers-same-function": 0,
    "shared-administration": 0,
@@ -7736,6 +7924,7 @@
    "name": "Container deposits and packaging",
    "consistency": "varies",
    "same-requirement": 1,
+   "same-setting": 0,
    "same-law-name": 2,
    "both-tiers-same-function": 0,
    "shared-administration": 0,
@@ -7754,6 +7943,7 @@
    "name": "Conveyancing and land titles",
    "consistency": "harmonised",
    "same-requirement": 1,
+   "same-setting": 0,
    "same-law-name": 2,
    "both-tiers-same-function": 0,
    "shared-administration": 0,
@@ -7772,6 +7962,7 @@
    "name": "Heavy vehicle registration, access and safety",
    "consistency": "harmonised",
    "same-requirement": 1,
+   "same-setting": 0,
    "same-law-name": 1,
    "both-tiers-same-function": 0,
    "shared-administration": 0,
@@ -7790,6 +7981,7 @@
    "name": "Labour hire licensing",
    "consistency": "varies",
    "same-requirement": 2,
+   "same-setting": 0,
    "same-law-name": 1,
    "both-tiers-same-function": 0,
    "shared-administration": 0,
@@ -7808,6 +8000,7 @@
    "name": "Legal profession",
    "consistency": "harmonised",
    "same-requirement": 1,
+   "same-setting": 0,
    "same-law-name": 2,
    "both-tiers-same-function": 0,
    "shared-administration": 0,
@@ -7821,11 +8014,31 @@
    "laws_named": 9,
    "cth_laws_named": 0
   },
+  "payroll-tax": {
+   "regime": "payroll-tax",
+   "name": "Payroll tax",
+   "consistency": "varies",
+   "same-requirement": 1,
+   "same-setting": 1,
+   "same-law-name": 1,
+   "both-tiers-same-function": 0,
+   "shared-administration": 0,
+   "register-issue": 0,
+   "cth-state-pair": 0,
+   "source-says-duplication": 0,
+   "cth_state_overlaps": 0,
+   "cth_state_to_check": 0,
+   "cth_and_state_signals": 0,
+   "all_signals": 3,
+   "laws_named": 19,
+   "cth_laws_named": 0
+  },
   "portable-long-service": {
    "regime": "portable-long-service",
    "name": "Portable long service leave",
    "consistency": "varies",
    "same-requirement": 2,
+   "same-setting": 0,
    "same-law-name": 1,
    "both-tiers-same-function": 0,
    "shared-administration": 0,
@@ -7839,47 +8052,12 @@
    "laws_named": 12,
    "cth_laws_named": 0
   },
-  "security-industry": {
-   "regime": "security-industry",
-   "name": "Security industry licensing",
-   "consistency": "recognised",
-   "same-requirement": 1,
-   "same-law-name": 2,
-   "both-tiers-same-function": 0,
-   "shared-administration": 0,
-   "register-issue": 0,
-   "cth-state-pair": 0,
-   "source-says-duplication": 0,
-   "cth_state_overlaps": 0,
-   "cth_state_to_check": 0,
-   "cth_and_state_signals": 0,
-   "all_signals": 3,
-   "laws_named": 8,
-   "cth_laws_named": 0
-  },
-  "state-duties": {
-   "regime": "state-duties",
-   "name": "Transfer and insurance duty",
-   "consistency": "varies",
-   "same-requirement": 2,
-   "same-law-name": 1,
-   "both-tiers-same-function": 0,
-   "shared-administration": 0,
-   "register-issue": 0,
-   "cth-state-pair": 0,
-   "source-says-duplication": 0,
-   "cth_state_overlaps": 0,
-   "cth_state_to_check": 0,
-   "cth_and_state_signals": 0,
-   "all_signals": 3,
-   "laws_named": 10,
-   "cth_laws_named": 0
-  },
   "debt-collection": {
    "regime": "debt-collection",
    "name": "Commercial agents and debt collectors",
    "consistency": "varies",
    "same-requirement": 1,
+   "same-setting": 0,
    "same-law-name": 1,
    "both-tiers-same-function": 0,
    "shared-administration": 0,
@@ -7898,6 +8076,7 @@
    "name": "Driving instruction",
    "consistency": "varies",
    "same-requirement": 1,
+   "same-setting": 0,
    "same-law-name": 1,
    "both-tiers-same-function": 0,
    "shared-administration": 0,
@@ -7916,6 +8095,7 @@
    "name": "Early childhood education and care",
    "consistency": "national",
    "same-requirement": 2,
+   "same-setting": 0,
    "same-law-name": 0,
    "both-tiers-same-function": 0,
    "shared-administration": 0,
@@ -7934,6 +8114,7 @@
    "name": "Home warranty insurance",
    "consistency": "varies",
    "same-requirement": 1,
+   "same-setting": 0,
    "same-law-name": 1,
    "both-tiers-same-function": 0,
    "shared-administration": 0,
@@ -7952,24 +8133,7 @@
    "name": "Land tax",
    "consistency": "varies",
    "same-requirement": 1,
-   "same-law-name": 1,
-   "both-tiers-same-function": 0,
-   "shared-administration": 0,
-   "register-issue": 0,
-   "cth-state-pair": 0,
-   "source-says-duplication": 0,
-   "cth_state_overlaps": 0,
-   "cth_state_to_check": 0,
-   "cth_and_state_signals": 0,
-   "all_signals": 2,
-   "laws_named": 11,
-   "cth_laws_named": 0
-  },
-  "payroll-tax": {
-   "regime": "payroll-tax",
-   "name": "Payroll tax",
-   "consistency": "varies",
-   "same-requirement": 1,
+   "same-setting": 0,
    "same-law-name": 1,
    "both-tiers-same-function": 0,
    "shared-administration": 0,
@@ -7988,6 +8152,7 @@
    "name": "Retail leases",
    "consistency": "varies",
    "same-requirement": 1,
+   "same-setting": 0,
    "same-law-name": 1,
    "both-tiers-same-function": 0,
    "shared-administration": 0,
@@ -8006,6 +8171,7 @@
    "name": "Retail trading hours",
    "consistency": "varies",
    "same-requirement": 1,
+   "same-setting": 0,
    "same-law-name": 1,
    "both-tiers-same-function": 0,
    "shared-administration": 0,
@@ -8024,6 +8190,7 @@
    "name": "Veterinary registration and premises",
    "consistency": "varies",
    "same-requirement": 1,
+   "same-setting": 0,
    "same-law-name": 1,
    "both-tiers-same-function": 0,
    "shared-administration": 0,
@@ -8042,6 +8209,7 @@
    "name": "Working with children checks",
    "consistency": "varies",
    "same-requirement": 1,
+   "same-setting": 0,
    "same-law-name": 0,
    "both-tiers-same-function": 0,
    "shared-administration": 0,
@@ -8060,6 +8228,7 @@
    "name": "Council permits for public spaces",
    "consistency": "varies",
    "same-requirement": 0,
+   "same-setting": 0,
    "same-law-name": 1,
    "both-tiers-same-function": 0,
    "shared-administration": 0,
@@ -8996,6 +9165,15 @@
     "cth_and_state": "",
     "detail": "In 4 jurisdictions; not found in NSW, SA; not yet checked in ACT, VIC",
     "url": ""
+   },
+   {
+    "signal": "same-setting",
+    "item": "reserve-price-power",
+    "label": "Reserve powers to fix prices for gas and fuel",
+    "jurisdictions": "QLD WA SA ACT",
+    "cth_and_state": "",
+    "detail": "In 4 jurisdictions as an existing setting",
+    "url": ""
    }
   ],
   "fisheries": [
@@ -9385,18 +9563,18 @@
     "signal": "same-requirement",
     "item": "exclusive-lottery-licence",
     "label": "Run public lotteries only under the exclusive operator licence",
-    "jurisdictions": "NSW QLD",
+    "jurisdictions": "NSW QLD WA SA",
     "cth_and_state": "",
-    "detail": "In 2 jurisdictions; not found in ACT, NT, SA, TAS, WA; not yet checked in VIC",
+    "detail": "In 4 jurisdictions; in WA, SA as a setting with no business duty drafted; not found in ACT, NT, TAS; not yet checked in VIC",
     "url": ""
    },
    {
     "signal": "same-requirement",
     "item": "exclusive-wagering-licence",
     "label": "Run an off-course totalizator only under the TAB's exclusive licence",
-    "jurisdictions": "NSW QLD SA TAS ACT NT",
+    "jurisdictions": "NSW QLD WA SA TAS ACT NT",
     "cth_and_state": "",
-    "detail": "In 6 jurisdictions; not found in WA; not yet checked in VIC",
+    "detail": "In 7 jurisdictions; in WA as a setting with no business duty drafted; not yet checked in VIC",
     "url": ""
    },
    {
@@ -9451,6 +9629,15 @@
     "jurisdictions": "NSW QLD WA TAS ACT NT",
     "cth_and_state": "",
     "detail": "In 6 jurisdictions; not found in SA; not yet checked in VIC",
+    "url": ""
+   },
+   {
+    "signal": "same-setting",
+    "item": "casino-licence-cap",
+    "label": "Casino licences capped by law",
+    "jurisdictions": "NSW SA TAS ACT",
+    "cth_and_state": "",
+    "detail": "In 4 jurisdictions as an existing setting",
     "url": ""
    }
   ],
@@ -10629,6 +10816,15 @@
     "cth_and_state": "",
     "detail": "In 6 jurisdictions; not found in ACT; not yet checked in VIC",
     "url": ""
+   },
+   {
+    "signal": "same-setting",
+    "item": "pharmacy-ownership",
+    "label": "Pharmacy ownership limited to pharmacists, with different limits in each state",
+    "jurisdictions": "NSW VIC WA SA TAS",
+    "cth_and_state": "",
+    "detail": "In 5 jurisdictions as an existing setting",
+    "url": ""
    }
   ],
   "waste-management": [
@@ -10816,6 +11012,15 @@
     "jurisdictions": "WA TAS",
     "cth_and_state": "",
     "detail": "In 2 jurisdictions; not found in ACT, NT, QLD, SA; not yet checked in NSW, VIC",
+    "url": ""
+   },
+   {
+    "signal": "same-setting",
+    "item": "planning-zoning",
+    "label": "Restrictive planning and zoning in every state and territory",
+    "jurisdictions": "NSW VIC QLD WA SA TAS ACT NT",
+    "cth_and_state": "",
+    "detail": "In 8 jurisdictions as an existing setting",
     "url": ""
    }
   ],
@@ -13246,6 +13451,15 @@
     "cth_and_state": "",
     "detail": "In 8 jurisdictions",
     "url": ""
+   },
+   {
+    "signal": "same-setting",
+    "item": "payroll-tax",
+    "label": "Payroll tax: eight separate state and territory regimes",
+    "jurisdictions": "NSW VIC QLD WA SA TAS ACT NT",
+    "cth_and_state": "",
+    "detail": "In 8 jurisdictions as an existing setting",
+    "url": ""
    }
   ],
   "portable-long-service": [
@@ -13483,6 +13697,15 @@
     "cth_and_state": "",
     "detail": "In 8 jurisdictions",
     "url": ""
+   },
+   {
+    "signal": "same-setting",
+    "item": "occupational-licensing",
+    "label": "Occupational licensing that differs state by state",
+    "jurisdictions": "NSW VIC QLD WA SA TAS ACT NT",
+    "cth_and_state": "",
+    "detail": "In 8 jurisdictions as an existing setting",
+    "url": ""
    }
   ],
   "security-of-payment": [
@@ -13549,6 +13772,24 @@
     "jurisdictions": "NSW QLD WA SA TAS ACT NT",
     "cth_and_state": "",
     "detail": "In 7 jurisdictions; not yet checked in VIC",
+    "url": ""
+   },
+   {
+    "signal": "same-setting",
+    "item": "insurance-duty",
+    "label": "Insurance duty still charged in most states and territories",
+    "jurisdictions": "NSW VIC QLD WA SA TAS NT",
+    "cth_and_state": "",
+    "detail": "In 7 jurisdictions as an existing setting",
+    "url": ""
+   },
+   {
+    "signal": "same-setting",
+    "item": "residential-transfer-duty",
+    "label": "Stamp duty on home purchases in every state except the ACT's phase-out",
+    "jurisdictions": "NSW VIC QLD WA SA TAS NT",
+    "cth_and_state": "",
+    "detail": "In 7 jurisdictions as an existing setting",
     "url": ""
    }
   ],
@@ -13645,6 +13886,15 @@
     "jurisdictions": "NSW WA SA TAS ACT NT",
     "cth_and_state": "",
     "detail": "In 6 jurisdictions; not found in QLD; not yet checked in VIC",
+    "url": ""
+   },
+   {
+    "signal": "same-setting",
+    "item": "water-price-regulation",
+    "label": "Water and sewerage prices set or reviewed by a regulator, or set by government",
+    "jurisdictions": "NSW WA SA TAS ACT NT",
+    "cth_and_state": "",
+    "detail": "In 6 jurisdictions as an existing setting",
     "url": ""
    }
   ],
