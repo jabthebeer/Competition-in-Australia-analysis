@@ -6,6 +6,13 @@
 
 *From the regulatory map thread (branch `claude/project-thread-6jleyo`).* `data/processed/legislation/act_catalogue.csv` lacks 13 Acts in force, listed with a call each in `act_catalogue_missing.csv` (rebuilt by `alicia/scripts/act_catalogue_check.py`). Many ACT duties also sit in a disallowable instrument made under an Act, not in the Act: a public health risk activity declaration and its code of practice under the Public Health Act 1997, for example, licenses community pharmacies and drinking water utilities and registers cooling towers. Before logging an ACT gap as 'not found', search `act_catalogue_missing.csv` and the instrument titles in `act_instruments.csv` as well as the catalogue, and check a law's register page (`https://www.legislation.act.gov.au/a/<year-number>/`, or `/di/` and `/sl/`; `/results` is disallowed by robots.txt), since the tables' repeal marks are out of date. The 52 ACT gaps that rested on the catalogue were rechecked in E-606.
 
+## Request to the website session: a "same setting" overlap signal (7 December 2026, DECISIONS E-406)
+
+*From the levers thread (branch `claude/project-thread-zd4y2e`).*
+
+- **Map label:** the overlap screen has a new signal, `same-setting` (existing settings of one family in 2 or more jurisdictions). `SIGNAL` in `menu/templates/regulatory-map.html` has no label for it, so the map shows the raw id. Suggested label: "Same setting".
+- **Gap log for setting families:** `requirement-gaps.json` accepts requirement families only, so where a setting family (such as `water-price-regulation`) was searched for and not found cannot be logged. Allowing record families there, or a separate log, would let the screen show the variation.
+
 ## Request to the website session: coding for the levers items, and two requirement kinds (7 December 2026, DECISIONS E-405)
 
 *From the levers thread (branch `claude/project-thread-zd4y2e`).*
