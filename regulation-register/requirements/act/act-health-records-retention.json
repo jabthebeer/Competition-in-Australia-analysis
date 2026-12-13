@@ -1,0 +1,143 @@
+{
+  "id": "act-health-records-retention",
+  "family": "health-records-retention",
+  "jurisdiction": "ACT",
+  "tier": "state",
+  "lga": null,
+  "lga_name": null,
+  "regime": "health-practitioners-and-facilities",
+  "title": "Keep health records until 7 years after the last service, or until a child patient turns 25",
+  "kind": "record-keeping",
+  "what": "As a holder of health records, keep each record and do not destroy it until 7 years after the last service to an adult, or until a consumer who was a child when the information was collected turns 25, and keep a register of records destroyed or transferred.",
+  "laws": [
+    {
+      "title": "Health Records (Privacy and Access) Act 1997 (ACT)",
+      "jurisdiction": "ACT",
+      "kind": "act",
+      "register_id": "A1997-125",
+      "register_url": "https://www.legislation.act.gov.au/a/1997-125/",
+      "provisions": "sch 1, principles 4.1 and 4.2",
+      "applied": false
+    }
+  ],
+  "sources": [
+    {
+      "title": "Health Records (Privacy and Access) Act 1997 (ACT)",
+      "publisher": "ACT Legislation Register",
+      "url": "https://www.legislation.act.gov.au/DownloadFile/a/1997-125/current/PDF/1997-125.PDF",
+      "locator": "sch 1, principle 4.1, cl 2 (current republication (R32, effective 16 November 2025))",
+      "quote": "A record keeper must keep, and must not destroy, a health record about a consumer, even if it is later found or claimed to be inaccurate.",
+      "accessed": "2026-12-07",
+      "checked": "document",
+      "corpus_version_id": null
+    },
+    {
+      "title": "Health Records (Privacy and Access) Act 1997 (ACT)",
+      "publisher": "ACT Legislation Register",
+      "url": "https://www.legislation.act.gov.au/DownloadFile/a/1997-125/current/PDF/1997-125.PDF",
+      "locator": "sch 1, principle 4.1, cl 3(b) (current republication (R32, effective 16 November 2025))",
+      "quote": "happens after— (i) if the consumer is under 18 years old when the information is collected—the day the consumer turns 25 years old; or (ii) if the consumer is an adult when the information is collected—7 years after the day a service was last provided",
+      "accessed": "2026-12-07",
+      "checked": "document",
+      "corpus_version_id": null
+    }
+  ],
+  "administered_by": [],
+  "administered_by_councils": false,
+  "administration": [
+    {
+      "function": "inspects",
+      "who": "ACT Human Rights Commission",
+      "bodies": [],
+      "tier": "state",
+      "jurisdictions": [],
+      "note": "The commission deals with complaints; the Act names no inspector.",
+      "sources": [
+        {
+          "title": "Health Records (Privacy and Access) Act 1997 (ACT)",
+          "publisher": "ACT Legislation Register",
+          "url": "https://www.legislation.act.gov.au/DownloadFile/a/1997-125/current/PDF/1997-125.PDF",
+          "locator": "s 18(1), words naming the body (found 7 Dec 2026) (current republication (R32, effective 16 November 2025))",
+          "quote": "A person may make a complaint about an act or omission to the commission on the following grounds: (a) the act or omission contravenes the privacy principles in relation to a consumer",
+          "accessed": "2026-12-07",
+          "checked": "document",
+          "corpus_version_id": null
+        }
+      ]
+    }
+  ],
+  "triggers": [
+    {
+      "type": "ongoing",
+      "test": null,
+      "value": null,
+      "unit": null,
+      "as_at": null,
+      "note": null,
+      "sources": []
+    }
+  ],
+  "reach": [
+    {
+      "scope": "listed",
+      "classes": [
+        "8511",
+        "8512",
+        "8520",
+        "8531",
+        "8532",
+        "8533",
+        "8534",
+        "8539",
+        "8599"
+      ],
+      "exclude": [],
+      "activities": [],
+      "condition": "if it holds health records",
+      "legal_forms": [],
+      "in_states": [],
+      "note": null,
+      "sources": [
+        {
+          "title": "Health Records (Privacy and Access) Act 1997 (ACT)",
+          "publisher": "ACT Legislation Register",
+          "url": "https://www.legislation.act.gov.au/DownloadFile/a/1997-125/current/PDF/1997-125.PDF",
+          "locator": "dict, def record keeper (current republication (R32, effective 16 November 2025))",
+          "quote": "record keeper means an entity that has possession or control of a health record.",
+          "accessed": "2026-12-07",
+          "checked": "document",
+          "corpus_version_id": null
+        }
+      ]
+    }
+  ],
+  "confidence": "medium",
+  "confidence_note": "Quoted from the register's current republication (R32), read on 7 Dec 2026. A record may also be destroyed earlier where a territory law allows it or an electronic copy is kept (principle 4.1, cl 3). The gap logged on 18 Nov 2026 found no retention period by pattern and noted that it might be in the privacy principles in a schedule, where it is. Reach and framework marks follow the NSW requirement for this family; to check. Found in the recheck of the ACT gaps (7 December 2026, DECISIONS E-606), which also searched the titles of disallowable instruments and subordinate laws.",
+  "records": [],
+  "ablis": [],
+  "assessment": {
+    "summary": "Keep health records for 7 years after the last service, or until a child patient turns 25.",
+    "marks": [
+      {
+        "driver": "burden",
+        "mark": -1,
+        "reason": "Conditions, records and fees add ongoing cost.",
+        "positions": []
+      }
+    ],
+    "main_driver": "burden",
+    "reach": "sector",
+    "confidence": "low",
+    "confidence_note": "Marked from the requirement's design against the framework's guide; no evaluation was found.",
+    "evidence": [],
+    "framework": "1.0",
+    "assessed_on": "2026-12-07"
+  },
+  "drafted_on": "2026-12-07",
+  "review": {
+    "status": "draft",
+    "by": null,
+    "on": null,
+    "notes": null
+  }
+}
