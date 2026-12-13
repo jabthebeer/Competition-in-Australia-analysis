@@ -15,7 +15,8 @@ The register already held some of this, in the regimes' issue tags (10 duplicati
 
 | Signal | What it is | Source | Rows |
 |---|---|---|---|
-| Same requirement | A register requirement family is drafted for 2 or more jurisdictions | Register requirements | 168 |
+| Same requirement | A register requirement family is drafted for 2 or more jurisdictions, counting a jurisdiction that holds the same setting with no business duty drafted | Register requirements and items | 169 |
+| Same setting | Existing settings (register items) of one family in 2 or more jurisdictions, where no requirement family matches (E-406) | Register items | 9 |
 | Same law name | An Act or regulation of the same name is in force in 2 or more jurisdictions, and at least one is business-relevant | The 9 legislation catalogues, compared with the text in the Open Australian Legal Corpus | 283 (269 names) |
 | Both tiers, same function | A regime's layers say a Commonwealth body and a state body both license, approve, inspect or set rules | Register regimes | 24 (21 regimes) |
 | Shared administration | One requirement whose same function is done by both a Commonwealth and a state body | `requirement_agencies.csv` (E-148) | 7 |
@@ -45,6 +46,13 @@ The counts are as at 7 December 2026 and change as the register grows; the CSV f
 - 168 of the register's 521 requirement families are drafted for 2 or more jurisdictions. 20 are in all 8 states and territories.
 - In 114 of the 168, the gap log records at least one jurisdiction where the requirement was searched for and not found. So most repeated requirements also vary in who has them.
 
+**Existing settings repeated across the states** (E-406, 7 December 2026). The levers items added in phase 6 were given families, so the screen now reads them:
+
+- 9 setting families are held in 2 or more jurisdictions with no matching requirement family. 6 are older items (payroll tax, planning and zoning, insurance and transfer duty, pharmacy ownership, occupational licensing). The new ones are water price regulation (6 jurisdictions), casino licence caps (4) and reserve powers to fix gas and fuel prices (4).
+- 2 requirement families gain jurisdictions that hold the setting through a State body, with no business duty to draft: exclusive lottery licences (South Australia and Western Australia, now 4 jurisdictions) and exclusive wagering (Western Australia, now 7).
+- The other levers families (gaming machine caps, taxi fares, towing fees, regulated electricity prices, provider fee caps) were already counted through their requirements.
+- No Commonwealth item shares a family with a state setting. The Commonwealth–state pairs for these markets are among the requirements: the Default Market Offer and state electricity prices are split by coverage, and wagering levies partly overlap state point of consumption tax.
+
 **Same law names.**
 
 - 269 law names are in force in 2 or more jurisdictions, and 118 in 3 or more.
@@ -72,6 +80,7 @@ The counts are as at 7 December 2026 and change as the register grows; the CSV f
 - **Same name, different law.** A same-name match can join unrelated laws. Examples are the Taxation Administration Acts, which each run a different state's taxes. These show as own text.
 - **The pair review is a draft.** The Commonwealth–state pair review is AI-assisted desk work from the requirements' own descriptions in the register, and a person has not checked it yet. A new pair shows as "check" until it is reviewed. Pairs are formed only within a regime and a kind of requirement, so an overlap across regimes is missed.
 - **The register drives the screen.** A rule the register does not hold yet cannot show as overlapping.
+- **Setting families have no gap log.** The gap log takes requirement families only, so a same-setting row cannot say where the setting was searched for and not found. For water price regulation Queensland is not recorded; for casino licence caps, Queensland, Western Australia and the NT; for reserve price powers, New South Wales, Tasmania and the NT. Victoria is parked.
 
 ## Rebuild
 

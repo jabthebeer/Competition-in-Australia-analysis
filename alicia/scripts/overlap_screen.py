@@ -9,7 +9,11 @@ Signals (the ``signal`` column):
 
 - ``same-requirement``: the same requirement (a register requirement family) is drafted for 2 or more
   jurisdictions. The jurisdictions the gap log says do not have it are listed, since a requirement held by some
-  states and not others is a variation, not only a repeat;
+  states and not others is a variation, not only a repeat. An existing setting (a register item) of the same family
+  counts its jurisdiction in, where the setting puts no duty on business to draft (a lottery run by a State body);
+- ``same-setting``: existing settings or barriers (register items) of one family in 2 or more jurisdictions, where
+  no requirement family matches (water price regulation, casino licence caps, payroll tax). Added for the levers
+  items, DECISIONS E-406;
 - ``same-law-name``: an Act or regulation of the same name is in force in 2 or more jurisdictions' catalogues, and at
   least one of them is business-relevant (a register requirement cites it, or its screening found a business duty).
   Where the corpus holds the text of 2 or more of them, the text is compared: ``near copy`` (half or more of the
@@ -30,8 +34,8 @@ Signals (the ``signal`` column):
   duplication or overlap.
 
 Writes to data/processed/overlap/:
-- overlap_signals.csv: one row per signal, with the register requirements and the laws (each with its id in its
-  official register) behind it;
+- overlap_signals.csv: one row per signal, with the register requirements (and items) and the laws (each with its id
+  in its official register) behind it;
 - overlap_laws.csv: one row per signal and law: the specific legislation each signal rests on, by jurisdiction and
   register id, with the requirements that cite it. Signals about a whole regime (its layers or issues) name no law;
 - same_name_laws.csv: each law name in force in 2 or more jurisdictions, with the text comparison and whether it is
@@ -59,6 +63,7 @@ from collections import Counter, defaultdict
 from pathlib import Path
 
 from alicia.menu.regmap import law_stem
+from alicia.register.families import load_families
 
 ROOT = Path(__file__).resolve().parents[2]
 REG = ROOT / "regulation-register"
@@ -117,6 +122,27 @@ def requirements() -> list[dict]:
         if q.get("tier") in ("state", "cth"):
             out.append(q)
     return out
+
+
+def settings() -> dict[str, list[dict]]:
+    """Existing settings and barriers (register items) that share a family, by family, in jurisdiction order."""
+    out: dict[str, list[dict]] = defaultdict(list)
+    for f in sorted((REG / "records").glob("*.json")):
+        r = load_json(f)
+        if r.get("kind") in ("setting", "barrier") and r.get("family") and r.get("jurisdiction") in JUR:
+            out[r["family"]].append(r)
+    for rs in out.values():
+        rs.sort(key=lambda r: (JUR.index(r["jurisdiction"]), r["id"]))
+    return dict(out)
+
+
+def rec_laws(r: dict) -> list[tuple[str, str, str, str]]:
+    """The laws a register item names, with each law's id in its official register."""
+    return [
+        (r["jurisdiction"], x.get("register_id") or "", x.get("title") or "", x.get("register_url") or "")
+        for x in r.get("instruments") or []
+        if isinstance(x, dict) and x.get("title")
+    ]
 
 
 def catalogue_laws() -> dict[str, dict[str, dict]]:
@@ -267,34 +293,59 @@ def main() -> None:
             }
         )
 
-    # Same requirement in several jurisdictions, with the jurisdictions the gap log says lack it.
+    # Same requirement in several jurisdictions, with the jurisdictions the gap log says lack it. Existing settings
+    # (register items) of the same family count too: a jurisdiction may hold the setting with no business duty to
+    # draft, such as a lottery run by a State body.
     fam: dict[str, list[dict]] = defaultdict(list)
     for q in reqs:
         fam[q["family"]].append(q)
+    rec_regime = {rec: rid for rid, r in regimes.items() for rec in r.get("records") or []}
+    set_fam = settings()
+    fam_names, _ = load_families()
     missing: dict[str, dict[str, list[str]]] = defaultdict(lambda: defaultdict(list))
     for g in gaps:
         missing[g["family"]][g["status"]].append(g["jurisdiction"])
     for f, qs in sorted(fam.items()):
         js = {q["jurisdiction"] for q in qs}
-        if len(js) < 2:
+        held = {r["jurisdiction"] for r in set_fam.get(f, [])} - js
+        if len(js | held) < 2:
             continue
-        nf = sorted(set(missing[f].get("not-found", [])) - js)
-        unk = sorted((set(missing[f].get("blocked", [])) | set(missing[f].get("not-searched", []))) - js)
-        detail = f"In {len(js)} jurisdictions"
+        nf = sorted(set(missing[f].get("not-found", [])) - js - held)
+        unk = sorted((set(missing[f].get("blocked", [])) | set(missing[f].get("not-searched", []))) - js - held)
+        detail = f"In {len(js | held)} jurisdictions"
+        if held:
+            detail += f"; in {', '.join(j for j in JUR if j in held)} as a setting with no business duty drafted"
         if nf:
             detail += f"; not found in {', '.join(nf)}"
         if unk:
             detail += f"; not yet checked in {', '.join(unk)}"
         qs = sorted(qs, key=lambda q: JUR.index(q["jurisdiction"]) if q["jurisdiction"] in JUR else 99)
+        extra = [r for r in set_fam.get(f, []) if r["jurisdiction"] in held]
         add(
             "same-requirement",
             qs[0].get("regime"),
             f,
             qs[0]["title"],
-            js,
+            js | held,
             detail,
-            reqs=[q["id"] for q in qs],
-            laws=[x for q in qs for x in q_laws(q)],
+            reqs=[q["id"] for q in qs] + [r["id"] for r in extra],
+            laws=[x for q in qs for x in q_laws(q)] + [x for r in extra for x in rec_laws(r)],
+        )
+
+    # The same existing setting in several jurisdictions, where no requirement family matches it.
+    for f, rs in sorted(set_fam.items()):
+        js = {r["jurisdiction"] for r in rs}
+        if f in fam or len(js) < 2:
+            continue
+        add(
+            "same-setting",
+            (Counter(rec_regime[r["id"]] for r in rs if r["id"] in rec_regime).most_common(1) or [("", 0)])[0][0],
+            f,
+            fam_names[f].title if f in fam_names else rs[0]["title"],
+            js,
+            f"In {len(js)} jurisdictions as an existing setting",
+            reqs=[r["id"] for r in rs],
+            laws=[x for r in rs for x in rec_laws(r)],
         )
 
     # The same law name in several jurisdictions, with the text compared where the corpus holds it.
@@ -444,7 +495,6 @@ def main() -> None:
             )
 
     # Register sources that themselves describe duplication.
-    rec_regime = {rec: rid for rid, r in regimes.items() for rec in r.get("records") or []}
     pat = re.compile(r"duplicat|overlap", re.I)
     for folder in ("records", "recommendations", "evaluations"):
         for f in sorted((REG / folder).glob("*.json")):
@@ -518,6 +568,7 @@ def main() -> None:
     # Rank the regimes.
     kinds = [
         "same-requirement",
+        "same-setting",
         "same-law-name",
         "both-tiers-same-function",
         "shared-administration",
@@ -553,7 +604,7 @@ def main() -> None:
     # For the map page: families, law names and regimes, each with its signals.
     page = {"families": {}, "laws": {}, "regimes": {r["regime"]: r for r in ranks}, "signals": defaultdict(list)}
     for s in signals:
-        if s["signal"] == "same-requirement":
+        if s["signal"] in ("same-requirement", "same-setting"):
             page["families"][s["item"]] = {"jurisdictions": s["jurisdictions"].split(), "detail": s["detail"]}
         page["signals"][s["regime"]].append(
             {k: s[k] for k in ("signal", "item", "label", "jurisdictions", "cth_and_state", "detail", "url")}
