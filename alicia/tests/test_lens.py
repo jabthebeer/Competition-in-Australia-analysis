@@ -299,3 +299,58 @@ def test_the_page_leads_with_the_business_view_and_names_who_administers_each_la
     logged = json.loads((lens.default_register_dir() / "requirement-gaps.json").read_text("utf-8"))["gaps"]
     assert p["gaps"] and all(p["gaps"][g["family"]][g["jurisdiction"]] == g["status"] for g in logged)
     assert set(p["businessFacing"]) < set(p["functions"])
+
+
+def test_sa4_council_table_adds_up_and_covers_every_council_in_the_register():
+    """The SA4-LGA table (DECISIONS E-800) splits each council area's residents over SA4s without loss, has one main
+    SA4 per area, and knows every council the register records requirements for."""
+    from alicia.pipeline import geo
+
+    t = geo.sa4_lga()
+    peopled = t[t.groupby("lga_code")["persons"].transform("sum") > 0]
+    # Shares are rounded to 4 places, so a sum over up to 55 areas can be off by a few in the third place.
+    assert (peopled.groupby("lga_code")["share_of_lga"].sum().sub(1).abs() < 0.005).all()
+    assert (t.groupby("sa4_code")["share_of_sa4"].sum().sub(1).abs() < 0.005).all()
+    assert (t.groupby("lga_code")["main_sa4"].sum() == 1).all()
+    assert t["sa4_code"].nunique() == 89 and t["lga_code"].nunique() >= 540
+    # SA4 codes start with the state's digit, as LGA codes do (Christmas and Cocos Islands carry WA LGA codes but sit
+    # in the Other Territories SA4).
+    states = t[t["state"] != "OT"]
+    assert (states["sa4_code"].str[0] == states["lga_code"].str[0]).all()
+    known = set(t["lga_code"])
+    assert {q.lga for q in load_requirements().requirements if q.lga} <= known
+
+
+def test_council_figures_on_the_page_match_data_by_region():
+    import pandas as pd
+
+    m = lens.local_market()
+    d = pd.read_parquet(lens.REGIONAL)
+    d = d[(d.geo_level == "LGA") & (d.measure == "businesses") & (d.geo_code == "31000") & (d.industry_code == "H")]
+    assert m["business"]["31000"]["H"] == [int(v) for v in d.sort_values("period")["value"]]
+    assert m["businessYears"] == sorted(p.year for p in d["period"])
+    councils = lens.councils()
+    codes = {c["code"] for cs in councils.values() for c in cs}
+    assert {q.lga for q in load_requirements().requirements if q.lga} <= codes
+    bne = next(c for c in councils["QLD"] if c["code"] == "31000")
+    assert bne["sa4s"] > 1 and bne["sa4Name"].startswith("Brisbane")
+
+
+def test_regional_figures_sum_the_sa2s_and_cover_every_council_sa4():
+    """The wider-region card (E-801): SA4 business counts are the sum of their SA2s, and every council area's main SA4
+    has modelled labour force estimates, directly or through the combined WA Outback region."""
+    import pandas as pd
+
+    r = lens.regions()
+    d = pd.read_parquet(lens.REGIONAL)
+    d = d[
+        (d.geo_level == "SA2")
+        & (d.measure == "businesses")
+        & (d.industry_code == "H")
+        & d.geo_code.str.startswith("305")
+    ]
+    assert r["business"]["305"]["H"] == [int(v) for v in d.groupby("period")["value"].sum()]
+    for cs in lens.councils().values():
+        for c in cs:
+            assert r["lfRegion"].get(c["sa4"], c["sa4"]) in r["lf"], c
+    assert all(0 < x["now"][1] < 30 for x in r["lf"].values())
