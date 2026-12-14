@@ -335,7 +335,7 @@ BUSINESS = [
     ("council-street-trading-permit", r"commercial use of local government controlled areas(?: and roads)?"),
     ("council-advertising-sign-approval", r"installation of (?:temporary |moveable )?advertising devices"),
     ("council-temporary-event-approval", r"operation of temporary entertainment events"),
-    ("council-caravan-park-approval", r"operation of (?:caravan|tourist) parks"),
+    ("council-caravan-park-approval", r"operation of (?:caravan|tourist|accommodation) parks"),
     ("council-camping-ground-approval", r"operation of camping grounds"),
     ("council-public-pool-approval", r"operation of public swimming pools"),
     ("council-shared-accommodation-approval", r"operation of (?:shared facility|budget|short stay) accommodation"),
@@ -345,6 +345,7 @@ BUSINESS = [
         r"parking in a loading zone by displaying a commercial vehicle identification label",
     ),
     ("council-animal-business-approval", r"operation of a pet shop, cattery or kennel"),
+    ("council-ferry-charter-approval", r"operation of a ferry, charter,? or hire service[^.;]{0,90}"),
     ("council-nature-tourism-approval", r"operation of nature[- ]based tourism facilities"),
     ("council-saleyard-approval", r"operation of (?:a )?saleyards?|sale or consignment of stock at a saleyard"),
 ]
@@ -401,7 +402,11 @@ def activities() -> None:
                 if secs and int(secs[-1]) < 5:  # ss 1-4 are preliminary: a page number sat between "6" and "Offence"
                     two = re.findall(r"(\d+)\s+\d+\s+" + SECTION.pattern.split(r"\s+", 1)[1], t[: m.start()], re.I)
                     secs = two or secs
-                where = f"s {secs[-1]}(2)" if secs else "offence for undertaking a prescribed activity without approval"
+                # Cherbourg, Kowanyama and Napranum put the offence in s 5(1); the model law has it in s 6(2)
+                sub = "1" if re.search(r"\(1\)\s*$", t[max(0, m.start() - 8) : m.start()]) else "2"
+                where = (
+                    f"s {secs[-1]}({sub})" if secs else "offence for undertaking a prescribed activity without approval"
+                )
                 offence = (r, m.group(0), where)
                 break
         if offence and repealed(offence[0], mine):
@@ -452,6 +457,7 @@ def activities() -> None:
 
 
 COVERAGE = OUT.parent / "qld_council_coverage.csv"
+VARIATION = OUT.parent / "qld_council_variation.csv"
 HELD = {"Boulia": "the offence clause is split by the page layout"}
 
 
@@ -471,7 +477,11 @@ def coverage() -> None:
         reqs = filed.get(lga, [])
         notes = []
         folder = ROOT / "regulation-register/requirements/local" / lga
-        ablis = bool(reqs) and all(json.loads(p.read_text("utf-8"))["ablis"] for p in folder.glob("*.json"))
+        docs = [
+            any(s["checked"] == "document" for s in json.loads(p.read_text("utf-8"))["sources"])
+            for p in folder.glob("*.json")
+        ]
+        ablis = bool(reqs) and not any(docs)
         if not listed:
             why = (
                 "site refuses automated requests"
@@ -481,8 +491,9 @@ def coverage() -> None:
                 else "no local law linked from the site"
             )
             if reqs:
-                status = "requirements filed from ABLIS listings"
-                notes.append(f"laws not read: {why}")
+                status = "requirements filed from ABLIS listings" if ablis else "requirements filed"
+                via = f"council site not read ({why}); laws read from the state's database"
+                notes.append(f"laws not read: {why}" if ablis else via)
             else:
                 status = f"not read: {why}"
         elif reqs and ablis:
@@ -491,6 +502,8 @@ def coverage() -> None:
             status = "requirements filed"
         else:
             status = "laws listed; no business requirement found"
+        if any(docs) and not all(docs):
+            notes.append(f"{docs.count(False)} of {len(docs)} requirements quote only an ABLIS listing")
         if image:
             notes.append(f"{len(image)} of {len(listed)} documents are scanned images with no text")
         held = [a for a in acts if a["council"] == council and not a["offence_text"]]
@@ -504,6 +517,25 @@ def coverage() -> None:
         w.writeheader()
         w.writerows(out)
     print(collections.Counter(r["status"] for r in out))
+    variation(councils())
+
+
+def variation(names: dict[str, str]) -> None:
+    """Councils by family (step Q-5): 'law' where the local law is quoted, 'ABLIS' where only the ABLIS listing is."""
+    cells: dict[str, dict[str, str]] = {}
+    for p in sorted((ROOT / "regulation-register/requirements/local").glob("*/*.json")):
+        d = json.loads(p.read_text("utf-8"))
+        if d["jurisdiction"] == "QLD":
+            law = any(s["checked"] == "document" for s in d["sources"])
+            cells.setdefault(d["lga"], {})[d["family"].removeprefix("council-")] = "law" if law else "ABLIS"
+    fams = sorted({f for c in cells.values() for f in c})
+    with VARIATION.open("w", newline="", encoding="utf-8") as f:
+        w = csv.writer(f)
+        w.writerow(["council", "lga", "requirements", *fams])
+        for council, lga in sorted(names.items()):
+            c = cells.get(lga, {})
+            w.writerow([council, lga, len(c), *(c.get(x, "") for x in fams)])
+        w.writerow(["councils with the family", "", "", *(sum(1 for c in cells.values() if x in c) for x in fams)])
 
 
 if __name__ == "__main__":
