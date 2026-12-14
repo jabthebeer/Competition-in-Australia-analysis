@@ -193,6 +193,13 @@ After the state, the user can pick a **council area** (LGA, 2021 boundaries). Th
 - adds a chart to the Its market tab: businesses in the division in the council area at 30 June, 2021 to 2025, with their share of all businesses in the area and the employee jobs in the latest year.
 - adds a second card for the **wider region** (its main SA4; E-801): the unemployment rate in each calendar year from 2012, employed persons and the unemployment rate in the latest month (ABS modelled estimates, all industries), and businesses and employee jobs in the division across the SA4, with the council area's share where it lies in one SA4.
 
+**The council map** (E-802). Below the pickers, the lens draws the chosen state's council areas. Each area is a button: picking it chooses that council, and picking it again clears it. The map shades the areas by either:
+
+- the council laws recorded for the chosen industry (none, 1–2, 3–5, 6–10, 11 or more). None recorded may mean the council's laws have not been read yet;
+- businesses in the division at June 2025 (ABS Data by Region), in quartiles of the state's council areas.
+
+"Capital city" zooms to the council areas whose main SA4 is in the Greater Capital City. Boundaries are the ABS's generalised 2021 council areas (`pipeline/boundaries.py`, `build_councils`), drawn state by state and simplified further. Lord Howe Island and the Christmas and Cocos Islands are left out.
+
 **How the SA4 is found.** The ABS publishes no SA4-to-council file. `pipeline/geo.py` (`build_sa4_lga`) sums 2021 Census usual residents over mesh blocks, the building block of both geographies, using the ABS allocation files for each mesh block's SA4 and council area. The result, `data/processed/geo/sa4_lga_2021.csv`, is exact for 2021 residents. 461 of 548 council areas sit wholly in one SA4; Brisbane spans 7. A council area with no residents (unincorporated areas) is left out of the picker.
 
 **Limits.**
@@ -209,7 +216,7 @@ After the state, the user can pick a **council area** (LGA, 2021 boundaries). Th
 To be built only when the owner asks:
 
 - **A structural economic conditions chart for council areas and regions.** Partly built: the council area chart (E-800).
-- **Council-level features on the map.** `pipeline/boundaries.py` already reads the ABS's generalised council (LGA) boundaries, `build("LGA")`.
+- **Council-level features on the map.** Built: the council map (E-802).
 
 ## Adding to it
 

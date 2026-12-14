@@ -34,6 +34,18 @@ ROOT = Path(__file__).resolve().parents[4]
 CLASSES = ROOT / "data" / "processed" / "anzsic" / "anzsic2006_classes.json"
 MARKS = ROOT / "data" / "processed" / "anzsic" / "class_marks.csv"
 MAP = ROOT / "data" / "processed" / "geo" / "ste_2021_map.json"
+COUNCIL_MAP = ROOT / "data" / "processed" / "geo" / "lga_2021_maps.json"
+# SA4s in each Greater Capital City (ASGS 2021), for the council map's zoom to the capital (DECISIONS E-802).
+CAPITAL_SA4 = {
+    "NSW": [str(c) for c in range(115, 129)],
+    "VIC": [str(c) for c in range(206, 215)],
+    "QLD": ["301", "302", "303", "304", "305", "310", "311", "313", "314"],
+    "SA": ["401", "402", "403", "404"],
+    "WA": ["502", "503", "504", "505", "506", "507"],
+    "TAS": ["601"],
+    "NT": ["701"],
+    "ACT": ["801"],
+}
 STATES = (
     ("NSW", "New South Wales"),
     ("VIC", "Victoria"),
@@ -337,6 +349,7 @@ def payload(
         "councils": councils(),
         "localMarket": local_market(),
         "regions": regions(),
+        "councilMap": council_map(),
         "default": {"division": DEFAULT[0], "class": DEFAULT[1], "state": DEFAULT[2]},
         "counts": {
             "requirements": len(reqs),
@@ -532,6 +545,22 @@ def local_market() -> dict:
 
 
 MLF = ROOT / "data" / "processed" / "abs_mlf" / "sa4_month.parquet"
+
+
+def council_map() -> dict:
+    """Council area boundaries for each state (``pipeline.boundaries.build_councils``), and the frame box around each
+    state's capital city: the council areas whose main SA4 is in its Greater Capital City (DECISIONS E-802)."""
+    from ..pipeline import geo
+
+    m = json.loads(COUNCIL_MAP.read_text("utf-8"))
+    main = geo.sa4_lga()
+    main = dict(zip(main[main["main_sa4"]]["lga_code"], main[main["main_sa4"]]["sa4_code"], strict=True))
+    out = {}
+    for st, layer in m["states"].items():
+        city = [a["box"] for a in layer["areas"] if main.get(a["code"]) in CAPITAL_SA4[st]]
+        box = [min(b[0] for b in city), min(b[1] for b in city), max(b[2] for b in city), max(b[3] for b in city)]
+        out[st] = {"viewBox": layer["viewBox"], "city": box, "areas": [[a["code"], a["path"]] for a in layer["areas"]]}
+    return {"states": out, "source": m["source"], "url": m["url"], "licence": m["licence"]}
 
 
 def regions() -> dict:

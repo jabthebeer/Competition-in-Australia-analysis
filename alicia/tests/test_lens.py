@@ -354,3 +354,17 @@ def test_regional_figures_sum_the_sa2s_and_cover_every_council_sa4():
         for c in cs:
             assert r["lfRegion"].get(c["sa4"], c["sa4"]) in r["lf"], c
     assert all(0 < x["now"][1] < 30 for x in r["lf"].values())
+
+
+def test_council_map_draws_every_council_in_the_picker_and_frames_each_capital():
+    """The council map (E-802) has a boundary for every council area the picker offers, and its capital-city box sits
+    inside the state's frame."""
+    m = lens.council_map()
+    for st, cs in lens.councils().items():
+        layer = m["states"][st]
+        drawn = {code for code, _ in layer["areas"]}
+        assert {c["code"] for c in cs} <= drawn, st
+        _, _, w, h = (float(x) for x in layer["viewBox"].split())
+        x0, y0, x1, y1 = layer["city"]
+        assert 0 <= x0 < x1 <= w + 1 and 0 <= y0 < y1 <= h + 1, st
+    assert all(path.startswith("M") for _, path in m["states"]["QLD"]["areas"])
