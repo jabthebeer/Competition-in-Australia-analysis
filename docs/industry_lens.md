@@ -173,7 +173,7 @@ Regulators' published market shares (ACCC inquiries, PC reports) are to be added
 - **Coverage is thin and uneven.**
   - Laws on every business are recorded for every industry.
   - Industry-specific requirements cover the families drafted so far (the calibration's and phase C batch 1). Each reaches every class its law covers (E-127), but many industries have no industry-specific law recorded yet.
-  - Councils: as of 14 December 2026, requirements are recorded for 112 Western Australian and 46 Queensland council areas (more are being read), and one or two in Victoria, South Australia, Tasmania and the Northern Territory.
+  - Councils: as of 14 December 2026, requirements are recorded for 112 Western Australian and 73 Queensland council areas, and one or two in Victoria, South Australia, Tasmania and the Northern Territory.
 
   A short list means *not yet recorded*, not *no regulation*. The page says when no industry-specific requirement has been recorded for the chosen industry.
 - **Drafts.** Every requirement, register item and mark was drafted by AI-assisted desk research and is not yet checked.
