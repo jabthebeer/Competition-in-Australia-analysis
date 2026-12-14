@@ -56,6 +56,20 @@ details.defn p { margin: 6px 0 0; font-size: var(--step--1); color: var(--ink-2)
 .map-wrap label { font-size: var(--step--1); color: var(--ink-3); font-weight: 500; margin-top: 6px; }
 .map-wrap select { font-size: var(--step-0); padding: 6px 8px; width: 100%; }
 .council-note { margin: 0; }
+/* Council map (DECISIONS E-802): the chosen state's council areas, shaded, each one a button. */
+.cmap { grid-column: 1 / -1; display: grid; gap: 8px; border-top: 1px solid var(--line); padding-top: 12px; }
+.cmap-head { display: flex; flex-wrap: wrap; gap: 8px 16px; align-items: center; justify-content: space-between; }
+.cmap-head h2 { font-size: var(--step-1); margin: 0; }
+.cmap svg { width: 100%; height: auto; max-height: 460px; display: block; }
+.cmap path.lga { stroke: var(--surface); stroke-width: 0.6; cursor: pointer; fill: var(--map-fill); vector-effect: non-scaling-stroke; }
+.cmap path.lga.s1 { fill: color-mix(in oklab, var(--accent) 22%, var(--surface)); }
+.cmap path.lga.s2 { fill: color-mix(in oklab, var(--accent) 42%, var(--surface)); }
+.cmap path.lga.s3 { fill: color-mix(in oklab, var(--accent) 64%, var(--surface)); }
+.cmap path.lga.s4 { fill: color-mix(in oklab, var(--accent) 88%, var(--surface)); }
+.cmap path.lga:hover, .cmap path.lga:focus-visible { stroke: var(--ink); stroke-width: 1.5; outline: none; }
+.cmap path.lga.on { stroke: var(--ink); stroke-width: 2.5; }
+.cmap-legend { display: flex; flex-wrap: wrap; gap: 4px 14px; font-size: var(--step--1); color: var(--ink-2); align-items: center; }
+.cmap-legend .sw { display: inline-block; width: 14px; height: 14px; border-radius: 3px; margin-right: 5px; vertical-align: -2px; border: 1px solid var(--line); }
 .map-wrap svg { width: 100%; height: auto; max-height: 360px; display: block; }
 .map-wrap path.st { fill: var(--map-fill); stroke: var(--surface); stroke-width: 1.6; cursor: pointer; transition: fill 0.12s; }
 .map-wrap path.st:hover, .map-wrap path.st:focus-visible { fill: var(--map-hover); outline: none; }
@@ -236,6 +250,22 @@ details.base > summary { cursor: pointer; font-weight: 600; }
       <label for="council-select">Council area (optional)</label>
       <select id="council-select"></select>
       <p class="small muted council-note" id="council-note"></p>
+    </div>
+    <div class="cmap" id="cmap">
+      <div class="cmap-head">
+        <h2 id="cmap-title">Council areas</h2>
+        <div class="chips" id="cmap-zoom" role="group" aria-label="Map extent">
+          <button type="button" class="chip" data-zoom="state" aria-pressed="true">Whole state</button>
+          <button type="button" class="chip" data-zoom="city" aria-pressed="false">Capital city</button>
+        </div>
+        <div class="chips" id="cmap-by" role="group" aria-label="Shade council areas by">
+          <button type="button" class="chip" data-by="laws" aria-pressed="true">Council laws for this industry</button>
+          <button type="button" class="chip" data-by="business" aria-pressed="false">Businesses in the division</button>
+        </div>
+      </div>
+      <svg id="cmap-svg" role="group" aria-labelledby="cmap-title"></svg>
+      <div class="cmap-legend" id="cmap-legend"></div>
+      <p class="small muted" id="cmap-note"></p>
     </div>
   </section>
 
@@ -522,6 +552,77 @@ details.base > summary { cursor: pointer; font-weight: 600; }
     csel.dataset.st = st;
   }
   csel.addEventListener("change", () => { lga = csel.value; update(); });
+
+  // ---- Council map (DECISIONS E-802): the chosen state's council areas, shaded by the council laws recorded for the
+  // industry or by its businesses (division, ABS Data by Region). Clicking an area picks it; again clears it.
+  const cmap = { zoom: "state", by: "laws", drawn: null };
+  const csvg = $("cmap-svg");
+  function drawCouncils() {
+    const m = D.councilMap.states[st];
+    csvg.innerHTML = "";
+    cmap.drawn = st;
+    if (!m) return;
+    for (const [code, d] of m.areas) {
+      const c = LGA[code];
+      if (!c) continue;  // unincorporated areas: no residents, not in the picker
+      const p = mk("path", { d, class: "lga", "data-lga": code, tabindex: "0", role: "button", "aria-label": c.name, "aria-pressed": "false" });
+      const t = mk("title", {}); p.appendChild(t);
+      p.addEventListener("click", () => { lga = lga === code ? "" : code; update(); });
+      p.addEventListener("keydown", (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); lga = lga === code ? "" : code; update(); } });
+      csvg.appendChild(p);
+    }
+  }
+  function councilMapView(codes) {
+    const m = D.councilMap.states[st];
+    $("cmap").hidden = !m || (D.councils[st] || []).length < 2;
+    if ($("cmap").hidden) return;
+    if (cmap.drawn !== st) drawCouncils();
+    const [, , w, h] = m.viewBox.split(" ").map(Number);
+    if (cmap.zoom === "city") {
+      const [x0, y0, x1, y1] = m.city, pad = Math.max(x1 - x0, y1 - y0) * 0.06;
+      csvg.setAttribute("viewBox", `${x0 - pad} ${y0 - pad} ${x1 - x0 + 2 * pad} ${y1 - y0 + 2 * pad}`);
+    } else csvg.setAttribute("viewBox", `0 0 ${w} ${h}`);
+    // The value for each council area.
+    const set = new Set(codes), val = {};
+    if (cmap.by === "laws") {
+      for (const r of D.rows) {
+        if (r.type !== "requirement" || r.tier !== "local" || r.jurisdiction !== st || !r.lga) continue;
+        if (r.reach.some((x) => x.classes === "all" || x.classes.some((k) => set.has(k)))) val[r.lga] = (val[r.lga] || 0) + 1;
+      }
+    } else {
+      const div = cls ? CL[cls].division : codes.length ? CL[codes[0]].division : "";
+      for (const c of D.councils[st] || []) { const v = (D.localMarket.business[c.code] || {})[div]; if (v && last(v) != null) val[c.code] = last(v); }
+    }
+    // Four shades: fixed bands for laws; for businesses, quartiles of the state's council areas.
+    let cuts, labels;
+    if (cmap.by === "laws") { cuts = [1, 3, 6, 11]; labels = ["None recorded", "1–2", "3–5", "6–10", "11 or more"]; }
+    else {
+      const xs = Object.values(val).sort((a, b) => a - b), q = (f) => xs[Math.min(xs.length - 1, Math.floor(f * xs.length))] || 0;
+      cuts = [1, q(0.25), q(0.5), q(0.75)].map((x, i) => Math.max(x, i + 1));
+      labels = ["None or not published", `1–${nn(cuts[1] - 1)}`, `${nn(cuts[1])}–${nn(cuts[2] - 1)}`, `${nn(cuts[2])}–${nn(cuts[3] - 1)}`, `${nn(cuts[3])} or more`];
+    }
+    const band = (v) => (!v ? 0 : cuts.filter((c) => v >= c).length);
+    for (const p of csvg.querySelectorAll("path.lga")) {
+      const code = p.dataset.lga, v = val[code] || 0, b = band(v);
+      p.setAttribute("class", `lga${b ? " s" + b : ""}${code === lga ? " on" : ""}`);
+      p.setAttribute("aria-pressed", String(code === lga));
+      p.querySelector("title").textContent = `${LGA[code].name}: ` + (cmap.by === "laws"
+        ? (v ? count(v, "council law") + " for this industry" : LOCAL_N[code] ? "no council law recorded for this industry" : "council laws not yet read")
+        : (v ? `${nn(v)} businesses in the division, June ${last(D.localMarket.businessYears)}` : "no count published"));
+      if (code === lga) csvg.appendChild(p);  // draw the chosen area last, so its outline shows in full
+    }
+    $("cmap-title").textContent = `Council areas in ${STATE[st]}`;
+    $("cmap-legend").innerHTML = `<span>${cmap.by === "laws" ? "Council laws for this industry:" : `Businesses in division ${cls ? CL[cls].division : div}, June ${last(D.localMarket.businessYears)}:`}</span>` +
+      labels.map((l, i) => `<span><span class="sw" style="background:${i ? `color-mix(in oklab, var(--accent) ${[22, 42, 64, 88][i - 1]}%, var(--surface))` : "var(--map-fill)"}"></span>${esc(l)}</span>`).join("");
+    $("cmap-note").innerHTML = (cmap.by === "laws"
+      ? `A council area with none recorded may not have been read yet: ${COUNCILS_READ} council areas have laws recorded so far. `
+      : `Businesses are counted at their main address, by division; classes are not published for council areas. `) +
+      `Pick an area to see its laws and figures; pick it again to clear it. Boundaries: ${link(D.councilMap.url.split("/query")[0], "ABS, ASGS Edition 3 (2021) council areas, generalised")}, CC BY 4.0.`;
+    for (const b of $("cmap-zoom").querySelectorAll("button")) b.setAttribute("aria-pressed", String(b.dataset.zoom === cmap.zoom));
+    for (const b of $("cmap-by").querySelectorAll("button")) b.setAttribute("aria-pressed", String(b.dataset.by === cmap.by));
+  }
+  $("cmap-zoom").addEventListener("click", (e) => { const b = e.target.closest("button[data-zoom]"); if (b) { cmap.zoom = b.dataset.zoom; update(); } });
+  $("cmap-by").addEventListener("click", (e) => { const b = e.target.closest("button[data-by]"); if (b) { cmap.by = b.dataset.by; update(); } });
   const keyPick = (code) => (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); pick(code); } };
   for (const a of D.map.areas) {
     const small = (a.box[2] - a.box[0]) < 40;
@@ -1046,6 +1147,7 @@ details.base > summary { cursor: pointer; font-weight: 600; }
     for (const b of $("state-chips").querySelectorAll("button")) b.setAttribute("aria-pressed", String(b.dataset.st === st));
 
     marketView(sc, st);
+    councilMapView(codes);
     localView(sc);
     regionView(sc);
     const found = applicable(codes, st);
