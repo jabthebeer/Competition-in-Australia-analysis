@@ -336,6 +336,7 @@ def payload(
         "market": market(),
         "councils": councils(),
         "localMarket": local_market(),
+        "regions": regions(),
         "default": {"division": DEFAULT[0], "class": DEFAULT[1], "state": DEFAULT[2]},
         "counts": {
             "requirements": len(reqs),
@@ -527,6 +528,57 @@ def local_market() -> dict:
         # Businesses: the year of 30 June; jobs: the financial year starting 1 July of that year.
         out[key + "Years"] = [p.year for p in years]
     out["source"] = ["ABS, Data by Region (LGA 2021)", "https://dbr.abs.gov.au/"]
+    return out
+
+
+MLF = ROOT / "data" / "processed" / "abs_mlf" / "sa4_month.parquet"
+
+
+def regions() -> dict:
+    """The wider region of each council area: its SA4 (DECISIONS E-800, step 4, owner's choice of 14 December 2026).
+
+    - ``lf``: from the ABS's modelled Regional Labour Force estimates (MLF1), each SA4's employed persons ('000) and
+      unemployment rate (%), averaged over each complete calendar year from 2012, and the latest month. The Labour
+      Force regions combine 2021 SA4s 510 and 511 into 508 (``abs_mlf.SA4_TO_REGION``); ``lfRegion`` maps them.
+    - ``business`` and ``jobs``: businesses and employee jobs by division in each SA4, the sum of its SA2s in ABS Data
+      by Region (SA2s nest in SA4s, so the sums are exact up to the ABS's perturbation of small counts).
+
+    No source publishes employment by industry for SA4s since the ABS stopped table RQ1 (November 2025)."""
+    import pandas as pd
+
+    from ..pipeline import abs_mlf
+
+    m = pd.read_parquet(MLF, columns=["measure", "geo_code", "period", "value"])
+    w = m.pivot_table(index=["geo_code", "period"], columns="measure", values="value").reset_index()
+    w["ur"] = 100 * w["unemployed"] / (w["employed"] + w["unemployed"])
+    latest = w["period"].max()
+    w["year"] = w["period"].dt.year
+    full = w.groupby("year")["period"].transform("nunique") == 12
+    ann = w[full].groupby(["geo_code", "year"])[["employed", "ur"]].mean().reset_index()
+    years = sorted(ann["year"].unique())
+    lf: dict[str, dict] = {}
+    for code, g in ann.groupby("geo_code"):
+        g = g.set_index("year").reindex(years)
+        now = w[(w.geo_code == code) & (w.period == latest)].iloc[0]
+        lf[code] = {
+            "emp": [None if v != v else round(v, 1) for v in g["employed"]],
+            "ur": [None if v != v else round(v, 1) for v in g["ur"]],
+            "now": [round(float(now["employed"]), 1), round(float(now["ur"]), 1)],
+        }
+    d = pd.read_parquet(REGIONAL, columns=["measure", "industry_code", "geo_level", "geo_code", "period", "value"])
+    d = d[d.geo_level == "SA2"].assign(sa4=lambda x: x.geo_code.str[:3])
+    out: dict = {"lf": lf, "lfYears": [int(y) for y in years], "lfLatest": latest.strftime("%Y-%m")}
+    for measure, key in (("businesses", "business"), ("employee_jobs", "jobs")):
+        t = d[d.measure == measure].groupby(["sa4", "industry_code", "period"])["value"].sum().unstack("period")
+        table: dict[str, dict] = {}
+        for (sa4, div), row in t.sort_index(axis=1).iterrows():
+            table.setdefault(sa4, {})[div] = [_int(v) for v in row]
+        out[key] = table
+    out["lfRegion"] = abs_mlf.SA4_TO_REGION
+    out["sources"] = {
+        "lf": ["ABS, Regional Labour Force, table MLF1 (modelled estimates)", abs_mlf.URL.rsplit("/", 2)[0]],
+        "dbr": ["ABS, Data by Region (SA2s summed to SA4)", "https://dbr.abs.gov.au/"],
+    }
     return out
 
 

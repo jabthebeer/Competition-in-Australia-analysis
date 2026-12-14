@@ -191,6 +191,7 @@ After the state, the user can pick a **council area** (LGA, 2021 boundaries). Th
 - keeps the Commonwealth and state laws, and shows that council's own requirements only;
 - names the **SA4 region** that holds most of the area's residents, and how many regions the area spans;
 - adds a chart to the Its market tab: businesses in the division in the council area at 30 June, 2021 to 2025, with their share of all businesses in the area and the employee jobs in the latest year.
+- adds a second card for the **wider region** (its main SA4; E-801): the unemployment rate in each calendar year from 2012, employed persons and the unemployment rate in the latest month (ABS modelled estimates, all industries), and businesses and employee jobs in the division across the SA4, with the council area's share where it lies in one SA4.
 
 **How the SA4 is found.** The ABS publishes no SA4-to-council file. `pipeline/geo.py` (`build_sa4_lga`) sums 2021 Census usual residents over mesh blocks, the building block of both geographies, using the ABS allocation files for each mesh block's SA4 and council area. The result, `data/processed/geo/sa4_lga_2021.csv`, is exact for 2021 residents. 461 of 548 council areas sit wholly in one SA4; Brisbane spans 7. A council area with no residents (unincorporated areas) is left out of the picker.
 
@@ -200,7 +201,8 @@ After the state, the user can pick a **council area** (LGA, 2021 boundaries). Th
 - Counts are of businesses at their main address, so a business trading in several council areas is counted in one.
 - Residents stand in for where businesses are when an area spans SA4s.
 - Council coverage is uneven: most recorded council areas are in Western Australia and Queensland. The picker shows which areas have laws recorded.
-- Regional employment by industry for SA4s (Labour Force table RQ1) was planned, but the ABS stopped publishing it from November 2025. A replacement is to be decided.
+- The wider-region card (E-801) uses the ABS's modelled labour force estimates for the SA4 (Regional Labour Force, table MLF1). They are model outputs, not counts, and cover all industries: the ABS stopped employment by SA4 and industry (table RQ1) from November 2025. The Labour Force regions combine Western Australia's Outback North and South (2021 SA4s 510 and 511) into one region.
+- The region's businesses and jobs by division are its SA2s summed, so they carry the ABS's perturbation of each SA2's small counts.
 
 ## Later features (owner, 6 November 2026)
 

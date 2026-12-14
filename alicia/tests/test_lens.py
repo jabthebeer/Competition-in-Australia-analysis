@@ -334,3 +334,23 @@ def test_council_figures_on_the_page_match_data_by_region():
     assert {q.lga for q in load_requirements().requirements if q.lga} <= codes
     bne = next(c for c in councils["QLD"] if c["code"] == "31000")
     assert bne["sa4s"] > 1 and bne["sa4Name"].startswith("Brisbane")
+
+
+def test_regional_figures_sum_the_sa2s_and_cover_every_council_sa4():
+    """The wider-region card (E-801): SA4 business counts are the sum of their SA2s, and every council area's main SA4
+    has modelled labour force estimates, directly or through the combined WA Outback region."""
+    import pandas as pd
+
+    r = lens.regions()
+    d = pd.read_parquet(lens.REGIONAL)
+    d = d[
+        (d.geo_level == "SA2")
+        & (d.measure == "businesses")
+        & (d.industry_code == "H")
+        & d.geo_code.str.startswith("305")
+    ]
+    assert r["business"]["305"]["H"] == [int(v) for v in d.groupby("period")["value"].sum()]
+    for cs in lens.councils().values():
+        for c in cs:
+            assert r["lfRegion"].get(c["sa4"], c["sa4"]) in r["lf"], c
+    assert all(0 < x["now"][1] < 30 for x in r["lf"].values())

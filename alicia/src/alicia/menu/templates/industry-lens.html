@@ -280,6 +280,13 @@ details.base > summary { cursor: pointer; font-weight: 600; }
         <div class="mk-legend"><span><span class="ln" style="border-color: var(--c-1)"></span>Businesses</span></div>
         <p class="small" id="local-stats"></p>
       </div>
+      <div class="panel chart-card" id="region-card">
+        <h3 id="h-region">The wider region</h3>
+        <p class="unit" id="u-region">Unemployment rate, %, average of each calendar year</p>
+        <div class="chart" id="ch-region"></div>
+        <div class="mk-legend"><span><span class="ln" style="border-color: var(--c-2)"></span>Unemployment rate</span></div>
+        <p class="small" id="region-stats"></p>
+      </div>
     </div>
     <p class="note" id="market-note"></p>
   </section>
@@ -923,6 +930,29 @@ details.base > summary { cursor: pointer; font-weight: 600; }
       `Source: ${link(LM.source[1], LM.source[0])}, CC BY 4.0.${lvl(`Division ${sc.division} · ${c.name} · ABS Data by Region`)}`;
   }
 
+  // The council area's SA4 (DECISIONS E-800, step 4): the regional labour market (modelled, all industries) and the
+  // division's businesses and jobs in the whole region, with the council area's share of them.
+  function regionView(sc) {
+    const R = D.regions, c = LGA[lga], card = $("region-card");
+    card.hidden = !c;
+    if (!c) return;
+    const lf = R.lf[R.lfRegion[c.sa4] || c.sa4], b = (R.business[c.sa4] || {})[sc.division], j = (R.jobs[c.sa4] || {})[sc.division];
+    const lb = (D.localMarket.business[lga] || {})[sc.division];
+    const ys = R.lfYears, [ly, lm] = R.lfLatest.split("-").map(Number);
+    const month = new Date(ly, lm - 1, 1).toLocaleDateString("en-AU", { month: "long", year: "numeric" });
+    $("h-region").textContent = `The wider region: ${c.sa4Name}`;
+    $("u-region").textContent = `Unemployment rate, %, average of each calendar year, ${ys[0]}–${last(ys)} (all industries)`;
+    if (lf) lineChart($("ch-region"), { x: ys, xKind: "year", zero: true, height: 220, yFmt: (x) => fmt(x, 0), tipFmt: (x) => `${fmt(x, 1)}%`,
+      label: `Unemployment rate, ${c.sa4Name}`, series: [{ key: "ur", label: "Unemployment rate", values: lf.ur, color: "var(--c-2)" }] });
+    else $("ch-region").innerHTML = `<p class="note">No modelled labour force estimates for this region.</p>`;
+    $("region-stats").innerHTML = (lf ? `In ${month}, ${fmt(lf.now[0], 1)} thousand people in the region were employed and ${fmt(lf.now[1], 1)}% of its labour force was unemployed${R.lfRegion[c.sa4] ? " (Western Australia's Outback, North and South together)" : ""}. ` : "") +
+      (b && last(b) != null ? `The region had ${nn(last(b))} businesses in division ${sc.division} in June ${last(D.localMarket.businessYears)}` +
+        (c.sa4s === 1 && lb && last(lb) != null ? `; ${esc(c.name)} has ${pc((100 * last(lb)) / last(b))} of them` : "") + `. ` : "") +
+      (j && last(j) != null ? `${nn(last(j))} employee jobs in the division in ${FY(last(D.localMarket.jobsYears))}. ` : "") +
+      `The labour force figures are ABS models for the whole region, not counts, and are not published by industry. ` +
+      `Sources: ${link(R.sources.lf[1], R.sources.lf[0])}; ${link(R.sources.dbr[1], R.sources.dbr[0])}. CC BY 4.0.${lvl(`SA4 ${c.sa4} · ${c.sa4Name}`)}`;
+  }
+
   // ---- Rendering.
   function pill(e) {
     const [sym, word] = EFFECT[e.effect];
@@ -1017,6 +1047,7 @@ details.base > summary { cursor: pointer; font-weight: 600; }
 
     marketView(sc, st);
     localView(sc);
+    regionView(sc);
     const found = applicable(codes, st);
     ctx = { reqs: found.filter((o) => o.r.type === "requirement") };
     ctx.regs = regimesFor(codes, ctx.reqs);
