@@ -87,6 +87,17 @@ SOURCES: dict[str, Source] = {
             "businesses at 30 June 2021-2025; employee jobs (LEED) 2017-18 to 2022-23",
         ),
         Source(
+            "abs_mlf",
+            "Regional Labour Force (table MLF1, modelled estimates)",
+            "ABS",
+            "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/regional-labour-force",
+            "CC BY 4.0",
+            "monthly",
+            "none",
+            "SA4 (Labour Force regions; WA Outback North and South combined)",
+            "employed, unemployed, not in the labour force; Jan 2012 to Oct 2026 (modelled)",
+        ),
+        Source(
             "abs_asgs",
             "ASGS Edition 3 correspondences (postcode to SA2, SA3, SA4, GCCSA, LGA)",
             "ABS",

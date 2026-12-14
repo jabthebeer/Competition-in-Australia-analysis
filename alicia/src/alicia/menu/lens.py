@@ -151,11 +151,21 @@ def administration(q: Requirement, bodies: dict[str, dict] | None = None) -> lis
         out = []
         for a in q.administration:
             site = next((names[b]["url"] for b in a.bodies if names.get(b, {}).get("url")), None)
-            out.append({"who": a.who, "fn": a.function, "tier": a.tier, "note": a.note, "site": site,
-                        "src": [cite(s, law_ids, ADMIN_QUOTE_CHARS) for s in a.sources[:1]]})
+            out.append(
+                {
+                    "who": a.who,
+                    "fn": a.function,
+                    "tier": a.tier,
+                    "note": a.note,
+                    "site": site,
+                    "src": [cite(s, law_ids, ADMIN_QUOTE_CHARS) for s in a.sources[:1]],
+                }
+            )
         return out
-    return [{"who": names.get(b, {}).get("name", b), "tier": q.tier, "site": names.get(b, {}).get("url")}
-            for b in q.administered_by]
+    return [
+        {"who": names.get(b, {}).get("name", b), "tier": q.tier, "site": names.get(b, {}).get("url")}
+        for b in q.administered_by
+    ]
 
 
 def requirement_row(q: Requirement, settings: dict[str, ChangeRecord], bodies: dict[str, dict] | None = None) -> dict:
@@ -180,6 +190,7 @@ def requirement_row(q: Requirement, settings: dict[str, ChangeRecord], bodies: d
         "tier": q.tier,
         "jurisdiction": q.jurisdiction,
         "council": q.lga_name,
+        "lga": q.lga,
         "title": q.title,
         "what": q.what,
         "kind": KIND_LABELS[q.kind],
@@ -253,8 +264,7 @@ def regimes(reqs: list[Requirement]) -> list[dict]:
                     "anzsic": list(g.coverage.anzsic),
                     "exclude": list(g.coverage.exclude),
                     "layers": [
-                        {"tier": x.tier, "fn": x.function, "who": x.who, "jur": list(x.jurisdictions)}
-                        for x in g.layers
+                        {"tier": x.tier, "fn": x.function, "who": x.who, "jur": list(x.jurisdictions)} for x in g.layers
                     ],
                     "issues": [
                         {
@@ -324,6 +334,9 @@ def payload(
         "issueLabels": ISSUE_LABELS,
         "consistencyLabels": CONSISTENCY_LABELS,
         "market": market(),
+        "councils": councils(),
+        "localMarket": local_market(),
+        "regions": regions(),
         "default": {"division": DEFAULT[0], "class": DEFAULT[1], "state": DEFAULT[2]},
         "counts": {
             "requirements": len(reqs),
@@ -459,6 +472,114 @@ def market() -> dict:
             "rba": list(SOURCES["rba_rdp"]),
         },
     }
+
+
+REGIONAL = ROOT / "data" / "processed" / "abs_regional" / "division_local_year.parquet"
+
+
+def councils() -> dict:
+    """Every council area (LGA 2021) by state, with the SA4 holding most of its residents and that share (DECISIONS
+    E-800), from ``data/processed/geo/sa4_lga_2021.csv`` (``pipeline.geo.build_sa4_lga``). The page offers them as a
+    second choice after the state. Areas with no residents (unincorporated) are left out."""
+    from ..pipeline import geo
+
+    t = geo.sa4_lga()
+    t = t[t["persons"] > 0]
+    main = t[t["main_sa4"]]
+    sa4s = t.groupby("lga_code")["sa4_code"].nunique()
+    out: dict[str, list] = {}
+    for r in main.sort_values(["state", "lga_name"]).itertuples():
+        if r.state not in dict(STATES):
+            continue
+        out.setdefault(r.state, []).append(
+            {
+                "code": r.lga_code,
+                "name": r.lga_name,
+                "sa4": r.sa4_code,
+                "sa4Name": r.sa4_name,
+                "share": round(100 * r.share_of_lga, 1),
+                "sa4s": int(sa4s[r.lga_code]),
+            }
+        )
+    return out
+
+
+def local_market() -> dict:
+    """Businesses and employee jobs by division for each council area, from ABS Data by Region (LGA 2021): businesses
+    at 30 June, 2021 to 2025 (CABEE), and employee jobs in each financial year, 2017–18 to 2022–23 (LEED). Only
+    divisions and stocks are published at this level: no classes, sizes, entries or exits.
+
+    ``business``: LGA, then division ("" for all industries), then the count each year; ``jobs`` likewise."""
+    import pandas as pd
+
+    d = pd.read_parquet(REGIONAL, columns=["measure", "industry_code", "geo_level", "geo_code", "period", "value"])
+    d = d[d.geo_level == "LGA"]
+    out: dict = {}
+    for measure, key in (("businesses", "business"), ("employee_jobs", "jobs")):
+        m = d[d.measure == measure]
+        years = sorted(m.period.unique())
+        wide = m.pivot_table(index=["geo_code", "industry_code"], columns="period", values="value").reindex(
+            columns=years
+        )
+        table: dict[str, dict] = {}
+        for (lga, div), row in wide.iterrows():
+            table.setdefault(lga, {})[div] = [_int(v) for v in row]
+        out[key] = table
+        # Businesses: the year of 30 June; jobs: the financial year starting 1 July of that year.
+        out[key + "Years"] = [p.year for p in years]
+    out["source"] = ["ABS, Data by Region (LGA 2021)", "https://dbr.abs.gov.au/"]
+    return out
+
+
+MLF = ROOT / "data" / "processed" / "abs_mlf" / "sa4_month.parquet"
+
+
+def regions() -> dict:
+    """The wider region of each council area: its SA4 (DECISIONS E-800, step 4, owner's choice of 14 December 2026).
+
+    - ``lf``: from the ABS's modelled Regional Labour Force estimates (MLF1), each SA4's employed persons ('000) and
+      unemployment rate (%), averaged over each complete calendar year from 2012, and the latest month. The Labour
+      Force regions combine 2021 SA4s 510 and 511 into 508 (``abs_mlf.SA4_TO_REGION``); ``lfRegion`` maps them.
+    - ``business`` and ``jobs``: businesses and employee jobs by division in each SA4, the sum of its SA2s in ABS Data
+      by Region (SA2s nest in SA4s, so the sums are exact up to the ABS's perturbation of small counts).
+
+    No source publishes employment by industry for SA4s since the ABS stopped table RQ1 (November 2025)."""
+    import pandas as pd
+
+    from ..pipeline import abs_mlf
+
+    m = pd.read_parquet(MLF, columns=["measure", "geo_code", "period", "value"])
+    w = m.pivot_table(index=["geo_code", "period"], columns="measure", values="value").reset_index()
+    w["ur"] = 100 * w["unemployed"] / (w["employed"] + w["unemployed"])
+    latest = w["period"].max()
+    w["year"] = w["period"].dt.year
+    full = w.groupby("year")["period"].transform("nunique") == 12
+    ann = w[full].groupby(["geo_code", "year"])[["employed", "ur"]].mean().reset_index()
+    years = sorted(ann["year"].unique())
+    lf: dict[str, dict] = {}
+    for code, g in ann.groupby("geo_code"):
+        g = g.set_index("year").reindex(years)
+        now = w[(w.geo_code == code) & (w.period == latest)].iloc[0]
+        lf[code] = {
+            "emp": [None if v != v else round(v, 1) for v in g["employed"]],
+            "ur": [None if v != v else round(v, 1) for v in g["ur"]],
+            "now": [round(float(now["employed"]), 1), round(float(now["ur"]), 1)],
+        }
+    d = pd.read_parquet(REGIONAL, columns=["measure", "industry_code", "geo_level", "geo_code", "period", "value"])
+    d = d[d.geo_level == "SA2"].assign(sa4=lambda x: x.geo_code.str[:3])
+    out: dict = {"lf": lf, "lfYears": [int(y) for y in years], "lfLatest": latest.strftime("%Y-%m")}
+    for measure, key in (("businesses", "business"), ("employee_jobs", "jobs")):
+        t = d[d.measure == measure].groupby(["sa4", "industry_code", "period"])["value"].sum().unstack("period")
+        table: dict[str, dict] = {}
+        for (sa4, div), row in t.sort_index(axis=1).iterrows():
+            table.setdefault(sa4, {})[div] = [_int(v) for v in row]
+        out[key] = table
+    out["lfRegion"] = abs_mlf.SA4_TO_REGION
+    out["sources"] = {
+        "lf": ["ABS, Regional Labour Force, table MLF1 (modelled estimates)", abs_mlf.URL.rsplit("/", 2)[0]],
+        "dbr": ["ABS, Data by Region (SA2s summed to SA4)", "https://dbr.abs.gov.au/"],
+    }
+    return out
 
 
 def default_requirements_dir() -> Path:
