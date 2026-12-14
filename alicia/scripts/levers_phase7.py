@@ -108,7 +108,9 @@ for i, n in [
     ("nt-electricity-pricing-order", "Electricity pricing order (s 44)"),
     ("wa-synergy-regulated-tariffs", "Synergy's charges set in by-laws (by-law 4)"),
 ]:
-    put(i, "price-control", "operating", "some", n)
+    # Bound "all": every retailer selling to the regulated customers must keep to the prices. Owner's spot check,
+    # 14 December 2026 (E-407): these stay Major, narrow.
+    put(i, "price-control", "operating", "all", n)
 for i in [
     "nsw-taxi-fares-order",
     "qld-taxi-maximum-fares",
@@ -179,13 +181,27 @@ put(
     "some",
     "Premiums capped at prescribed maximum rates (s 176)",
 )
-put(
-    "wa-water-service-charges",
-    "price-control",
-    "operating",
-    "some",
-    "Water service charges set by regulation (ss 123, 124)",
-)
+# Water prices: the regulated utility is the only supplier, so bound "all". Owner's spot check, 14 December 2026
+# (E-407): IPART water prices are Major, narrow.
+for i, n in [
+    ("nsw-ipart-water-price-determinations", "IPART maximum prices for government monopoly services (s 18)"),
+    ("sa-escosa-water-price-determinations", "Price determinations for retail water and sewerage services (s 35)"),
+    ("tas-water-price-determinations", "Regulator's price determinations (ss 65, 66, 68)"),
+    ("act-icrc-water-price-directions", "ICRC price directions for regulated water and sewerage services (pt 3)"),
+    ("nt-water-pricing-orders", "Pricing orders for water and sewerage services (s 60)"),
+    ("wa-water-service-charges", "Water service charges set by regulation (ss 123, 124)"),
+]:
+    put(i, "price-control", "operating", "all", n)
+
+# Not coded, on the owner's spot check (14 December 2026, E-407): the owner judged these Minor, but any cap coding
+# scores high and would lift them to Major, narrow. They keep their class from marks until severity can tell a cap
+# on machines per venue from a cap on the number of firms.
+HOLD = {
+    **{f"{j}-gaming-machine-numbers-cap": "Owner: Minor" for j in ("nsw", "qld", "sa", "tas", "nt", "act")},
+    "tas-high-roller-casino-licence-cap": "Owner: Minor",
+}
+for i in HOLD:
+    P.pop(i, None)
 
 GAMING = (
     "Class rises to Major, narrow if coded as a cap at entry",
@@ -295,7 +311,11 @@ def main():
                 "proposed_bound": pc[2] if pc else "",
                 "severity": f"{sev['score']} ({sev['band']})" if sev else "",
                 "class_if_coded": X.CLASSES.get(c1, ""),
-                "note": pc[3] if pc else "Marks add to zero or more: not classed, so no coding needed",
+                "note": pc[3]
+                if pc
+                else HOLD.get(i)
+                and f"Not coded: {HOLD[i]} (spot check, E-407)"
+                or "Marks add to zero or more: not classed, so no coding needed",
             }
         )
     with open(OUT / "levers_phase7_classes.csv", "w", newline="") as f:
@@ -309,6 +329,10 @@ def main():
     }
     (OUT / "rule_coding_proposals_levers.json").write_text(json.dumps(prop, indent=2, ensure_ascii=False) + "\n")
     by_id = {r["record"]: r for r in rows}
+    owner = {}
+    if (OUT / "levers_spot_check.csv").exists():
+        with open(OUT / "levers_spot_check.csv", newline="") as f:
+            owner = {r["record"]: r for r in csv.DictReader(f) if r.get("record")}
     with open(OUT / "levers_spot_check.csv", "w", newline="") as f:
         w = csv.writer(f)
         w.writerow(
@@ -343,8 +367,8 @@ def main():
                     r["class_if_coded"] or "not classed",
                     why,
                     q,
-                    "",
-                    "",
+                    owner.get(i, {}).get("owner_verdict", ""),
+                    owner.get(i, {}).get("owner_note", ""),
                 ]
             )
     changed = [r["record"] for r in rows if r["class_from_marks"] != r["class_if_coded"]]

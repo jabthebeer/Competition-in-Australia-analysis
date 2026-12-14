@@ -65,3 +65,16 @@ These are not neutral; their effects cancel on the marks. They are left unclasse
 - **Proposed, not applied.** Classes once coded depend on the website session accepting the coding.
 - **No new reading of the law.** Phase 7 uses the quotes and marks phase 6 recorded.
 - **AI process.** The register is checked by an AI process, not a person, which is why the spot check matters.
+
+## Owner's spot check, 14 December 2026
+
+DECISIONS E-407. The owner gave a class to each of the 22 items in [`review/levers_spot_check.csv`](review/levers_spot_check.csv), which now holds the verdicts. 13 items agreed with the class from marks or once coded. The others were settled as follows:
+
+- **Gaming machine caps (6) and the Tasmanian high-roller casino cap: Minor.** Their marks (−1) stand. Any `cap` coding scores high on severity and would lift them to Major, narrow, so their coding is withdrawn from the proposals. They keep their class from marks until severity can tell a cap on machines in a venue from a cap on the number of firms.
+- **Qantas foreign ownership limit: Major, narrow.** The owner noted that the literature treats airline ownership limits as a major issue. A competition mark (−1) was added, so the total is −2 and the class is Major, narrow from marks as well as once coded.
+- **Regulated electricity prices (4): Major, narrow.** Their marks stand. The proposed coding now binds `all` retailers selling to the regulated customers, not `some`, so the price control scores high and the class holds once coded.
+- **WA FuelWatch: Minor.** No change; the proposed coding as a `standard` already gives Minor.
+- **IPART water prices: Major, narrow.** The prices-taxes mark of the water price items was changed from +1 to −1 across the family (NSW, SA, Tasmania, the ACT and the NT), since the regulated monopoly is kept and its prices are set by regulation, not competition. Totals go from 0 to −2. Coding is now proposed for all 6 water items as a price control binding `all`, since each regulated utility is the only supplier. Western Australia's water charges (−1) become Major, narrow once coded.
+- **Media ownership limits: not classed.** No change.
+
+After the spot check, 2 phase 6 items change class once coded (WA FuelWatch to Minor, WA water charges to Major, narrow), and the proposals hold coding for 49 items.
