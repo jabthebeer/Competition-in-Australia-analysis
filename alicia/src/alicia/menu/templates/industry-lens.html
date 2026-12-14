@@ -53,6 +53,9 @@ details.more-tags[open] > summary { display: none; }
 details.defn > summary { cursor: pointer; font-size: var(--step--1); color: var(--accent); }
 details.defn p { margin: 6px 0 0; font-size: var(--step--1); color: var(--ink-2); max-width: 75ch; }
 .map-wrap { display: grid; gap: 8px; }
+.map-wrap label { font-size: var(--step--1); color: var(--ink-3); font-weight: 500; margin-top: 6px; }
+.map-wrap select { font-size: var(--step-0); padding: 6px 8px; width: 100%; }
+.council-note { margin: 0; }
 .map-wrap svg { width: 100%; height: auto; max-height: 360px; display: block; }
 .map-wrap path.st { fill: var(--map-fill); stroke: var(--surface); stroke-width: 1.6; cursor: pointer; transition: fill 0.12s; }
 .map-wrap path.st:hover, .map-wrap path.st:focus-visible { fill: var(--map-hover); outline: none; }
@@ -230,6 +233,9 @@ details.base > summary { cursor: pointer; font-weight: 600; }
       <span class="small muted" id="map-label">State or territory</span>
       <svg id="map" role="group" aria-labelledby="map-label"></svg>
       <div class="chips state-chips" id="state-chips" role="group" aria-label="State or territory"></div>
+      <label for="council-select">Council area (optional)</label>
+      <select id="council-select"></select>
+      <p class="small muted council-note" id="council-note"></p>
     </div>
   </section>
 
@@ -266,6 +272,13 @@ details.base > summary { cursor: pointer; font-weight: 600; }
         <p class="unit" id="u-top4">Four largest firms' share of each industry's sales, %</p>
         <div class="chart" id="ch-top4"></div>
         <div class="mk-legend"><span><span class="ln" style="border-color: var(--c-3)"></span>Sales-weighted mean</span><span><span class="ln dash" style="border-color: var(--c-3)"></span>Median industry</span></div>
+      </div>
+      <div class="panel chart-card" id="local-card">
+        <h3 id="h-local">Businesses in this council area</h3>
+        <p class="unit" id="u-local">Businesses at 30 June, by division</p>
+        <div class="chart" id="ch-local"></div>
+        <div class="mk-legend"><span><span class="ln" style="border-color: var(--c-1)"></span>Businesses</span></div>
+        <p class="small" id="local-stats"></p>
       </div>
     </div>
     <p class="note" id="market-note"></p>
@@ -443,6 +456,13 @@ details.base > summary { cursor: pointer; font-weight: 600; }
   let div = cls ? CL[cls].division : (DIVCLS[h.division] ? h.division : D.default.division);
   if (!h.class && !h.division && D.default.class) cls = D.default.class;
   let st = STATE[h.state] ? h.state : D.default.state;
+  // ---- Council areas (DECISIONS E-800): every LGA in the state, with the SA4 region holding most of its residents.
+  const LGA = {};
+  for (const [s, list] of Object.entries(D.councils)) for (const c of list) LGA[c.code] = { ...c, state: s };
+  const LOCAL_N = {};  // council requirements recorded for each council area
+  for (const r of D.rows) if (r.tier === "local" && r.lga) LOCAL_N[r.lga] = (LOCAL_N[r.lga] || 0) + 1;
+  const COUNCILS_READ = Object.keys(LOCAL_N).length;
+  let lga = LGA[h.council] && LGA[h.council].state === st ? h.council : "";
   const opt = { baseline: false, uncoded: false, indirect: true, tiers: new Set(["cth", "state", "local"]), sort: "tier" };
   const TIER_ORDER = { cth: 0, state: 1, local: 2 };
   const tierLabel = (r) => (r.tier === "cth" ? "Commonwealth" : r.tier === "state" ? STATE[r.jurisdiction] : `Council · ${r.council}`);
@@ -450,7 +470,7 @@ details.base > summary { cursor: pointer; font-weight: 600; }
   // ---- Beta note.
   $("beta-note").innerHTML =
     `<strong>Prototype.</strong> The register is still being built: ${D.counts.requirements} requirements, ${D.counts.laws} laws and policies, ` +
-    `and ${D.counts.barriers} non-legislative barriers so far. Most industry-specific state laws are still to come, and councils are capital cities only. ` +
+    `and ${D.counts.barriers} non-legislative barriers so far. Most industry-specific state laws are still to come, and council laws are recorded for ${COUNCILS_READ} council areas so far. ` +
     `Links, flags and marks are drafts, not yet checked. Flags show what the register's links point to, not that a law is excessive. ` +
     `Marks follow the ${link(D.repo + "docs/productivity_framework.md", "ALICIA productivity framework")}: they show effects on competition and productivity, not whether a law is worthwhile.`;
 
@@ -484,7 +504,17 @@ details.base > summary { cursor: pointer; font-weight: 600; }
   svg.setAttribute("viewBox", D.map.viewBox);
   const ns = "http://www.w3.org/2000/svg";
   const mk = (tag, attrs) => { const e = document.createElementNS(ns, tag); for (const [k, v] of Object.entries(attrs)) e.setAttribute(k, v); return e; };
-  const pick = (code) => { st = code; update(); };
+  const pick = (code) => { if (code !== st) lga = ""; st = code; update(); };
+  const csel = $("council-select");
+  function fillCouncils() {
+    const list = D.councils[st] || [], read = list.filter((c) => LOCAL_N[c.code]), rest = list.filter((c) => !LOCAL_N[c.code]);
+    const o = (c) => `<option value="${c.code}"${c.code === lga ? " selected" : ""}>${esc(c.name)}${LOCAL_N[c.code] ? ` (${LOCAL_N[c.code]})` : ""}</option>`;
+    csel.innerHTML = `<option value=""${lga ? "" : " selected"}>All council areas in ${esc(STATE[st])}</option>` +
+      (read.length ? `<optgroup label="Council laws recorded (number of requirements)">${read.map(o).join("")}</optgroup>` : "") +
+      (rest.length ? `<optgroup label="No council laws recorded yet">${rest.map(o).join("")}</optgroup>` : "");
+    csel.dataset.st = st;
+  }
+  csel.addEventListener("change", () => { lga = csel.value; update(); });
   const keyPick = (code) => (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); pick(code); } };
   for (const a of D.map.areas) {
     const small = (a.box[2] - a.box[0]) < 40;
@@ -519,6 +549,7 @@ details.base > summary { cursor: pointer; font-weight: 600; }
     for (const r of D.rows) {
       if (r.type === "requirement") {
         if (r.tier !== "cth" && r.jurisdiction !== state) continue;
+        if (r.tier === "local" && lga && r.lga !== lga) continue;
         const hits = r.reach.filter((x) => (x.classes === "all" || x.classes.some((k) => set.has(k))) && (!x.inStates || x.inStates.includes(state)));
         if (!hits.length) continue;
         let tags = hits.some((x) => x.classes === "all") ? "all" : [...new Set(hits.flatMap((x) => x.classes.filter((k) => set.has(k))))].sort();
@@ -634,7 +665,7 @@ details.base > summary { cursor: pointer; font-weight: 600; }
       const bt = byTier([r]), who = TIERS3.filter((t) => bt[t].size).map((t) => [t, [...bt[t]]]);
       const lead = r.overlap ? Object.entries(r.overlap).map(([fn, ws]) => `${ws.join(" and ")} both do one job: ${fn.toLowerCase()}.`).join(" ")
         : flags[0] === "tiers" ? `Administered at ${new Set((r.admin || []).map((a) => a.tier)).size} levels of government.`
-        : r.tier === "local" ? `${Object.keys(FAM[r.family]).length} capital city councils have their own version.`
+        : r.tier === "local" ? `${Object.keys(FAM[r.family]).length} councils have their own version.`
         : `${Object.keys(FAM[r.family]).length} states and territories have their own version.`;
       const versions = Object.entries(FAM[r.family] || {}).sort();
       out.push({ score: 20 + (r.overlap ? 5 : 0), type: flags[0], flags, title: r.title, lead, regime: (D.regimes.find((g) => g.id === r.regime) || {}).name, laws: [r], who, recs: [],
@@ -865,6 +896,33 @@ details.base > summary { cursor: pointer; font-weight: 600; }
       `Sources: ${link(src.cabee[1], src.cabee[0])}; ${link(src.australianIndustry[1], src.australianIndustry[0] + ", Table 5")}; ${link(src.rba[1], src.rba[0])}. All CC BY 4.0.`;
   }
 
+  // ---- The chosen council area (DECISIONS E-800): its SA4 region, and its businesses by division (ABS Data by Region,
+  // LGA 2021). Only divisions and stocks are published for council areas, so a class falls back to its division.
+  function councilNote() {
+    const c = LGA[lga];
+    $("council-note").innerHTML = !c ? `Pick a council area to see its own laws and businesses. Council laws are recorded for ${COUNCILS_READ} council areas so far.`
+      : `In the ${esc(c.sa4Name)} region (SA4)${c.sa4s > 1 ? `, which holds ${fmt(c.share, 1)}% of its residents; the area spans ${c.sa4s} regions` : ""}. ` +
+        (LOCAL_N[lga] ? `${count(LOCAL_N[lga], "council requirement")} recorded.` : "No council laws recorded for it yet: not yet read, not a finding that there are none.");
+  }
+  function localView(sc) {
+    const LM = D.localMarket, c = LGA[lga], card = $("local-card");
+    card.hidden = !c;
+    if (!c) return;
+    const v = (LM.business[lga] || {})[sc.division], all = (LM.business[lga] || {})[""];
+    const jobs = (LM.jobs[lga] || {})[sc.division], ys = LM.businessYears, jy = LM.jobsYears;
+    $("h-local").textContent = `Businesses in ${c.name}`;
+    $("u-local").textContent = `Businesses at 30 June, division ${sc.division} ${D.divisions[sc.division] || ""}, ${ys[0]}–${last(ys)}`;
+    if (v && v.some((x) => x != null)) lineChart($("ch-local"), { x: ys, xKind: "year", zero: true, height: 220, yFmt: (x) => fmt(x, 0), tipFmt: (x) => fmt(x, 0),
+      label: `Businesses in division ${sc.division}, ${c.name}`, series: [{ key: "b", label: "Businesses", values: v, color: "var(--c-1)" }] });
+    else $("ch-local").innerHTML = `<p class="note">No business counts for this division in this council area.</p>`;
+    const share = v && all && last(all) ? (100 * last(v)) / last(all) : null;
+    const chg = v && v[0] ? (100 * (last(v) - v[0])) / v[0] : null;
+    $("local-stats").innerHTML = (v ? `${nn(last(v))} businesses in June ${last(ys)}${share != null ? `, ${pc(share)} of all businesses in the area` : ""}${chg != null ? `; ${signed(Math.round(chg * 10) / 10)}% since June ${ys[0]}` : ""}. ` : "") +
+      (jobs && last(jobs) != null ? `${nn(last(jobs))} employee jobs in ${FY(last(jy))}. ` : "") +
+      `${sc.kind === "class" ? "Figures are for the whole division: classes are not published for council areas. " : ""}` +
+      `Source: ${link(LM.source[1], LM.source[0])}, CC BY 4.0.${lvl(`Division ${sc.division} · ${c.name} · ABS Data by Region`)}`;
+  }
+
   // ---- Rendering.
   function pill(e) {
     const [sym, word] = EFFECT[e.effect];
@@ -924,14 +982,17 @@ details.base > summary { cursor: pointer; font-weight: 600; }
     for (const u of [...((fw && fw.evidence) || []), ...(r.sources || [])].filter((u, i, a) => a.indexOf(u) === i).slice(0, 5)) src.push(`<li>${link(u, u.replace(/^https?:\/\//, "").slice(0, 70))}</li>`);
     if (src.length) more.push(`<p>Sources:</p><ul>${src.join("")}</ul>`);
     more.push(`<p>${r.reachConfidence ? `How sure the industries are: ${esc(r.reachConfidence)}. ` : ""}${dataLink(r, "How this item is coded, on Register data")}.</p>`);
-    tags.unshift(`<span class="tier-tag t-${r.tier}" title="${r.tier === "cth" ? "Commonwealth law" : r.tier === "state" ? "State or territory law" : "Council law (capital city councils only, for now)"}">${esc(tierLabel(r))}</span>`);
+    tags.unshift(`<span class="tier-tag t-${r.tier}" title="${r.tier === "cth" ? "Commonwealth law" : r.tier === "state" ? "State or territory law" : "Council law"}">${esc(tierLabel(r))}</span>`);
     return `<td><div class="law-title">${esc(r.title)}</div><div class="law-meta">${tags.join("")}</div>${classTags(o)}` +
       (laws ? `<p class="law-names">${laws}</p>` : "") + citeBox(r) + (quals.length ? `<p class="qual">${quals.join(" ")}</p>` : "") +
       (fw && fw.text ? `<p class="why-short">${esc(fw.text)}</p>` : "") +
       `<details class="more"><summary>Details</summary>${more.join("")}</details></td>`;
   }
   function update() {
-    history.replaceState(null, "", `#division=${div}${cls ? "&class=" + cls : ""}&state=${st}`);
+    history.replaceState(null, "", `#division=${div}${cls ? "&class=" + cls : ""}&state=${st}${lga ? "&council=" + lga : ""}`);
+    if (csel.dataset.st !== st) fillCouncils();
+    csel.value = lga;
+    councilNote();
     dsel.value = div;
     if (filled !== div) { $("cls-search").value = ""; fillSelect(""); }
     if (sel.value !== cls) { const o = sel.querySelector(`option[value="${cls}"]`); if (o) sel.value = cls; else { $("cls-search").value = ""; fillSelect(""); } }
@@ -955,6 +1016,7 @@ details.base > summary { cursor: pointer; font-weight: 600; }
     for (const b of $("state-chips").querySelectorAll("button")) b.setAttribute("aria-pressed", String(b.dataset.st === st));
 
     marketView(sc, st);
+    localView(sc);
     const found = applicable(codes, st);
     ctx = { reqs: found.filter((o) => o.r.type === "requirement") };
     ctx.regs = regimesFor(codes, ctx.reqs);
@@ -969,8 +1031,9 @@ details.base > summary { cursor: pointer; font-weight: 600; }
     const own = (o) => (o.r.type === "requirement" ? o.specific : o.exposure === "direct" || (o.exposure === "indirect" && !o.economy));
     const inScope = all.filter((o) => opt.baseline || own(o));
     const shown = inScope.filter((o) => opt.uncoded || coded(o.r));
-    $("where").textContent = cls ? `Every law for ${cls} ${CL[cls].name} in ${STATE[st]}, marked against the framework in the column of the market players it acts through.`
-      : `Every law for any class in division ${div} ${D.divisions[div]} in ${STATE[st]}, tagged with the classes it applies to.`;
+    const place = lga ? `${LGA[lga].name} (${STATE[st]})` : STATE[st];
+    $("where").textContent = cls ? `Every law for ${cls} ${CL[cls].name} in ${place}, marked against the framework in the column of the market players it acts through.`
+      : `Every law for any class in division ${div} ${D.divisions[div]} in ${place}, tagged with the classes it applies to.`;
 
     // Tally by position.
     $("tiles").innerHTML = POS.map((p) => {
@@ -999,7 +1062,7 @@ details.base > summary { cursor: pointer; font-weight: 600; }
     $("coverage").innerHTML = `${shown.length} of ${all.length} laws shown` + (baseline || hidden ? ` (${[baseline ? `${baseline} for every business hidden` : "", hidden ? `${hidden} with no material effect hidden` : ""].filter(Boolean).join("; ")})` : "") + ". " +
       (specific ? `${specific} are particular to ${cls ? "this industry" : "some of the division's industries"}.` :
         `<strong>No requirements particular to this industry are recorded yet.</strong> The table shows laws for every business, and register items about the industry.`) +
-      ` Councils are capital cities only, for now. ${D.counts.industrySpecific} industry-specific requirements so far.`;
+      ` Council laws are recorded for ${COUNCILS_READ} council areas so far${lga && !LOCAL_N[lga] ? `, not yet ${esc(LGA[lga].name)}` : ""}. ${D.counts.industrySpecific} industry-specific requirements so far.`;
   }
 
   $("opt-baseline").addEventListener("change", (e) => { opt.baseline = e.target.checked; update(); });
@@ -1020,6 +1083,7 @@ details.base > summary { cursor: pointer; font-weight: 600; }
     const x = fromHash();
     if (CL[x.class]) { cls = x.class; div = CL[cls].division; } else if (DIVCLS[x.division]) { div = x.division; cls = ""; }
     if (STATE[x.state]) st = x.state;
+    lga = LGA[x.council] && LGA[x.council].state === st ? x.council : "";
     update();
   });
   for (const id of ["lens-body", "laws"]) $(id).addEventListener("click", (e) => {

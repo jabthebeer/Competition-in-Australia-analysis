@@ -33,6 +33,8 @@ function niceTicks(lo, hi, n = 5) {
   const start = Math.floor(lo / step) * step;
   const ticks = [];
   for (let v = start; v <= hi + step * 0.5; v += step) ticks.push(+v.toPrecision(12));
+  // The top tick must clear the data, or a line near the top runs above the plot (E-800).
+  while (ticks[ticks.length - 1] < hi) ticks.push(+(ticks[ticks.length - 1] + step).toPrecision(12));
   return ticks;
 }
 

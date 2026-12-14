@@ -22,9 +22,9 @@ The user picks an ANZSIC **division**, then, optionally, one of its **classes**,
 - **Division only:** every law that applies to any class in the division. Each is tagged with the classes it applies to; a tag is a button that opens that class alone. A law that reaches every class in the division, or every industry, says so instead of listing them. The market figures are for the whole division in the state (CABEE summed over its classes).
 - **Division and class:** the class's own view, with no tags.
 
-The address keeps the choice (`#division=H&class=4511&state=NSW`); older `#class=` links still work. For the chosen classes, the page lists:
+The address keeps the choice (`#division=H&class=4511&state=NSW`, with `&council=31000` when a council area is chosen); older `#class=` links still work. For the chosen classes, the page lists:
 
-- **Requirements** (`regulation-register/requirements/`) whose reach covers the class and that apply in the state: Commonwealth ones (unless limited to other states), the state's own, and its capital city council's, where recorded;
+- **Requirements** (`regulation-register/requirements/`) whose reach covers the class and that apply in the state: Commonwealth ones (unless limited to other states), the state's own, and its councils' requirements, where recorded (one council's only, when a council area is chosen);
 - **Register items** (`regulation-register/records/`) about the class, at the Commonwealth or in that state, except those repealed or replaced. Items about a division, subdivision or group reach every class in it; economy-wide items with no industries reach every class.
 
 A register item whose framework assessment rates its reach **economy-wide** appears for every industry: directly where it names the industry, and as an indirect effect elsewhere (shown as "Economy-wide, indirect", and hidden with the other indirect items when the user asks). Examples are insurance duty, planning and zoning, and insolvency reforms (10 November 2026, E-127).
@@ -173,7 +173,7 @@ Regulators' published market shares (ACCC inquiries, PC reports) are to be added
 - **Coverage is thin and uneven.**
   - Laws on every business are recorded for every industry.
   - Industry-specific requirements cover the families drafted so far (the calibration's and phase C batch 1). Each reaches every class its law covers (E-127), but many industries have no industry-specific law recorded yet.
-  - Councils are the capital cities only.
+  - Councils: as of 14 December 2026, requirements are recorded for 112 Western Australian and 46 Queensland council areas (more are being read), and one or two in Victoria, South Australia, Tasmania and the Northern Territory.
 
   A short list means *not yet recorded*, not *no regulation*. The page says when no industry-specific requirement has been recorded for the chosen industry.
 - **Drafts.** Every requirement, register item and mark was drafted by AI-assisted desk research and is not yet checked.
@@ -184,11 +184,29 @@ Regulators' published market shares (ACCC inquiries, PC reports) are to be added
 - **No compliance costs yet.** The page cannot rank burdens by size or set costs against outcomes. Scoping this is shelved (owner, 12 November 2026).
 - **Indirect effects.** Register items marked as affecting an industry indirectly are included by default; the page can hide them.
 
+## Council areas and SA4 regions (14 December 2026, DECISIONS E-800)
+
+After the state, the user can pick a **council area** (LGA, 2021 boundaries). The list puts first the council areas whose laws the register records, with the number of council requirements; the rest are marked "No council laws recorded yet". That means not yet read, not that the council has none. Choosing one:
+
+- keeps the Commonwealth and state laws, and shows that council's own requirements only;
+- names the **SA4 region** that holds most of the area's residents, and how many regions the area spans;
+- adds a chart to the Its market tab: businesses in the division in the council area at 30 June, 2021 to 2025, with their share of all businesses in the area and the employee jobs in the latest year.
+
+**How the SA4 is found.** The ABS publishes no SA4-to-council file. `pipeline/geo.py` (`build_sa4_lga`) sums 2021 Census usual residents over mesh blocks, the building block of both geographies, using the ABS allocation files for each mesh block's SA4 and council area. The result, `data/processed/geo/sa4_lga_2021.csv`, is exact for 2021 residents. 461 of 548 council areas sit wholly in one SA4; Brisbane spans 7. A council area with no residents (unincorporated areas) is left out of the picker.
+
+**Limits.**
+
+- Business counts for council areas are published only for divisions, as stocks at 30 June: no classes, sizes, entries or exits. With a class chosen, the chart shows its division.
+- Counts are of businesses at their main address, so a business trading in several council areas is counted in one.
+- Residents stand in for where businesses are when an area spans SA4s.
+- Council coverage is uneven: most recorded council areas are in Western Australia and Queensland. The picker shows which areas have laws recorded.
+- Regional employment by industry for SA4s (Labour Force table RQ1) was planned, but the ABS stopped publishing it from November 2025. A replacement is to be decided.
+
 ## Later features (owner, 6 November 2026)
 
 To be built only when the owner asks:
 
-- **A structural economic conditions chart for council areas and regions.**
+- **A structural economic conditions chart for council areas and regions.** Partly built: the council area chart (E-800).
 - **Council-level features on the map.** `pipeline/boundaries.py` already reads the ABS's generalised council (LGA) boundaries, `build("LGA")`.
 
 ## Adding to it

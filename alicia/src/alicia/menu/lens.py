@@ -151,11 +151,21 @@ def administration(q: Requirement, bodies: dict[str, dict] | None = None) -> lis
         out = []
         for a in q.administration:
             site = next((names[b]["url"] for b in a.bodies if names.get(b, {}).get("url")), None)
-            out.append({"who": a.who, "fn": a.function, "tier": a.tier, "note": a.note, "site": site,
-                        "src": [cite(s, law_ids, ADMIN_QUOTE_CHARS) for s in a.sources[:1]]})
+            out.append(
+                {
+                    "who": a.who,
+                    "fn": a.function,
+                    "tier": a.tier,
+                    "note": a.note,
+                    "site": site,
+                    "src": [cite(s, law_ids, ADMIN_QUOTE_CHARS) for s in a.sources[:1]],
+                }
+            )
         return out
-    return [{"who": names.get(b, {}).get("name", b), "tier": q.tier, "site": names.get(b, {}).get("url")}
-            for b in q.administered_by]
+    return [
+        {"who": names.get(b, {}).get("name", b), "tier": q.tier, "site": names.get(b, {}).get("url")}
+        for b in q.administered_by
+    ]
 
 
 def requirement_row(q: Requirement, settings: dict[str, ChangeRecord], bodies: dict[str, dict] | None = None) -> dict:
@@ -180,6 +190,7 @@ def requirement_row(q: Requirement, settings: dict[str, ChangeRecord], bodies: d
         "tier": q.tier,
         "jurisdiction": q.jurisdiction,
         "council": q.lga_name,
+        "lga": q.lga,
         "title": q.title,
         "what": q.what,
         "kind": KIND_LABELS[q.kind],
@@ -253,8 +264,7 @@ def regimes(reqs: list[Requirement]) -> list[dict]:
                     "anzsic": list(g.coverage.anzsic),
                     "exclude": list(g.coverage.exclude),
                     "layers": [
-                        {"tier": x.tier, "fn": x.function, "who": x.who, "jur": list(x.jurisdictions)}
-                        for x in g.layers
+                        {"tier": x.tier, "fn": x.function, "who": x.who, "jur": list(x.jurisdictions)} for x in g.layers
                     ],
                     "issues": [
                         {
@@ -324,6 +334,8 @@ def payload(
         "issueLabels": ISSUE_LABELS,
         "consistencyLabels": CONSISTENCY_LABELS,
         "market": market(),
+        "councils": councils(),
+        "localMarket": local_market(),
         "default": {"division": DEFAULT[0], "class": DEFAULT[1], "state": DEFAULT[2]},
         "counts": {
             "requirements": len(reqs),
@@ -459,6 +471,63 @@ def market() -> dict:
             "rba": list(SOURCES["rba_rdp"]),
         },
     }
+
+
+REGIONAL = ROOT / "data" / "processed" / "abs_regional" / "division_local_year.parquet"
+
+
+def councils() -> dict:
+    """Every council area (LGA 2021) by state, with the SA4 holding most of its residents and that share (DECISIONS
+    E-800), from ``data/processed/geo/sa4_lga_2021.csv`` (``pipeline.geo.build_sa4_lga``). The page offers them as a
+    second choice after the state. Areas with no residents (unincorporated) are left out."""
+    from ..pipeline import geo
+
+    t = geo.sa4_lga()
+    t = t[t["persons"] > 0]
+    main = t[t["main_sa4"]]
+    sa4s = t.groupby("lga_code")["sa4_code"].nunique()
+    out: dict[str, list] = {}
+    for r in main.sort_values(["state", "lga_name"]).itertuples():
+        if r.state not in dict(STATES):
+            continue
+        out.setdefault(r.state, []).append(
+            {
+                "code": r.lga_code,
+                "name": r.lga_name,
+                "sa4": r.sa4_code,
+                "sa4Name": r.sa4_name,
+                "share": round(100 * r.share_of_lga, 1),
+                "sa4s": int(sa4s[r.lga_code]),
+            }
+        )
+    return out
+
+
+def local_market() -> dict:
+    """Businesses and employee jobs by division for each council area, from ABS Data by Region (LGA 2021): businesses
+    at 30 June, 2021 to 2025 (CABEE), and employee jobs in each financial year, 2017–18 to 2022–23 (LEED). Only
+    divisions and stocks are published at this level: no classes, sizes, entries or exits.
+
+    ``business``: LGA, then division ("" for all industries), then the count each year; ``jobs`` likewise."""
+    import pandas as pd
+
+    d = pd.read_parquet(REGIONAL, columns=["measure", "industry_code", "geo_level", "geo_code", "period", "value"])
+    d = d[d.geo_level == "LGA"]
+    out: dict = {}
+    for measure, key in (("businesses", "business"), ("employee_jobs", "jobs")):
+        m = d[d.measure == measure]
+        years = sorted(m.period.unique())
+        wide = m.pivot_table(index=["geo_code", "industry_code"], columns="period", values="value").reindex(
+            columns=years
+        )
+        table: dict[str, dict] = {}
+        for (lga, div), row in wide.iterrows():
+            table.setdefault(lga, {})[div] = [_int(v) for v in row]
+        out[key] = table
+        # Businesses: the year of 30 June; jobs: the financial year starting 1 July of that year.
+        out[key + "Years"] = [p.year for p in years]
+    out["source"] = ["ABS, Data by Region (LGA 2021)", "https://dbr.abs.gov.au/"]
+    return out
 
 
 def default_requirements_dir() -> Path:
