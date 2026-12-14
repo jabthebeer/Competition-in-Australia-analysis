@@ -199,8 +199,8 @@ Added at the owner's request on 16 November 2026, and decided the same day (DECI
 1. **Phase 3 leftovers:**
    - Victoria, once the authorised PDFs are saved;
    - ~~Queensland outside automatic mutual recognition~~: quoted on 17 November 2026 (`qld-mutual-recognition-notice`);
-   - the building code adoptions and Queensland's 2am limit, with their standing rules.
-2. **Phase 2:** the links and the 12 standing rules, once the website session adds the field.
+   - ~~the building code adoptions and Queensland's 2am limit, with their standing rules~~: done on 14 December 2026 (E-408): the 2am limit quoted as `qld-liquor-trading-hours`, and the adoptions linked to the building code requirements.
+2. ~~**Phase 2:** the links and the 12 standing rules~~: done on 14 December 2026 ([note](levers_rule_links.md)), with the field added here at the owner's request (E-408). 118 reforms name their rule, 5 remove one; 22 wait for a rule to be drafted.
 3. ~~**Phase 4:** pairs and the 19 rules without a regime~~: done on 17 November 2026 ([note](levers_pairs_and_regimes.md)). No pair nested; all 19 items and 74 of 84 requirement rows given a regime.
 4. ~~**Phase 5:** exposure~~: done on 17 November 2026 ([note](levers_exposure.md)). Employer and threshold rules counted as they bind; 12 rules move from Major, wide to Minor.
 5. **Phase 6:** the gap screen of the highest-scoring kinds. Batch 1 done on 17 November 2026 ([note](levers_gap_screen.md)): 10 items. Batch 2 done on 2 December 2026: 12 items in the other states (E-400). Batch 3 done on 4 December 2026: 16 items for regulated electricity prices, taxi fare caps, WA FuelWatch, the WA poker machine ban and 3 statutory monopolies (E-401). Batch 4 done on 4 December 2026: 11 items for the WA Synergy franchise, towing fee caps, reserve price powers and NSW rice vesting (E-402); Batch 5 done on 4 December 2026: 8 items for water price regulation and workers' compensation provider fee caps (E-403). Batch 6 done on 7 December 2026: the ACT workers' compensation premium cap and NSW medico-legal fee caps (E-404).

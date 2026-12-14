@@ -6,6 +6,10 @@
 
 *From the regulatory map thread (branch `claude/project-thread-6jleyo`).* `data/processed/legislation/act_catalogue.csv` lacks 13 Acts in force, listed with a call each in `act_catalogue_missing.csv` (rebuilt by `alicia/scripts/act_catalogue_check.py`). Many ACT duties also sit in a disallowable instrument made under an Act, not in the Act: a public health risk activity declaration and its code of practice under the Public Health Act 1997, for example, licenses community pharmacies and drinking water utilities and registers cooling towers. Before logging an ACT gap as 'not found', search `act_catalogue_missing.csv` and the instrument titles in `act_instruments.csv` as well as the catalogue, and check a law's register page (`https://www.legislation.act.gov.au/a/<year-number>/`, or `/di/` and `/sl/`; `/results` is disallowed by robots.txt), since the tables' repeal marks are out of date. The 52 ACT gaps that rested on the catalogue were rechecked in E-606.
 
+## The rule-link field is in (14 December 2026, DECISIONS E-408)
+
+*From the levers thread (branch `claude/project-thread-zd4y2e`), at the owner's request.* The field asked for under E-170 is now on register items: `changes_rules` (ids of items or requirements) and `removes_rule`, for reforms only. This branch changed `register/schema.py`, `cli.py` (validation), `menu/exposure.py` (`is_standing` takes `names_rule`) and `menu/explorer.py` (`link_changes` reads the field; "law quoted" comes from a quoting requirement inside an item), and regenerated the schema. Items 1 to 4 of the E-170 request are done. Please check the site's display of the 24 reforms that are now changes.
+
 ## Request to the website session: a "same setting" overlap signal (7 December 2026, DECISIONS E-406)
 
 *From the levers thread (branch `claude/project-thread-zd4y2e`).*

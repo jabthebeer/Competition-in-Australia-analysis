@@ -339,12 +339,13 @@ def build_payload(
         partial: bool = False,
         sev: dict | None = None,
         basis: str = "all",
+        names_rule: bool = False,
     ) -> dict:
         """A row's exposure, whether it is a rule that applies today or a change to one, and its impact class with
         what its size of effect was read from (framework version 2, DECISIONS E-185)."""
         total = assessment["total"] if assessment else None
         exp = X.measure(pairs, jurisdiction, counts, council, partial, basis)
-        standing = X.is_standing(kind, total, ended, in_force)
+        standing = X.is_standing(kind, total, ended, in_force, names_rule)
         cls, source = X.impact_class(total, exp, sev) if standing else (None, None)
         role = "rule" if standing else "ended" if ended else "change"
         return {"exposure": exp, "standing": standing, "role": role, "impactClass": cls, "classFrom": source}
@@ -458,11 +459,14 @@ def build_payload(
                 partial=bool(sev and sev["bound"] == "some") or any(u for _, u in inner),
                 sev=sev,
                 basis=basis,
+                names_rule=bool(r.changes_rules),
             )
         )
+        # An item reaches "law quoted" through a requirement inside it that quotes the law (decision 3 of the
+        # levers re-evaluation, DECISIONS E-408).
         data["evidence"] = S.evidence(
             law=any(i.register_url for i in r.instruments),
-            quoted=False,
+            quoted=any("quoted" in q.get("evidence", []) for q in data["requirements"]),
             coded=sev is not None,
             counted=data["exposure"]["businesses"] is not None,
         )
@@ -535,7 +539,8 @@ def link_changes(rows: list[dict], requirements: list[Requirement]) -> None:
 
     - a reform in the same family as a rule (one policy across governments) changes that rule in its own
       jurisdiction, or the Commonwealth's where the family has no rule there;
-    - a requirement that names a reform (the same law) is a rule that reform made or changed.
+    - a requirement that names a reform (the same law) is a rule that reform made or changed;
+    - a reform that names rules in ``changes_rules`` changes those rules (DECISIONS E-408).
 
     Adds ``changesRules`` to each change and ``changedBy`` to each rule, as lists of ids, oldest change first."""
     every = rows + [q for r in rows for q in r.get("requirements", [])]
@@ -558,6 +563,11 @@ def link_changes(rows: list[dict], requirements: list[Requirement]) -> None:
         for x in q.records:
             if x in by_id and by_id[x].get("role") == "change" and q.id in by_id:
                 links.add((x, q.id))
+    for c in rows:
+        if c["type"] == "record" and c.get("role") == "change":
+            for rid in c.get("changes_rules") or []:
+                if rid in by_id:
+                    links.add((c["id"], rid))
     for cid, rid in sorted(links):
         by_id[cid]["changesRules"].append(rid)
         by_id[rid]["changedBy"].append(cid)

@@ -280,12 +280,15 @@ def impact_class(total: int | None, exposure: dict, severity: dict | None = None
     return ("major-narrow" if big else "minor"), source
 
 
-def is_standing(kind: str, total: int | None, ended: bool, in_force: bool) -> bool:
+def is_standing(kind: str, total: int | None, ended: bool, in_force: bool, names_rule: bool = False) -> bool:
     """Whether an item is a rule that applies today. Requirements, existing settings and non-legislative barriers
-    are. A reform is a change, not a rule, with one exception kept until version 2 separates the two: a reform now
-    in force whose marks are negative has added a restriction that stands."""
+    are. A reform is a change, not a rule. A reform that names the rule it changed (``changes_rules``, DECISIONS
+    E-408) is always a change. One exception is kept for a reform that names no rule: a reform now in force whose
+    marks are negative has added a restriction that stands."""
     if ended:
         return False
     if kind in ("requirement", "setting", "barrier"):
         return True
+    if names_rule:
+        return False
     return kind == "reform" and in_force and total is not None and total < 0
