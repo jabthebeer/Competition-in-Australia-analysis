@@ -1,0 +1,135 @@
+{
+  "id": "nsw-pharmacy-supermarket-restriction",
+  "family": "pharmacy-supermarket-restriction",
+  "jurisdiction": "NSW",
+  "tier": "state",
+  "lga": null,
+  "lga_name": null,
+  "regime": "pharmacy",
+  "title": "Run a pharmacy only from premises the public cannot enter directly from a supermarket",
+  "kind": "other",
+  "what": "Carry on a pharmacy business only from premises the Pharmacy Council has approved, which it must not do for premises within, adjacent or connected to a supermarket that the public can enter directly from the supermarket.",
+  "laws": [
+    {
+      "title": "Health Practitioner Regulation (Adoption of National Law) Act 2009 (NSW)",
+      "jurisdiction": "NSW",
+      "kind": "act",
+      "register_id": "act-2009-086",
+      "register_url": "https://legislation.nsw.gov.au/view/whole/html/inforce/2024-07-01/act-2009-086",
+      "provisions": "Health Practitioner Regulation National Law (NSW), Sch 5F cl 12(8)(b)",
+      "applied": false
+    }
+  ],
+  "sources": [
+    {
+      "title": "Health Practitioner Regulation (Adoption of National Law) Act 2009 (NSW)",
+      "publisher": "NSW Legislation (via the Open Australian Legal Corpus)",
+      "url": "https://legislation.nsw.gov.au/view/whole/html/inforce/2024-07-01/act-2009-086",
+      "locator": "Health Practitioner Regulation National Law (NSW), Sch 5F cl 12(8) (version of 2024-07-01)",
+      "quote": "The Council must not approve premises—",
+      "accessed": "2026-12-14",
+      "checked": "corpus-copy",
+      "corpus_version_id": "nsw_legislation:2024-07-01/act-2009-086"
+    },
+    {
+      "title": "Health Practitioner Regulation (Adoption of National Law) Act 2009 (NSW)",
+      "publisher": "NSW Legislation (via the Open Australian Legal Corpus)",
+      "url": "https://legislation.nsw.gov.au/view/whole/html/inforce/2024-07-01/act-2009-086",
+      "locator": "Health Practitioner Regulation National Law (NSW), Sch 5F cl 12(8)(b) (version of 2024-07-01)",
+      "quote": "(b) that are within or partly within, or adjacent or connected to, a supermarket and that the public can directly access from within the premises of the supermarket.",
+      "accessed": "2026-12-14",
+      "checked": "corpus-copy",
+      "corpus_version_id": "nsw_legislation:2024-07-01/act-2009-086"
+    }
+  ],
+  "administered_by": [],
+  "administered_by_councils": false,
+  "administration": [
+    {
+      "function": "licenses",
+      "who": "Pharmacy Council of NSW",
+      "bodies": [],
+      "tier": "state",
+      "jurisdictions": [],
+      "note": null,
+      "sources": [
+        {
+          "title": "Health Practitioner Regulation (Adoption of National Law) Act 2009 (NSW)",
+          "publisher": "NSW Legislation (via the Open Australian Legal Corpus)",
+          "url": "https://legislation.nsw.gov.au/view/whole/html/inforce/2024-07-01/act-2009-086",
+          "locator": "definitions (version of 2024-07-01)",
+          "quote": "Council means the Pharmacy Council of New South Wales",
+          "accessed": "2026-11-12",
+          "checked": "corpus-copy",
+          "corpus_version_id": "nsw_legislation:2024-07-01/act-2009-086"
+        }
+      ]
+    }
+  ],
+  "triggers": [
+    {
+      "type": "entry",
+      "test": null,
+      "value": null,
+      "unit": null,
+      "as_at": null,
+      "note": null,
+      "sources": []
+    }
+  ],
+  "reach": [
+    {
+      "scope": "listed",
+      "classes": [
+        "4271"
+      ],
+      "exclude": [],
+      "activities": [],
+      "condition": "if it carries on a pharmacy business",
+      "legal_forms": [],
+      "in_states": [],
+      "note": null,
+      "sources": [
+        {
+          "title": "Health Practitioner Regulation (Adoption of National Law) Act 2009 (NSW)",
+          "publisher": "NSW Legislation (via the Open Australian Legal Corpus)",
+          "url": "https://legislation.nsw.gov.au/view/whole/html/inforce/2024-07-01/act-2009-086",
+          "locator": "Health Practitioner Regulation National Law (NSW), Sch 5F cl 12(8)(b) (version of 2024-07-01)",
+          "quote": "(b) that are within or partly within, or adjacent or connected to, a supermarket and that the public can directly access from within the premises of the supermarket.",
+          "accessed": "2026-12-14",
+          "checked": "corpus-copy",
+          "corpus_version_id": "nsw_legislation:2024-07-01/act-2009-086"
+        }
+      ]
+    }
+  ],
+  "confidence": "high",
+  "confidence_note": "Quoted from the Open Australian Legal Corpus copy of the version shown (DECISIONS E-118); later changes not checked. It is a condition of the premises approval in nsw-pharmacy-premises-approval, drafted separately because it bars one way of entering pharmacy retail. Reach and framework marks follow the ACT requirement for this family (act-pharmacy-supermarket-restriction); to check. The family was added from the ACT's Public Health Act 1997 s 66X (DECISIONS E-606) and searched in the other states on 7 Dec 2026; drafted 14 Dec 2026 (E-607).",
+  "records": [],
+  "ablis": [],
+  "assessment": {
+    "summary": "NSW bars pharmacies that the public can enter directly from a supermarket, including those next to or connected to one.",
+    "marks": [
+      {
+        "driver": "entry-exit",
+        "mark": -1,
+        "reason": "Rules out one way of entering pharmacy retail (inside a supermarket), on top of the ownership rule.",
+        "positions": []
+      }
+    ],
+    "main_driver": "entry-exit",
+    "reach": "narrow",
+    "confidence": "low",
+    "confidence_note": "Marked from the requirement's design against the framework's guide; no evaluation was found.",
+    "evidence": [],
+    "framework": "1.0",
+    "assessed_on": "2026-12-14"
+  },
+  "drafted_on": "2026-12-14",
+  "review": {
+    "status": "draft",
+    "by": null,
+    "on": null,
+    "notes": null
+  }
+}
