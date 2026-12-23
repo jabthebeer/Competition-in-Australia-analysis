@@ -1,0 +1,130 @@
+{
+  "id": "sa-prescribing-authority",
+  "family": "prescribing-authority",
+  "jurisdiction": "SA",
+  "tier": "state",
+  "lga": null,
+  "lga_name": null,
+  "regime": "therapeutic-goods-and-poisons",
+  "title": "Prescribe medicines only when authorised to",
+  "kind": "other",
+  "what": "Prescribe a prescription-only medicine only if the law authorises you to; the list of authorised prescribers decides which professions, such as pharmacists, may offer treatment that needs one.",
+  "laws": [
+    {
+      "title": "Controlled Substances Act 1984 (SA)",
+      "jurisdiction": "SA",
+      "kind": "act",
+      "register_id": "1984.52.un",
+      "register_url": "https://www.legislation.sa.gov.au/__legislation/lz/c/a/controlled%20substances%20act%201984/current/1984.52.un.rtf",
+      "provisions": "s 18",
+      "applied": false
+    }
+  ],
+  "sources": [
+    {
+      "title": "Controlled Substances Act 1984 (SA)",
+      "publisher": "SA Legislation (via the Open Australian Legal Corpus)",
+      "url": "https://www.legislation.sa.gov.au/__legislation/lz/c/a/controlled%20substances%20act%201984/current/1984.52.un.rtf",
+      "locator": "s 18(1) (version of 2024-05-16)",
+      "quote": "A person must not prescribe a prescription drug (not being a drug of dependence) except as follows:",
+      "accessed": "2026-12-23",
+      "checked": "corpus-copy",
+      "corpus_version_id": "south_australian_legislation:2024-05-16/1984.52.un"
+    }
+  ],
+  "administered_by": [
+    "sa-health"
+  ],
+  "administered_by_councils": false,
+  "administration": [
+    {
+      "function": "licenses",
+      "who": "Chief Executive of the Department administering the Controlled Substances Act 1984 (SA)",
+      "bodies": [
+        "sa-health"
+      ],
+      "tier": "state",
+      "jurisdictions": [],
+      "note": null,
+      "sources": [
+        {
+          "title": "Controlled Substances Act 1984 (SA)",
+          "publisher": "SA Legislation (via the Open Australian Legal Corpus)",
+          "url": "https://www.legislation.sa.gov.au/__legislation/lz/c/a/controlled%20substances%20act%201984/current/1984.52.un.rtf",
+          "locator": "s 30A, words naming the body (found 18 Nov 2026)",
+          "quote": "Chief Executive means the Chief Executive of the Department that is, under the Minister, responsible for the administration of the Agricultural and Veterinary Chemicals (South Australia) Act 1994;",
+          "accessed": "2026-11-18",
+          "checked": "corpus-copy",
+          "corpus_version_id": "south_australian_legislation:2024-05-16/1984.52.un"
+        }
+      ]
+    }
+  ],
+  "triggers": [
+    {
+      "type": "activity",
+      "test": null,
+      "value": null,
+      "unit": null,
+      "as_at": null,
+      "note": "Prescribing a prescription-only medicine",
+      "sources": []
+    }
+  ],
+  "reach": [
+    {
+      "scope": "listed",
+      "classes": [
+        "8511",
+        "4271"
+      ],
+      "exclude": [],
+      "activities": [],
+      "condition": "if it prescribes, or wants to prescribe, prescription-only medicines",
+      "legal_forms": [],
+      "in_states": [],
+      "note": null,
+      "sources": [
+        {
+          "title": "Controlled Substances Act 1984 (SA)",
+          "publisher": "SA Legislation (via the Open Australian Legal Corpus)",
+          "url": "https://www.legislation.sa.gov.au/__legislation/lz/c/a/controlled%20substances%20act%201984/current/1984.52.un.rtf",
+          "locator": "s 18(1) (version of 2024-05-16)",
+          "quote": "A person must not prescribe a prescription drug (not being a drug of dependence) except as follows:",
+          "accessed": "2026-12-23",
+          "checked": "corpus-copy",
+          "corpus_version_id": "south_australian_legislation:2024-05-16/1984.52.un"
+        }
+      ]
+    }
+  ],
+  "confidence": "medium",
+  "confidence_note": "Quoted from the Open Australian Legal Corpus copy of the version shown (DECISIONS E-118); later changes not checked.",
+  "records": [],
+  "ablis": [],
+  "assessment": {
+    "summary": "Prescribe a prescription-only medicine only if the law authorises you to; the list of authorised prescribers decides which professions, such as pharmacists, may offer treatment that needs one.",
+    "marks": [
+      {
+        "driver": "competition",
+        "mark": -1,
+        "reason": "Only the practitioners the law lists may prescribe, so other qualified professionals, such as pharmacists, cannot offer the service unless specifically authorised.",
+        "positions": []
+      }
+    ],
+    "main_driver": "competition",
+    "reach": "sector",
+    "confidence": "low",
+    "confidence_note": "Marked from the requirement's design against the framework's guide; no evaluation was found.",
+    "evidence": [],
+    "framework": "1.0",
+    "assessed_on": "2026-12-23"
+  },
+  "drafted_on": "2026-12-23",
+  "review": {
+    "status": "draft",
+    "by": null,
+    "on": null,
+    "notes": null
+  }
+}

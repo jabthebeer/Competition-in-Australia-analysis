@@ -1,0 +1,130 @@
+{
+  "id": "qld-prescribing-authority",
+  "family": "prescribing-authority",
+  "jurisdiction": "QLD",
+  "tier": "state",
+  "lga": null,
+  "lga_name": null,
+  "regime": "therapeutic-goods-and-poisons",
+  "title": "Prescribe medicines only when authorised to",
+  "kind": "other",
+  "what": "Prescribe a prescription-only medicine only if the law authorises you to; the list of authorised prescribers decides which professions, such as pharmacists, may offer treatment that needs one.",
+  "laws": [
+    {
+      "title": "Medicines and Poisons Act 2019 (Qld)",
+      "jurisdiction": "QLD",
+      "kind": "act",
+      "register_id": "act-2019-026",
+      "register_url": "https://www.legislation.qld.gov.au/view/whole/html/inforce/current/act-2019-026",
+      "provisions": "s 38",
+      "applied": false
+    }
+  ],
+  "sources": [
+    {
+      "title": "Medicines and Poisons Act 2019 (Qld)",
+      "publisher": "Official legislation register",
+      "url": "https://www.legislation.qld.gov.au/view/whole/html/inforce/current/act-2019-026",
+      "locator": "s 38 (current)",
+      "quote": "A person must not prescribe, or make a standing order for, a medicine unless the person— (a) prescribes, or makes the standing order, for the medicine in the authorised way; or (b) has a reasonable excuse.",
+      "accessed": "2026-12-23",
+      "checked": "register-text",
+      "corpus_version_id": null
+    }
+  ],
+  "administered_by": [
+    "qld-health"
+  ],
+  "administered_by_councils": false,
+  "administration": [
+    {
+      "function": "licenses",
+      "who": "Chief executive of the department administering the Medicines and Poisons Act 2019 (Qld)",
+      "bodies": [
+        "qld-health"
+      ],
+      "tier": "state",
+      "jurisdictions": [],
+      "note": null,
+      "sources": [
+        {
+          "title": "Medicines and Poisons Act 2019 (Qld)",
+          "publisher": "Queensland Legislation",
+          "url": "https://www.legislation.qld.gov.au/view/whole/html/inforce/current/act-2019-026",
+          "locator": "s 73, words naming the body (found 18 Nov 2026) (current)",
+          "quote": "The chief executive may require the holder to apply to amend the substance authority in a stated way, or apply for a new substance authority, by a stated reasonable day.",
+          "accessed": "2026-11-18",
+          "checked": "register-text",
+          "corpus_version_id": null
+        }
+      ]
+    }
+  ],
+  "triggers": [
+    {
+      "type": "activity",
+      "test": null,
+      "value": null,
+      "unit": null,
+      "as_at": null,
+      "note": "Prescribing a prescription-only medicine",
+      "sources": []
+    }
+  ],
+  "reach": [
+    {
+      "scope": "listed",
+      "classes": [
+        "8511",
+        "4271"
+      ],
+      "exclude": [],
+      "activities": [],
+      "condition": "if it prescribes, or wants to prescribe, prescription-only medicines",
+      "legal_forms": [],
+      "in_states": [],
+      "note": null,
+      "sources": [
+        {
+          "title": "Medicines and Poisons Act 2019 (Qld)",
+          "publisher": "Official legislation register",
+          "url": "https://www.legislation.qld.gov.au/view/whole/html/inforce/current/act-2019-026",
+          "locator": "s 38 (current)",
+          "quote": "A person must not prescribe, or make a standing order for, a medicine unless the person— (a) prescribes, or makes the standing order, for the medicine in the authorised way; or (b) has a reasonable excuse.",
+          "accessed": "2026-12-23",
+          "checked": "register-text",
+          "corpus_version_id": null
+        }
+      ]
+    }
+  ],
+  "confidence": "medium",
+  "confidence_note": "Quoted from the current Queensland register text. The authorised way, and so who may prescribe, is set by the Medicines and Poisons (Medicines) Regulation 2021 and extended practice authorities, not quoted here.",
+  "records": [],
+  "ablis": [],
+  "assessment": {
+    "summary": "Prescribe a prescription-only medicine only if the law authorises you to; the list of authorised prescribers decides which professions, such as pharmacists, may offer treatment that needs one.",
+    "marks": [
+      {
+        "driver": "competition",
+        "mark": -1,
+        "reason": "Only the practitioners the law lists may prescribe, so other qualified professionals, such as pharmacists, cannot offer the service unless specifically authorised.",
+        "positions": []
+      }
+    ],
+    "main_driver": "competition",
+    "reach": "sector",
+    "confidence": "low",
+    "confidence_note": "Marked from the requirement's design against the framework's guide; no evaluation was found.",
+    "evidence": [],
+    "framework": "1.0",
+    "assessed_on": "2026-12-23"
+  },
+  "drafted_on": "2026-12-23",
+  "review": {
+    "status": "draft",
+    "by": null,
+    "on": null,
+    "notes": null
+  }
+}

@@ -1,0 +1,166 @@
+{
+  "id": "cth-merger-notification",
+  "family": "merger-notification",
+  "jurisdiction": "CTH",
+  "tier": "cth",
+  "lga": null,
+  "lga_name": null,
+  "regime": null,
+  "title": "Notify the ACCC of an acquisition above the thresholds and wait for its decision",
+  "kind": "notification",
+  "what": "An acquisition that must be notified to the ACCC is stayed until it is notified and determined; putting a stayed acquisition into effect contravenes the Act.",
+  "laws": [
+    {
+      "title": "Competition and Consumer Act 2010",
+      "jurisdiction": "CTH",
+      "kind": "act",
+      "register_id": "C2004A00109",
+      "register_url": "https://www.legislation.gov.au/C2004A00109/latest/text",
+      "provisions": "ss 45AY, 51ABE",
+      "applied": false
+    }
+  ],
+  "sources": [
+    {
+      "title": "Competition and Consumer Act 2010",
+      "publisher": "Federal Register of Legislation",
+      "url": "https://www.legislation.gov.au/C2004A00109/latest/text",
+      "locator": "s 45AY (compilation C2026C00486 from 2026-10-27)",
+      "quote": "A person contravenes this section if: (a) the person puts an acquisition into effect; and (b) the acquisition is stayed.",
+      "accessed": "2026-12-23",
+      "checked": "register-text",
+      "corpus_version_id": null
+    },
+    {
+      "title": "Competition and Consumer Act 2010",
+      "publisher": "Federal Register of Legislation",
+      "url": "https://www.legislation.gov.au/C2004A00109/latest/text",
+      "locator": "s 51ABE(1)-(2) (compilation C2026C00486 from 2026-10-27)",
+      "quote": "(1) An acquisition to which any of the following subsections applies is stayed. (2) This subsection applies to an acquisition that: (a) is required to be notified; but (b) is not a notified acquisition.",
+      "accessed": "2026-12-23",
+      "checked": "register-text",
+      "corpus_version_id": null
+    }
+  ],
+  "administered_by": [
+    "cth-accc",
+    "cth-treasury"
+  ],
+  "administered_by_councils": false,
+  "administration": [
+    {
+      "function": "approves",
+      "who": "Australian Competition and Consumer Commission",
+      "bodies": [
+        "cth-accc"
+      ],
+      "tier": "cth",
+      "jurisdictions": [],
+      "note": null,
+      "sources": [
+        {
+          "title": "Competition and Consumer Act 2010",
+          "publisher": "Federal Register of Legislation",
+          "url": "https://www.legislation.gov.au/C2004A00109/latest/text",
+          "locator": "s 4(1), def Commission, words naming the body (found 23 Dec 2026) (compilation C2026C00486 from 2026-10-27)",
+          "quote": "Commission means the Australian Competition and Consumer Commission established by section 6A",
+          "accessed": "2026-12-23",
+          "checked": "register-text",
+          "corpus_version_id": null
+        }
+      ]
+    },
+    {
+      "function": "sets-rules",
+      "who": "Department of the Treasury",
+      "bodies": [
+        "cth-treasury"
+      ],
+      "tier": "cth",
+      "jurisdictions": [],
+      "note": null,
+      "sources": [
+        {
+          "title": "Administrative Arrangements Order",
+          "publisher": "Federal Register of Legislation",
+          "url": "https://www.legislation.gov.au/C2025Q00003/latest/text",
+          "locator": "Part 15 (Department of the Treasury), legislation administered by the Minister (compilation C2025Q00005 from 2025-07-01)",
+          "quote": "Competition and Consumer Act 2010, except to the extent administered by the",
+          "accessed": "2026-11-12",
+          "checked": "register-text",
+          "corpus_version_id": null
+        }
+      ]
+    }
+  ],
+  "triggers": [
+    {
+      "type": "activity",
+      "test": null,
+      "value": null,
+      "unit": null,
+      "as_at": null,
+      "note": "Acquiring shares or assets where the acquisition must be notified",
+      "sources": []
+    }
+  ],
+  "reach": [
+    {
+      "scope": "all",
+      "classes": [],
+      "exclude": [],
+      "activities": [],
+      "condition": "if it makes an acquisition that must be notified",
+      "legal_forms": [],
+      "in_states": [],
+      "note": null,
+      "sources": [
+        {
+          "title": "Competition and Consumer Act 2010",
+          "publisher": "Federal Register of Legislation",
+          "url": "https://www.legislation.gov.au/C2004A00109/latest/text",
+          "locator": "s 51ABE(1)-(2) (compilation C2026C00486 from 2026-10-27)",
+          "quote": "(1) An acquisition to which any of the following subsections applies is stayed. (2) This subsection applies to an acquisition that: (a) is required to be notified; but (b) is not a notified acquisition.",
+          "accessed": "2026-12-23",
+          "checked": "register-text",
+          "corpus_version_id": null
+        }
+      ]
+    }
+  ],
+  "confidence": "medium",
+  "confidence_note": "Quoted from the latest compilation on the Federal Register of Legislation (version shown).",
+  "records": [],
+  "ablis": [],
+  "assessment": {
+    "summary": "An acquisition that must be notified to the ACCC is stayed until it is notified and determined; putting a stayed acquisition into effect contravenes the Act.",
+    "marks": [
+      {
+        "driver": "competition",
+        "mark": 1,
+        "reason": "Lets the ACCC screen acquisitions that could lessen competition before they close.",
+        "positions": []
+      },
+      {
+        "driver": "burden",
+        "mark": -1,
+        "reason": "Notification, fees and a waiting period before an acquisition can complete.",
+        "positions": []
+      }
+    ],
+    "main_driver": "competition",
+    "reach": "economy-wide",
+    "confidence": "low",
+    "confidence_note": "Marked from the requirement's design against the framework's guide; no evaluation was found.",
+    "evidence": [],
+    "framework": "1.0",
+    "assessed_on": "2026-12-23"
+  },
+  "drafted_on": "2026-12-23",
+  "review": {
+    "status": "draft",
+    "by": null,
+    "on": null,
+    "notes": null
+  }
+}

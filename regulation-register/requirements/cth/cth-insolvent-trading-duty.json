@@ -1,0 +1,162 @@
+{
+  "id": "cth-insolvent-trading-duty",
+  "family": "insolvent-trading-duty",
+  "jurisdiction": "CTH",
+  "tier": "cth",
+  "lga": null,
+  "lga_name": null,
+  "regime": null,
+  "title": "Directors must prevent the company trading while insolvent",
+  "kind": "standard",
+  "what": "A director contravenes the Act by failing to prevent the company incurring a debt when it is insolvent, or becomes insolvent by incurring it, and there are reasonable grounds to suspect so.",
+  "laws": [
+    {
+      "title": "Corporations Act 2001",
+      "jurisdiction": "CTH",
+      "kind": "act",
+      "register_id": "C2004A00818",
+      "register_url": "https://www.legislation.gov.au/C2004A00818/latest/text",
+      "provisions": "s 588G",
+      "applied": false
+    }
+  ],
+  "sources": [
+    {
+      "title": "Corporations Act 2001",
+      "publisher": "Federal Register of Legislation",
+      "url": "https://www.legislation.gov.au/C2004A00818/latest/text",
+      "locator": "s 588G(1) (compilation C2026C00432 from 2026-09-19)",
+      "quote": "This section applies if: (a) a person is a director of a company at the time when the company incurs a debt; and (b) the company is insolvent at that time, or becomes insolvent by incurring that debt, or by incurring at that time debts including that debt; and (c) at that time, there are reasonable grounds for suspecting that the company is insolvent, or would so become insolvent, as the case may be; and (d) that time is at or after the commencement of this Act.",
+      "accessed": "2026-12-23",
+      "checked": "register-text",
+      "corpus_version_id": null
+    },
+    {
+      "title": "Corporations Act 2001",
+      "publisher": "Federal Register of Legislation",
+      "url": "https://www.legislation.gov.au/C2004A00818/latest/text",
+      "locator": "s 588G(2) (compilation C2026C00432 from 2026-09-19)",
+      "quote": "By failing to prevent the company from incurring the debt, the person contravenes this section if: (a) the person is aware at that time that there are such grounds for so suspecting; or (b) a reasonable person in a like position in a company in the company’s circumstances would be so aware.",
+      "accessed": "2026-12-23",
+      "checked": "register-text",
+      "corpus_version_id": null
+    }
+  ],
+  "administered_by": [
+    "cth-asic",
+    "cth-treasury"
+  ],
+  "administered_by_councils": false,
+  "administration": [
+    {
+      "function": "inspects",
+      "who": "Australian Securities and Investments Commission",
+      "bodies": [
+        "cth-asic"
+      ],
+      "tier": "cth",
+      "jurisdictions": [],
+      "note": null,
+      "sources": [
+        {
+          "title": "Corporations Act 2001",
+          "publisher": "Federal Register of Legislation",
+          "url": "https://www.legislation.gov.au/C2004A00818/latest/text",
+          "locator": "s 9, def ASIC, words naming the body (found 23 Dec 2026) (compilation C2026C00432 from 2026-09-19)",
+          "quote": "ASIC means the Australian Securities and Investments Commission.",
+          "accessed": "2026-12-23",
+          "checked": "register-text",
+          "corpus_version_id": null
+        }
+      ]
+    },
+    {
+      "function": "sets-rules",
+      "who": "Department of the Treasury",
+      "bodies": [
+        "cth-treasury"
+      ],
+      "tier": "cth",
+      "jurisdictions": [],
+      "note": null,
+      "sources": [
+        {
+          "title": "Administrative Arrangements Order",
+          "publisher": "Federal Register of Legislation",
+          "url": "https://www.legislation.gov.au/C2025Q00003/latest/text",
+          "locator": "Part 15 (Department of the Treasury), legislation administered by the Minister (compilation C2025Q00005 from 2025-07-01)",
+          "quote": "Corporations Act 2001, except to the extent administered by the",
+          "accessed": "2026-11-12",
+          "checked": "register-text",
+          "corpus_version_id": null
+        }
+      ]
+    }
+  ],
+  "triggers": [
+    {
+      "type": "ongoing",
+      "test": null,
+      "value": null,
+      "unit": null,
+      "as_at": null,
+      "note": null,
+      "sources": []
+    }
+  ],
+  "reach": [
+    {
+      "scope": "all",
+      "classes": [],
+      "exclude": [],
+      "activities": [],
+      "condition": "if it is a company (the duty falls on its directors)",
+      "legal_forms": [
+        "company"
+      ],
+      "in_states": [],
+      "note": null,
+      "sources": [
+        {
+          "title": "Corporations Act 2001",
+          "publisher": "Federal Register of Legislation",
+          "url": "https://www.legislation.gov.au/C2004A00818/latest/text",
+          "locator": "s 588G(1) (compilation C2026C00432 from 2026-09-19)",
+          "quote": "This section applies if: (a) a person is a director of a company at the time when the company incurs a debt; and (b) the company is insolvent at that time, or becomes insolvent by incurring that debt, or by incurring at that time debts including that debt; and (c) at that time, there are reasonable grounds for suspecting that the company is insolvent, or would so become insolvent, as the case may be; and (d) that time is at or after the commencement of this Act.",
+          "accessed": "2026-12-23",
+          "checked": "register-text",
+          "corpus_version_id": null
+        }
+      ]
+    }
+  ],
+  "confidence": "medium",
+  "confidence_note": "Quoted from the latest compilation on the Federal Register of Legislation (version shown).",
+  "records": [],
+  "ablis": [],
+  "assessment": {
+    "summary": "A director contravenes the Act by failing to prevent the company incurring a debt when it is insolvent, or becomes insolvent by incurring it, and there are reasonable grounds to suspect so.",
+    "marks": [
+      {
+        "driver": "entry-exit",
+        "mark": -1,
+        "reason": "Personal liability for directors can push a struggling but viable company into administration rather than a turnaround.",
+        "positions": []
+      }
+    ],
+    "main_driver": "entry-exit",
+    "reach": "economy-wide",
+    "confidence": "low",
+    "confidence_note": "Marked from the requirement's design against the framework's guide; no evaluation was found.",
+    "evidence": [],
+    "framework": "1.0",
+    "assessed_on": "2026-12-23"
+  },
+  "drafted_on": "2026-12-23",
+  "review": {
+    "status": "draft",
+    "by": null,
+    "on": null,
+    "notes": null
+  }
+}

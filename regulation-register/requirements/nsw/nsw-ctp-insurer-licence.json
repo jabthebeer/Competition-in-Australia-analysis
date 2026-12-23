@@ -1,0 +1,145 @@
+{
+  "id": "nsw-ctp-insurer-licence",
+  "family": "ctp-insurer-licence",
+  "jurisdiction": "NSW",
+  "tier": "state",
+  "lga": null,
+  "lga_name": null,
+  "regime": "financial-services",
+  "title": "Be licensed by SIRA to issue compulsory third-party (green slip) insurance",
+  "kind": "licence",
+  "what": "Only a licensed insurer may issue a CTP certificate of insurance; an authorised general insurer applies to the State Insurance Regulatory Authority for the licence.",
+  "laws": [
+    {
+      "title": "Motor Accident Injuries Act 2017 (NSW)",
+      "jurisdiction": "NSW",
+      "kind": "act",
+      "register_id": "act-2017-010",
+      "register_url": "https://legislation.nsw.gov.au/view/whole/html/inforce/2023-04-01/act-2017-010",
+      "provisions": "ss 9.1, 9.2",
+      "applied": false
+    }
+  ],
+  "sources": [
+    {
+      "title": "Motor Accident Injuries Act 2017 (NSW)",
+      "publisher": "NSW Legislation (via the Open Australian Legal Corpus)",
+      "url": "https://legislation.nsw.gov.au/view/whole/html/inforce/2023-04-01/act-2017-010",
+      "locator": "s 9.1(1) (version of 2023-04-01)",
+      "quote": "A person must not issue or purport to issue a certificate of insurance under section 2.5 unless the person is a licensed insurer.",
+      "accessed": "2026-12-23",
+      "checked": "corpus-copy",
+      "corpus_version_id": "nsw_legislation:2023-04-01/act-2017-010"
+    },
+    {
+      "title": "Motor Accident Injuries Act 2017 (NSW)",
+      "publisher": "NSW Legislation (via the Open Australian Legal Corpus)",
+      "url": "https://legislation.nsw.gov.au/view/whole/html/inforce/2023-04-01/act-2017-010",
+      "locator": "s 9.2(1) (version of 2023-04-01)",
+      "quote": "An application for a licence under this Division may be made to the Authority by any corporation authorised under the Insurance Act 1973 of the Commonwealth to carry on insurance business.",
+      "accessed": "2026-12-23",
+      "checked": "corpus-copy",
+      "corpus_version_id": "nsw_legislation:2023-04-01/act-2017-010"
+    }
+  ],
+  "administered_by": [
+    "nsw-sira"
+  ],
+  "administered_by_councils": false,
+  "administration": [
+    {
+      "function": "licenses",
+      "who": "State Insurance Regulatory Authority",
+      "bodies": [
+        "nsw-sira"
+      ],
+      "tier": "state",
+      "jurisdictions": [],
+      "note": null,
+      "sources": [
+        {
+          "title": "Motor Accident Injuries Act 2017 (NSW)",
+          "publisher": "NSW Legislation (via the Open Australian Legal Corpus)",
+          "url": "https://legislation.nsw.gov.au/view/whole/html/inforce/2023-04-01/act-2017-010",
+          "locator": "s 1.4, def Authority, words naming the body (found 23 Dec 2026) (version of 2023-04-01)",
+          "quote": "Authority means the State Insurance Regulatory Authority constituted under the State Insurance and Care Governance Act 2015.",
+          "accessed": "2026-12-23",
+          "checked": "corpus-copy",
+          "corpus_version_id": "nsw_legislation:2023-04-01/act-2017-010"
+        }
+      ]
+    }
+  ],
+  "triggers": [
+    {
+      "type": "entry",
+      "test": null,
+      "value": null,
+      "unit": null,
+      "as_at": null,
+      "note": null,
+      "sources": []
+    }
+  ],
+  "reach": [
+    {
+      "scope": "listed",
+      "classes": [
+        "6322"
+      ],
+      "exclude": [],
+      "activities": [],
+      "condition": "if it issues compulsory third-party insurance",
+      "legal_forms": [],
+      "in_states": [],
+      "note": null,
+      "sources": [
+        {
+          "title": "Motor Accident Injuries Act 2017 (NSW)",
+          "publisher": "NSW Legislation (via the Open Australian Legal Corpus)",
+          "url": "https://legislation.nsw.gov.au/view/whole/html/inforce/2023-04-01/act-2017-010",
+          "locator": "s 9.2(1) (version of 2023-04-01)",
+          "quote": "An application for a licence under this Division may be made to the Authority by any corporation authorised under the Insurance Act 1973 of the Commonwealth to carry on insurance business.",
+          "accessed": "2026-12-23",
+          "checked": "corpus-copy",
+          "corpus_version_id": "nsw_legislation:2023-04-01/act-2017-010"
+        }
+      ]
+    }
+  ],
+  "confidence": "medium",
+  "confidence_note": "Quoted from the Open Australian Legal Corpus copy of the version shown (DECISIONS E-118); later changes not checked.",
+  "records": [],
+  "ablis": [],
+  "assessment": {
+    "summary": "Only a licensed insurer may issue a CTP certificate of insurance; an authorised general insurer applies to the State Insurance Regulatory Authority for the licence.",
+    "marks": [
+      {
+        "driver": "entry-exit",
+        "mark": -1,
+        "reason": "An insurer needs a scheme licence, on top of its prudential authorisation, to write CTP.",
+        "positions": []
+      },
+      {
+        "driver": "burden",
+        "mark": -1,
+        "reason": "Licence conditions, premium filings and scheme reporting add ongoing cost.",
+        "positions": []
+      }
+    ],
+    "main_driver": "entry-exit",
+    "reach": "narrow",
+    "confidence": "low",
+    "confidence_note": "Marked from the requirement's design against the framework's guide; no evaluation was found.",
+    "evidence": [],
+    "framework": "1.0",
+    "assessed_on": "2026-12-23"
+  },
+  "drafted_on": "2026-12-23",
+  "review": {
+    "status": "draft",
+    "by": null,
+    "on": null,
+    "notes": null
+  }
+}

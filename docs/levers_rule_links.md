@@ -34,8 +34,30 @@ The links follow the phase 2 sort in [`levers_rules_and_changes.csv`](levers_rul
 
 24 reforms that counted as rules are now changes, so no rule is counted twice. 6 of them were Major, narrow: coastal trading, pharmacy location rules, small amount credit caps, the vaping reforms, Queensland pharmacy ownership and Queensland's 2am limit. Each rule they changed is still counted, through its own item or requirement. No requirement changed class.
 
+## Rules drafted, 23 December 2026
+
+DECISIONS E-409. 14 of the 22 reforms waiting for their rule now name one. Each new requirement quotes the law in force today, so the reform is its change.
+
+| Reform | Rule drafted | Law quoted |
+|---|---|---|
+| Card surcharges limited to the cost of acceptance (2016) | `cth-card-surcharging-standard` | Competition and Consumer Act 2010 s 55B |
+| Mandatory merger notification (2026) | `cth-merger-notification` | Competition and Consumer Act 2010 ss 45AY, 51ABE |
+| Safe harbour for directors (2017) | `cth-insolvent-trading-duty` | Corporations Act 2001 s 588G |
+| NOPSEMA (2012) | `cth-offshore-safety-case` | Offshore Petroleum and Greenhouse Gas Storage (Safety) Regulations 2024 s 2.44 |
+| Model WHS laws, the Commonwealth (2012) | `cth-whs-primary-duty` | Work Health and Safety Act 2011 (Cth) s 19 |
+| New CTP scheme, NSW (2017) | `nsw-ctp-insurer-licence` | Motor Accident Injuries Act 2017 (NSW) ss 9.1, 9.2 |
+| CTP opened to private insurers, SA (2019) | `sa-ctp-insurer-approval` | Motor Vehicles Act 1959 (SA) ss 99, 101 |
+| Pharmacists treat urinary tract infections (NSW, Qld, SA, WA, Tas, ACT, NT) | `<state>-prescribing-authority` | NSW Poisons and Therapeutic Goods Regulation 2008 s 32; Qld Medicines and Poisons Act 2019 s 38; SA Controlled Substances Act 1984 s 18; WA Medicines and Poisons Act 2014 s 14(3); Tas Poisons Act 1971 s 26(1B); ACT Medicines, Poisons and Therapeutic Goods Act 2008 s 40; NT Medicines, Poisons and Therapeutic Goods Act 2012 ss 5, 87 |
+
+- **Queensland CTP** (`qld-ctp-insurer-licence`, Motor Accident Insurance Act 1994 ss 62, 95) is drafted too, for coverage. No Queensland CTP reform is in the register.
+- **The Commonwealth WHS duty** joins the `whs-primary-duty` family, so the overlap screen now pairs it with the 8 state and territory duties.
+- **Marks.** Each rule is marked against having no rule. Licensing and approval rules carry entry and burden marks. Merger notification and card surcharging also carry a positive mark, matching their reforms. The prescribing rules carry competition −1, because they decide which professions may prescribe.
+- **Effect on counts.** All 14 reforms had positive or zero totals, so none counted as a rule before. No class or count changes.
+- **Gaps logged.** The 2 new state families log 6 gaps. CTP: the ACT register refused the Motor Accident Injuries Act 2019 (HTTP 999); WA, Tasmania and the NT are not searched yet (a single public insurer is expected); Victoria is blocked. Prescribing: Victoria is blocked.
+- **Limits.** Tasmania's Act limits who may sell or supply prescription medicines and has no separate prescribing offence, so its rule quotes the supply limit. Queensland's quote says a person must prescribe "in the authorised way"; the regulation that lists who is authorised is not quoted. The NT section numbers were read from the PDF layout.
+
 ## Not done
 
-- **22 reforms whose rule is not in the register.** Pharmacist prescribing limits (8), compulsory third party insurer licensing (3), card surcharging, insolvent trading, merger notification, offshore safety cases, the Commonwealth primary duty and 6 Victorian rules. Each needs a quoted requirement first; the Victorian ones wait for the authorised texts.
+- **8 reforms whose rule is not in the register.** The ACT's CTP scheme, whose Act the register would not serve, and the Victorian reforms, including pharmacist prescribing, which wait for the authorised texts.
 - **Victoria's building code adoptions** wait for the Victorian texts.
 - **Coding corrections** in `rule-coding.json` (decision 4) remain with the website session.

@@ -755,6 +755,14 @@
    ],
    "detail": "In 8 jurisdictions"
   },
+  "ctp-insurer-licence": {
+   "jurisdictions": [
+    "NSW",
+    "QLD",
+    "SA"
+   ],
+   "detail": "In 3 jurisdictions; not yet checked in ACT, NT, TAS, VIC, WA"
+  },
   "farm-debt-mediation": {
    "jurisdictions": [
     "NSW",
@@ -1606,6 +1614,18 @@
    ],
    "detail": "In 7 jurisdictions; not yet checked in VIC"
   },
+  "prescribing-authority": {
+   "jurisdictions": [
+    "NSW",
+    "QLD",
+    "WA",
+    "SA",
+    "TAS",
+    "ACT",
+    "NT"
+   ],
+   "detail": "In 7 jurisdictions; not yet checked in VIC"
+  },
   "tobacco-retail-notification": {
    "jurisdictions": [
     "NSW",
@@ -1744,6 +1764,7 @@
   },
   "whs-primary-duty": {
    "jurisdictions": [
+    "CTH",
     "NSW",
     "VIC",
     "QLD",
@@ -1753,7 +1774,7 @@
     "ACT",
     "NT"
    ],
-   "detail": "In 8 jurisdictions"
+   "detail": "In 9 jurisdictions"
   },
   "workers-comp-provider-fee-cap": {
    "jurisdictions": [
@@ -7084,14 +7105,33 @@
    "both-tiers-same-function": 1,
    "shared-administration": 5,
    "register-issue": 0,
-   "cth-state-pair": 8,
+   "cth-state-pair": 9,
    "source-says-duplication": 0,
    "cth_state_overlaps": 0,
-   "cth_state_to_check": 0,
+   "cth_state_to_check": 1,
    "cth_and_state_signals": 6,
-   "all_signals": 17,
+   "all_signals": 18,
    "laws_named": 14,
    "cth_laws_named": 4
+  },
+  "work-health-and-safety": {
+   "regime": "work-health-and-safety",
+   "name": "Work health and safety",
+   "consistency": "harmonised",
+   "same-requirement": 4,
+   "same-setting": 0,
+   "same-law-name": 2,
+   "both-tiers-same-function": 2,
+   "shared-administration": 0,
+   "register-issue": 1,
+   "cth-state-pair": 6,
+   "source-says-duplication": 1,
+   "cth_state_overlaps": 0,
+   "cth_state_to_check": 3,
+   "cth_and_state_signals": 5,
+   "all_signals": 16,
+   "laws_named": 30,
+   "cth_laws_named": 3
   },
   "gambling": {
    "regime": "gambling",
@@ -7150,30 +7190,11 @@
    "laws_named": 33,
    "cth_laws_named": 5
   },
-  "work-health-and-safety": {
-   "regime": "work-health-and-safety",
-   "name": "Work health and safety",
-   "consistency": "harmonised",
-   "same-requirement": 4,
-   "same-setting": 0,
-   "same-law-name": 2,
-   "both-tiers-same-function": 2,
-   "shared-administration": 0,
-   "register-issue": 1,
-   "cth-state-pair": 3,
-   "source-says-duplication": 1,
-   "cth_state_overlaps": 0,
-   "cth_state_to_check": 0,
-   "cth_and_state_signals": 4,
-   "all_signals": 13,
-   "laws_named": 30,
-   "cth_laws_named": 3
-  },
   "therapeutic-goods-and-poisons": {
    "regime": "therapeutic-goods-and-poisons",
    "name": "Therapeutic goods and poisons",
    "consistency": "varies",
-   "same-requirement": 1,
+   "same-requirement": 2,
    "same-setting": 0,
    "same-law-name": 3,
    "both-tiers-same-function": 1,
@@ -7184,8 +7205,8 @@
    "cth_state_overlaps": 2,
    "cth_state_to_check": 0,
    "cth_and_state_signals": 4,
-   "all_signals": 7,
-   "laws_named": 13,
+   "all_signals": 8,
+   "laws_named": 14,
    "cth_laws_named": 2
   },
   "employment-law": {
@@ -7435,6 +7456,25 @@
    "laws_named": 0,
    "cth_laws_named": 0
   },
+  "financial-services": {
+   "regime": "financial-services",
+   "name": "Financial services, credit and prudential regulation",
+   "consistency": "cth",
+   "same-requirement": 2,
+   "same-setting": 0,
+   "same-law-name": 4,
+   "both-tiers-same-function": 0,
+   "shared-administration": 0,
+   "register-issue": 0,
+   "cth-state-pair": 7,
+   "source-says-duplication": 0,
+   "cth_state_overlaps": 0,
+   "cth_state_to_check": 6,
+   "cth_and_state_signals": 1,
+   "all_signals": 13,
+   "laws_named": 19,
+   "cth_laws_named": 6
+  },
   "personal-services": {
    "regime": "personal-services",
    "name": "Hairdressing, beauty and skin penetration",
@@ -7529,25 +7569,6 @@
    "all_signals": 4,
    "laws_named": 1,
    "cth_laws_named": 1
-  },
-  "financial-services": {
-   "regime": "financial-services",
-   "name": "Financial services, credit and prudential regulation",
-   "consistency": "cth",
-   "same-requirement": 1,
-   "same-setting": 0,
-   "same-law-name": 2,
-   "both-tiers-same-function": 0,
-   "shared-administration": 0,
-   "register-issue": 0,
-   "cth-state-pair": 1,
-   "source-says-duplication": 0,
-   "cth_state_overlaps": 0,
-   "cth_state_to_check": 0,
-   "cth_and_state_signals": 1,
-   "all_signals": 4,
-   "laws_named": 9,
-   "cth_laws_named": 2
   },
   "rail": {
    "regime": "rail",
@@ -8594,6 +8615,15 @@
     "jurisdictions": "CTH QLD WA SA ACT",
     "cth_and_state": "yes",
     "detail": "different activity: Same regime and kind of requirement, but a different activity or duty.",
+    "url": ""
+   },
+   {
+    "signal": "cth-state-pair",
+    "item": "card-surcharging-standard|fitness-industry-code",
+    "label": "Keep card payment surcharges to no more than the cost of acceptance / Comply with the fitness industry code of practice",
+    "jurisdictions": "CTH QLD WA SA ACT",
+    "cth_and_state": "yes",
+    "detail": "check",
     "url": ""
    },
    {
@@ -10281,6 +10311,15 @@
     "cth_and_state": "",
     "detail": "In 7 jurisdictions; not yet checked in VIC",
     "url": ""
+   },
+   {
+    "signal": "same-requirement",
+    "item": "prescribing-authority",
+    "label": "Prescribe medicines only when authorised to",
+    "jurisdictions": "NSW QLD WA SA TAS ACT NT",
+    "cth_and_state": "",
+    "detail": "In 7 jurisdictions; not yet checked in VIC",
+    "url": ""
    }
   ],
   "vocational-and-higher-education": [
@@ -10395,6 +10434,33 @@
     "url": ""
    },
    {
+    "signal": "cth-state-pair",
+    "item": "whs-primary-duty|mine-safety-management-system",
+    "label": "Meet the primary duty of care for health and safety / Have a safety and health management system for the mine",
+    "jurisdictions": "CTH NSW QLD WA SA TAS",
+    "cth_and_state": "yes",
+    "detail": "check",
+    "url": ""
+   },
+   {
+    "signal": "cth-state-pair",
+    "item": "whs-primary-duty|recreational-water-safety",
+    "label": "Meet the primary duty of care for health and safety / Keep recreational water activities safe",
+    "jurisdictions": "CTH QLD",
+    "cth_and_state": "yes",
+    "detail": "check",
+    "url": ""
+   },
+   {
+    "signal": "cth-state-pair",
+    "item": "whs-primary-duty|whs-primary-duty",
+    "label": "Meet the primary duty of care for health and safety / Meet the primary duty of care for health and safety",
+    "jurisdictions": "CTH NSW VIC QLD WA SA TAS ACT NT",
+    "cth_and_state": "yes",
+    "detail": "check",
+    "url": ""
+   },
+   {
     "signal": "register-issue",
     "item": "work-health-and-safety:multi-agency",
     "label": "A business can deal with more than one safety regulator: a state regulator and Comcare on mixed sites, or separate regulators for mining, electrical safety or dangerous goods.",
@@ -10452,9 +10518,9 @@
     "signal": "same-requirement",
     "item": "whs-primary-duty",
     "label": "Meet the primary duty of care for health and safety",
-    "jurisdictions": "NSW VIC QLD WA SA TAS ACT NT",
-    "cth_and_state": "",
-    "detail": "In 8 jurisdictions",
+    "jurisdictions": "CTH NSW VIC QLD WA SA TAS ACT NT",
+    "cth_and_state": "yes",
+    "detail": "In 9 jurisdictions",
     "url": ""
    },
    {
@@ -10544,11 +10610,65 @@
   "financial-services": [
    {
     "signal": "cth-state-pair",
+    "item": "adi-authorisation|ctp-insurer-licence",
+    "label": "Be authorised by APRA to carry on banking business / Be licensed by SIRA to issue compulsory third-party (green slip) insurance",
+    "jurisdictions": "CTH NSW QLD SA",
+    "cth_and_state": "yes",
+    "detail": "check",
+    "url": ""
+   },
+   {
+    "signal": "cth-state-pair",
+    "item": "afs-licence|ctp-insurer-licence",
+    "label": "Hold an Australian financial services licence / Be licensed by SIRA to issue compulsory third-party (green slip) insurance",
+    "jurisdictions": "CTH NSW QLD SA",
+    "cth_and_state": "yes",
+    "detail": "check",
+    "url": ""
+   },
+   {
+    "signal": "cth-state-pair",
+    "item": "credit-licence|ctp-insurer-licence",
+    "label": "Hold an Australian credit licence / Be licensed by SIRA to issue compulsory third-party (green slip) insurance",
+    "jurisdictions": "CTH NSW QLD SA",
+    "cth_and_state": "yes",
+    "detail": "check",
+    "url": ""
+   },
+   {
+    "signal": "cth-state-pair",
+    "item": "general-insurer-authorisation|ctp-insurer-licence",
+    "label": "Be authorised by APRA to carry on general insurance / Be licensed by SIRA to issue compulsory third-party (green slip) insurance",
+    "jurisdictions": "CTH NSW QLD SA",
+    "cth_and_state": "yes",
+    "detail": "check",
+    "url": ""
+   },
+   {
+    "signal": "cth-state-pair",
+    "item": "rse-licence|ctp-insurer-licence",
+    "label": "Hold an RSE licence to act as a super fund trustee / Be licensed by SIRA to issue compulsory third-party (green slip) insurance",
+    "jurisdictions": "CTH NSW QLD SA",
+    "cth_and_state": "yes",
+    "detail": "check",
+    "url": ""
+   },
+   {
+    "signal": "cth-state-pair",
     "item": "small-amount-credit-cost-caps|farm-debt-mediation",
     "label": "Keep fees on small amount credit contracts within the caps / Offer farm debt mediation before enforcing a farm mortgage",
     "jurisdictions": "CTH NSW QLD SA TAS",
     "cth_and_state": "yes",
     "detail": "different activity: Same regime and kind of requirement, but a different activity or duty.",
+    "url": ""
+   },
+   {
+    "signal": "cth-state-pair",
+    "item": "stored-value-facility-authorisation|ctp-insurer-licence",
+    "label": "Be authorised to hold the stored value of a purchased payment facility / Be licensed by SIRA to issue compulsory third-party (green slip) insurance",
+    "jurisdictions": "CTH NSW QLD SA",
+    "cth_and_state": "yes",
+    "detail": "check",
     "url": ""
    },
    {
@@ -10567,6 +10687,33 @@
     "jurisdictions": "CTH NSW",
     "cth_and_state": "yes",
     "detail": "Text written separately (median 0% of passages shared)",
+    "url": ""
+   },
+   {
+    "signal": "same-law-name",
+    "item": "motor accident injuries act",
+    "label": "Motor Accident Injuries Act 2017",
+    "jurisdictions": "NSW ACT",
+    "cth_and_state": "",
+    "detail": "Text not compared",
+    "url": ""
+   },
+   {
+    "signal": "same-law-name",
+    "item": "motor vehicles act",
+    "label": "Motor Vehicles Act 1959",
+    "jurisdictions": "SA NT",
+    "cth_and_state": "",
+    "detail": "Text not compared",
+    "url": ""
+   },
+   {
+    "signal": "same-requirement",
+    "item": "ctp-insurer-licence",
+    "label": "Be licensed by SIRA to issue compulsory third-party (green slip) insurance",
+    "jurisdictions": "NSW QLD SA",
+    "cth_and_state": "",
+    "detail": "In 3 jurisdictions; not yet checked in ACT, NT, TAS, VIC, WA",
     "url": ""
    },
    {
@@ -12054,15 +12201,6 @@
     "item": "misuse of drugs regulation",
     "label": "Misuse of Drugs Regulations 1982",
     "jurisdictions": "WA NT",
-    "cth_and_state": "",
-    "detail": "Text not compared",
-    "url": ""
-   },
-   {
-    "signal": "same-law-name",
-    "item": "motor accident injuries act",
-    "label": "Motor Accident Injuries Act 2017",
-    "jurisdictions": "NSW ACT",
     "cth_and_state": "",
     "detail": "Text not compared",
     "url": ""

@@ -1,0 +1,158 @@
+{
+  "id": "cth-card-surcharging-standard",
+  "family": "card-surcharging-standard",
+  "jurisdiction": "CTH",
+  "tier": "cth",
+  "lga": null,
+  "lga_name": null,
+  "regime": "consumer-law",
+  "title": "Keep card payment surcharges to no more than the cost of acceptance",
+  "kind": "standard",
+  "what": "A corporation must not charge a payment surcharge (such as for paying by card) that is excessive: more than its cost of accepting that payment method, as the Reserve Bank's standard sets out.",
+  "laws": [
+    {
+      "title": "Competition and Consumer Act 2010",
+      "jurisdiction": "CTH",
+      "kind": "act",
+      "register_id": "C2004A00109",
+      "register_url": "https://www.legislation.gov.au/C2004A00109/latest/text",
+      "provisions": "s 55B",
+      "applied": false
+    }
+  ],
+  "sources": [
+    {
+      "title": "Competition and Consumer Act 2010",
+      "publisher": "Federal Register of Legislation",
+      "url": "https://www.legislation.gov.au/C2004A00109/latest/text",
+      "locator": "s 55B(1) (compilation C2026C00486 from 2026-10-27)",
+      "quote": "A corporation must not, in trade or commerce, charge a payment surcharge that is excessive.",
+      "accessed": "2026-12-23",
+      "checked": "register-text",
+      "corpus_version_id": null
+    }
+  ],
+  "administered_by": [
+    "cth-accc",
+    "cth-treasury"
+  ],
+  "administered_by_councils": false,
+  "administration": [
+    {
+      "function": "inspects",
+      "who": "Australian Competition and Consumer Commission",
+      "bodies": [
+        "cth-accc"
+      ],
+      "tier": "cth",
+      "jurisdictions": [],
+      "note": null,
+      "sources": [
+        {
+          "title": "Competition and Consumer Act 2010",
+          "publisher": "Federal Register of Legislation",
+          "url": "https://www.legislation.gov.au/C2004A00109/latest/text",
+          "locator": "s 4(1), def Commission, words naming the body (found 23 Dec 2026) (compilation C2026C00486 from 2026-10-27)",
+          "quote": "Commission means the Australian Competition and Consumer Commission established by section 6A",
+          "accessed": "2026-12-23",
+          "checked": "register-text",
+          "corpus_version_id": null
+        }
+      ]
+    },
+    {
+      "function": "sets-rules",
+      "who": "Department of the Treasury",
+      "bodies": [
+        "cth-treasury"
+      ],
+      "tier": "cth",
+      "jurisdictions": [],
+      "note": null,
+      "sources": [
+        {
+          "title": "Administrative Arrangements Order",
+          "publisher": "Federal Register of Legislation",
+          "url": "https://www.legislation.gov.au/C2025Q00003/latest/text",
+          "locator": "Part 15 (Department of the Treasury), legislation administered by the Minister (compilation C2025Q00005 from 2025-07-01)",
+          "quote": "Competition and Consumer Act 2010, except to the extent administered by the",
+          "accessed": "2026-11-12",
+          "checked": "register-text",
+          "corpus_version_id": null
+        }
+      ]
+    }
+  ],
+  "triggers": [
+    {
+      "type": "activity",
+      "test": null,
+      "value": null,
+      "unit": null,
+      "as_at": null,
+      "note": "Charging a surcharge for a payment method such as a card",
+      "sources": []
+    }
+  ],
+  "reach": [
+    {
+      "scope": "all",
+      "classes": [],
+      "exclude": [],
+      "activities": [],
+      "condition": "if it charges a surcharge for a payment method",
+      "legal_forms": [
+        "company"
+      ],
+      "in_states": [],
+      "note": null,
+      "sources": [
+        {
+          "title": "Competition and Consumer Act 2010",
+          "publisher": "Federal Register of Legislation",
+          "url": "https://www.legislation.gov.au/C2004A00109/latest/text",
+          "locator": "s 55B(1) (compilation C2026C00486 from 2026-10-27)",
+          "quote": "A corporation must not, in trade or commerce, charge a payment surcharge that is excessive.",
+          "accessed": "2026-12-23",
+          "checked": "register-text",
+          "corpus_version_id": null
+        }
+      ]
+    }
+  ],
+  "confidence": "medium",
+  "confidence_note": "Quoted from the latest compilation on the Federal Register of Legislation (version shown).",
+  "records": [],
+  "ablis": [],
+  "assessment": {
+    "summary": "A corporation must not charge a payment surcharge (such as for paying by card) that is excessive: more than its cost of accepting that payment method, as the Reserve Bank's standard sets out.",
+    "marks": [
+      {
+        "driver": "prices-taxes",
+        "mark": 1,
+        "reason": "Stops surcharges above the cost of acceptance, a price customers often see only at checkout (coded as the 2016 reform is).",
+        "positions": []
+      },
+      {
+        "driver": "burden",
+        "mark": -1,
+        "reason": "Merchants that surcharge must work out and keep evidence of their cost of acceptance.",
+        "positions": []
+      }
+    ],
+    "main_driver": "prices-taxes",
+    "reach": "economy-wide",
+    "confidence": "low",
+    "confidence_note": "Marked from the requirement's design against the framework's guide; no evaluation was found.",
+    "evidence": [],
+    "framework": "1.0",
+    "assessed_on": "2026-12-23"
+  },
+  "drafted_on": "2026-12-23",
+  "review": {
+    "status": "draft",
+    "by": null,
+    "on": null,
+    "notes": null
+  }
+}

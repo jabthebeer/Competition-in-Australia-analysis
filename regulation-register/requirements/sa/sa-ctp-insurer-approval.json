@@ -1,0 +1,145 @@
+{
+  "id": "sa-ctp-insurer-approval",
+  "family": "ctp-insurer-licence",
+  "jurisdiction": "SA",
+  "tier": "state",
+  "lga": null,
+  "lga_name": null,
+  "regime": "financial-services",
+  "title": "Be approved by the Minister as a CTP insurer",
+  "kind": "licence",
+  "what": "Compulsory third-party policies are issued by approved insurers: an insurer applies to the Minister for approval, and the CTP Regulator oversees the scheme.",
+  "laws": [
+    {
+      "title": "Motor Vehicles Act 1959 (SA)",
+      "jurisdiction": "SA",
+      "kind": "act",
+      "register_id": "1959.53.un",
+      "register_url": "https://www.legislation.sa.gov.au/__legislation/lz/c/a/motor%20vehicles%20act%201959/current/1959.53.un.rtf",
+      "provisions": "ss 99, 101",
+      "applied": false
+    }
+  ],
+  "sources": [
+    {
+      "title": "Motor Vehicles Act 1959 (SA)",
+      "publisher": "SA Legislation (via the Open Australian Legal Corpus)",
+      "url": "https://www.legislation.sa.gov.au/__legislation/lz/c/a/motor%20vehicles%20act%201959/current/1959.53.un.rtf",
+      "locator": "s 99(1), def approved insurer (version of 2024-11-07)",
+      "quote": "approved insurer means a person or body of persons approved by the Minister as an insurer under this Part",
+      "accessed": "2026-12-23",
+      "checked": "corpus-copy",
+      "corpus_version_id": "south_australian_legislation:2024-11-07/1959.53.un"
+    },
+    {
+      "title": "Motor Vehicles Act 1959 (SA)",
+      "publisher": "SA Legislation (via the Open Australian Legal Corpus)",
+      "url": "https://www.legislation.sa.gov.au/__legislation/lz/c/a/motor%20vehicles%20act%201959/current/1959.53.un.rtf",
+      "locator": "s 101(1) (version of 2024-11-07)",
+      "quote": "Subject to this section, any person or body (whether incorporated or unincorporated) that carries on, or intends to carry on, the business of insurance in this State, may apply to the Minister for approval as an insurer under this Part.",
+      "accessed": "2026-12-23",
+      "checked": "corpus-copy",
+      "corpus_version_id": "south_australian_legislation:2024-11-07/1959.53.un"
+    }
+  ],
+  "administered_by": [
+    "sa-ctp-regulator"
+  ],
+  "administered_by_councils": false,
+  "administration": [
+    {
+      "function": "inspects",
+      "who": "CTP Insurance Regulator (SA)",
+      "bodies": [
+        "sa-ctp-regulator"
+      ],
+      "tier": "state",
+      "jurisdictions": [],
+      "note": null,
+      "sources": [
+        {
+          "title": "Motor Vehicles Act 1959 (SA)",
+          "publisher": "SA Legislation (via the Open Australian Legal Corpus)",
+          "url": "https://www.legislation.sa.gov.au/__legislation/lz/c/a/motor%20vehicles%20act%201959/current/1959.53.un.rtf",
+          "locator": "s 5(1), def CTP Regulator, words naming the body (found 23 Dec 2026) (version of 2024-11-07)",
+          "quote": "CTP Regulator or Regulator means the CTP Regulator established under the Compulsory Third Party Insurance Regulation Act 2016",
+          "accessed": "2026-12-23",
+          "checked": "corpus-copy",
+          "corpus_version_id": "south_australian_legislation:2024-11-07/1959.53.un"
+        }
+      ]
+    }
+  ],
+  "triggers": [
+    {
+      "type": "entry",
+      "test": null,
+      "value": null,
+      "unit": null,
+      "as_at": null,
+      "note": null,
+      "sources": []
+    }
+  ],
+  "reach": [
+    {
+      "scope": "listed",
+      "classes": [
+        "6322"
+      ],
+      "exclude": [],
+      "activities": [],
+      "condition": "if it issues compulsory third-party insurance",
+      "legal_forms": [],
+      "in_states": [],
+      "note": null,
+      "sources": [
+        {
+          "title": "Motor Vehicles Act 1959 (SA)",
+          "publisher": "SA Legislation (via the Open Australian Legal Corpus)",
+          "url": "https://www.legislation.sa.gov.au/__legislation/lz/c/a/motor%20vehicles%20act%201959/current/1959.53.un.rtf",
+          "locator": "s 101(1) (version of 2024-11-07)",
+          "quote": "Subject to this section, any person or body (whether incorporated or unincorporated) that carries on, or intends to carry on, the business of insurance in this State, may apply to the Minister for approval as an insurer under this Part.",
+          "accessed": "2026-12-23",
+          "checked": "corpus-copy",
+          "corpus_version_id": "south_australian_legislation:2024-11-07/1959.53.un"
+        }
+      ]
+    }
+  ],
+  "confidence": "medium",
+  "confidence_note": "Quoted from the Open Australian Legal Corpus copy of the version shown (DECISIONS E-118); later changes not checked. The section number of the CTP Regulator definition was read from the Act's interpretation section and should be checked by hand.",
+  "records": [],
+  "ablis": [],
+  "assessment": {
+    "summary": "Compulsory third-party policies are issued by approved insurers: an insurer applies to the Minister for approval, and the CTP Regulator oversees the scheme.",
+    "marks": [
+      {
+        "driver": "entry-exit",
+        "mark": -1,
+        "reason": "An insurer needs a scheme licence, on top of its prudential authorisation, to write CTP.",
+        "positions": []
+      },
+      {
+        "driver": "burden",
+        "mark": -1,
+        "reason": "Licence conditions, premium filings and scheme reporting add ongoing cost.",
+        "positions": []
+      }
+    ],
+    "main_driver": "entry-exit",
+    "reach": "narrow",
+    "confidence": "low",
+    "confidence_note": "Marked from the requirement's design against the framework's guide; no evaluation was found.",
+    "evidence": [],
+    "framework": "1.0",
+    "assessed_on": "2026-12-23"
+  },
+  "drafted_on": "2026-12-23",
+  "review": {
+    "status": "draft",
+    "by": null,
+    "on": null,
+    "notes": null
+  }
+}

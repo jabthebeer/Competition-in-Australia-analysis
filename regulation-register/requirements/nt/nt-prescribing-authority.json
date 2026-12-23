@@ -1,0 +1,140 @@
+{
+  "id": "nt-prescribing-authority",
+  "family": "prescribing-authority",
+  "jurisdiction": "NT",
+  "tier": "state",
+  "lga": null,
+  "lga_name": null,
+  "regime": "therapeutic-goods-and-poisons",
+  "title": "Prescribe medicines only when authorised to",
+  "kind": "other",
+  "what": "Prescribe a prescription-only medicine only if the law authorises you to; the list of authorised prescribers decides which professions, such as pharmacists, may offer treatment that needs one.",
+  "laws": [
+    {
+      "title": "Medicines, Poisons and Therapeutic Goods Act 2012 (NT)",
+      "jurisdiction": "NT",
+      "kind": "act",
+      "register_id": "MEDICINES-POISONS-AND-THERAPEUTIC-GOODS-ACT-2012",
+      "register_url": "https://legislation.nt.gov.au/api/sitecore/Act/PDF?id=11995",
+      "provisions": "ss 5, 87",
+      "applied": false
+    }
+  ],
+  "sources": [
+    {
+      "title": "Medicines, Poisons and Therapeutic Goods Act 2012 (NT)",
+      "publisher": "NT Legislation",
+      "url": "https://legislation.nt.gov.au/api/sitecore/Act/PDF?id=11995",
+      "locator": "s 5, def authorised prescriber (current reprint)",
+      "quote": "authorised prescriber, for a Scheduled substance, means a health practitioner or veterinarian who is authorised under Part 2.4, Division 1, to issue a prescription for the supply of the substance.",
+      "accessed": "2026-12-23",
+      "checked": "document",
+      "corpus_version_id": null
+    },
+    {
+      "title": "Medicines, Poisons and Therapeutic Goods Act 2012 (NT)",
+      "publisher": "NT Legislation",
+      "url": "https://legislation.nt.gov.au/api/sitecore/Act/PDF?id=11995",
+      "locator": "s 87(1) (current reprint)",
+      "quote": "An authorised prescriber must not issue a prescription for a Scheduled substance unless the issue of the prescription complies with:",
+      "accessed": "2026-12-23",
+      "checked": "document",
+      "corpus_version_id": null
+    }
+  ],
+  "administered_by": [
+    "nt-health"
+  ],
+  "administered_by_councils": false,
+  "administration": [
+    {
+      "function": "licenses",
+      "who": "Chief Health Officer (NT)",
+      "bodies": [
+        "nt-health"
+      ],
+      "tier": "state",
+      "jurisdictions": [],
+      "note": null,
+      "sources": [
+        {
+          "title": "Medicines, Poisons and Therapeutic Goods Act 2012 (NT)",
+          "publisher": "NT Legislation",
+          "url": "https://legislation.nt.gov.au/api/sitecore/Act/PDF?id=11995",
+          "locator": "s 49, words naming the body (found 18 Nov 2026) (current reprint)",
+          "quote": "CHO may issue a Schedule 8 exemption to an authorised health practitioner for the possession of a restricted Schedule 8 substance for its supply for an authorised purpose.",
+          "accessed": "2026-11-18",
+          "checked": "document",
+          "corpus_version_id": null
+        }
+      ]
+    }
+  ],
+  "triggers": [
+    {
+      "type": "activity",
+      "test": null,
+      "value": null,
+      "unit": null,
+      "as_at": null,
+      "note": "Prescribing a prescription-only medicine",
+      "sources": []
+    }
+  ],
+  "reach": [
+    {
+      "scope": "listed",
+      "classes": [
+        "8511",
+        "4271"
+      ],
+      "exclude": [],
+      "activities": [],
+      "condition": "if it prescribes, or wants to prescribe, prescription-only medicines",
+      "legal_forms": [],
+      "in_states": [],
+      "note": null,
+      "sources": [
+        {
+          "title": "Medicines, Poisons and Therapeutic Goods Act 2012 (NT)",
+          "publisher": "NT Legislation",
+          "url": "https://legislation.nt.gov.au/api/sitecore/Act/PDF?id=11995",
+          "locator": "s 5, def authorised prescriber (current reprint)",
+          "quote": "authorised prescriber, for a Scheduled substance, means a health practitioner or veterinarian who is authorised under Part 2.4, Division 1, to issue a prescription for the supply of the substance.",
+          "accessed": "2026-12-23",
+          "checked": "document",
+          "corpus_version_id": null
+        }
+      ]
+    }
+  ],
+  "confidence": "medium",
+  "confidence_note": "Quoted from the current NT reprint (PDF). Section numbers read from the PDF layout and the table of contents.",
+  "records": [],
+  "ablis": [],
+  "assessment": {
+    "summary": "Prescribe a prescription-only medicine only if the law authorises you to; the list of authorised prescribers decides which professions, such as pharmacists, may offer treatment that needs one.",
+    "marks": [
+      {
+        "driver": "competition",
+        "mark": -1,
+        "reason": "Only the practitioners the law lists may prescribe, so other qualified professionals, such as pharmacists, cannot offer the service unless specifically authorised.",
+        "positions": []
+      }
+    ],
+    "main_driver": "competition",
+    "reach": "sector",
+    "confidence": "low",
+    "confidence_note": "Marked from the requirement's design against the framework's guide; no evaluation was found.",
+    "evidence": [],
+    "framework": "1.0",
+    "assessed_on": "2026-12-23"
+  },
+  "drafted_on": "2026-12-23",
+  "review": {
+    "status": "draft",
+    "by": null,
+    "on": null,
+    "notes": null
+  }
+}
