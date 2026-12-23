@@ -1,0 +1,135 @@
+{
+  "id": "tas-pharmacy-supermarket-restriction",
+  "family": "pharmacy-supermarket-restriction",
+  "jurisdiction": "TAS",
+  "tier": "state",
+  "lga": null,
+  "lga_name": null,
+  "regime": "pharmacy",
+  "title": "Run a pharmacy only from premises outside, and not entered from, a supermarket",
+  "kind": "other",
+  "what": "Register pharmacy business premises only if the Tasmanian Pharmacy Authority is satisfied they are not within, partly within, entered from or used to enter a supermarket.",
+  "laws": [
+    {
+      "title": "Pharmacy Control Act 2001 (Tas)",
+      "jurisdiction": "TAS",
+      "kind": "act",
+      "register_id": "act-2001-090",
+      "register_url": "https://www.legislation.tas.gov.au/view/whole/html/inforce/current/act-2001-090",
+      "provisions": "s 71E(2)(c)",
+      "applied": false
+    }
+  ],
+  "sources": [
+    {
+      "title": "Pharmacy Control Act 2001 (Tas)",
+      "publisher": "Tasmanian Legislation",
+      "url": "https://www.legislation.tas.gov.au/view/whole/html/inforce/current/act-2001-090",
+      "locator": "s 71E(2) (current)",
+      "quote": "However, the Authority must not approve the application unless it is satisfied that –",
+      "accessed": "2026-12-14",
+      "checked": "register-text",
+      "corpus_version_id": null
+    },
+    {
+      "title": "Pharmacy Control Act 2001 (Tas)",
+      "publisher": "Tasmanian Legislation",
+      "url": "https://www.legislation.tas.gov.au/view/whole/html/inforce/current/act-2001-090",
+      "locator": "s 71E(2)(c) (current)",
+      "quote": "(c) the premises – (i) are not located wholly or partly within a supermarket; or (ii) are not capable of being entered from within a supermarket; or (iii) are not capable of being used to gain entry to a supermarket;",
+      "accessed": "2026-12-14",
+      "checked": "register-text",
+      "corpus_version_id": null
+    }
+  ],
+  "administered_by": [],
+  "administered_by_councils": false,
+  "administration": [
+    {
+      "function": "approves",
+      "who": "Tasmanian Pharmacy Authority",
+      "bodies": [],
+      "tier": "state",
+      "jurisdictions": [],
+      "note": null,
+      "sources": [
+        {
+          "title": "Pharmacy Control Act 2001 (Tas)",
+          "publisher": "Tasmanian Legislation",
+          "url": "https://www.legislation.tas.gov.au/view/whole/html/inforce/current/act-2001-090",
+          "locator": "s 3, words naming the body (found 18 Nov 2026) (current)",
+          "quote": "Authority means the Tasmanian Pharmacy Authority established under section 6 ;",
+          "accessed": "2026-11-18",
+          "checked": "register-text",
+          "corpus_version_id": null
+        }
+      ]
+    }
+  ],
+  "triggers": [
+    {
+      "type": "entry",
+      "test": null,
+      "value": null,
+      "unit": null,
+      "as_at": null,
+      "note": null,
+      "sources": []
+    }
+  ],
+  "reach": [
+    {
+      "scope": "listed",
+      "classes": [
+        "4271"
+      ],
+      "exclude": [],
+      "activities": [],
+      "condition": "if it carries on a pharmacy business",
+      "legal_forms": [],
+      "in_states": [],
+      "note": null,
+      "sources": [
+        {
+          "title": "Pharmacy Control Act 2001 (Tas)",
+          "publisher": "Tasmanian Legislation",
+          "url": "https://www.legislation.tas.gov.au/view/whole/html/inforce/current/act-2001-090",
+          "locator": "s 71E(2)(c) (current)",
+          "quote": "(c) the premises – (i) are not located wholly or partly within a supermarket; or (ii) are not capable of being entered from within a supermarket; or (iii) are not capable of being used to gain entry to a supermarket;",
+          "accessed": "2026-12-14",
+          "checked": "register-text",
+          "corpus_version_id": null
+        }
+      ]
+    }
+  ],
+  "confidence": "high",
+  "confidence_note": "Quoted from the register's current version, read on 14 Dec 2026. It is a condition of the premises approval in tas-pharmacy-premises-approval, drafted separately because it bars one way of entering pharmacy retail. Reach and framework marks follow the ACT requirement for this family (act-pharmacy-supermarket-restriction); to check. The family was added from the ACT's Public Health Act 1997 s 66X (DECISIONS E-606) and searched in the other states on 7 Dec 2026; drafted 14 Dec 2026 (E-607).",
+  "records": [],
+  "ablis": [],
+  "assessment": {
+    "summary": "Bars pharmacies inside, or opening into, a supermarket in Tasmania.",
+    "marks": [
+      {
+        "driver": "entry-exit",
+        "mark": -1,
+        "reason": "Rules out one way of entering pharmacy retail (inside a supermarket), on top of the ownership rule.",
+        "positions": []
+      }
+    ],
+    "main_driver": "entry-exit",
+    "reach": "narrow",
+    "confidence": "low",
+    "confidence_note": "Marked from the requirement's design against the framework's guide; no evaluation was found.",
+    "evidence": [],
+    "framework": "1.0",
+    "assessed_on": "2026-12-14"
+  },
+  "drafted_on": "2026-12-14",
+  "review": {
+    "status": "draft",
+    "by": null,
+    "on": null,
+    "notes": null
+  }
+}
