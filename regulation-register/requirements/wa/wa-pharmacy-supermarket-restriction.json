@@ -1,0 +1,145 @@
+{
+  "id": "wa-pharmacy-supermarket-restriction",
+  "family": "pharmacy-supermarket-restriction",
+  "jurisdiction": "WA",
+  "tier": "state",
+  "lga": null,
+  "lga_name": null,
+  "regime": "pharmacy",
+  "title": "Run a pharmacy only from premises outside, and not entered from, a supermarket",
+  "kind": "other",
+  "what": "Carry on a pharmacy business only at premises registered by the Pharmacy Registration Board, which must refuse premises located wholly or partly within a supermarket, or that can be entered from or used to enter one.",
+  "laws": [
+    {
+      "title": "Pharmacy Act 2010 (WA)",
+      "jurisdiction": "WA",
+      "kind": "act",
+      "register_id": "law_a146779",
+      "register_url": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/RedirectURL?OpenAgent&query=mrdoc_48837.docx",
+      "provisions": "s 43(e), s 3",
+      "applied": false
+    }
+  ],
+  "sources": [
+    {
+      "title": "Pharmacy Act 2010 (WA)",
+      "publisher": "WA Legislation",
+      "url": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/RedirectURL?OpenAgent&query=mrdoc_48837.docx",
+      "locator": "s 43 (current version)",
+      "quote": "The Board must refuse to grant an application for the registration of premises under this Division if —",
+      "accessed": "2026-12-14",
+      "checked": "document",
+      "corpus_version_id": null
+    },
+    {
+      "title": "Pharmacy Act 2010 (WA)",
+      "publisher": "WA Legislation",
+      "url": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/RedirectURL?OpenAgent&query=mrdoc_48837.docx",
+      "locator": "s 43(e) (current version)",
+      "quote": "(e) the Board is satisfied that the premises are — (i) located wholly or partly within a supermarket; or (ii) capable of being entered from a supermarket; or (iii) capable of being used to gain entry to a supermarket;",
+      "accessed": "2026-12-14",
+      "checked": "document",
+      "corpus_version_id": null
+    },
+    {
+      "title": "Pharmacy Act 2010 (WA)",
+      "publisher": "WA Legislation",
+      "url": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/RedirectURL?OpenAgent&query=mrdoc_48837.docx",
+      "locator": "s 3, def supermarket (current version)",
+      "quote": "supermarket means a retail store or market the primary business of which is the sale of a range of food, beverages, groceries and other domestic goods.",
+      "accessed": "2026-12-14",
+      "checked": "document",
+      "corpus_version_id": null
+    }
+  ],
+  "administered_by": [],
+  "administered_by_councils": false,
+  "administration": [
+    {
+      "function": "approves",
+      "who": "Pharmacy Registration Board of Western Australia (WA)",
+      "bodies": [],
+      "tier": "state",
+      "jurisdictions": [],
+      "note": null,
+      "sources": [
+        {
+          "title": "Pharmacy Act 2010 (WA)",
+          "publisher": "WA Legislation",
+          "url": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/RedirectURL?OpenAgent&query=mrdoc_48837.docx",
+          "locator": "s 3, words naming the body (found 18 Nov 2026) (current version)",
+          "quote": "Board means the Pharmacy Registration Board of Western Australia established by section 4;",
+          "accessed": "2026-11-18",
+          "checked": "document",
+          "corpus_version_id": null
+        }
+      ]
+    }
+  ],
+  "triggers": [
+    {
+      "type": "entry",
+      "test": null,
+      "value": null,
+      "unit": null,
+      "as_at": null,
+      "note": null,
+      "sources": []
+    }
+  ],
+  "reach": [
+    {
+      "scope": "listed",
+      "classes": [
+        "4271"
+      ],
+      "exclude": [],
+      "activities": [],
+      "condition": "if it carries on a pharmacy business",
+      "legal_forms": [],
+      "in_states": [],
+      "note": null,
+      "sources": [
+        {
+          "title": "Pharmacy Act 2010 (WA)",
+          "publisher": "WA Legislation",
+          "url": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/RedirectURL?OpenAgent&query=mrdoc_48837.docx",
+          "locator": "s 43(e) (current version)",
+          "quote": "(e) the Board is satisfied that the premises are — (i) located wholly or partly within a supermarket; or (ii) capable of being entered from a supermarket; or (iii) capable of being used to gain entry to a supermarket;",
+          "accessed": "2026-12-14",
+          "checked": "document",
+          "corpus_version_id": null
+        }
+      ]
+    }
+  ],
+  "confidence": "high",
+  "confidence_note": "Quoted from the register's current version, read on 14 Dec 2026. It is a condition of the premises approval in wa-pharmacy-premises-approval, drafted separately because it bars one way of entering pharmacy retail. Reach and framework marks follow the ACT requirement for this family (act-pharmacy-supermarket-restriction); to check. The family was added from the ACT's Public Health Act 1997 s 66X (DECISIONS E-606) and searched in the other states on 7 Dec 2026; drafted 14 Dec 2026 (E-607).",
+  "records": [],
+  "ablis": [],
+  "assessment": {
+    "summary": "Bars pharmacies inside, or opening into, a supermarket in Western Australia.",
+    "marks": [
+      {
+        "driver": "entry-exit",
+        "mark": -1,
+        "reason": "Rules out one way of entering pharmacy retail (inside a supermarket), on top of the ownership rule.",
+        "positions": []
+      }
+    ],
+    "main_driver": "entry-exit",
+    "reach": "narrow",
+    "confidence": "low",
+    "confidence_note": "Marked from the requirement's design against the framework's guide; no evaluation was found.",
+    "evidence": [],
+    "framework": "1.0",
+    "assessed_on": "2026-12-14"
+  },
+  "drafted_on": "2026-12-14",
+  "review": {
+    "status": "draft",
+    "by": null,
+    "on": null,
+    "notes": null
+  }
+}
