@@ -17,7 +17,7 @@ Every figure is worked out here when the site is built:
   and per business, counted exactly (upper bounds left out), from ``compliancecost`` (DECISIONS E-700).
 
 State and council rules are left out of the comparison, because far less of their law has been recorded and the
-amount differs between states; they show on the Industry lens, one state at a time.
+amount differs between states; they show on the Industry lens.
 
 For a division, the regime measures are the median of its detailed industries, and its rules are those that reach any
 of them.
@@ -41,7 +41,7 @@ NOTE = (
     "checked. Rules are those the Commonwealth sets that apply today, are marked as weighing on productivity and are "
     "particular to some industries; rules for every business are left out, since they do not tell industries "
     "apart. State and council rules are left out of this comparison because much less of their law has been "
-    "recorded; the Industry lens shows them, one state at a time. Compliance cost is the staff time a year the "
+    "recorded; the Industry lens shows them. Compliance cost is the staff time a year the "
     "Commonwealth's requirements take the industry's businesses, at $91.54 an hour, with hours assumed for each kind "
     "of requirement; rules counted only as an upper bound are left out, as is the cost of meeting a standard."
 )

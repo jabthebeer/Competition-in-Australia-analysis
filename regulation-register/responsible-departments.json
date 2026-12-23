@@ -1,0 +1,567 @@
+{
+ "note": "Who is responsible for each law, by department (DECISIONS E-803). Each government's list of who administers which Act is read into data/processed/legislation/act_administration.csv by alicia/scripts/act_administration.py. Where a list names only a minister, `departments` gives the department that the minister's portfolio belongs to, from the documents in `department_sources`. Where a minister has more than one department, `choices` says which one, for all of the minister's Acts or for the Acts named, and why. `aliases` are laws whose name in the register differs from the list's. Owner decision, 23 December 2026: ministers delegate to their departments, so a law shows its department, with the minister second.",
+ "jurisdictions": {
+  "CTH": {
+   "source": {
+    "title": "Federal Register of Legislation, administering departments",
+    "url": "https://www.legislation.gov.au/",
+    "date": "read 23 December 2026",
+    "licence": "CC BY 4.0"
+   }
+  },
+  "NSW": {
+   "source": {
+    "title": "Administrative Arrangements (Minns Ministry—Administration of Acts) Order 2023 (NSW)",
+    "url": "https://legislation.nsw.gov.au/view/whole/html/inforce/2025-01-24/sl-2023-0139",
+    "date": "as at 24 January 2025",
+    "licence": "CC BY 4.0 (read from the Open Australian Legal Corpus, because the NSW register refuses downloads)"
+   },
+   "department_sources": [
+    {
+     "title": "Administrative Arrangements (Public Service agencies and Ministers) Order 2023 (NSW)",
+     "url": "https://legislation.nsw.gov.au/view/whole/html/inforce/2024-10-01/sl-2023-0140",
+     "date": "as at 1 October 2024"
+    },
+    {
+     "title": "NSW Budget 2026–27, Budget Paper No. 4, Agency Financial Statements",
+     "url": "https://www.nsw.gov.au/business-and-economy/nsw-budget/2026-27-budget-papers/budget-paper-no04-agency-financial-statements",
+     "date": "June 2026"
+    },
+    {
+     "title": "NSW Government, Departments and agencies",
+     "url": "https://www.nsw.gov.au/departments-and-agencies",
+     "date": "read 23 December 2026"
+    },
+    {
+     "title": "NSW Industrial Relations, What we do",
+     "url": "https://www.nsw.gov.au/departments-and-agencies/premiers-department/nsw-industrial-relations/about",
+     "date": "read 23 December 2026"
+    }
+   ],
+   "departments": {
+    "Premier's Department": [
+     "Premier",
+     "Special Minister of State",
+     "Minister for Jobs and Tourism",
+     "Minister for the Illawarra and the South Coast",
+     "Minister for Industrial Relations",
+     "Minister for the Hunter",
+     "Minister for Emergency Services",
+     "Minister for Regional New South Wales",
+     "Minister for Western New South Wales",
+     "Minister for Domestic Manufacturing and Government Procurement",
+     "Minister for the North Coast",
+     "Minister for Industry and Trade",
+     "Minister for Innovation, Science and Technology",
+     "Minister for Aboriginal Affairs and Treaty",
+     "Minister for the Central Coast"
+    ],
+    "The Cabinet Office": [
+     "Premier",
+     "Special Minister of State",
+     "Minister for Women"
+    ],
+    "Department of Education": [
+     "Deputy Premier",
+     "Minister for Education and Early Learning",
+     "Minister for Skills, TAFE and Tertiary Education"
+    ],
+    "Department of Climate Change, Energy, the Environment and Water": [
+     "Minister for Climate Change",
+     "Minister for Energy",
+     "Minister for the Environment",
+     "Minister for Heritage",
+     "Minister for Water"
+    ],
+    "Department of Creative Industries, Tourism, Hospitality and Sport": [
+     "Minister for the Arts",
+     "Minister for Music and the Night-time Economy",
+     "Minister for Jobs and Tourism",
+     "Minister for Sport",
+     "Minister for Gaming and Racing"
+    ],
+    "Treasury": [
+     "Treasurer",
+     "Minister for Finance",
+     "Minister for Domestic Manufacturing and Government Procurement",
+     "Minister for Industrial Relations",
+     "Minister for Work Health and Safety"
+    ],
+    "Department of Planning, Housing and Infrastructure": [
+     "Minister for Planning and Public Spaces",
+     "Minister for Western Sydney",
+     "Attorney General",
+     "Minister for Local Government",
+     "Minister for Lands and Property",
+     "Minister for Housing"
+    ],
+    "Ministry of Health": [
+     "Minister for Health",
+     "Minister for Regional Health",
+     "Minister for Mental Health",
+     "Minister for Medical Research"
+    ],
+    "Department of Transport": [
+     "Minister for Transport",
+     "Minister for Roads",
+     "Minister for Regional Transport and Roads"
+    ],
+    "Department of Primary Industries and Regional Development": [
+     "Minister for Regional New South Wales",
+     "Minister for the Environment",
+     "Minister for the Illawarra and the South Coast",
+     "Minister for the Hunter",
+     "Minister for Agriculture",
+     "Minister for Western New South Wales",
+     "Minister for Natural Resources",
+     "Minister for Youth",
+     "Minister for the North Coast",
+     "Minister for the Central Coast"
+    ],
+    "Department of Communities and Justice": [
+     "Attorney General",
+     "Minister for Police and Counter-terrorism",
+     "Minister for Emergency Services",
+     "Minister for Youth Justice",
+     "Minister for Families and Communities",
+     "Minister for Disability Inclusion",
+     "Minister for Multiculturalism",
+     "Minister for Housing",
+     "Minister for Homelessness",
+     "Minister for Youth",
+     "Minister for Corrections",
+     "Minister for Veterans",
+     "Minister for Seniors",
+     "Minister for the Prevention of Domestic Violence and Sexual Assault"
+    ],
+    "Department of Customer Service": [
+     "Minister for Customer Service and Digital Government",
+     "Minister for the Arts",
+     "Minister for Work Health and Safety",
+     "Minister for Finance",
+     "Minister for Domestic Manufacturing and Government Procurement",
+     "Minister for Small Business",
+     "Minister for Better Regulation and Fair Trading",
+     "Minister for Building"
+    ]
+   },
+   "choices": [
+    {
+     "minister": "Minister for the Environment",
+     "department": "Department of Climate Change, Energy, the Environment and Water",
+     "why": "The Environment Protection Authority and the environment programs sit in this portfolio.",
+     "source": {
+      "title": "NSW Budget 2026–27, Budget Paper No. 4, Agency Financial Statements",
+      "url": "https://www.nsw.gov.au/business-and-economy/nsw-budget/2026-27-budget-papers/budget-paper-no04-agency-financial-statements",
+      "date": "June 2026"
+     }
+    },
+    {
+     "minister": "Minister for Work Health and Safety",
+     "department": "Department of Customer Service",
+     "why": "SafeWork NSW sits in the Customer Service portfolio.",
+     "source": {
+      "title": "NSW Budget 2026–27, Budget Paper No. 4, Agency Financial Statements",
+      "url": "https://www.nsw.gov.au/business-and-economy/nsw-budget/2026-27-budget-papers/budget-paper-no04-agency-financial-statements",
+      "date": "June 2026"
+     }
+    },
+    {
+     "minister": "Minister for Finance",
+     "department": "Department of Customer Service",
+     "why": "Revenue NSW, which administers the state's taxes, is part of this department.",
+     "source": {
+      "title": "NSW Government, Departments and agencies",
+      "url": "https://www.nsw.gov.au/departments-and-agencies",
+      "date": "read 23 December 2026"
+     }
+    },
+    {
+     "minister": "Attorney General",
+     "department": "Department of Communities and Justice",
+     "why": "The Attorney General's legal and justice agencies sit in this portfolio.",
+     "source": {
+      "title": "NSW Budget 2026–27, Budget Paper No. 4, Agency Financial Statements",
+      "url": "https://www.nsw.gov.au/business-and-economy/nsw-budget/2026-27-budget-papers/budget-paper-no04-agency-financial-statements",
+      "date": "June 2026"
+     }
+    },
+    {
+     "minister": "Minister for Housing",
+     "department": "Department of Communities and Justice",
+     "why": "Homes NSW, which runs social housing, is a division of this department.",
+     "source": {
+      "title": "NSW Government, Departments and agencies",
+      "url": "https://www.nsw.gov.au/departments-and-agencies",
+      "date": "read 23 December 2026"
+     }
+    },
+    {
+     "minister": "Minister for Industrial Relations",
+     "department": "Premier's Department",
+     "why": "NSW Industrial Relations is part of this department.",
+     "source": {
+      "title": "NSW Industrial Relations, What we do",
+      "url": "https://www.nsw.gov.au/departments-and-agencies/premiers-department/nsw-industrial-relations/about",
+      "date": "read 23 December 2026"
+     }
+    },
+    {
+     "minister": "Minister for Industrial Relations",
+     "acts": [
+      "Building and Construction Industry Long Service Payments Act 1986",
+      "Community Services Sector (Portable Long Service Leave) Act 2024",
+      "Contract Cleaning Industry (Portable Long Service Leave Scheme) Act 2010"
+     ],
+     "department": "Department of Customer Service",
+     "why": "The Long Service Corporation, which runs the scheme, sits in the Customer Service portfolio.",
+     "source": {
+      "title": "NSW Budget 2026–27, Budget Paper No. 4, Agency Financial Statements",
+      "url": "https://www.nsw.gov.au/business-and-economy/nsw-budget/2026-27-budget-papers/budget-paper-no04-agency-financial-statements",
+      "date": "June 2026"
+     }
+    },
+    {
+     "minister": "Minister for Industrial Relations",
+     "acts": [
+      "Hairdressers Act 2003",
+      "Retail Trading Act 2008"
+     ],
+     "department": "Department of Customer Service",
+     "why": "The Act is enforced by this department's inspectors, and NSW Industrial Relations doesn't list it among the Acts it administers.",
+     "source": {
+      "title": "NSW Industrial Relations, What we do",
+      "url": "https://www.nsw.gov.au/departments-and-agencies/premiers-department/nsw-industrial-relations/about",
+      "date": "read 23 December 2026"
+     }
+    }
+   ],
+   "aliases": {
+    "Children (Education and Care Services) National Law (NSW)": "Children (Education and Care Services National Law Application) Act 2010",
+    "Health Practitioner Regulation National Law (NSW)": "Health Practitioner Regulation (Adoption of National Law) Act 2009",
+    "Heavy Vehicle National Law (NSW)": "Heavy Vehicle (Adoption of National Law) Act 2013",
+    "Rail Safety National Law (NSW)": "Rail Safety (Adoption of National Law) Act 2012",
+    "State Environmental Planning Policy (Housing) 2021 (NSW)": "Environmental Planning and Assessment Act 1979",
+    "FuelCheck Order 2016 (NSW)": "Fair Trading Act 1987"
+   }
+  },
+  "VIC": {
+   "source": {
+    "title": "General Order, 4 December 2026, with the supplement of 21 December 2026",
+    "url": "https://www.vic.gov.au/general-order-effective-4-december-2026",
+    "date": "as at 21 December 2026",
+    "licence": "CC BY 4.0"
+   },
+   "supplement": {
+    "why": "The supplement is a scan with no text, so its entries for the Acts the register cites were read by eye.",
+    "acts": {
+     "Building Act 1993": [
+      "Minister for Planning"
+     ],
+     "Planning and Environment Act 1987": [
+      "Minister for Planning",
+      "Treasurer"
+     ],
+     "Construction Industry Long Service Leave Act 1997": [
+      "Minister for Industrial Relations"
+     ],
+     "Long Service Leave Act 2018": [
+      "Minister for Industrial Relations"
+     ],
+     "Long Service Benefits Portability Act 2018": [
+      "Minister for Industrial Relations"
+     ],
+     "Dangerous Goods Act 1985": [
+      "Minister for Finance, WorkSafe and the TAC"
+     ],
+     "Occupational Health and Safety Act 2004": [
+      "Minister for Finance, WorkSafe and the TAC"
+     ],
+     "Workplace Injury Rehabilitation and Compensation Act 2013": [
+      "Minister for Finance, WorkSafe and the TAC",
+      "Attorney-General"
+     ],
+     "Environment Protection Act 2017": [
+      "Minister for the Environment and Public Land"
+     ],
+     "Food Act 1984": [
+      "Minister for Agriculture and Water"
+     ],
+     "Livestock Disease Control Act 1994": [
+      "Minister for Agriculture and Water"
+     ],
+     "Land Tax Act 2005": [
+      "Treasurer"
+     ],
+     "Payroll Tax Act 2007": [
+      "Treasurer"
+     ],
+     "Retail Leases Act 2003": [
+      "Minister for Industry and Manufacturing",
+      "Minister for Small Business"
+     ],
+     "Shop Trading Reform Act 1996": [
+      "Minister for Industry and Manufacturing",
+      "Minister for Small Business"
+     ]
+    }
+   },
+   "department_sources": [
+    {
+     "title": "Premier of Victoria, A fresh start for the Victorian Public Service",
+     "url": "https://www.premier.vic.gov.au/fresh-start-victorian-public-service",
+     "date": "1 December 2026"
+    },
+    {
+     "title": "Victorian Budget 2026/27, Department Performance Statement",
+     "url": "https://s3.ap-southeast-2.amazonaws.com/vicbudgetfiles2026.27vicbudget/2026-27+State+Budget+-+Department+Performance+Statement.pdf",
+     "date": "May 2026"
+    }
+   ],
+   "departments": {
+    "Department of Treasury and Finance": [
+     "Treasurer",
+     "Minister for Finance, WorkSafe and the TAC",
+     "Minister for Industrial Relations"
+    ],
+    "Department of Premier and Cabinet": [
+     "Premier",
+     "Minister for Customer Service",
+     "Minister for Multicultural and Multifaith Affairs"
+    ],
+    "Department of Health": [
+     "Minister for Health",
+     "Minister for Mental Health"
+    ],
+    "Department of Education": [
+     "Minister for Education"
+    ],
+    "Department of Transport and Planning": [
+     "Minister for Planning",
+     "Minister for Roads",
+     "Minister for Ports and Freight",
+     "Minister for Transport"
+    ],
+    "Department of Energy, Agriculture and Resources": [
+     "Minister for Agriculture and Water",
+     "Minister for Energy and Resources"
+    ],
+    "Department of Environment and Public Land": [
+     "Minister for the Environment and Public Land"
+    ],
+    "Department of Justice and Community Safety": [
+     "Attorney-General",
+     "Minister for Liquor and Gaming",
+     "Minister for Consumer Affairs",
+     "Minister for Racing",
+     "Minister for Corrections",
+     "Minister for Youth Justice"
+    ],
+    "Department of Police and Emergency Services": [
+     "Minister for Police and Emergency Services"
+    ],
+    "Department of Business, Investment and Skills": [
+     "Minister for Industry and Manufacturing",
+     "Minister for Small Business",
+     "Minister for Skills and Training",
+     "Minister for Trade and Investment",
+     "Minister for Tourism, Sport and Major Events"
+    ],
+    "Department of Human Services and Communities": [
+     "Minister for Child Protection",
+     "Minister for Housing",
+     "Minister for Youth",
+     "Minister for Ageing and Disability Services"
+    ]
+   },
+   "department_notes": {
+    "Department of Energy, Agriculture and Resources": "Replaces the Department of Energy, Environment and Climate Action (announced 1 December 2026).",
+    "Department of Environment and Public Land": "A new department, announced 1 December 2026. The changes are staged, so the former Department of Energy, Environment and Climate Action may still hold some of its work.",
+    "Department of Police and Emergency Services": "A new department, announced 1 December 2026. The changes are staged, so the Department of Justice and Community Safety may still hold some of its work.",
+    "Department of Justice and Community Safety": "Becomes the Department of Justice once police and emergency services move to their own department (announced 1 December 2026).",
+    "Department of Business, Investment and Skills": "Replaces the Department of Jobs, Skills, Industry and Regions (announced 1 December 2026).",
+    "Department of Human Services and Communities": "Replaces the Department of Families, Fairness and Housing (announced 1 December 2026)."
+   },
+   "aliases": {}
+  },
+  "QLD": {
+   "source": {
+    "title": "Administrative Arrangements Order (No. 1) 2026 (Qld)",
+    "url": "https://www.qld.gov.au/government/premier-ministers-departments/administrative-arrangements-orders",
+    "date": "as at 3 July 2026",
+    "licence": "CC BY 4.0"
+   },
+   "aliases": {
+    "National Electricity (Queensland) Law": "Electricity-National Scheme (Queensland) Act 1997",
+    "Building Fire Safety Regulation 2008 (Qld)": "Fire Services Act 1990",
+    "Mutual Recognition Act 1992 (Cth)": "Mutual Recognition (Queensland) Act 1992"
+   }
+  },
+  "SA": {
+   "source": {
+    "title": "Acts committed to Ministers (SA)",
+    "url": "https://www.legislation.sa.gov.au/lists-and-index-to-sa-legislation/sa-minister-lists",
+    "date": "as at 10 December 2026",
+    "licence": "CC BY 4.0"
+   },
+   "department_sources": [
+    {
+     "title": "South Australian Budget 2026–27, Agency Statements, Volume 2, pp. 5–7",
+     "url": "https://www.statebudget.sa.gov.au/",
+     "date": "June 2026"
+    },
+    {
+     "title": "Attorney-General's Department (SA), Lobbyist registration",
+     "url": "https://www.agd.sa.gov.au/services-support/lobbyist-registration/registering-as-a-lobbyist",
+     "date": "read 23 December 2026"
+    }
+   ],
+   "departments": {
+    "Attorney-General's Department": [
+     "Minister for Consumer and Business Affairs",
+     "Minister for Industrial Relations",
+     "Minister for Aboriginal Affairs",
+     "Attorney-General"
+    ],
+    "Department for Health and Wellbeing": [
+     "Minister for Health and Wellbeing"
+    ],
+    "Department for Energy and Mining": [
+     "Minister for Energy and Mining"
+    ],
+    "Department of Primary Industries and Regions": [
+     "Minister for Primary Industries and Regional Development"
+    ],
+    "Department for Environment and Water": [
+     "Minister for Climate, Environment and Water"
+    ],
+    "Department for Infrastructure and Transport": [
+     "Minister for Infrastructure and Transport",
+     "Minister for Recreation, Sport and Racing"
+    ],
+    "Department for Housing and Urban Development": [
+     "Minister for Planning"
+    ],
+    "Department of Treasury and Finance": [
+     "Treasurer"
+    ],
+    "South Australia Police": [
+     "Minister for Police"
+    ],
+    "Department for Child Protection": [
+     "Minister for Child Protection"
+    ],
+    "Department of Human Services": [
+     "Minister for Human Services",
+     "Minister for Seniors and Ageing Well"
+    ],
+    "Department of State Development": [
+     "Minister for Small and Family Business",
+     "Minister for Education, Training and Skills"
+    ],
+    "Department for Education": [
+     "Minister for Education, Training and Skills"
+    ]
+   },
+   "choices": [
+    {
+     "minister": "Minister for Education, Training and Skills",
+     "department": "Department for Education",
+     "why": "School and early childhood education are this department's programs.",
+     "source": {
+      "title": "South Australian Budget 2026–27, Agency Statements, Volume 2, pp. 5–7",
+      "url": "https://www.statebudget.sa.gov.au/",
+      "date": "June 2026"
+     }
+    },
+    {
+     "minister": "Minister for Education, Training and Skills",
+     "acts": [
+      "South Australian Skills Act 2008",
+      "Construction Industry Training Fund Act 1993"
+     ],
+     "department": "Department of State Development",
+     "why": "Skills SA is a program of this department.",
+     "source": {
+      "title": "South Australian Budget 2026–27, Agency Statements, Volume 2, pp. 5–7",
+      "url": "https://www.statebudget.sa.gov.au/",
+      "date": "June 2026"
+     }
+    },
+    {
+     "minister": "Special Minister of State",
+     "acts": [
+      "Lobbyists Act 2015"
+     ],
+     "department": "Attorney-General's Department",
+     "why": "This department runs the SA Lobbyist Register.",
+     "source": {
+      "title": "Attorney-General's Department (SA), Lobbyist registration",
+      "url": "https://www.agd.sa.gov.au/services-support/lobbyist-registration/registering-as-a-lobbyist",
+      "date": "read 23 December 2026"
+     }
+    }
+   ],
+   "aliases": {
+    "Petroleum Products Regulation Act 1995 (SA)": "Petroleum Products Management and Emergencies Act 1995"
+   }
+  },
+  "WA": {
+   "source": {
+    "title": "Administration of departments, authorities, statutes and votes (WA)",
+    "url": "https://www.wa.gov.au/system/files/2026-09/aministration_of_departments_authorities_statutes_votes_as_at_21.9.26.pdf",
+    "date": "as at 21 September 2026",
+    "licence": "wa.gov.au terms of use: non-commercial use with attribution. Only names of Acts, departments and ministers are kept"
+   },
+   "aliases": {
+    "Tobacco Products Control Act 2006 (WA)": "Tobacco and Other Products Control Act 2006",
+    "Petroleum (Submerged Lands) Act 1982 (WA)": "Petroleum and Greenhouse Gas Storage (Submerged Lands) Act 1982",
+    "Petroleum Pipelines Act 1969 (WA)": "Petroleum and Greenhouse Gas Pipelines Act 1969",
+    "Petroleum and Geothermal Energy Resources Act 1967 (WA)": "Petroleum, Geothermal Energy and Greenhouse Gas Storage Act 1967",
+    "Plumbers Licensing and Plumbing Standards Regulations 2000 (WA)": "Plumbers Licensing Act 1995",
+    "Road and Air Transport Commission Act 1966 (WA)": "Transport Co-ordination Act 1966",
+    "Health (Air-handling and Water Systems) Regulations 1994 (WA)": "Health (Miscellaneous Provisions) Act 1911",
+    "Health (Aquatic Facilities) Regulations 2007 (WA)": "Health (Miscellaneous Provisions) Act 1911",
+    "Health (Pesticides) Regulations 2011 (WA)": "Health (Miscellaneous Provisions) Act 1911",
+    "Health (Skin Penetration Procedure) Regulations 1998 (WA)": "Health (Miscellaneous Provisions) Act 1911"
+   }
+  },
+  "TAS": {
+   "source": {
+    "title": "Administrative Arrangements Order 2025 (Tas)",
+    "url": "https://www.legislation.tas.gov.au/view/whole/html/inforce/current/sr-2025-039",
+    "date": "as amended 2 July 2026",
+    "licence": "CC BY 4.0"
+   },
+   "aliases": {
+    "National Electricity (Tasmania) Law": "Electricity - National Scheme (Tasmania) Act 1999"
+   }
+  },
+  "NT": {
+   "source": {
+    "title": "Administrative Arrangements Order (NT)",
+    "url": "https://legislation.nt.gov.au/api/sitecore/Act/PDF?id=11575",
+    "date": "as at 1 June 2026",
+    "licence": "Licence not confirmed: the site's terms could not be read. Only names of Acts, departments and ministers are kept"
+   },
+   "aliases": {
+    "Health Practitioner Regulation National Law (Queensland)": "Health Practitioner Regulation (National Uniform Legislation) Act 2010",
+    "Rail Safety National Law (NT)": "Rail Safety (National Uniform Legislation) Act 2012"
+   }
+  },
+  "ACT": {
+   "missing": "The ACT Legislation Register refused the download of its Administrative Arrangements (NI2026-407), so its directorates are not loaded."
+  }
+ },
+ "short_names": {
+  "Department of Natural Resources and Environment Tasmania": "Natural Resources and Environment",
+  "Department for Education, Children and Young People": "Education, Children",
+  "Department of Women, Aboriginal and Torres Strait Islander Partnerships and Multiculturalism": "Women, Aboriginal and Torres Strait Islander Partnerships",
+  "Resources Safety and Health Queensland": "Resources Safety and Health",
+  "Western Australian Land Information Authority": "Land Information Authority",
+  "Attorney-General's Department": "Attorney-General's",
+  "Construction Industry Long Service Leave Payments Board": "Long Service Leave Board",
+  "Building and Construction Industry Training Board": "Construction Training Board",
+  "Premier's Department": "Premier's Department"
+ }
+}
