@@ -124,7 +124,7 @@ def test_the_menu_keeps_text_readable_and_folds_secondary_detail():
     assert 'id="moreFilters"' in html and 'class="about"' in html and 'details class="d-sec fold"' in html
 
 
-# --- Requirements beside the register's items, in one vocabulary with the Industry lens (DECISIONS E-137) ------------
+# --- Requirements beside the register's items, in one vocabulary (DECISIONS E-137) -----------------------------------
 
 
 def _committed():
@@ -226,23 +226,17 @@ def test_a_requirement_family_is_one_group_apart_from_the_registers_families():
     assert data["groups"]["req-builder-licence"]["title"] == "Hold a builder's licence"
 
 
-def test_both_pages_use_one_vocabulary():
-    """The levers page and the Industry lens name market positions and types of item the same way (E-137)."""
-    from alicia.menu import lens
+def test_market_positions_and_types_of_item_keep_one_vocabulary():
+    """Market positions and types of item are named the same way across the site (E-137)."""
     from alicia.register import competition as C
 
-    records, reqs, data = _committed()
-    lp = lens.payload(records, reqs)
-    assert (
-        [p["label"] for p in data["positions"]]
-        == [p["label"] for p in lp["positions"]]
-        == [
-            "Entrants",
-            "Existing competitors",
-            "Monopolies and oligopolies",
-        ]
-    )
-    assert data["effectPhrases"] == lp["effectPhrases"] == C.EFFECT_PHRASES
+    data = _committed()[2]
+    assert [p["label"] for p in data["positions"]] == [
+        "Entrants",
+        "Existing competitors",
+        "Monopolies and oligopolies",
+    ]
+    assert data["effectPhrases"] == C.EFFECT_PHRASES
     assert data["framework"]["influenceTags"]["legislative"]["label"] == "Legislative influence"
     assert data["framework"]["influenceTags"]["barrier"]["label"] == "Non-legislative barrier"
     templates = Path(growth.__file__).parent / "templates"
