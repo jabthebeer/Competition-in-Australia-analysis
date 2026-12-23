@@ -64,7 +64,7 @@ The `family` is the same obligation across jurisdictions (e.g. `food-business-re
      }
      ```
 
-     The Industry lens places each mark in a column by its driver ([methods](../../docs/industry_lens.md)). Where that would mislead, a mark can name its column with `"positions": ["smaller"]` (or `"entrants"`, `"dominant"`). An example is an entry-exit mark about growing past a tax threshold.
+     Legislative levers influencing competition places each mark in a market position by its driver ([methods](../../docs/market_positions.md)). Where that would mislead, a mark can name its column with `"positions": ["smaller"]` (or `"entrants"`, `"dominant"`). An example is an entry-exit mark about growing past a tax threshold.
    - `records`: register items about the same law. On the lens, a requirement stands for a *setting* it names, so the two are not listed twice.
 4. **Check.**
 

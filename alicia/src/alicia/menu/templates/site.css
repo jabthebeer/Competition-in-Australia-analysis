@@ -40,6 +40,12 @@
   /* Overlap tags on the regulatory map (DECISIONS E-604): made by the Commonwealth and a state, repeated with
      differences, repeated, Commonwealth only, one state only. */
   --ov-both: #d4463f; --ov-varies: #a57a00; --ov-repeated: #2a78d6; --ov-national: #1d5c57; --ov-single: #a5a49c;
+  /* The Industry lens's maps and ratings (DECISIONS E-803): one ramp for each lens, lightest to strongest; areas with
+     nothing recorded and areas not read yet (hatched); and the ink set on the weak and strong steps. */
+  --dup-1: #cfe2f8; --dup-2: #8bb8ec; --dup-3: #2f72c2; --dup-4: #174a8c;
+  --res-1: #fbdccd; --res-2: #f0a582; --res-3: #c4511f; --res-4: #86300f;
+  --com-1: #e0dcfb; --com-2: #b0a6ee; --com-3: #7060d2; --com-4: #3d3094;
+  --map-none: #e3e2db; --map-hatch: #c9c8bf; --on-weak: #1b1c1a; --on-strong: #ffffff;
   --font-display: "Literata", "Iowan Old Style", Georgia, serif;
   --font-body: "IBM Plex Sans", "Segoe UI", system-ui, sans-serif;
   --font-mono: "IBM Plex Mono", ui-monospace, "SF Mono", Menlo, Consolas, monospace;
@@ -65,6 +71,10 @@
     --band: rgb(124 194 185 / 0.08);
     --t-cth: #3987e5; --t-state: #d95926; --t-local: #199e70;
     --ov-both: #e05a55; --ov-varies: #e8c24a; --ov-repeated: #6cb2f0; --ov-national: #7cc2b9; --ov-single: #6b6a65;
+    --dup-1: #17365c; --dup-2: #245fa8; --dup-3: #5b9dea; --dup-4: #b3d3f9;
+    --res-1: #4c2414; --res-2: #974720; --res-3: #e58455; --res-4: #f9c9b1;
+    --com-1: #2e2766; --com-2: #5649b0; --com-3: #978bec; --com-4: #d2ccfb;
+    --map-none: #3a3a36; --map-hatch: #55554e; --on-weak: #f0efec; --on-strong: #0b0b0b;
     color-scheme: dark;
   }
 }
@@ -84,6 +94,10 @@
   --t-cth: #3987e5; --t-state: #d95926; --t-local: #199e70;
   color-scheme: dark;
   --ov-both: #e05a55; --ov-varies: #e8c24a; --ov-repeated: #6cb2f0; --ov-national: #7cc2b9; --ov-single: #6b6a65;
+  --dup-1: #17365c; --dup-2: #245fa8; --dup-3: #5b9dea; --dup-4: #b3d3f9;
+  --res-1: #4c2414; --res-2: #974720; --res-3: #e58455; --res-4: #f9c9b1;
+  --com-1: #2e2766; --com-2: #5649b0; --com-3: #978bec; --com-4: #d2ccfb;
+  --map-none: #3a3a36; --map-hatch: #55554e; --on-weak: #f0efec; --on-strong: #0b0b0b;
 }
 * { box-sizing: border-box; }
 /* Elements switched off by the page stay off, whatever display their class gives them. */

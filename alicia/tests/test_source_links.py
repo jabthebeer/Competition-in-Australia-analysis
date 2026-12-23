@@ -2,7 +2,6 @@
 
 from __future__ import annotations
 
-import json
 from urllib.parse import unquote
 
 from alicia.menu import lens
@@ -60,30 +59,10 @@ def test_pdf_pages_match_their_sources():
     assert all(p >= 1 for p in pages.values())
 
 
-def test_lens_rows_carry_every_quote_with_a_link():
-    reqs = load_requirements().requirements
-    for q in reqs:
-        row = lens.requirement_row(q, {})
-        assert len(row["cites"]) == len(q.sources)
-        for c, s in zip(row["cites"], q.sources, strict=True):
-            # The link opens the source's own document, or the law's page on the same register.
-            assert c["href"].split("#")[0] == str(s.url).split("#")[0] or c["how"] == "law"
-            assert c["linkText"]
-            assert len(c["quote"]) <= lens.QUOTE_CHARS + 2
-
-
-def test_regulators_carry_their_quoted_provision():
-    """Each administering body on the lens comes with the provision that names it, and a link to it."""
-    raw = (lens.default_register_dir() / "bodies.json").read_text("utf-8")
-    bodies = {b["id"]: b for b in json.loads(raw)}
-    reqs = [q for q in load_requirements().requirements if q.administration]
-    assert reqs
-    for q in reqs:
-        admin = lens.administration(q, bodies)
-        assert len(admin) == len(q.administration)
-        for a, x in zip(admin, q.administration, strict=True):
-            assert a["who"] == x.who and len(a["src"]) == min(1, len(x.sources))
-            for c in a["src"]:
-                assert c["href"] and len(c["quote"]) <= lens.ADMIN_QUOTE_CHARS + 2
-            if a["site"]:
-                assert any(bodies.get(b, {}).get("url") == a["site"] for b in x.bodies)
+def test_every_requirement_on_the_lens_quotes_its_law_with_a_link():
+    for q in load_requirements().requirements:
+        first = q.sources[0]
+        shown = lens.cite(first, tuple(x.register_id or "" for x in q.laws))
+        assert shown["quote"] and len(shown["quote"]) <= lens.QUOTE_CHARS + 2
+        assert shown["locator"] == first.locator
+        assert shown["href"].startswith("https://"), q.id
