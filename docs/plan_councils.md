@@ -162,6 +162,7 @@ E-2 and E-3 can start straight away. E-5 and E-6 depend on reaching council webs
 - **Queensland Q-2 part 2 and Q-3 done 7 Dec 2026 (E-376).** 52 more: 340 Queensland council requirements in 46 councils, 819 local requirements in all. A coverage list shows what was read for each of the 77 councils.
 - **Queensland Q-4 done 7 Dec 2026 (E-377).** 142 more, from ABLIS listings for 27 councils whose own laws could not be read: 495 Queensland council requirements in 73 of 77 councils, 961 local requirements in all.
 - **Queensland Q-5 done 14 Dec 2026 (E-378).** The law quoted for 11 requirements first filed from ABLIS, 8 new, a hand check of 20 councils and a council-by-family variation table: 503 Queensland council requirements in 73 councils, 969 local requirements in all.
+- **NSW planning pilot done 23 Dec 2026 (E-900, E-901).** What each zone allows in 146 council plans, and 57 requirements for planning rules that limit competition (55 council, 2 state): see [`planning_nsw.md`](planning_nsw.md).
 
 ## Limits
 
