@@ -1,0 +1,140 @@
+{
+  "id": "qld-liquor-trading-hours",
+  "family": "liquor-trading-hours",
+  "jurisdiction": "QLD",
+  "tier": "state",
+  "lga": null,
+  "lga_name": null,
+  "regime": "liquor-licensing",
+  "title": "Sell liquor only within ordinary or approved extended trading hours",
+  "kind": "standard",
+  "what": "A licence lets a venue sell liquor only during ordinary trading hours, 10am to midnight, unless it holds an extended trading hours approval. Regular extended hours can run only to 2am, or to 3am in a safe night precinct (5am for airports and casinos).",
+  "laws": [
+    {
+      "title": "Liquor Act 1992 (Qld)",
+      "jurisdiction": "QLD",
+      "kind": "act",
+      "register_id": "act-1992-021",
+      "register_url": "https://www.legislation.qld.gov.au/view/whole/html/inforce/current/act-1992-021",
+      "provisions": "ss 9, 86",
+      "applied": false
+    }
+  ],
+  "sources": [
+    {
+      "title": "Liquor Act 1992 (Qld)",
+      "publisher": "Official legislation register",
+      "url": "https://www.legislation.qld.gov.au/view/whole/html/inforce/current/act-1992-021",
+      "locator": "s 9(1A) (current)",
+      "quote": "Subject to subsections (2) and (3), on any day other than Good Friday or Christmas Day, the ordinary trading hours of licensed premises are between 10a.m. and 12 midnight",
+      "accessed": "2026-12-14",
+      "checked": "register-text",
+      "corpus_version_id": null
+    },
+    {
+      "title": "Liquor Act 1992 (Qld)",
+      "publisher": "Official legislation register",
+      "url": "https://www.legislation.qld.gov.au/view/whole/html/inforce/current/act-1992-021",
+      "locator": "s 86(1) (current)",
+      "quote": "An application may be made for an extended trading hours approval for a licence that, if granted, would extend trading hours on a regular basis to include trading between— (a) for a commercial special facility licence relating to an airport or casino—12a.m. and 5a.m.; or (b) for a licence relating to premises in a safe night precinct—12a.m. and 3a.m.; or (c) otherwise—12a.m. and 2a.m.",
+      "accessed": "2026-12-14",
+      "checked": "register-text",
+      "corpus_version_id": null
+    }
+  ],
+  "administered_by": [],
+  "administered_by_councils": false,
+  "administration": [
+    {
+      "function": "licenses",
+      "who": "Commissioner for Liquor and Gaming (Office of Liquor and Gaming Regulation)",
+      "bodies": [],
+      "tier": "state",
+      "jurisdictions": [],
+      "note": null,
+      "sources": [
+        {
+          "title": "Liquor Act 1992 (Qld)",
+          "publisher": "Official legislation register",
+          "url": "https://www.legislation.qld.gov.au/view/whole/html/inforce/current/act-1992-021",
+          "locator": "s 4, def commissioner, words naming the body (found 12 Nov 2026) (current)",
+          "quote": "commissioner means the Commissioner for Liquor and Gaming under the Gaming Machine Act 1991 .",
+          "accessed": "2026-11-12",
+          "checked": "register-text",
+          "corpus_version_id": null
+        }
+      ]
+    }
+  ],
+  "triggers": [
+    {
+      "type": "activity",
+      "test": null,
+      "value": null,
+      "unit": null,
+      "as_at": null,
+      "note": "Selling liquor on licensed premises.",
+      "sources": []
+    }
+  ],
+  "reach": [
+    {
+      "scope": "listed",
+      "classes": [
+        "4520",
+        "4530",
+        "4511",
+        "4123"
+      ],
+      "exclude": [],
+      "activities": [],
+      "condition": "licensed premises selling liquor",
+      "legal_forms": [],
+      "in_states": [],
+      "note": null,
+      "sources": [
+        {
+          "title": "Liquor Act 1992 (Qld)",
+          "publisher": "Official legislation register",
+          "url": "https://www.legislation.qld.gov.au/view/whole/html/inforce/current/act-1992-021",
+          "locator": "s 9(1A) (current)",
+          "quote": "Subject to subsections (2) and (3), on any day other than Good Friday or Christmas Day, the ordinary trading hours of licensed premises are between 10a.m. and 12 midnight",
+          "accessed": "2026-12-14",
+          "checked": "register-text",
+          "corpus_version_id": null
+        }
+      ]
+    }
+  ],
+  "confidence": "high",
+  "confidence_note": null,
+  "records": [],
+  "ablis": [],
+  "assessment": {
+    "summary": "Licensed venues may trade only to midnight, or to 2am (3am in safe night precincts) with an extended hours approval.",
+    "marks": [
+      {
+        "driver": "competition",
+        "mark": -1,
+        "reason": "A cap on trading hours stops late-night venues competing on hours.",
+        "positions": []
+      }
+    ],
+    "main_driver": "competition",
+    "reach": "narrow",
+    "confidence": "medium",
+    "confidence_note": "The limits are quoted from the current Act. Their effect on venues' trade has not been measured here.",
+    "evidence": [
+      "https://www.legislation.qld.gov.au/view/whole/html/inforce/current/act-1992-021"
+    ],
+    "framework": "1.0",
+    "assessed_on": "2026-12-14"
+  },
+  "drafted_on": "2026-12-14",
+  "review": {
+    "status": "draft",
+    "by": null,
+    "on": null,
+    "notes": "Drafted by AI-assisted desk research on 14 December 2026 (levers phase 3, DECISIONS E-408) as the standing rule under the 2016 statewide 2am limit (qld-tafv-2016). Not yet checked."
+  }
+}

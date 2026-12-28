@@ -259,6 +259,24 @@ class ChangeRecord(_Strict):
     assessment: Assessment | None = None
     responsible: tuple[Responsibility, ...] = Field(default=(), description="Departments and regulators responsible")
     history: tuple[HistoryEvent, ...] = Field(default=(), description="Later changes, oldest first")
+    changes_rules: tuple[RecordId, ...] = Field(
+        default=(),
+        description="Reforms only: the register items or requirements whose rule this reform made, tightened or "
+        "loosened (DECISIONS E-170, E-408). A reform that names a rule here is a change, not a rule of its own",
+    )
+    removes_rule: bool = Field(
+        default=False, description="Reforms only: the reform removed a rule outright, so it has no rule to sit under"
+    )
+
+    @model_validator(mode="after")
+    def _rule_links(self) -> ChangeRecord:
+        if (self.changes_rules or self.removes_rule) and self.kind != "reform":
+            raise ValueError("changes_rules and removes_rule are for reforms only")
+        if len(set(self.changes_rules)) != len(self.changes_rules):
+            raise ValueError("changes_rules must not repeat")
+        if self.id in self.changes_rules:
+            raise ValueError("a reform cannot change itself")
+        return self
 
     @model_validator(mode="after")
     def _no_duplicates(self) -> ChangeRecord:

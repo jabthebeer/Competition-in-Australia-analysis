@@ -34,7 +34,7 @@ this file wins, above all on captions: ALICIA's charts keep their notes and sour
   | `home.html` | `index.html`, Home (built by `menu/home.py`; its figures come from the other pages' data) |
   | `growth.html` | Structural competitive conditions, in six tabs: an Overview, four on competition, and the Economic backdrop (the former economic conditions) |
   | `explorer.html` | `menu.html`, Legislative levers influencing competition, in two tabs: an Overview (biggest barriers, how they act, who sets them) and the register |
-  | `industry-lens.html` | Industry lens, in four tabs: its market, its requirements, who it answers to, pain points |
+  | `industry-lens.html` | Industry lens (data in `menu/lens.py` and `menu/lens_rows.py`): 3 lenses (Duplication, Restrictiveness, Complication), each in its own colour, over a map that opens from states to council areas; a searchable table, most severe first, with the department responsible for each law; market charts last, only once an industry is chosen. Name the department, never only its minister (DECISIONS E-803 to E-806) |
   | `regulatory-overview.html` | Regulatory overview by industry (data in `menu/overview.py`) |
   | `framework.html` | Framework (body in `menu/framework.py`); opens with a worked example |
   | `methodology.html` | Methodology (text in `menu/methodology.py`); opens with how far to rely on each part (`RELIANCE`): add a row when a page gains a new kind of figure |
@@ -130,7 +130,9 @@ Also:
   - `--c-1` to `--c-5` for series;
   - `--pos` and `--neg` for direction;
   - `--fill-*` for barrier groups;
-  - `--t-*` for tiers of government.
+  - `--t-*` for tiers of government;
+  - `--dup-*`, `--res-*` and `--com-*` (4 steps each, light to dark) for the Industry lens's 3 lenses, with
+    `--on-weak` and `--on-strong` for text on steps 1 and 2, and 3 and 4.
 
   For a palette that doesn't exist yet, use the `dataviz` skill, then add tokens.
 - **Type:** three families only.

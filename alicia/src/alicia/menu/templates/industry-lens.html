@@ -5,416 +5,308 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Literata:opsz,wght@7..72,500;7..72,600&display=swap">
 <style>
 /*__SITE_CSS__*/
-/* Layout: the Industry lens. A picker (industry, then a map of the states), a summary of the codings, then one table:
-   a row per law, a column per market position, each cell coded for its effect on competition. */
-:root {
-  --good: #1f7a3a; --good-soft: #e2f0e5; --bad: #b3261e; --bad-soft: #f8e2df;
-  --mixed: #8a5a00; --mixed-soft: #faefd5; --unclear: #6b6a65; --unclear-soft: #ecebe5; --on-solid: #ffffff;
-  --map-fill: #d9d8d0; --map-hover: #c3c2b7;
-}
-@media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]) {
-    --good: #73cf8f; --good-soft: #173020; --bad: #f08a82; --bad-soft: #3a1d1a;
-    --mixed: #f2c46b; --mixed-soft: #2e2512; --unclear: #a5a49c; --unclear-soft: #262624; --on-solid: #0b0b0b;
-    --map-fill: #3a3a36; --map-hover: #4a4a46;
-  }
-}
-:root[data-theme="dark"] {
-  --good: #73cf8f; --good-soft: #173020; --bad: #f08a82; --bad-soft: #3a1d1a;
-  --mixed: #f2c46b; --mixed-soft: #2e2512; --unclear: #a5a49c; --unclear-soft: #262624; --on-solid: #0b0b0b;
-  --map-fill: #3a3a36; --map-hover: #4a4a46;
-}
-.pick { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: 16px; align-items: start; }
-@media (max-width: 860px) { .pick { grid-template-columns: minmax(0, 1fr); } }
-.field { display: grid; gap: 6px; }
-.field label { font-size: var(--step--1); color: var(--ink-3); font-weight: 500; }
-.field input[type="search"] { font: inherit; font-size: var(--step-0); padding: 6px 10px; border: 1px solid var(--line-strong); border-radius: 6px; background: var(--surface); color: var(--ink); width: 100%; }
-.field select { font-size: var(--step-0); padding: 6px 8px; width: 100%; }
-.field label.second { margin-top: 6px; }
-.tier-tag { display: inline-block; font-size: 0.75rem; font-weight: 600; line-height: 1.5; border-radius: 4px; padding: 0 7px; color: var(--ink); white-space: nowrap; }
-.tier-tag.t-cth { background: color-mix(in oklab, var(--t-cth) 16%, var(--surface)); border: 1px solid var(--t-cth); }
-.tier-tag.t-state { background: color-mix(in oklab, var(--t-state) 16%, var(--surface)); border: 1px solid var(--t-state); }
-.tier-tag.t-local { background: color-mix(in oklab, var(--t-local) 16%, var(--surface)); border: 1px solid var(--t-local); }
-.chip[data-tier][aria-pressed="true"] { font-weight: 600; }
-.chip[data-tier] .dot { width: 9px; height: 9px; border-radius: 50%; display: inline-block; }
-.tags { display: flex; flex-wrap: wrap; gap: 4px; margin: 4px 0; align-items: center; }
-.cls-tag { font: inherit; font-size: 0.75rem; line-height: 1.5; border: 1px solid var(--accent); color: var(--accent); background: var(--accent-soft); border-radius: 999px; padding: 0 8px; cursor: pointer; }
-.cls-tag:hover, .cls-tag:focus-visible { background: var(--accent); color: var(--surface); }
-details.more-tags { display: contents; }
-details.more-tags > summary { list-style: none; cursor: pointer; font-size: 0.75rem; color: var(--accent); padding: 0 4px; }
-details.more-tags > summary::-webkit-details-marker { display: none; }
-details.more-tags[open] > summary { display: none; }
-.cls-head { display: grid; gap: 4px; margin-top: 6px; }
-.cls-head .code { font-family: var(--font-mono); color: var(--ink-3); }
-.cls-head h2 { font-size: var(--step-2); }
-.crumbs { font-size: var(--step--1); color: var(--ink-3); margin: 0; }
-.tag { display: inline-block; font-size: 0.75rem; line-height: 1.5; border: 1px solid var(--line-strong); border-radius: 999px; padding: 0 8px; color: var(--ink-2); white-space: nowrap; }
-.tag.warn { border-color: var(--warn-ink); color: var(--warn-ink); background: var(--warn-soft); }
-details.defn > summary { cursor: pointer; font-size: var(--step--1); color: var(--accent); }
-details.defn p { margin: 6px 0 0; font-size: var(--step--1); color: var(--ink-2); max-width: 75ch; }
-.map-wrap { display: grid; gap: 8px; }
-.map-wrap label { font-size: var(--step--1); color: var(--ink-3); font-weight: 500; margin-top: 6px; }
-.map-wrap select { font-size: var(--step-0); padding: 6px 8px; width: 100%; }
-.council-note { margin: 0; }
-/* Council map (DECISIONS E-802): the chosen state's council areas, shaded, each one a button. */
-.cmap { grid-column: 1 / -1; display: grid; gap: 8px; border-top: 1px solid var(--line); padding-top: 12px; }
-.cmap-head { display: flex; flex-wrap: wrap; gap: 8px 16px; align-items: center; justify-content: space-between; }
-.cmap-head h2 { font-size: var(--step-1); margin: 0; }
-.cmap svg { width: 100%; height: auto; max-height: 460px; display: block; }
-.cmap path.lga { stroke: var(--surface); stroke-width: 0.6; cursor: pointer; fill: var(--map-fill); vector-effect: non-scaling-stroke; }
-.cmap path.lga.s1 { fill: color-mix(in oklab, var(--accent) 22%, var(--surface)); }
-.cmap path.lga.s2 { fill: color-mix(in oklab, var(--accent) 42%, var(--surface)); }
-.cmap path.lga.s3 { fill: color-mix(in oklab, var(--accent) 64%, var(--surface)); }
-.cmap path.lga.s4 { fill: color-mix(in oklab, var(--accent) 88%, var(--surface)); }
-.cmap path.lga:hover, .cmap path.lga:focus-visible { stroke: var(--ink); stroke-width: 1.5; outline: none; }
-.cmap path.lga.on { stroke: var(--ink); stroke-width: 2.5; }
-.cmap-legend { display: flex; flex-wrap: wrap; gap: 4px 14px; font-size: var(--step--1); color: var(--ink-2); align-items: center; }
-.cmap-legend .sw { display: inline-block; width: 14px; height: 14px; border-radius: 3px; margin-right: 5px; vertical-align: -2px; border: 1px solid var(--line); }
-.map-wrap svg { width: 100%; height: auto; max-height: 360px; display: block; }
-.map-wrap path.st { fill: var(--map-fill); stroke: var(--surface); stroke-width: 1.6; cursor: pointer; transition: fill 0.12s; }
-.map-wrap path.st:hover, .map-wrap path.st:focus-visible { fill: var(--map-hover); outline: none; }
-.map-wrap path.st[aria-pressed="true"] { fill: var(--accent); }
-.map-wrap text.st-lab { font-size: 34px; font-weight: 600; fill: var(--ink-2); pointer-events: none; }
-.map-wrap text.st-lab.on { fill: var(--surface); }
-.map-wrap .callout line { stroke: var(--ink-3); stroke-width: 1.2; }
-.map-wrap .callout circle { fill: transparent; stroke: var(--ink-3); stroke-width: 1.5; cursor: pointer; }
-.map-wrap .callout circle[aria-pressed="true"] { fill: var(--accent); stroke: var(--accent); }
-.map-wrap .callout text { font-size: 30px; font-weight: 600; fill: var(--ink-2); cursor: pointer; }
-.state-chips .chip[aria-pressed="true"] { background: var(--accent); color: var(--surface); border-color: var(--accent); }
-.where { font-size: var(--step--1); color: var(--ink-2); margin: 0; }
-.tiles.lens { grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr)); }
-.tile .tally { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 4px; }
-.cnt { font-size: var(--step--1); border-radius: 6px; padding: 1px 8px; font-weight: 600; }
-.cnt.positive { background: var(--good-soft); color: var(--good); }
-.cnt.negative { background: var(--bad-soft); color: var(--bad); }
-.cnt.mixed { background: var(--mixed-soft); color: var(--mixed); }
-.legend-row { display: flex; flex-wrap: wrap; gap: 6px 14px; align-items: center; font-size: var(--step--1); color: var(--ink-2); }
-table.lens { border-collapse: separate; border-spacing: 0; width: 100%; font-size: var(--step--1); }
-table.lens th, table.lens td { padding: 8px; border-bottom: 1px solid var(--line); vertical-align: top; text-align: left; }
-table.lens thead th { position: sticky; top: 0; z-index: 2; background: var(--surface); color: var(--ink); font-weight: 600; border-bottom: 1px solid var(--line-strong); width: 22%; }
-table.lens thead th:first-child { width: auto; }
-table.lens thead th .q { display: block; font-weight: 400; color: var(--ink-3); font-size: 0.75rem; margin-top: 2px; }
-.law-title { font-weight: 600; color: var(--ink); font-size: var(--step-0); }
-.law-meta { display: flex; flex-wrap: wrap; gap: 4px; margin: 4px 0; }
-.law-names { margin: 2px 0 0; color: var(--ink-2); }
-.law-names a { color: var(--ink-2); }
-.qual { margin: 4px 0 0; color: var(--ink-2); }
-.why-short { margin: 4px 0 0; color: var(--ink-2); display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; max-width: 60ch; }
-details.more > summary { cursor: pointer; color: var(--accent); margin-top: 4px; width: max-content; }
-details.more p { margin: 6px 0 0; color: var(--ink-2); max-width: 70ch; }
-details.more ul { margin: 4px 0 0; padding-left: 18px; color: var(--ink-2); }
-.eff { display: grid; gap: 4px; }
-.pill { display: inline-flex; align-items: center; gap: 5px; width: max-content; max-width: 100%; border-radius: 6px; padding: 2px 9px; font-weight: 600; }
-.pill .sym { font-family: var(--font-mono); }
-.pill.positive.strong { background: var(--good); color: var(--on-solid); }
-.pill.negative.strong { background: var(--bad); color: var(--on-solid); }
-.pill.mixed.strong { background: var(--mixed); color: var(--on-solid); }
-.pill.unclear { background: var(--unclear-soft); color: var(--unclear); }
-.pill.positive.weak { background: var(--good-soft); color: var(--good); }
-.pill.negative.weak { background: var(--bad-soft); color: var(--bad); }
-.pill.mixed.weak { background: var(--mixed-soft); color: var(--mixed); }
-.eff .phrase { margin: 0; color: var(--ink); }
-.eff .why { color: var(--ink-2); margin: 0; }
-.eff .ch { color: var(--ink-3); font-weight: 600; }
-td.none { color: var(--ink-3); }
-td.c-positive { background: color-mix(in oklab, var(--good-soft) 55%, transparent); }
-td.c-negative { background: color-mix(in oklab, var(--bad-soft) 55%, transparent); }
-td.c-mixed { background: color-mix(in oklab, var(--mixed-soft) 55%, transparent); }
-.empty { padding: 18px; text-align: center; color: var(--ink-2); }
-.more-rows { display: flex; flex-wrap: wrap; gap: 8px 16px; align-items: center; }
-.mk-stats { display: grid; gap: 3px; margin-bottom: 8px; padding-bottom: 8px; border-bottom: 1px solid var(--line); }
-.mk-stats .big { font-family: var(--font-display); font-size: var(--step-2); font-weight: 600; line-height: 1.1; color: var(--ink); }
-.mk-stats .line { font-size: var(--step--1); color: var(--ink-2); }
-.lvl { display: inline-block; font-size: 0.7rem; color: var(--ink-3); border: 1px solid var(--line); border-radius: 4px; padding: 0 5px; margin-left: 4px; white-space: nowrap; }
-.tile .t-head { font-size: var(--step--1); color: var(--ink-3); font-weight: 600; }
+/* The Industry lens (DECISIONS E-803): three lenses, a map of Australia that opens on a state's councils, the rules
+   behind it in a table, and the market figures of the industry chosen. */
+/* The lens on show sets the ramp that its map, ratings and buttons use. */
+[data-lens="dup"] { --l1: var(--dup-1); --l2: var(--dup-2); --l3: var(--dup-3); --l4: var(--dup-4); }
+[data-lens="res"] { --l1: var(--res-1); --l2: var(--res-2); --l3: var(--res-3); --l4: var(--res-4); }
+[data-lens="com"] { --l1: var(--com-1); --l2: var(--com-2); --l3: var(--com-3); --l4: var(--com-4); }
+
+.lenses { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+.lens { font: inherit; text-align: left; color: var(--ink); background: var(--surface); border: 1px solid var(--line-strong); border-radius: 10px; padding: 14px 16px; cursor: pointer; display: grid; gap: 4px; align-content: start; }
+.lens b { font: 600 var(--step-1)/1.25 var(--font-display); display: flex; align-items: center; gap: 10px; }
+.lens span { font-size: var(--step--1); color: var(--ink-2); }
+.lens i { flex: none; width: 44px; height: 12px; background: linear-gradient(90deg, var(--l1) 25%, var(--l2) 25% 50%, var(--l3) 50% 75%, var(--l4) 75%); }
+.lens:hover { border-color: var(--l3); }
+.lens[aria-pressed="true"] { border-color: var(--l3); box-shadow: inset 0 0 0 1px var(--l3); background: color-mix(in oklab, var(--l1) 38%, var(--surface)); }
+
+/* The map, and beside it the choices and what they show. */
+.stage { display: grid; grid-template-columns: minmax(0, 1.55fr) minmax(0, 1fr); gap: 24px; padding: 18px; }
+.mapbox { display: grid; gap: 10px; align-content: start; }
+.crumbs { display: flex; flex-wrap: wrap; gap: 8px 10px; align-items: center; min-height: 44px; }
+.crumbs h2 { font-size: var(--step-1); }
+.crumbs .chips { margin-left: auto; }
+#map { width: 100%; height: auto; max-height: 560px; display: block; }
+.geo { stroke: var(--surface); stroke-width: 1.5; vector-effect: non-scaling-stroke; cursor: pointer; }
+.geo.lga { stroke-width: 0.7; }
+.geo:hover, .geo:focus-visible { stroke: var(--ink); stroke-width: 2; outline: none; }
+.geo.on { stroke: var(--ink); stroke-width: 2.5; }
+/* Sizes in the map's own units: its frame is 1,000 wide. */
+#map .name { font: 600 26px var(--font-body); text-anchor: middle; pointer-events: none; fill: var(--on-weak); }
+#map .value { font: 500 34px var(--font-mono); text-anchor: middle; pointer-events: none; fill: var(--on-weak); }
+#map .name.small { font-size: 22px; }
+#map .value.small { font-size: 24px; }
+#map .strong { fill: var(--on-strong); }
+#map .outside { fill: var(--ink); text-anchor: start; }
+#map .callout { stroke: var(--ink-3); stroke-width: 1.4; }
+.legend { display: flex; flex-wrap: wrap; gap: 6px 14px; font-size: var(--step--1); color: var(--ink-2); align-items: center; }
+.sw { display: inline-block; width: 16px; height: 12px; margin-right: 6px; vertical-align: -1px; }
+.sw.unread { background: repeating-linear-gradient(45deg, var(--map-none) 0 3px, var(--map-hatch) 3px 5px); }
+.side { display: grid; gap: 14px; align-content: start; }
+.side label.field { display: grid; gap: 5px; font-size: var(--step--1); font-weight: 600; color: var(--ink-2); }
+.side select { min-height: 44px; font-size: var(--step-0); width: 100%; }
+.side .chips { gap: 5px; }
+.side .chip { min-height: 36px; padding-inline: 9px; }
+.check { display: flex; gap: 8px; align-items: center; font-size: var(--step--1); color: var(--ink-2); min-height: 32px; }
+.reading { border-top: 1px solid var(--line); padding-top: 14px; display: grid; gap: 10px; }
+.reading p { margin: 0; font-size: var(--step--1); color: var(--ink-2); }
+.figs { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; margin: 0; }
+.figs div { display: flex; flex-direction: column-reverse; justify-content: flex-end; }
+.figs dd { margin: 0; font: 600 var(--step-3)/1.1 var(--font-display); font-variant-numeric: tabular-nums; }
+.figs dt { font-size: var(--step--1); color: var(--ink-2); line-height: 1.35; }
+.rank { display: grid; gap: 4px; }
+.rank h3 { font: 600 var(--step--1)/1.4 var(--font-body); color: var(--ink-2); margin-bottom: 2px; }
+.rank button { font: inherit; font-size: var(--step--1); color: var(--ink); background: none; border: 0; border-radius: 6px; padding: 3px 4px; margin: 0 -4px; display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr) 2.2rem; gap: 10px; align-items: center; text-align: left; cursor: pointer; }
+.rank button:hover { background: color-mix(in oklab, var(--l1) 45%, var(--surface)); }
+.rank i { height: 10px; background: var(--l3); display: block; }
+.rank em { font: 500 var(--step--1) var(--font-mono); text-align: right; }
+
+/* The table. It scrolls inside its panel, under its headings; on a phone each row is a card. */
+.tools { display: flex; flex-wrap: wrap; gap: 10px 16px; align-items: center; }
+.tools input[type=search] { font: inherit; min-height: 44px; padding: 0 12px; border: 1px solid var(--line-strong); border-radius: 6px; background: var(--surface); color: var(--ink); width: min(100%, 22rem); }
+.tools select { min-height: 44px; max-width: min(100%, 24rem); }
+.tools .chip { min-height: 36px; }
+.tools .xl-btn { min-height: 36px; margin-left: auto; }
+.keys { display: flex; flex-wrap: wrap; gap: 6px 20px; font-size: var(--step--1); color: var(--ink-2); margin: 0; align-items: center; }
+.keys i { display: inline-block; width: 22px; height: 14px; vertical-align: -2px; margin-right: 7px; }
+.keys .dept-key { background: color-mix(in oklab, var(--accent) 15%, var(--surface)); border-left: 4px solid var(--accent); }
+.keys .body-key { border: 1.5px solid var(--accent); }
+.rules-wrap { padding: 0; overflow: auto; max-height: 78vh; }
+table.rules { border-collapse: separate; border-spacing: 0; width: 100%; min-width: 1200px; font-size: var(--step--1); table-layout: fixed; }
+table.rules.one-state { min-width: 860px; }
+table.rules th, table.rules td { text-align: left; vertical-align: top; padding: 10px 8px; border-bottom: 1px solid var(--line); overflow-wrap: break-word; }
+table.rules:not(.one-state) :is(th, td):nth-child(n+3) { padding-inline: 5px; }
+table.rules thead th { position: sticky; top: 0; z-index: 3; background: var(--surface); border-bottom: 1px solid var(--line-strong); color: var(--ink-2); font-weight: 600; }
+table.rules th small { display: block; font-weight: 400; font-size: var(--step--1); line-height: 1.3; }
+table.rules td:is(.empty, .unread) { color: var(--ink-3); }
+table.rules tr.open { background: color-mix(in oklab, var(--l1) 22%, var(--surface)); }
+table.rules tr.open > td { border-bottom-color: transparent; }
+.sev { display: grid; gap: 4px; justify-items: start; }
+.sev .no { font-family: var(--font-mono); color: var(--ink-2); }
+.sev .band { font-weight: 600; white-space: nowrap; }
+.meter { display: flex; gap: 2px; }
+.meter i { width: 14px; height: 8px; background: var(--map-none); }
+.meter i.on { background: var(--l3); }
+.meter[data-band="3"] i.on { background: var(--l4); }
+.meter[data-band="1"] i.on { background: var(--l2); }
+.rule-name { font: 600 var(--step-0)/1.35 var(--font-body); color: var(--ink); background: none; border: 0; padding: 0; text-align: left; cursor: pointer; }
+.rule-name:hover { text-decoration: underline; }
+.sub { margin: 4px 0 0; color: var(--ink-2); }
+.law { hyphens: auto; font: inherit; font-size: var(--step--1); line-height: 1.35; color: var(--accent); background: none; border: 0; padding: 2px 0; text-align: left; text-decoration: underline; text-underline-offset: 2px; cursor: pointer; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 4; overflow: hidden; max-width: 100%; }
+.law:hover { text-decoration-thickness: 2px; }
+.law + .dept, .asks + .dept { margin-top: 10px; }
+.job { margin: 6px 0 0; color: var(--ink); }
+.job.similar { color: var(--ink-2); }
+.job-tag { display: inline-block; font-weight: 600; color: var(--ink); background: color-mix(in oklab, var(--l1) 70%, var(--surface)); border: 1px solid var(--l3); border-radius: 6px; padding: 0 6px; white-space: nowrap; }
+.similar .job-tag, .job-tag.similar { background: none; border-color: var(--line-strong); color: var(--ink-2); }
+/* The department responsible for a law (filled), and the body a business answers to day to day (outlined). They look
+   the same in every lens, because the department is where a change to the law starts. */
+.dept { font: inherit; font-size: var(--step--1); line-height: 1.3; color: var(--ink); background: color-mix(in oklab, var(--accent) 15%, var(--surface)); border: 0; border-left: 4px solid var(--accent); border-radius: 0 6px 6px 0; padding: 4px 4px 4px 6px; margin: 0 0 4px; width: 100%; display: block; text-align: left; overflow-wrap: break-word; hyphens: auto; }
+.dept :is(b, i, span) { display: block; }
+.dept b { font-weight: 600; }
+.dept i { font-style: normal; color: var(--ink-2); }
+.dept .label, .body .label { font-weight: 600; color: var(--ink-2); }
+button.dept { cursor: pointer; }
+button.dept:hover { background: color-mix(in oklab, var(--accent) 26%, var(--surface)); }
+.dept.on { background: var(--accent); color: var(--surface); }
+.dept.on :is(i, .label) { color: inherit; }
+.dept.big { padding: 8px 10px; margin-bottom: 6px; }
+.dept.big b { font-size: var(--step-0); }
+.body { padding: 8px 10px; margin: 10px 0 0; border: 1.5px solid var(--accent); border-radius: 6px; line-height: 1.4; }
+.body .label { display: block; }
+.body p { margin: 0; }
+.body p + p { margin-top: 4px; }
+.asks { margin: 4px 0 0; color: var(--ink-2); }
+/* What sits behind a row, opened by its title. */
+.detail { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr); gap: 10px 28px; padding: 2px 4px 12px; }
+.detail h3 { margin: 0 0 6px; font: 600 var(--step--1)/1.4 var(--font-display); }
+.detail h3:not(:first-child) { margin-top: 14px; }
+.detail ul { margin: 0; padding-left: 18px; display: grid; gap: 6px; }
+.detail blockquote { margin: 4px 0 0; padding-left: 10px; border-left: 2px solid var(--line-strong); color: var(--ink-2); }
+.points { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 6px 12px; margin: 0; }
+.points dd { margin: 0; font-family: var(--font-mono); text-align: right; }
+.detail ul.by-place { padding: 0; list-style: none; }
+.by-place li { display: grid; grid-template-columns: 4.2rem minmax(0, 1fr); gap: 8px; }
+.by-place .dept { margin: 0 0 3px; }
+.ask { padding: 34px 18px; display: grid; gap: 12px; justify-items: center; text-align: center; }
+.ask p { margin: 0; color: var(--ink-2); max-width: 60ch; }
+.ask .chips { justify-content: center; }
+.ask .chip { min-height: 44px; }
+/* The card for a law's clause or a department. */
+#card { position: fixed; z-index: 50; width: min(26rem, calc(100vw - 24px)); max-height: 60vh; overflow: auto; background: var(--surface); border: 1px solid var(--line-strong); border-radius: 10px; box-shadow: 0 8px 28px rgb(0 0 0 / 0.2); padding: 14px; font-size: var(--step--1); display: grid; gap: 10px; }
+#card h3 { font: 600 var(--step-0)/1.35 var(--font-body); }
+#card p { margin: 0; color: var(--ink-2); }
+#card blockquote { margin: 0; padding-left: 10px; border-left: 2px solid var(--l3); }
+#card section { display: grid; gap: 6px; }
+#card section + section { border-top: 1px solid var(--line); padding-top: 10px; }
+#card .close { justify-self: end; }
+
+table.method td { white-space: normal; text-align: left; vertical-align: top; }
+table.method td:first-child { font-weight: 600; width: 9.5rem; }
+
+/* Market figures. */
+#market .charts-grid { grid-template-columns: repeat(auto-fit, minmax(min(100%, 21rem), 1fr)); }
 .sizebars { display: grid; gap: 10px; }
 .sizebar .lab { font-size: var(--step--1); color: var(--ink-2); margin-bottom: 3px; }
-.sizebar .bar { display: flex; height: 26px; border-radius: 5px; overflow: hidden; background: var(--grid); }
-.sizebar .seg { display: flex; align-items: center; justify-content: center; font-size: 0.72rem; font-weight: 600; color: var(--on-seg, #fff); white-space: nowrap; overflow: hidden; min-width: 0; }
-.seg.b0 { background: color-mix(in oklab, var(--seq) 30%, var(--surface)); color: var(--ink); }
-.seg.b1 { background: color-mix(in oklab, var(--seq) 55%, var(--surface)); color: var(--ink); }
-.seg.b2 { background: color-mix(in oklab, var(--seq) 80%, var(--surface)); color: var(--surface); }
+.sizebar .bar { display: flex; gap: 2px; height: 26px; }
+.sizebar .seg { display: flex; align-items: center; justify-content: center; font-size: var(--step--1); font-weight: 600; white-space: nowrap; overflow: hidden; min-width: 0; }
+.seg.b1 { background: color-mix(in oklab, var(--seq) 35%, var(--surface)); color: var(--ink); }
+.seg.b2 { background: color-mix(in oklab, var(--seq) 70%, var(--surface)); color: var(--surface); }
 .seg.b3 { background: var(--seq); color: var(--surface); }
 .mk-legend { display: flex; flex-wrap: wrap; gap: 4px 14px; font-size: var(--step--1); color: var(--ink-2); }
-.mk-legend .sw { display: inline-block; width: 12px; height: 12px; border-radius: 3px; vertical-align: -2px; margin-right: 5px; }
+.mk-legend .sw { width: 12px; }
 .mk-legend .ln { display: inline-block; width: 16px; height: 0; border-top: 2px solid; vertical-align: 3px; margin-right: 5px; }
 .mk-legend .ln.dash { border-top-style: dashed; }
-/* Summary strip: reuses .tiles; the first tile leads. */
-.tiles.summary { grid-template-columns: repeat(auto-fit, minmax(min(100%, 9.5rem), 1fr)); margin: 0; }
-.tiles.summary .tile { background: var(--surface); }
-.tiles.summary .tile.lead { border-color: var(--accent); box-shadow: inset 3px 0 0 var(--accent); }
-.tierbar { display: flex; height: 8px; border-radius: 999px; overflow: hidden; margin: 6px 0 2px; background: var(--line); }
-.tierbar span { display: block; height: 100%; }
-/* Flags: the kind of pain point. Colour is backed by the word. */
-.flag { display: inline-block; font-size: var(--step--1); font-weight: 600; line-height: 1.4; border-radius: 999px; padding: 0 9px; border: 1px solid var(--line-strong); color: var(--ink-2); background: var(--surface); white-space: nowrap; }
-.flag.dup { border-color: var(--bad); color: var(--bad); background: var(--bad-soft); }
-.flag.var { border-color: var(--warn-ink); color: var(--warn-ink); background: var(--warn-soft); }
-.flag.multi { border-color: var(--accent); color: var(--accent); background: var(--accent-soft); }
-/* Pain-point cards: one per problem, ranked. */
-.cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 340px), 1fr)); gap: 12px; }
-.card { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 14px 16px; display: grid; gap: 8px; align-content: start; min-width: 0; }
-.card h3 { font-size: var(--step-0); font-family: var(--font-body); font-weight: 600; }
-.card .rank { font-family: var(--font-mono); font-size: var(--step--1); color: var(--ink-3); }
-.card dl.who { margin: 0; display: grid; grid-template-columns: max-content minmax(0, 1fr); gap: 2px 10px; font-size: var(--step--1); }
-.card dl.who dt { color: var(--ink-3); font-weight: 600; }
-.card dl.who dd { margin: 0; color: var(--ink); }
-.card .who-head { font-size: var(--step--1); color: var(--ink-3); font-weight: 600; margin: 0; }
-.card .basis { font-size: var(--step--1); color: var(--ink-2); border-top: 1px solid var(--line); padding-top: 8px; display: grid; gap: 4px; }
-.card blockquote { margin: 0; padding-left: 10px; border-left: 2px solid var(--line-strong); color: var(--ink-2); }
-.card .remedy strong, .card .basis strong { color: var(--ink); }
-/* Regulatory overlap: regimes by level of government, and who does what. */
-.venn-wrap { display: grid; grid-template-columns: minmax(0, 320px) minmax(0, 1fr); gap: 20px; align-items: start; }
-@media (max-width: 820px) { .venn-wrap { grid-template-columns: minmax(0, 1fr); } }
-svg.venn { width: 100%; max-width: 320px; height: auto; display: block; }
-svg.venn circle { fill-opacity: 0.14; stroke-width: 2; }
-svg.venn text { fill: var(--ink); font-family: var(--font-body); }
-svg.venn text.n { font-family: var(--font-mono); font-size: 20px; }
-svg.venn text.lab { font-size: 13px; font-weight: 600; }
-.regions { display: grid; gap: 12px; }
-.regions h4 { margin: 0 0 6px; font-size: var(--step--1); color: var(--ink-3); font-weight: 600; }
-.chip .iss { color: var(--bad); font-weight: 600; }
-.reg-detail { display: grid; gap: 8px; align-content: start; }
-.reg-detail > h4, .reg-detail > p { margin: 0; }
-.reg-detail ul { margin: 0; padding-left: 18px; display: grid; gap: 4px; font-size: var(--step--1); color: var(--ink-2); }
-table.data.grid th, table.data.grid td { text-align: left; white-space: normal; vertical-align: top; }
-table.data.grid thead th { color: var(--ink-2); font-weight: 600; }
-table.data.grid tbody th { font-weight: 600; color: var(--ink); min-width: 9rem; }
-table.data.grid td.hot { background: var(--bad-soft); box-shadow: inset 3px 0 0 var(--bad); }
-table.data.grid .who { display: block; }
-table.data.grid .n { color: var(--ink-3); font-family: var(--font-mono); }
-table.data.grid td.here, table.data.grid th.here { background: var(--accent-soft); }
-table.data.grid tr.group th { color: var(--ink-3); font-weight: 600; background: var(--bg); }
-.colhead { display: inline-flex; align-items: center; gap: 6px; }
-.colhead .dot { width: 9px; height: 9px; border-radius: 50%; display: inline-block; }
-/* Laws for the industry: a list, or the business's journey. */
-.laws { display: grid; gap: 8px; }
-.law-row { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 10px 14px; display: grid; gap: 4px; min-width: 0; }
-.law-row .meta { font-size: var(--step--1); color: var(--ink-2); margin: 0; }
-.law-row .cls-tag, .law-row .tag, details.base .tag, .card .flag { max-width: 100%; white-space: normal; text-align: left; }
-details.base { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 10px 14px; }
-details.base > summary { cursor: pointer; font-weight: 600; }
-.journey { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 200px), 1fr)); gap: 10px; }
-.stage { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 12px; display: grid; gap: 8px; align-content: start; min-width: 0; }
-.stage .sh { display: grid; gap: 2px; border-bottom: 1px solid var(--line); padding-bottom: 8px; }
-.stage .step { font-family: var(--font-mono); font-size: var(--step--1); color: var(--accent); }
-.stage .item { border: 1px solid var(--accent); border-radius: 6px; padding: 8px; display: grid; gap: 4px; font-size: var(--step--1); }
-@media (max-width: 760px) { .chip, .chips .chip { min-height: 44px; padding-inline: 14px; } }
-/* Phones: each law becomes a card with its three positions stacked and labelled. */
-@media (max-width: 760px) {
-  table.lens thead { display: none; }
-  table.lens, table.lens tbody, table.lens tr, table.lens td, table.lens th { display: block; width: 100%; }
-  table.lens tr.law { border: 1px solid var(--line); border-radius: 8px; margin-bottom: 10px; background: var(--surface); }
-  table.lens tr.law td { border-bottom: 1px solid var(--line); }
-  table.lens tr.law td:last-child { border-bottom: 0; }
-  table.lens tr.law td[data-label]::before { content: attr(data-label); display: block; font-size: 0.75rem; color: var(--ink-3); font-weight: 600; margin-bottom: 4px; }
+.chart-card .say { margin: 2px 0 0; font-size: var(--step--1); color: var(--ink-2); }
+
+@media (max-width: 860px) {
+  .stage { grid-template-columns: minmax(0, 1fr); }
+  /* The choices come above the map, and what they show below it. */
+  .side { display: contents; }
+  .mapbox { order: 1; }
+  .reading, .rank { order: 2; }
+  .detail { grid-template-columns: minmax(0, 1fr); }
 }
-/* What the law says: each law's quoted provisions, with a link to the provision (hover preview; button for tap and keyboard). */
-.cite-btn { margin-top: 4px; padding: 2px 10px; border: 1px solid var(--line-strong); border-radius: 999px; background: var(--surface); color: var(--accent); font: inherit; font-size: var(--step--1); cursor: pointer; justify-self: start; }
-.cite-btn:hover, .cite-btn:focus-visible { border-color: var(--accent); }
-.cite-btn[aria-expanded="true"] { background: var(--accent-soft); }
-.cite-row { display: flex; flex-wrap: wrap; gap: 6px; align-items: flex-start; }
-.cite-item .what { color: var(--ink-3); }
-.card .law-quote { display: grid; gap: 4px; }
-.cite-card { margin-top: 6px; padding: 10px 12px; background: var(--surface); border: 1px solid var(--line); border-radius: 10px; display: grid; gap: 10px; max-width: 72ch; }
-.cite-card[hidden] { display: none; }
-.cite-item { display: grid; gap: 4px; font-size: var(--step--1); color: var(--ink-2); min-width: 0; overflow-wrap: anywhere; }
-.cite-item + .cite-item { border-top: 1px solid var(--line); padding-top: 8px; }
-.cite-item blockquote { margin: 0; padding-left: 10px; border-left: 2px solid var(--line-strong); color: var(--ink); }
-.cite-item p { margin: 0; }
-#cite-pop { position: fixed; z-index: 50; width: min(30rem, calc(100vw - 32px)); max-height: 60vh; overflow: auto; margin: 0; pointer-events: none; box-shadow: 0 6px 24px rgb(0 0 0 / 0.18); }
-@media (max-width: 640px) { .cite-btn { min-height: 44px; } }
+@media (max-width: 700px) {
+  .lenses { gap: 8px; grid-template-columns: minmax(0, 1fr); }
+  .lens { padding: 10px 14px; }
+  .crumbs .chips { margin-left: 0; }
+  .crumbs .chip, .side .chip, .tools .chip, .tools .xl-btn, #market .xl-btn, .check, .law, .rank button { min-height: 44px; }
+  .tools select, .tools input[type=search] { width: 100%; max-width: none; }
+  .rules-wrap { max-height: none; background: none; border: 0; }
+  table.rules, table.rules.one-state { min-width: 0; }
+  table.rules, .rules :is(tbody, tr, td) { display: block; }
+  .rules thead { display: none; }
+  .rules tr:not(.open) { background: var(--surface); }
+  .rules tr { border: 1px solid var(--line); border-radius: 10px; margin-bottom: 10px; padding: 8px 6px; }
+  .rules tr.row.open { border-bottom: 0; border-radius: 10px 10px 0 0; margin-bottom: 0; }
+  .rules tr.more-row { border-top: 0; border-radius: 0 0 10px 10px; }
+  table.rules td, table.rules:not(.one-state) td:nth-child(n+3) { border: 0; padding: 4px 8px; }
+  .rules td.place { display: grid; grid-template-columns: 6.2rem minmax(0, 1fr); gap: 8px; }
+  .rules td.place.empty { display: none; }
+  .rules td.place::before { content: attr(data-label); font-weight: 600; color: var(--ink-2); padding-top: 2px; }
+  .sev { display: flex; align-items: center; gap: 10px; }
+  .dept { min-height: 44px; padding: 6px 8px; }
+  table.method :is(tbody, tr, td) { display: block; }
+  table.method td:first-child { width: auto; border-bottom: 0; padding-bottom: 0; }
+}
 </style>
 
-<div class="wrap">
+<div class="wrap" id="page" data-lens="dup">
   <header class="top">
     <!--__NAV__-->
     <p class="kicker">ALICIA · Bottom up</p>
     <h1>Industry lens <!--__BETA__--></h1>
+    <p class="lede">See where rules on business are duplicated, restrictive or hard to follow. Choose a lens, then select a state on the map to see its councils.</p>
+    <p class="note" id="coverage"></p>
   </header>
 
-  <p class="notice" id="beta-note"></p>
+  <p class="notice"><strong>Draft.</strong> The rules, the severity ratings and the matching of laws to departments come from AI-assisted desk research. A person has not checked them yet. A high rating shows where to look first, not that a rule is unnecessary.</p>
 
-  <section class="panel pick" aria-label="Choose an industry and a place">
-    <div class="field">
-      <label for="div-select">Industry division (ANZSIC)</label>
-      <select id="div-select"></select>
-      <label for="cls-search" class="second">Class within the division (optional)</label>
-      <input type="search" id="cls-search" placeholder="Filter this division's classes, e.g. cafes or 4511" autocomplete="off">
-      <select id="cls-select" aria-label="ANZSIC class within the division"></select>
-      <div class="cls-head" id="cls-head"></div>
-    </div>
-    <div class="map-wrap">
-      <span class="small muted" id="map-label">State or territory</span>
-      <svg id="map" role="group" aria-labelledby="map-label"></svg>
-      <div class="chips state-chips" id="state-chips" role="group" aria-label="State or territory"></div>
-      <label for="council-select">Council area (optional)</label>
-      <select id="council-select"></select>
-      <p class="small muted council-note" id="council-note"></p>
-    </div>
-    <div class="cmap" id="cmap">
-      <div class="cmap-head">
-        <h2 id="cmap-title">Council areas</h2>
-        <div class="chips" id="cmap-zoom" role="group" aria-label="Map extent">
+  <div class="lenses" role="group" aria-label="Lens">
+    <button type="button" class="lens" data-lens="dup" aria-pressed="true"><b><i></i>Duplication</b><span>Two or more governments, or several bodies, regulate the same thing.</span></button>
+    <button type="button" class="lens" data-lens="res" aria-pressed="false"><b><i></i>Restrictiveness</b><span>Rules that prohibit or inhibit what a business does.</span></button>
+    <button type="button" class="lens" data-lens="com" aria-pressed="false"><b><i></i>Complication</b><span>Unclear rules, conflicting rules, or many bodies to answer to. Choose an industry first.</span></button>
+  </div>
+
+  <section class="panel stage" aria-labelledby="map-title">
+    <div class="mapbox">
+      <div class="crumbs">
+        <button type="button" class="btn" id="back" hidden>Back to Australia</button>
+        <h2 id="map-title"></h2>
+        <button type="button" class="info" data-for="map-about" aria-describedby="map-about" aria-label="About this map">i</button>
+        <div class="chips" id="zoom" role="group" aria-label="Map extent" hidden>
           <button type="button" class="chip" data-zoom="state" aria-pressed="true">Whole state</button>
           <button type="button" class="chip" data-zoom="city" aria-pressed="false">Capital city</button>
         </div>
-        <div class="chips" id="cmap-by" role="group" aria-label="Shade council areas by">
-          <button type="button" class="chip" data-by="laws" aria-pressed="true">Council laws for this industry</button>
-          <button type="button" class="chip" data-by="business" aria-pressed="false">Businesses in the division</button>
-        </div>
       </div>
-      <svg id="cmap-svg" role="group" aria-labelledby="cmap-title"></svg>
-      <div class="cmap-legend" id="cmap-legend"></div>
-      <p class="small muted" id="cmap-note"></p>
+      <svg id="map" role="group" aria-labelledby="map-title"></svg>
+      <div class="legend" id="legend"></div>
+      <details class="more"><summary>About this map</summary><p id="map-about"></p><p class="source" id="map-source"></p></details>
+    </div>
+    <div class="side">
+      <label class="field" for="division">Industry<select id="division"></select></label>
+      <label class="field" for="subdivision" id="subdivision-field">Subindustry<select id="subdivision"></select></label>
+      <label class="check" id="everyone-field"><input type="checkbox" id="everyone"> Include rules that apply to every business</label>
+      <div class="chips" id="states" role="group" aria-label="State or territory"></div>
+      <label class="field" for="council" id="council-field" hidden>Council area<select id="council"></select></label>
+      <div class="reading" id="reading" aria-live="polite"></div>
+      <div class="rank" id="rank"></div>
     </div>
   </section>
 
-  <section class="tiles summary" id="summary" aria-label="Summary for this industry and place"></section>
-
-  <div class="tabs" role="tablist" aria-label="Views of this industry">
-    <button type="button" role="tab" id="tab-market" aria-controls="panel-market" aria-selected="true">Its market</button>
-    <button type="button" role="tab" id="tab-rules" aria-controls="panel-rules" aria-selected="false" tabindex="-1">Its requirements</button>
-    <button type="button" role="tab" id="tab-who" aria-controls="panel-who" aria-selected="false" tabindex="-1">Who it answers to</button>
-    <button type="button" role="tab" id="tab-pain" aria-controls="panel-pain" aria-selected="false" tabindex="-1">Pain points</button>
-  </div>
-
-  <div class="tab-panel" role="tabpanel" id="panel-market" aria-labelledby="tab-market">
-  <section class="block" aria-labelledby="h-market">
-    <div class="block-head">
-      <h2 id="h-market">Structural market conditions</h2>
-      <p class="where" id="market-where"></p>
+  <section class="block" aria-labelledby="rules-title" id="rules">
+    <div class="block-head"><h2 id="rules-title"></h2><p id="rules-sub"></p></div>
+    <div class="tools" id="tools">
+      <input type="search" id="search" placeholder="Search rules, laws, departments" aria-label="Search rules, laws and departments">
+      <select id="department" aria-label="Responsible department"></select>
+      <div class="chips" id="levels" role="group" aria-label="Show"></div>
     </div>
+    <p class="keys" id="keys"></p>
+    <div class="panel rules-wrap" id="rules-table"></div>
+    <div><button type="button" class="btn" id="more-rows" hidden></button></div>
+    <p class="note" id="rules-note"></p>
+  </section>
+
+  <section class="block" aria-labelledby="method-title">
+    <h2 id="method-title">How each lens rates severity</h2>
+    <div class="panel tscroll"><table class="data method"><tbody>
+      <tr><td>Duplication</td><td>5 points where the same business meets both rules for the same activity. 3 where only some businesses meet both, or 2 levels of government administer one rule. 2 where 2 levels do a similar job in one area, such as licensing. 1 where each state or council writes its own version. Up to 2 more where an official review documents the duplication, and 1 more where it is found in 6 or more states. 2 more where several bodies do the same job, if the points above don’t already count it. 1 less where a desk review found the 2 rules cover different ground. High is 5 or more; medium is 3 or 4.</td></tr>
+      <tr><td>Restrictiveness</td><td>The register’s severity score, out of 8: up to 5 for the kind of rule (a ban, cap or exclusive right scores 5; a licence, approval or price control 4; registration 2), 2 if it applies before trading starts, and 1 if it binds every business in the industry. High is 5 or more; medium is 3 or 4.</td></tr>
+      <tr><td>Complication</td><td>3 points each for vague guidance and for complex or changing rules, and 2 each for rules that conflict between governments, vary by state or council, or involve many agencies. Where no review mentions the agencies but the register shows several bodies doing the same job, that also scores 2. Each problem is documented by an official review, except for council permits, which rest on ALICIA’s own comparison of 18 councils. 1 less if partly fixed since. 1 more each where states write their own versions and where all 3 levels are involved. High is 5 or more; medium is 3 or 4.</td></tr>
+      <tr><td>Who is responsible</td><td id="method-departments"></td></tr>
+      <tr><td>Who it answers to</td><td>Shown in the Duplication and Complication lenses, from the bodies the register names for each rule. ‘Same job’ means that 2 or more bodies license, approve, inspect or charge for the same activity: one rule names them both, or a review found the overlap. ‘Similar jobs’ means that 2 levels of government do that kind of work in the same area, but the register doesn’t show that the same business answers to both, so it adds no points. A body that only sets the rules isn’t counted.</td></tr>
+    </tbody></table></div>
+    <p class="source" id="method-source"></p>
+  </section>
+
+  <section class="block" id="market" aria-labelledby="market-title" hidden>
+    <div class="block-head"><h2 id="market-title"></h2><p id="market-scope"></p></div>
     <div class="charts-grid">
-      <div class="panel chart-card">
-        <h3>Who the businesses are, and who makes the sales</h3>
+      <div class="panel chart-card" id="card-size">
+        <h3>Who the businesses are, and who makes the sales</h3><button type="button" class="info" data-for="about-size" aria-describedby="about-size" aria-label="About this chart">i</button>
         <p class="unit">Share by employment size, %</p>
-        <div class="sizebars" id="ch-size"></div>
-        <div class="mk-legend" id="lg-size"></div>
+        <div class="sizebars" id="chart-size"></div>
+        <div class="mk-legend" id="legend-size"></div>
+        <p class="say" id="say-size"></p>
+        <details class="more"><summary>About this chart</summary><p id="about-size">Counts of businesses are not market shares. The ABS counts only businesses in the market sector that are trading and paying goods and services tax (GST). Sales by business size are published only for whole industries across Australia.</p><p class="source" id="source-size"></p></details>
       </div>
-      <div class="panel chart-card">
-        <h3>New businesses and closures</h3>
-        <p class="unit" id="u-entry">Entries and exits in each financial year, % of businesses operating at its start</p>
-        <div class="chart" id="ch-entry"></div>
-        <div class="mk-legend"><span><span class="ln" style="border-color: var(--c-1)"></span>Entry rate</span><span><span class="ln" style="border-color: var(--c-2)"></span>Exit rate</span></div>
+      <div class="panel chart-card" id="card-entry">
+        <h3>New businesses and closures</h3><button type="button" class="info" data-for="about-entry" aria-describedby="about-entry" aria-label="About this chart">i</button>
+        <p class="unit" id="unit-entry"></p>
+        <div class="chart" id="chart-entry"></div>
+        <div class="mk-legend" id="legend-entry"><span><span class="ln" style="border-color: var(--c-1)"></span>Entry rate</span><span><span class="ln" style="border-color: var(--c-2)"></span>Exit rate</span></div>
+        <p class="say" id="say-entry"></p>
+        <details class="more"><summary>About this chart</summary><p id="about-entry">Entries and exits as a share of the businesses operating at the start of the year. The rates come from the sum of the industry’s classes, and for Australia the sum of the 8 states and territories. The ABS alters small counts slightly to protect confidentiality, so its own totals can differ.</p><p class="source" id="source-entry"></p></details>
       </div>
-      <div class="panel chart-card">
-        <h3>How concentrated the division's industries are</h3>
-        <p class="unit" id="u-top4">Four largest firms' share of each industry's sales, %</p>
-        <div class="chart" id="ch-top4"></div>
-        <div class="mk-legend"><span><span class="ln" style="border-color: var(--c-3)"></span>Sales-weighted mean</span><span><span class="ln dash" style="border-color: var(--c-3)"></span>Median industry</span></div>
+      <div class="panel chart-card" id="card-top4">
+        <h3>Sales made by the 4 largest firms</h3><button type="button" class="info" data-for="about-top4" aria-describedby="about-top4" aria-label="About this chart">i</button>
+        <p class="unit" id="unit-top4"></p>
+        <div class="chart" id="chart-top4"></div>
+        <div class="mk-legend" id="legend-top4"><span><span class="ln" style="border-color: var(--c-3)"></span>Average, weighted by sales</span><span><span class="ln dash" style="border-color: var(--c-3)"></span>Median</span></div>
+        <details class="more"><summary>About this chart</summary><p id="about-top4">The share of sales made by the 4 largest firms in each of the smaller industries that make up this one, across Australia: the average weighted by sales, and the median. The figures stop at 2019, and are not published for states. The largest firms are not necessarily an oligopoly.</p><p class="source" id="source-top4"></p></details>
       </div>
-      <div class="panel chart-card" id="local-card">
-        <h3 id="h-local">Businesses in this council area</h3>
-        <p class="unit" id="u-local">Businesses at 30 June, by division</p>
-        <div class="chart" id="ch-local"></div>
-        <div class="mk-legend"><span><span class="ln" style="border-color: var(--c-1)"></span>Businesses</span></div>
-        <p class="small" id="local-stats"></p>
+      <div class="panel chart-card" id="card-local">
+        <h3 id="title-local"></h3><button type="button" class="info" data-for="about-local" aria-describedby="about-local" aria-label="About this chart">i</button>
+        <p class="unit" id="unit-local"></p>
+        <div class="chart" id="chart-local"></div>
+        <p class="say" id="say-local"></p>
+        <details class="more"><summary>About this chart</summary><p id="about-local">Council figures are published only for whole industries, and without entries, exits or sizes.</p><p class="source" id="source-local"></p></details>
       </div>
-      <div class="panel chart-card" id="region-card">
-        <h3 id="h-region">The wider region</h3>
-        <p class="unit" id="u-region">Unemployment rate, %, average of each calendar year</p>
-        <div class="chart" id="ch-region"></div>
-        <div class="mk-legend"><span><span class="ln" style="border-color: var(--c-2)"></span>Unemployment rate</span></div>
-        <p class="small" id="region-stats"></p>
+      <div class="panel chart-card" id="card-region">
+        <h3 id="title-region"></h3><button type="button" class="info" data-for="about-region" aria-describedby="about-region" aria-label="About this chart">i</button>
+        <p class="unit" id="unit-region"></p>
+        <div class="chart" id="chart-region"></div>
+        <p class="say" id="say-region"></p>
+        <details class="more"><summary>About this chart</summary><p id="about-region">The region is the ABS’s statistical area level 4 where most of the council area’s residents live. Unemployment covers all industries and is modelled by the ABS. No source publishes jobs by industry for these regions every month.</p><p class="source" id="source-region"></p></details>
       </div>
     </div>
-    <p class="note" id="market-note"></p>
   </section>
 
-  </div>
-
-  <div class="tab-panel" role="tabpanel" id="panel-rules" aria-labelledby="tab-rules" hidden>
-  <section class="block" aria-labelledby="h-laws">
-    <div class="block-head">
-      <h2 id="h-laws">Laws for this industry</h2>
-      <p class="where" id="laws-where"></p>
-    </div>
-    <div class="chips" id="law-view" role="group" aria-label="View">
-      <button type="button" class="chip" data-view="list" aria-pressed="true">List</button>
-      <button type="button" class="chip" data-view="journey" aria-pressed="false">Business journey</button>
-    </div>
-    <div id="laws"></div>
-  </section>
-
-  <section class="block" aria-labelledby="h-table">
-    <div class="block-head">
-      <h2 id="h-table">Effect of each law on competition</h2>
-      <p class="where" id="where"></p>
-    </div>
-    <div class="tiles lens" id="tiles"></div>
-    <div class="legend-row" id="legend"></div>
-    <div class="toolbar">
-      <label class="check"><input type="checkbox" id="opt-baseline"> Include laws for every business</label>
-      <label class="check"><input type="checkbox" id="opt-uncoded"> Show laws with no material effect</label>
-      <label class="check"><input type="checkbox" id="opt-indirect" checked> Include register items with an indirect effect</label>
-    </div>
-    <div class="toolbar">
-      <span class="small muted">Level of government</span>
-      <div class="chips" id="tier-filter" role="group" aria-label="Level of government"></div>
-      <label class="check" for="sort-by">Sort by</label>
-      <select id="sort-by">
-        <option value="tier">Level of government</option>
-        <option value="negative">Most negative first</option>
-        <option value="positive">Most positive first</option>
-        <option value="title">Title (A–Z)</option>
-      </select>
-    </div>
-    <div class="panel tscroll">
-      <table class="lens" id="lens-table">
-        <thead id="lens-head"></thead>
-        <tbody id="lens-body"></tbody>
-      </table>
-    </div>
-    <p class="note" id="coverage"></p>
-  </section>
-
-  </div>
-
-  <div class="tab-panel" role="tabpanel" id="panel-who" aria-labelledby="tab-who" hidden>
-  <section class="block" aria-labelledby="h-overlap">
-    <div class="block-head">
-      <h2 id="h-overlap">Regulatory overlap</h2>
-      <p class="where" id="overlap-where"></p>
-    </div>
-    <h3 id="h-venn">Levels of government in each regime</h3>
-    <div class="venn-wrap" id="venn"></div>
-    <div class="panel reg-detail" id="reg-detail" aria-live="polite"></div>
-    <h3 id="h-grid">Who does what</h3>
-    <div class="chips" id="grid-scope" role="group" aria-label="Laws in the grid">
-      <button type="button" class="chip" data-scope="industry" aria-pressed="true">This industry's laws</button>
-      <button type="button" class="chip" data-scope="all" aria-pressed="false">All laws, with the baseline</button>
-    </div>
-    <div class="panel tscroll"><table class="data grid" id="who-grid"></table></div>
-    <p class="note">Each cell lists the bodies doing that job, with the number of laws. A red cell has two or more bodies doing the same job for the same law. Bodies are as named in the register.</p>
-  </section>
-
-  </div>
-
-  <div class="tab-panel" role="tabpanel" id="panel-pain" aria-labelledby="tab-pain" hidden>
-  <section class="block" aria-labelledby="h-pain">
-    <div class="block-head">
-      <h2 id="h-pain">Pain points</h2>
-      <p class="where" id="pain-where"></p>
-    </div>
-    <div class="cards" id="pain-cards"></div>
-    <div class="more-rows" id="pain-more"></div>
-  </section>
-
-  <details class="shelf" id="states-shelf"><summary>Across states (early view)</summary>
-  <section class="block" aria-labelledby="h-states">
-    <div class="block-head">
-      <h2 id="h-states">Across states</h2>
-      <p class="where" id="states-where"></p>
-    </div>
-    <p class="notice">Early view. It shows where each state's version is recorded. After the state batches (D-3 to D-10) it will compare the versions: fees, thresholds, terms and the regulator.</p>
-    <div class="panel tscroll"><table class="data grid" id="states-table"></table></div>
-  </section>
-  </details>
-  </div>
-
-  <footer class="foot" id="foot"></footer>
+  <!--__FOOT__-->
+  <div id="card" role="dialog" aria-label="Detail" tabindex="-1" hidden></div>
 </div>
-<noscript><style>.tab-panel[hidden] { display: grid !important; } .tabs { display: none; }</style></noscript>
+<noscript><p class="notice">This page needs JavaScript to draw its map and table.</p></noscript>
 
 <script type="application/json" id="page-data">__PAGE_DATA__</script>
 <script>
@@ -422,861 +314,877 @@ details.base > summary { cursor: pointer; font-weight: 600; }
 </script>
 <script>
 (() => {
+  // The page's data (menu/lens.py). The short names of the fields in items and rows are listed in menu/lens_rows.py.
   const D = JSON.parse(document.getElementById("page-data").textContent);
   const $ = (id) => document.getElementById(id);
-  const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
-  const CL = Object.fromEntries(D.classes.map((c) => [c.code, c]));
-  const STATE = Object.fromEntries(D.states.map((s) => [s.code, s.name]));
-  const POS = D.positions;
-  const EFFECT = { positive: ["+", "Positive"], negative: ["−", "Negative"], mixed: ["±", "Mixed"], unclear: ["?", "Unclear"] };
-  const REACH = { narrow: "narrow", sector: "one sector", "multi-sector": "several sectors", "economy-wide": "economy-wide" };
-  const signed = (n) => (n > 0 ? "+" : n < 0 ? "−" : "") + Math.abs(n);
-  // One vocabulary with Legislative levers influencing competition (DECISIONS E-137): every law here is a legislative
-  // influence; only a non-legislative barrier is tagged as such.
-  const PHRASE = D.effectPhrases || {};
-  const TIER = { cth: "Commonwealth", state: null, local: "Council" };
-  const LEGAL = { "sole-proprietor": "sole traders", partnership: "partnerships", trust: "trusts", company: "companies", "co-operative": "co-operatives", "incorporated-association": "incorporated associations" };
-  const link = (url, text) => url ? `<a href="${esc(url)}" rel="noopener">${esc(text)}</a>` : esc(text);
-  const repoFile = (f) => D.repo + f;
-  // The item's row on Register data, which shows how it is coded and its sources.
-  const dataLink = (r, text) => `<a href="register-data.html#q=${encodeURIComponent(r.id)}">${esc(text)}</a>`;
-  // What the law says: each quoted provision, with a link that opens the law at it (register/source_links.py).
-  const MON = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
-  const shortDate = (d) => { const [y, m, day] = String(d || "").split("-"); return y && m && day ? `${+day} ${MON[+m - 1]} ${y}` : ""; };
-  const citeItem = (c) => `<div class="cite-item"><p><strong>${esc(c.title)}</strong>${c.locator ? ", " + esc(c.locator) : ""}</p>` +
-    (c.quote ? `<blockquote>“${esc(c.quote)}”</blockquote>` : "") +
-    `<p>${esc(c.checked)}${c.accessed ? `, read ${esc(shortDate(c.accessed))}` : ""}.${c.href ? ` <a href="${esc(c.href)}" rel="noopener">${esc(c.linkText)}</a>` : ""}</p></div>`;
-  let CT = 0;
-  const CITES = new Map();
-  // A button that opens a card in place (tap and keyboard).
-  const toggle = (label, inner) => {
-    const id = `ct-${++CT}`;
-    return { btn: `<button type="button" class="cite-btn" aria-expanded="false" aria-controls="${id}">${esc(label)}</button>`,
-      card: `<div class="cite-card" id="${id}" hidden>${inner}</div>` };
+  const ITEMS = D.items;
+  const STATES = D.states.map((s) => s.code);
+  const STATE_NAME = Object.fromEntries(D.states.map((s) => [s.code, s.name]));
+  const SHORT = { NSW: "NSW", VIC: "Vic", QLD: "Qld", SA: "SA", WA: "WA", TAS: "Tas", NT: "NT", ACT: "ACT", CTH: "Federal" };
+  const COUNCIL = {};
+  for (const [st, list] of Object.entries(D.councils)) for (const c of list) COUNCIL[c.code] = { ...c, state: st };
+  // Council areas whose rules are in the register. The others are not read yet, which is not a finding of no rules.
+  const READ = new Set(ITEMS.filter((i) => i.lga).map((i) => i.lga));
+
+  // ---- Words
+  const last = (list) => list?.[list.length - 1];
+  const cap = (s) => (s ? s[0].toUpperCase() + s.slice(1) : "");
+  const whole = (n) => fmt(n, 0);
+  const plural = (n, one, many) => `${whole(n)} ${n === 1 ? one : many || `${one}s`}`;
+  const pct = (v, d = 1) => (isNum(v) ? `${fmt(v, d)}%` : "–");
+  const listAnd = (list) => (list.length < 2 ? list.join("") : `${list.slice(0, -1).join(", ")} and ${last(list)}`);
+  const web = (url) => (/^https?:\/\//.test(url || "") ? url : null);
+  const link = (url, text) => (web(url) ? `<a href="${esc(url)}" target="_blank" rel="noopener">${esc(text)}</a>` : esc(text));
+  const theState = (st) => (st === "NT" || st === "ACT" ? `the ${STATE_NAME[st]}` : STATE_NAME[st]);
+  const LENSES = {
+    dup: { name: "Duplication", table: "Duplicated rules", rule: "Rule", rank: "Most rules shared between governments" },
+    res: { name: "Restrictiveness", table: "Restrictive rules", rule: "Rule", rank: "Most rules rated high" },
+    com: { name: "Complication", table: "Complicated areas of regulation", rule: "Area of regulation", rank: "Most complication points" },
   };
-  const row = (...ts) => { const xs = ts.filter(Boolean); return xs.length ? `<div class="cite-row">${xs.map((t) => t.btn).join("")}</div>${xs.map((t) => t.card).join("")}` : ""; };
-  const lawToggle = (r) => (r.cites || []).length ? toggle("What the law says", r.cites.map(citeItem).join("")) : null;
-  // Who administers it: each body, what it does, its level of government, and the provision that names it.
-  const bodyItem = (a) => {
-    const c = (a.src || [])[0];
-    return `<div class="cite-item"><p><strong>${a.site ? `<a href="${esc(a.site)}" rel="noopener">${esc(a.who)}</a>` : esc(a.who)}</strong></p>` +
-      `<p class="what">${a.fn ? `${esc(FN_VERB[a.fn] || a.fn)[0].toUpperCase()}${esc(FN_VERB[a.fn] || a.fn).slice(1)}` : "Role not yet coded"} · ${esc(tierName(a.tier))}</p>` +
-      (a.note ? `<p>${esc(a.note)}</p>` : "") +
-      (c ? `${c.quote ? `<blockquote>“${esc(c.quote)}”</blockquote>` : ""}<p>${esc(c.title)}${c.locator ? ", " + esc(c.locator) : ""}.${c.href ? ` <a href="${esc(c.href)}" rel="noopener">${esc(c.linkText)}</a>` : ""}</p>` : "") +
-      `</div>`;
+  const LEVELS = {
+    dup: [["", "All"], ["fs", "Federal and state"], ["sc", "State and council"], ["ss", "Repeated across states"], ["cc", "Repeated across councils"], ["same", "Several bodies, same job"]],
+    res: [["", "All"], ["cth", "Federal"], ["state", "State"], ["local", "Council"]],
+    com: [["", "All"], ["same", "Several bodies, same job"]],
   };
-  const adminToggle = (admin) => (admin || []).length ? toggle("Who administers it", admin.map(bodyItem).join("")) : null;
-  const citeBox = (r) => row(lawToggle(r), adminToggle(r.admin));
-  // A law's name opens the law at its provision; hovering over it, or focusing it, shows the words quoted.
-  function lawLinks(r, n) {
-    return (r.laws || []).slice(0, n).map((l, i) => {
-      const cs = r.cites || [];
-      const c = cs.find((x) => x.title === l.title) || (i === 0 ? cs[0] : null);
-      if (!c) return link(l.url, l.title);
-      const key = `${r.id}|${cs.indexOf(c)}`;
-      CITES.set(key, c);
-      return `<a href="${esc(c.href)}" rel="noopener" class="law-link" data-cite="${esc(key)}">${esc(l.title)}</a>`;
-    }).join("; ");
+  const PROBLEM = {
+    "unclear-guidance": "Vague guidance", complex: "Complex or changing rules", "cth-state-overlap": "Federal and state rules overlap",
+    inconsistent: "Differs between states", "local-variation": "Differs between councils", "multi-agency": "Many agencies",
+    "own-version": "Each state writes its own version", "three-levels": "All 3 levels of government involved", "same-job": "Several bodies do the same job",
+  };
+  // What the map counts, in a state and in a council area.
+  const STATE_UNIT = {
+    dup: ["Rules made or administered by both the federal government and the state", "federal and state duplication"],
+    res: ["Highly restrictive state rules", "highly restrictive state rule"],
+    com: ["Complication points", "complication point"],
+  };
+  const COUNCIL_UNIT = {
+    dup: ["Council permits that repeat a state or other council’s rule", "council permit that repeats a state or other council’s rule", "council permits that repeat a state or other council’s rule"],
+    res: ["Restrictive council rules", "restrictive council rule"],
+    com: ["Council permits for this industry", "council permit for this industry", "council permits for this industry"],
+  };
+  const BANDS = ["", "Low", "Medium", "High"];
+  const bandOf = (points) => (points >= 5 ? 3 : points >= 3 ? 2 : 1);
+  const PAGE_ROWS = matchMedia("(max-width: 700px)").matches ? 10 : 25;  // on a phone each row is a card
+
+  // ---- What the reader has chosen
+  const view = { lens: "dup", division: "", subdivision: "", state: "", council: "", everyone: false, level: "", department: "", text: "", zoom: "state", shown: PAGE_ROWS, open: null };
+  // The address holds the choices, so a link opens on them. Links made before December 2026 name an industry class,
+  // whose first 2 digits are its subindustry.
+  function readAddress() {
+    const h = Object.fromEntries(new URLSearchParams(location.hash.slice(1)));
+    const subdivision = D.subdivisions[h.subdivision] ? h.subdivision : D.subdivisions[(h.class || "").slice(0, 2)] ? h.class.slice(0, 2) : "";
+    const state = STATE_NAME[h.state] ? h.state : "";
+    Object.assign(view, {
+      lens: LENSES[h.lens] ? h.lens : "dup",
+      division: subdivision ? D.subdivisions[subdivision][1] : D.divisions[h.division] ? h.division : "",
+      subdivision, state,
+      council: state && COUNCIL[h.council]?.state === state ? h.council : "",
+      everyone: h.everyone === "1",
+      department: /^[A-Z]+\|/.test(h.department || "") ? h.department : "",
+      level: "", text: "", shown: PAGE_ROWS, open: null,
+    });
   }
-
-  // The four views of the industry sit in tabs, the business's own view first (owner decision, 14 November 2026,
-  // DECISIONS E-159). The address holds the industry and state, so the tabs leave it alone.
-  const viewTabs = initTabs(document.querySelector('.tabs[role="tablist"]'), { hash: false });
-  // ---- State: from the address (#division=H&class=4511&state=NSW; the class is optional), else the default.
-  const fromHash = () => Object.fromEntries(new URLSearchParams(location.hash.slice(1)));
-  const DIVCLS = {};
-  for (const c of D.classes) (DIVCLS[c.division] ||= []).push(c.code);
-  const LEVEL = {};  // subdivision and group codes to their names, for register items tagged at those levels
-  for (const c of D.classes) for (const lab of [c.subdivision, c.group]) LEVEL[lab.split(" ")[0]] = lab;
-  let h = fromHash();
-  let cls = CL[h.class] ? h.class : "";
-  let div = cls ? CL[cls].division : (DIVCLS[h.division] ? h.division : D.default.division);
-  if (!h.class && !h.division && D.default.class) cls = D.default.class;
-  let st = STATE[h.state] ? h.state : D.default.state;
-  // ---- Council areas (DECISIONS E-800): every LGA in the state, with the SA4 region holding most of its residents.
-  const LGA = {};
-  for (const [s, list] of Object.entries(D.councils)) for (const c of list) LGA[c.code] = { ...c, state: s };
-  const LOCAL_N = {};  // council requirements recorded for each council area
-  for (const r of D.rows) if (r.tier === "local" && r.lga) LOCAL_N[r.lga] = (LOCAL_N[r.lga] || 0) + 1;
-  const COUNCILS_READ = Object.keys(LOCAL_N).length;
-  let lga = LGA[h.council] && LGA[h.council].state === st ? h.council : "";
-  const opt = { baseline: false, uncoded: false, indirect: true, tiers: new Set(["cth", "state", "local"]), sort: "tier" };
-  const TIER_ORDER = { cth: 0, state: 1, local: 2 };
-  const tierLabel = (r) => (r.tier === "cth" ? "Commonwealth" : r.tier === "state" ? STATE[r.jurisdiction] : `Council · ${r.council}`);
-
-  // ---- Beta note.
-  $("beta-note").innerHTML =
-    `<strong>Prototype.</strong> The register is still being built: ${D.counts.requirements} requirements, ${D.counts.laws} laws and policies, ` +
-    `and ${D.counts.barriers} non-legislative barriers so far. Most industry-specific state laws are still to come, and council laws are recorded for ${COUNCILS_READ} council areas so far. ` +
-    `Links, flags and marks are drafts, not yet checked. Flags show what the register's links point to, not that a law is excessive. ` +
-    `Marks follow the ${link(D.repo + "docs/productivity_framework.md", "ALICIA productivity framework")}: they show effects on competition and productivity, not whether a law is worthwhile.`;
-
-  // ---- Industry picker: a division, then (optionally) one of its classes.
-  const dsel = $("div-select"), sel = $("cls-select");
-  dsel.innerHTML = Object.entries(D.divisions).map(([d, n]) => `<option value="${d}">${d} ${esc(n)}</option>`).join("");
-  let filled = null;
-  function fillSelect(q) {
-    const s = q.trim().toLowerCase();
-    const groups = {};
-    for (const code of DIVCLS[div]) {
-      const c = CL[code];
-      if (s && !(`${c.code} ${c.name}`.toLowerCase().includes(s))) continue;
-      (groups[c.subdivision] ||= []).push(c);
-    }
-    const opts = Object.entries(groups).map(([g, cs]) => `<optgroup label="${esc(g)}">` +
-      cs.map((c) => `<option value="${c.code}"${c.code === cls ? " selected" : ""}>${c.code} ${esc(c.name)}${c.mark ? " (" + esc(c.mark.toLowerCase()) + ")" : ""}</option>`).join("") + "</optgroup>").join("");
-    sel.innerHTML = `<option value=""${cls ? "" : " selected"}>All ${DIVCLS[div].length} classes in the division</option>` + (opts || `<option disabled>No class matches</option>`);
-    filled = div;
+  function writeAddress() {
+    const h = new URLSearchParams();
+    if (view.lens !== "dup") h.set("lens", view.lens);
+    for (const k of ["division", "subdivision", "state", "council", "department"]) if (view[k]) h.set(k, view[k]);
+    if (view.everyone) h.set("everyone", "1");
+    history.replaceState(null, "", h.size ? `#${h}` : location.pathname + location.search);
   }
-  $("cls-search").addEventListener("input", (e) => {
-    fillSelect(e.target.value);
-    const first = e.target.value.trim() && sel.querySelector('option[value]:not([value=""])');
-    if (first) { cls = first.value; sel.value = cls; update(); }
-  });
-  sel.addEventListener("change", () => { cls = sel.value; update(); });
-  dsel.addEventListener("change", () => { div = dsel.value; cls = ""; $("cls-search").value = ""; fillSelect(""); update(); });
+  const industry = () => (view.subdivision ? D.subdivisions[view.subdivision][0] : view.division ? D.divisions[view.division] : "all industries");
+  const place = () => (view.council ? COUNCIL[view.council].name : view.state ? STATE_NAME[view.state] : "Australia");
+  const tableTitle = () => `${LENSES[view.lens].table} in ${place()}`;
+  // The Complication lens needs an industry before it shows anything.
+  const waiting = () => view.lens === "com" && !view.division;
+  const everywhere = () => (view.state ? ["CTH", view.state] : ["CTH", ...STATES]);
 
-  // ---- Map of the states and territories; small ones get a callout so they can be clicked.
-  const svg = $("map");
-  svg.setAttribute("viewBox", D.map.viewBox);
-  const ns = "http://www.w3.org/2000/svg";
-  const mk = (tag, attrs) => { const e = document.createElementNS(ns, tag); for (const [k, v] of Object.entries(attrs)) e.setAttribute(k, v); return e; };
-  const pick = (code) => { if (code !== st) lga = ""; st = code; update(); };
-  const csel = $("council-select");
-  function fillCouncils() {
-    const list = D.councils[st] || [], read = list.filter((c) => LOCAL_N[c.code]), rest = list.filter((c) => !LOCAL_N[c.code]);
-    const o = (c) => `<option value="${c.code}"${c.code === lga ? " selected" : ""}>${esc(c.name)}${LOCAL_N[c.code] ? ` (${LOCAL_N[c.code]})` : ""}</option>`;
-    csel.innerHTML = `<option value=""${lga ? "" : " selected"}>All council areas in ${esc(STATE[st])}</option>` +
-      (read.length ? `<optgroup label="Council laws recorded (number of requirements)">${read.map(o).join("")}</optgroup>` : "") +
-      (rest.length ? `<optgroup label="No council laws recorded yet">${rest.map(o).join("")}</optgroup>` : "");
-    csel.dataset.st = st;
-  }
-  csel.addEventListener("change", () => { lga = csel.value; update(); });
-
-  // ---- Council map (DECISIONS E-802): the chosen state's council areas, shaded by the council laws recorded for the
-  // industry or by its businesses (division, ABS Data by Region). Clicking an area picks it; again clears it.
-  const cmap = { zoom: "state", by: "laws", drawn: null };
-  const csvg = $("cmap-svg");
-  function drawCouncils() {
-    const m = D.councilMap.states[st];
-    csvg.innerHTML = "";
-    cmap.drawn = st;
-    if (!m) return;
-    for (const [code, d] of m.areas) {
-      const c = LGA[code];
-      if (!c) continue;  // unincorporated areas: no residents, not in the picker
-      const p = mk("path", { d, class: "lga", "data-lga": code, tabindex: "0", role: "button", "aria-label": c.name, "aria-pressed": "false" });
-      const t = mk("title", {}); p.appendChild(t);
-      p.addEventListener("click", () => { lga = lga === code ? "" : code; update(); });
-      p.addEventListener("keydown", (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); lga = lga === code ? "" : code; update(); } });
-      csvg.appendChild(p);
-    }
-  }
-  function councilMapView(codes) {
-    const m = D.councilMap.states[st];
-    $("cmap").hidden = !m || (D.councils[st] || []).length < 2;
-    if ($("cmap").hidden) return;
-    if (cmap.drawn !== st) drawCouncils();
-    const [, , w, h] = m.viewBox.split(" ").map(Number);
-    if (cmap.zoom === "city") {
-      const [x0, y0, x1, y1] = m.city, pad = Math.max(x1 - x0, y1 - y0) * 0.06;
-      csvg.setAttribute("viewBox", `${x0 - pad} ${y0 - pad} ${x1 - x0 + 2 * pad} ${y1 - y0 + 2 * pad}`);
-    } else csvg.setAttribute("viewBox", `0 0 ${w} ${h}`);
-    // The value for each council area.
-    const set = new Set(codes), val = {};
-    if (cmap.by === "laws") {
-      for (const r of D.rows) {
-        if (r.type !== "requirement" || r.tier !== "local" || r.jurisdiction !== st || !r.lga) continue;
-        if (r.reach.some((x) => x.classes === "all" || x.classes.some((k) => set.has(k)))) val[r.lga] = (val[r.lga] || 0) + 1;
+  // ---- The rows in scope: those with a rule for the chosen industry. Rules for every business count only if the
+  // reader asks for them. A match is {id, row, cells: items by jurisdiction, local: items by state and council}.
+  function matches() {
+    const chosen = view.subdivision ? [view.subdivision] : view.division ? Object.keys(D.subdivisions).filter((k) => D.subdivisions[k][1] === view.division) : null;
+    const set = chosen && new Set(chosen);
+    const reaches = (b) => !set || b === "all" || b.some((k) => set.has(k));
+    const counts = (b) => !set || view.everyone || (b !== "all" && b.some((k) => set.has(k)));
+    const area = view.lens === "com";
+    const out = [];
+    D.rows[view.lens].forEach((row, id) => {
+      if (area && !reaches(row.b)) return;
+      let specific = area && counts(row.b);
+      // An area of regulation shows all its rules once it reaches the industry; council permits show only their own.
+      const keep = (ids) => ids.filter((i) => {
+        if (i < 0) return true;  // a federal rule that state bodies also administer
+        if (row.loc) return counts(ITEMS[i].b);
+        if (area) return true;
+        const ok = reaches(ITEMS[i].b);
+        if (ok && counts(ITEMS[i].b)) specific = true;
+        return ok;
+      });
+      const cells = {}, local = {};
+      for (const [j, ids] of Object.entries(row.c)) { const kept = keep(ids); if (kept.length) cells[j] = kept; }
+      for (const [st, councils] of Object.entries(row.l)) {
+        for (const [code, ids] of Object.entries(councils)) { const kept = keep(ids); if (kept.length) (local[st] ??= {})[code] = kept; }
       }
-    } else {
-      const div = cls ? CL[cls].division : codes.length ? CL[codes[0]].division : "";
-      for (const c of D.councils[st] || []) { const v = (D.localMarket.business[c.code] || {})[div]; if (v && last(v) != null) val[c.code] = last(v); }
-    }
-    // Four shades: fixed bands for laws; for businesses, quartiles of the state's council areas.
-    let cuts, labels;
-    if (cmap.by === "laws") { cuts = [1, 3, 6, 11]; labels = ["None recorded", "1–2", "3–5", "6–10", "11 or more"]; }
-    else {
-      const xs = Object.values(val).sort((a, b) => a - b), q = (f) => xs[Math.min(xs.length - 1, Math.floor(f * xs.length))] || 0;
-      cuts = [1, q(0.25), q(0.5), q(0.75)].map((x, i) => Math.max(x, i + 1));
-      labels = ["None or not published", `1–${nn(cuts[1] - 1)}`, `${nn(cuts[1])}–${nn(cuts[2] - 1)}`, `${nn(cuts[2])}–${nn(cuts[3] - 1)}`, `${nn(cuts[3])} or more`];
-    }
-    const band = (v) => (!v ? 0 : cuts.filter((c) => v >= c).length);
-    for (const p of csvg.querySelectorAll("path.lga")) {
-      const code = p.dataset.lga, v = val[code] || 0, b = band(v);
-      p.setAttribute("class", `lga${b ? " s" + b : ""}${code === lga ? " on" : ""}`);
-      p.setAttribute("aria-pressed", String(code === lga));
-      p.querySelector("title").textContent = `${LGA[code].name}: ` + (cmap.by === "laws"
-        ? (v ? count(v, "council law") + " for this industry" : LOCAL_N[code] ? "no council law recorded for this industry" : "council laws not yet read")
-        : (v ? `${nn(v)} businesses in the division, June ${last(D.localMarket.businessYears)}` : "no count published"));
-      if (code === lga) csvg.appendChild(p);  // draw the chosen area last, so its outline shows in full
-    }
-    $("cmap-title").textContent = `Council areas in ${STATE[st]}`;
-    $("cmap-legend").innerHTML = `<span>${cmap.by === "laws" ? "Council laws for this industry:" : `Businesses in division ${cls ? CL[cls].division : div}, June ${last(D.localMarket.businessYears)}:`}</span>` +
-      labels.map((l, i) => `<span><span class="sw" style="background:${i ? `color-mix(in oklab, var(--accent) ${[22, 42, 64, 88][i - 1]}%, var(--surface))` : "var(--map-fill)"}"></span>${esc(l)}</span>`).join("");
-    $("cmap-note").innerHTML = (cmap.by === "laws"
-      ? `A council area with none recorded may not have been read yet: ${COUNCILS_READ} council areas have laws recorded so far. `
-      : `Businesses are counted at their main address, by division; classes are not published for council areas. `) +
-      `Pick an area to see its laws and figures; pick it again to clear it. Boundaries: ${link(D.councilMap.url.split("/query")[0], "ABS, ASGS Edition 3 (2021) council areas, generalised")}, CC BY 4.0.`;
-    for (const b of $("cmap-zoom").querySelectorAll("button")) b.setAttribute("aria-pressed", String(b.dataset.zoom === cmap.zoom));
-    for (const b of $("cmap-by").querySelectorAll("button")) b.setAttribute("aria-pressed", String(b.dataset.by === cmap.by));
-  }
-  $("cmap-zoom").addEventListener("click", (e) => { const b = e.target.closest("button[data-zoom]"); if (b) { cmap.zoom = b.dataset.zoom; update(); } });
-  $("cmap-by").addEventListener("click", (e) => { const b = e.target.closest("button[data-by]"); if (b) { cmap.by = b.dataset.by; update(); } });
-  const keyPick = (code) => (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); pick(code); } };
-  for (const a of D.map.areas) {
-    const small = (a.box[2] - a.box[0]) < 40;
-    const p = mk("path", { d: a.path, class: "st", "data-st": a.abbr, tabindex: small ? "-1" : "0", role: "button", "aria-label": a.name, "aria-pressed": "false" });
-    p.addEventListener("click", () => pick(a.abbr));
-    p.addEventListener("keydown", keyPick(a.abbr));
-    const t = mk("title", {}); t.textContent = a.name; p.appendChild(t);
-    svg.appendChild(p);
-  }
-  for (const a of D.map.areas) {
-    const small = (a.box[2] - a.box[0]) < 40;
-    const [x, y] = a.label;
-    if (!small) {
-      const t = mk("text", { x, y: y + 11, "text-anchor": "middle", class: "st-lab", "data-st": a.abbr }); t.textContent = a.abbr; svg.appendChild(t);
-    } else {
-      const g = mk("g", { class: "callout" });
-      const tx = x + 78, ty = y + 34;
-      g.appendChild(mk("line", { x1: x + 6, y1: y + 4, x2: tx - 18, y2: ty - 6 }));
-      const c = mk("circle", { cx: x, cy: y, r: 9, role: "button", tabindex: "0", "aria-label": a.name, "aria-pressed": "false", "data-st": a.abbr });
-      c.addEventListener("click", () => pick(a.abbr)); c.addEventListener("keydown", keyPick(a.abbr));
-      const t = mk("text", { x: tx - 14, y: ty + 8, "data-st": a.abbr }); t.textContent = a.abbr; t.addEventListener("click", () => pick(a.abbr));
-      g.append(c, t); svg.appendChild(g);
-    }
-  }
-  $("state-chips").innerHTML = D.states.map((s) => `<button type="button" class="chip" data-st="${s.code}" aria-pressed="false" title="${esc(s.name)}">${({ VIC: "Vic", QLD: "Qld", TAS: "Tas" })[s.code] || s.code}</button>`).join("");
-  $("state-chips").addEventListener("click", (e) => { const b = e.target.closest("button[data-st]"); if (b) pick(b.dataset.st); });
-
-  // ---- Which laws apply to some classes (one class, or every class in a division) in a state, and to which of them.
-  const under = (c, code) => code.length === 1 ? c.division === code : c.code.startsWith(code);
-  function applicable(codes, state) {
-    const set = new Set(codes), cs = codes.map((k) => CL[k]), out = [];
-    for (const r of D.rows) {
-      if (r.type === "requirement") {
-        if (r.tier !== "cth" && r.jurisdiction !== state) continue;
-        if (r.tier === "local" && lga && r.lga !== lga) continue;
-        const hits = r.reach.filter((x) => (x.classes === "all" || x.classes.some((k) => set.has(k))) && (!x.inStates || x.inStates.includes(state)));
-        if (!hits.length) continue;
-        let tags = hits.some((x) => x.classes === "all") ? "all" : [...new Set(hits.flatMap((x) => x.classes.filter((k) => set.has(k))))].sort();
-        if (tags !== "all" && codes.length > 1 && tags.length === codes.length) tags = "all";
-        out.push({ r, hits, specific: hits.some((x) => x.classes !== "all"), tags });
-      } else {
-        if (r.jurisdiction !== "CTH" && r.jurisdiction !== state) continue;
-        if (r.industries === "all") { out.push({ r, exposure: "economy-wide", tags: "all" }); continue; }
-        const m = r.industries.filter((i) => cs.some((c) => under(c, i.code)));
-        if (m.length) out.push({ r, exposure: m.some((i) => i.exposure === "direct") ? "direct" : "indirect", tags: [...new Set(m.map((i) => i.code))].sort() });
-        // An item assessed as economy-wide reaches every industry: indirectly where it does not name the industry.
-        else if (r.economyWide) out.push({ r, exposure: "indirect", economy: true, tags: "all" });
-      }
-    }
-    // A requirement that takes its coding from a setting stands for it: the setting is not listed twice.
-    const merged = new Set(out.filter((o) => o.r.setting).map((o) => o.r.setting));
-    return out.filter((o) => !(o.r.type === "record" && merged.has(o.r.id)));
-  }
-  const coded = (r) => (r.marks || []).length > 0;
-  // A column's cell: the framework marks placed in it, added up (register/competition.py does the same).
-  function effect(r, pos) {
-    const marks = (r.marks || []).filter((m) => m.positions.includes(pos));
-    if (!marks.length) return null;
-    const total = marks.reduce((a, m) => a + m.mark, 0);
-    const both = marks.some((m) => m.mark > 0) && marks.some((m) => m.mark < 0);
-    return { effect: both ? "mixed" : total > 0 ? "positive" : "negative", strength: marks.some((m) => Math.abs(m.mark) === 2) ? "strong" : "weak", total, marks };
-  }
-
-
-  // ---- Regulatory overlap and pain points (DECISIONS E-150): who administers each requirement, the regimes that
-  // cover the industry, and the problems reviews have documented in them.
-  const FNL = D.functions, FN = Object.keys(FNL);
-  const FN_VERB = { "sets-rules": "sets the rules", licenses: "licenses", approves: "approves", inspects: "inspects", collects: "collects", funds: "funds" };
-  const TIERS3 = ["cth", "state", "local"];
-  const TYPE = {
-    duplicative: ["Duplication", "dup", "Merge the inspections or registrations, or let one body act for both."],
-    "cth-state-overlap": ["Commonwealth–state overlap", "dup", "Give the job to one level of government, or let one act for the other."],
-    "multi-agency": ["Several agencies", "multi", "One point of contact, or one licence for the activity."],
-    inconsistent: ["Differs between states", "var", "Harmonise the rules, or recognise other states' licences."],
-    "local-variation": ["Differs between councils", "var", "A state-wide standard, or model conditions for councils."],
-    complex: ["Complex rules", "multi", "Simplify the rules, and publish plain guidance."],
-    "unclear-guidance": ["Unclear guidance", "multi", "One interpretation, published by the regulator."],
-    overlap: ["Same job, two bodies", "dup", "Merge the role, or let one body act for both."],
-    tiers: ["Several levels of government", "multi", "One point of contact across the levels."],
-    varies: ["Differs between states", "var", "Harmonise the rules, or recognise other states' licences."],
-  };
-  const DUPS = new Set(["duplicative", "cth-state-overlap", "multi-agency"]);
-  const flag = (k) => `<span class="flag ${TYPE[k][1]}">${esc(TYPE[k][0])}</span>`;
-  const tierName = (t, short) => (t === "cth" ? "Commonwealth" : t === "state" ? (short ? st : STATE[st]) : "Council");
-  const tierTag = (t, text) => `<span class="tier-tag t-${t}">${esc(text || tierName(t))}</span>`;
-  const count = (n, one, many) => `${n} ${n === 1 ? one : many || one + "s"}`;
-  const clip = (t, n) => (t.length > n ? t.slice(0, t.lastIndexOf(" ", n)) + " …" : t);
-  const names = (r) => (r.admin || []).map((a) => a.who + (a.fn ? ` (${FN_VERB[a.fn]})` : "")).join("; ");
-  // State and council requirements by family and jurisdiction, for the across-states view and the "differs" flags.
-  const FAM = {}, FAMTITLE = {};
-  for (const r of D.rows) if (r.type === "requirement" && r.tier !== "cth") ((FAM[r.family] ||= {})[r.jurisdiction] ||= []).push(r);
-  for (const [f, by] of Object.entries(FAM)) {
-    const n = {};
-    for (const r of Object.values(by).flat()) n[r.title] = (n[r.title] || 0) + 1;
-    FAMTITLE[f] = Object.entries(n).sort((a, b) => b[1] - a[1])[0][0];
-  }
-  const covers = (g, codes) => codes.some((k) => g.anzsic.some((a) => under(CL[k], a)) && !(g.exclude || []).some((a) => under(CL[k], a)));
-  const here = (x) => !x.jur || x.jur.includes(st);
-  // The regimes for these classes in this state: those whose coverage includes them, and those of their requirements.
-  function regimesFor(codes, reqs) {
-    const ids = new Set(reqs.map((o) => o.r.regime).filter(Boolean));
-    return D.regimes.filter((g) => ids.has(g.id) || covers(g, codes))
-      .map((g) => ({ ...g, covers: covers(g, codes), layers: g.layers.filter(here), issues: (g.issues || []).filter(here), recs: g.recs || [] }));
-  }
-  function byTier(rows) {
-    const out = { cth: new Set(), state: new Set(), local: new Set() };
-    for (const r of rows) for (const a of r.admin || []) out[a.tier].add(a.who);
+      if (!specific || (row.loc && !Object.keys(local).length && !Object.keys(cells).length)) return;
+      out.push({ id, row, cells, local });
+    });
     return out;
   }
-  // Flags on a requirement, from its administration and its family.
-  function lawFlags(r) {
-    const out = [];
-    if (r.overlap) out.push("overlap");
-    if (new Set((r.admin || []).map((a) => a.tier)).size > 1) out.push("tiers");
-    if (r.tier !== "cth" && Object.keys(FAM[r.family] || {}).length >= 2) out.push(r.tier === "local" ? "local-variation" : "varies");
-    return out;
-  }
-  function summaryView(reqs, regs, sc, state) {
-    const ind = reqs.filter((o) => o.specific).length, bt = byTier(reqs.map((o) => o.r));
-    const n = TIERS3.reduce((a, t) => a + bt[t].size, 0), ov = reqs.filter((o) => o.r.overlap).length;
-    const cov = regs.filter((g) => g.covers), issues = cov.reduce((a, g) => a + g.issues.length, 0), withIssues = cov.filter((g) => g.issues.length).length;
-    const tile = (lead, label, v, sub) => `<div class="tile${lead ? " lead" : ""}"><span class="t-label">${label}</span><span class="t-value num">${v}</span><span class="t-sub">${sub}</span></div>`;
-    // The business's own view first: its market, then what the law requires of it, then who it answers to.
-    const m = mkt(sc, state);
-    const market = m ? tile(true, "Businesses", nn(m.total), `In ${esc(STATE[state])}, June ${LAST + 1}`) +
-      tile(false, "New businesses", pc(last(m.entry)), `Of those operating at the start of ${FY(LAST)}`) : "";
-    $("summary").innerHTML = market + tile(!m, "Laws for this industry", ind, "Requirements particular to it") +
-      tile(false, "Laws for every business", reqs.length - ind, "The same in every industry") +
-      `<div class="tile"><span class="t-label">Bodies involved</span><span class="t-value num">${n}</span>` +
-      `<div class="tierbar" aria-hidden="true">${TIERS3.map((t) => `<span style="width:${n ? (100 * bt[t].size) / n : 0}%;background:var(--t-${t})"></span>`).join("")}</div>` +
-      `<span class="t-sub">${TIERS3.map((t) => `${tierName(t, true)} ${bt[t].size}`).join(" · ")}</span></div>` +
-      tile(false, "Same job, two bodies", ov, ov === 1 ? "Law where two bodies share a job" : "Laws where two bodies share a job") +
-      tile(false, "Problems reviews found", issues, `In ${withIssues} of the ${count(cov.length, "regime")} covering it`);
-  }
-  // Pain points, ranked (owner, 12 November 2026): problems reviews found in the industry's own regimes, then flags
-  // on its own laws, then problems in regimes every business deals with.
-  function painPoints(reqs, regs) {
-    // Review problems come from the regimes whose coverage includes the industry; its own are the sector regimes.
-    const out = [];
-    for (const g of regs.filter((x) => x.covers)) {
-      const laws = reqs.filter((o) => o.r.regime === g.id).map((o) => o.r), bt = byTier(laws);
-      const who = TIERS3.map((t) => [t, bt[t].size ? [...bt[t]] : [...new Set(g.layers.filter((l) => l.tier === t).map((l) => l.who))]]).filter(([, v]) => v.length);
-      for (const i of g.issues) out.push({ score: (g.scope === "sector" ? 30 : 10) + (DUPS.has(i.tag) ? 5 : 0), type: i.tag, title: i.what, regime: g.name, laws, who, ev: i, recs: g.recs });
-    }
-    for (const o of reqs) {
-      const r = o.r, flags = lawFlags(r);
-      if (!o.specific || !flags.length) continue;
-      const bt = byTier([r]), who = TIERS3.filter((t) => bt[t].size).map((t) => [t, [...bt[t]]]);
-      const lead = r.overlap ? Object.entries(r.overlap).map(([fn, ws]) => `${ws.join(" and ")} both do one job: ${fn.toLowerCase()}.`).join(" ")
-        : flags[0] === "tiers" ? `Administered at ${new Set((r.admin || []).map((a) => a.tier)).size} levels of government.`
-        : r.tier === "local" ? `${Object.keys(FAM[r.family]).length} councils have their own version.`
-        : `${Object.keys(FAM[r.family]).length} states and territories have their own version.`;
-      const versions = Object.entries(FAM[r.family] || {}).sort();
-      out.push({ score: 20 + (r.overlap ? 5 : 0), type: flags[0], flags, title: r.title, lead, regime: (D.regimes.find((g) => g.id === r.regime) || {}).name, laws: [r], who, recs: [],
-        versions: versions.length > 1 ? versions.map(([s, rs]) => [s, [...new Set(rs.flatMap((x) => (x.admin || []).map((a) => a.who)))]]) : null });
-    }
-    return out.sort((a, b) => b.score - a.score || a.title.localeCompare(b.title));
-  }
-  function card(p, i) {
-    const remedy = TYPE[p.type][2];
-    // The law, from the register (owner, 16 November 2026): the first law's first quote, and every law on request.
-    const quoted = p.laws.filter((r) => (r.cites || []).length);
-    const first = quoted.length ? quoted[0].cites[0] : null;
-    const law = first
-      ? `<div class="law-quote"><span><strong>The law:</strong> ${esc(first.title)}${first.locator ? ", " + esc(first.locator.split(" (")[0]) : ""}.${first.href ? ` <a href="${esc(first.href)}" rel="noopener">${esc(first.linkText)}</a>` : ""}</span>` +
-        (first.quote ? `<blockquote>“${esc(clip(first.quote, 280))}”</blockquote>` : "") + `</div>`
-      : `<span><strong>The law:</strong> the register has no requirement in this regime for this industry yet, so no law is quoted.</span>`;
-    const more = quoted.length > 1 || (quoted[0] && quoted[0].cites.length > 1)
-      ? toggle(quoted.length > 1 ? `What the law says (${quoted.length} laws)` : "What the law says",
-          quoted.slice(0, 12).map((r) => `<div class="cite-item"><p><strong>${esc(r.title)}</strong></p></div>` + r.cites.map(citeItem).join("")).join("") +
-          (quoted.length > 12 ? `<p class="small muted">And ${quoted.length - 12} more laws in this regime.</p>` : ""))
-      : null;
-    const bodies = [], seenBody = new Set();
-    for (const r of p.laws) for (const a of r.admin || []) { const k = `${a.who}|${a.fn}|${a.tier}`; if (!seenBody.has(k)) { seenBody.add(k); bodies.push(a); } }
-    const others = p.ev
-      ? `<span><strong>What others found:</strong> ${link(p.ev.url, `${p.ev.pub}${p.ev.year ? ", " + p.ev.year : ""}`)}${p.ev.title ? `, <cite>${esc(p.ev.title)}</cite>` : ""}</span>` +
-        (p.ev.quote ? `<blockquote>“${esc(clip(p.ev.quote, 280))}”</blockquote>` : "")
-      : `<span><strong>What others found:</strong> no review found yet.</span>`;
-    const basis = law + row(more, adminToggle(bodies.slice(0, 20))) + others;
-    const act = p.recs.length ? `<strong>Register recommendations:</strong> ${p.recs.slice(0, 3).map((r) => esc(r.title)).join("; ")}` : `<strong>Usual remedy:</strong> ${esc(remedy)}`;
-    const who = p.who.length ? `<dl class="who">${p.who.map(([t, v]) => `<dt>${tierTag(t, tierName(t, true))}</dt><dd>${esc(v.slice(0, 6).join("; "))}${v.length > 6 ? `; and ${v.length - 6} more` : ""}</dd>`).join("")}</dl>` : `<p class="small muted">No body linked yet.</p>`;
-    const versions = p.versions ? `<details class="more"><summary>Bodies in each state</summary><ul>${p.versions.map(([s, ws]) => `<li>${esc(s)}: ${esc(ws.join("; ") || "none linked yet")}</li>`).join("")}</ul></details>` : "";
-    return `<article class="card"><div class="tags"><span class="rank">#${i + 1}</span>${[p.type, ...(p.flags || []).slice(1)].map(flag).join("")}</div>` +
-      `<h3>${esc(p.title)}</h3>${p.lead ? `<p class="small">${esc(p.lead)}</p>` : ""}` +
-      `<p class="small muted">${esc(p.regime || "No regime yet")} · ${count(p.laws.length, "law")} in the register</p>` +
-      `<p class="who-head">Responsible bodies</p>${who}${versions}<div class="basis">${basis}<span class="remedy">${act}</span></div></article>`;
-  }
-  let painAll = false;
-  function painView() {
-    const pp = painPoints(ctx.reqs, ctx.regs), n = painAll ? pp.length : 9;
-    $("pain-where").textContent = pp.length
-      ? `${count(pp.length, "pain point")}, ranked: problems reviews found in this industry's own regimes, then overlaps in its laws, then problems in regimes every business deals with.`
-      : "No pain points recorded for this industry and place yet.";
-    $("pain-cards").innerHTML = pp.slice(0, n).map(card).join("");
-    $("pain-more").innerHTML = pp.length > 9 ? `<button type="button" class="chip" id="pain-toggle" aria-expanded="${painAll}">${painAll ? "Show the top 9" : `Show all ${pp.length} pain points`}</button>` : "";
-  }
-  // Regimes by the levels of government with a part in each: its layers here, and the bodies of its requirements.
-  const REGIONS = [["cth,state,local", "All three levels"], ["cth,state", "Commonwealth and state"], ["state,local", "State and council"], ["cth,local", "Commonwealth and council"],
-    ["cth", "Commonwealth only"], ["state", "State only"], ["local", "Council only"]];
-  let regPick = null;
-  function vennView() {
-    const { reqs, regs } = ctx, lv = {};
-    for (const g of regs) {
-      const t = new Set(g.layers.map((l) => l.tier));
-      for (const o of reqs) if (o.r.regime === g.id) for (const a of o.r.admin || []) t.add(a.tier);
-      lv[g.id] = TIERS3.filter((x) => t.has(x)).join(",");
-    }
-    const n = (k) => regs.filter((g) => lv[g.id] === k).length;
-    $("overlap-where").textContent = `The ${count(regs.length, "regime")} a business in ${cls ? "this industry" : "this division"} deals with in ${STATE[st]}, and the bodies that run them.`;
-    const at = { cth: [70, 100], state: [250, 100], "cth,state": [160, 72], "cth,state,local": [160, 142], "cth,local": [104, 182], "state,local": [216, 182], local: [160, 250] };
-    const svgEl = `<svg class="venn" viewBox="0 0 320 312" role="img" aria-label="Regimes by level of government: ${REGIONS.map(([k, l]) => `${l} ${n(k)}`).join(", ")}">` +
-      `<circle cx="110" cy="112" r="92" fill="var(--t-cth)" stroke="var(--t-cth)"></circle><circle cx="210" cy="112" r="92" fill="var(--t-state)" stroke="var(--t-state)"></circle>` +
-      `<circle cx="160" cy="198" r="92" fill="var(--t-local)" stroke="var(--t-local)"></circle>` +
-      `<text class="lab" x="80" y="14" text-anchor="middle">Commonwealth</text><text class="lab" x="240" y="14" text-anchor="middle">State</text><text class="lab" x="160" y="308" text-anchor="middle">Council</text>` +
-      REGIONS.map(([k]) => `<text class="n" x="${at[k][0]}" y="${at[k][1]}" text-anchor="middle">${n(k)}</text>`).join("") + `</svg>`;
-    if (!regs.some((g) => g.id === regPick)) regPick = ([...regs].sort((a, b) => b.covers - a.covers || (b.scope === "sector") - (a.scope === "sector") || b.issues.length - a.issues.length)[0] || {}).id || null;
-    const list = REGIONS.filter(([k]) => n(k)).map(([k, l]) => `<div><h4>${l} (${n(k)})</h4><div class="chips">` +
-      regs.filter((g) => lv[g.id] === k).map((g) => `<button type="button" class="chip" data-reg="${esc(g.id)}" aria-pressed="${g.id === regPick}">${esc(g.name)}${g.issues.length ? ` <span class="iss">${count(g.issues.length, "problem")}</span>` : ""}</button>`).join("") +
-      `</div></div>`).join("");
-    $("venn").innerHTML = svgEl + `<div class="regions">${list || `<p class="note">No regime covers this industry yet.</p>`}</div>`;
-    const g = regs.find((x) => x.id === regPick);
-    if (!g) { $("reg-detail").innerHTML = `<p class="note">No regime to show.</p>`; return; }
-    const laws = reqs.filter((o) => o.r.regime === g.id).map((o) => o.r);
-    $("reg-detail").innerHTML = `<h4>${esc(g.name)}</h4><p class="small muted">${esc(D.consistencyLabels[g.consistency] || "")} · ${count(laws.length, "law")} for this industry in the register</p>` +
-      `<div class="tscroll"><table class="data grid"><thead><tr><th scope="col">Level</th><th scope="col">What it does</th><th scope="col">Who</th></tr></thead><tbody>` +
-      g.layers.map((l) => `<tr><td>${tierTag(l.tier, tierName(l.tier, true))}</td><td>${esc(FNL[l.fn])}</td><td>${esc(l.who)}</td></tr>`).join("") + `</tbody></table></div>` +
-      (laws.length ? `<p class="small"><strong>Bodies named in its laws:</strong> ${esc([...new Set(laws.flatMap((r) => (r.admin || []).map((a) => a.who)))].join("; ") || "none linked yet")}</p>` : "") +
-      (g.issues.length ? `<p class="small"><strong>Problems found by reviews</strong></p><ul>${g.issues.map((i) => `<li>${flag(i.tag)} ${esc(i.what)} (${link(i.url, `${i.pub}${i.year ? ", " + i.year : ""}`)})</li>`).join("")}</ul>` : `<p class="small muted">No problems documented by reviews yet.</p>`) +
-      (g.recs.length ? `<p class="small"><strong>Register recommendations:</strong> ${g.recs.map((r) => esc(r.title)).join("; ")}</p>` : "");
-  }
-  let gridAll = false;
-  function gridView() {
-    const rows = (gridAll ? ctx.reqs : ctx.reqs.filter((o) => o.specific)).map((o) => o.r), cellMap = {}, hot = {};
-    let unknown = 0;
-    for (const r of rows) {
-      if ((r.admin || []).some((a) => !a.fn)) unknown += 1;
-      for (const a of r.admin || []) {
-        if (!a.fn) continue;
-        const k = a.fn + "|" + a.tier;
-        ((cellMap[k] ||= {})[a.who] ||= new Set()).add(r.id);
-        if (r.overlap && r.overlap[FNL[a.fn]] && r.overlap[FNL[a.fn]].includes(a.who)) (hot[k] ||= new Set()).add(r.id);
-      }
-    }
-    const td = (k) => {
-      const m = cellMap[k];
-      if (!m) return `<td class="muted">–</td>`;
-      const ws = Object.entries(m).sort((a, b) => b[1].size - a[1].size || a[0].localeCompare(b[0]));
-      const show = (w) => w.map(([who, ids]) => `<span class="who">${esc(who)} <span class="n">(${ids.size})</span></span>`).join("");
-      return `<td${hot[k] ? ' class="hot"' : ""}>${show(ws.slice(0, 6))}${ws.length > 6 ? `<details class="more"><summary>${ws.length - 6} more</summary>${show(ws.slice(6))}</details>` : ""}` +
-        `${hot[k] ? `<span class="flag dup">Same job, same law: ${count(hot[k].size, "law")}</span>` : ""}</td>`;
+  // The items behind a row at the place shown (or in one state).
+  const localIds = (m, st) => (view.council ? m.local[st]?.[view.council] || [] : Object.values(m.local[st] || {}).flat());
+  const itemsAt = (m, st = view.state) => [
+    ...Object.entries(m.cells).filter(([j]) => !st || j === "CTH" || j === st).flatMap(([, ids]) => ids),
+    ...(st ? localIds(m, st) : Object.keys(m.local).flatMap((s) => localIds(m, s))),
+  ].filter((i) => i >= 0);
+
+  // ---- Who a business answers to: the bodies behind a row's rules, by job and level of government. "Same job" means
+  // the register has evidence that they cover the same activity: one rule names both bodies, or a review found the
+  // overlap (row.cf). Otherwise 2 levels do a similar job in the area. Setting the rules doesn't count, because a
+  // business has no dealings with that body.
+  const JOBS = {
+    licenses: { verb: "license", heading: "Licenses or registers", noun: "licensing" },
+    approves: { verb: "approve", heading: "Approves", noun: "approvals" },
+    inspects: { verb: "inspect", heading: "Inspects and enforces", noun: "inspection" },
+    collects: { verb: "collect charges", heading: "Collects charges", noun: "charges" },
+    funds: { verb: "fund", heading: "Funds", noun: "funding" },
+    "sets-rules": { heading: "Sets the rules" },
+  };
+  const TIERS = ["cth", "state", "local"], TIER_NAME = { cth: "federal", state: "state", local: "council" };
+  // byJob: the bodies' names, by job and tier. oneRule: the jobs that a single rule gives to several bodies, and their tiers.
+  function bodiesOf(m, st) {
+    const byJob = {}, oneRule = {}, unnamed = [];
+    const applies = (tier, states) => (!states || !st || states.includes(st)) && !(tier === "local" && st === "ACT");
+    const add = (job, tier, who) => {
+      byJob[job] ??= { cth: new Set(), state: new Set(), local: new Set() };
+      byJob[job][tier].add(tier === "local" ? (view.council ? "the council" : "councils") : who);
     };
-    $("who-grid").innerHTML = (unknown ? `<caption class="note">${count(unknown, "law")} name a body but not its job, so they are not in the grid.</caption>` : "") + `<thead><tr><th scope="col">What the body does</th>${TIERS3.map((t) => `<th scope="col"><span class="colhead"><span class="dot" style="background:var(--t-${t})"></span>${esc(tierName(t))}</span></th>`).join("")}</tr></thead>` +
-      `<tbody>${rows.length ? FN.map((f) => `<tr><th scope="row">${esc(FNL[f])}</th>${TIERS3.map((t) => td(f + "|" + t)).join("")}</tr>`).join("") : `<tr><td colspan="4" class="empty">No laws particular to this industry are recorded yet. Choose “All laws, with the baseline”.</td></tr>`}</tbody>`;
-    for (const b of $("grid-scope").querySelectorAll("button")) b.setAttribute("aria-pressed", String((b.dataset.scope === "all") === gridAll));
+    const read = (i) => {
+      if (i < 0) return;
+      const tiers = {};
+      for (const [who, job, tier, states] of ITEMS[i].who) {
+        if (!applies(tier, states)) continue;
+        (tiers[job] ??= []).push(tier);
+        if (ITEMS[i].j === "CTH" && tier === "state") unnamed.push([job, tier, who]);
+        else add(job, tier, who);
+      }
+      for (const [job, list] of Object.entries(tiers)) if (list.length > 1) list.forEach((t) => (oneRule[job] ??= new Set()).add(t));
+    };
+    (m.cells.CTH || []).forEach(read);
+    if (st) { (m.cells[st] || []).forEach(read); localIds(m, st).forEach(read); }
+    // A federal rule names "state fair trading offices": used only where the state's own body isn't named.
+    unnamed.forEach(([job, tier, who]) => { if (!byJob[job]?.state.size) add(job, tier, who); });
+    (m.row.ly || []).forEach(([tier, job, who, states]) => { if (applies(tier, states) && !byJob[job]?.[tier].size) add(job, tier, who); });
+    return { byJob, oneRule };
   }
-  const STAGE = [["start", "Start", "Before trading"], ["hire", "Hire", "Taking on staff"], ["operate", "Operate", "While trading"], ["grow", "Grow", "Past a size threshold"], ["exit", "Exit", "Closing or selling"]];
-  const placeTag = (r) => tierTag(r.tier, r.tier === "local" ? `Council · ${r.council}` : r.tier === "state" ? r.jurisdiction : "Commonwealth");
-  let lawView = "list";
-  function lawsView() {
-    const reqs = ctx.reqs, ind = reqs.filter((o) => o.specific), base = reqs.filter((o) => !o.specific);
-    $("laws-where").textContent = `${count(ind.length, "requirement")} particular to ${cls ? "this industry" : "the division's industries"}, and ${base.length} for every business.`;
-    for (const b of $("law-view").querySelectorAll("button")) b.setAttribute("aria-pressed", String(b.dataset.view === lawView));
-    if (lawView === "journey") {
-      $("laws").innerHTML = `<div class="journey">${STAGE.map(([k, name, sub], i) => {
-        const at = reqs.filter((o) => (o.r.stages || []).includes(k)), own = at.filter((o) => o.specific);
-        const bodies = new Set(at.flatMap((o) => (o.r.admin || []).map((a) => a.who)));
-        return `<div class="stage"><div class="sh"><span class="step">${i + 1}</span><h3>${name}</h3><span class="small muted">${sub}</span>` +
-          `<span class="small"><strong class="num">${at.length}</strong> laws · <strong class="num">${bodies.size}</strong> bodies</span></div>` +
-          own.map((o) => `<div class="item"><strong>${esc(o.r.title)}</strong><span class="tags">${placeTag(o.r)}${lawFlags(o.r).map(flag).join("")}</span><span class="muted">${esc(names(o.r) || "No body linked yet")}</span></div>`).join("") +
-          `<span class="small muted">${at.length - own.length ? `And ${at.length - own.length} for every business` : "None for every business"}</span></div>`;
-      }).join("")}</div>`;
+  const placesOf = (m) => {
+    const found = STATES.filter((st) => m.cells[st] || m.local[st]);
+    return found.length ? found : m.row.ly?.length ? STATES : [""];
+  };
+  // The jobs done by several bodies: {same, similar}, each a list of {job, tiers, states}.
+  const sharedMemo = new Map();
+  function sharedJobs(m, st) {
+    const key = [view.lens, m.id, st, view.council, view.division, view.subdivision, view.everyone].join("|");
+    if (sharedMemo.has(key)) return sharedMemo.get(key);
+    const found = { same: {}, similar: {} }, { cf: review, sp: split } = m.row;
+    for (const s of st ? [st] : placesOf(m)) {
+      const { byJob, oneRule } = bodiesOf(m, s);
+      for (const [job, bodies] of Object.entries(byJob)) {
+        if (job === "sets-rules") continue;
+        const tiers = TIERS.filter((t) => bodies[t].size);
+        const reviewed = review && tiers.length > 1 && (review === 1 || ((!review.st || review.st.includes(s)) && (!review.fn || review.fn.includes(job))));
+        if (!reviewed && !oneRule[job] && (tiers.length < 2 || split)) continue;
+        const levels = !reviewed && oneRule[job] ? TIERS.filter((t) => oneRule[job].has(t)) : tiers;
+        const kind = reviewed || oneRule[job] ? "same" : "similar";
+        ((found[kind][job] ??= {})[levels.join()] ??= []).push(s);
+      }
+    }
+    // The levels most states share stand for the job.
+    const list = (jobs) => Object.entries(jobs).map(([job, byLevels]) => {
+      const [levels] = Object.entries(byLevels).sort(([a, x], [b, y]) => y.length - x.length || b.length - a.length)[0];
+      return { job, tiers: levels.split(","), states: Object.values(byLevels).flat() };
+    });
+    const out = { same: list(found.same), similar: list(found.similar).filter((x) => !found.same[x.job]) };
+    if (sharedMemo.size > 20000) sharedMemo.clear();
+    sharedMemo.set(key, out);
+    return out;
+  }
+  const hasSameJob = (m, st) => sharedJobs(m, st).same.length > 0;
+  function sharedText(m, st, kind) {
+    const all = st ? 1 : placesOf(m).length, groups = {};
+    for (const { job, tiers, states } of sharedJobs(m, st)[kind]) (groups[`${tiers}|${states}`] ??= { tiers, states, verbs: [] }).verbs.push(JOBS[job].verb);
+    return cap(Object.values(groups).map(({ tiers, states, verbs }) => {
+      const who = tiers.length > 1 ? `${listAnd(tiers.map((t) => TIER_NAME[t]))} bodies ${tiers.length > 2 ? "all" : "both"}` : `2 or more ${TIER_NAME[tiers[0]]} bodies`;
+      const names = states.map((s) => (s === "NT" || s === "ACT" ? `the ${SHORT[s]}` : SHORT[s]));
+      const where = states.length < all ? ` in ${states.length > 3 ? `${states.length} states and territories` : listAnd(names)}` : "";
+      return `${who} ${listAnd(verbs)}${where}`;
+    }).join("; "));
+  }
+  function sharedLine(m, st) {
+    if (view.lens === "res") return "";
+    if (hasSameJob(m, st)) return `<p class="job"><span class="job-tag">Same job</span> ${esc(sharedText(m, st, "same"))}</p>`;
+    return sharedJobs(m, st).similar.length ? `<p class="job similar"><span class="job-tag">Similar jobs</span> ${esc(sharedText(m, st, "similar"))}</p>` : "";
+  }
+
+  // ---- Severity: the points behind each rating, as [reason, points]. docs/industry_lens.md sets out the rules.
+  // A shared job adds 2 points, unless the row's score already rests on it. Across Australia it must hold in 2 places.
+  const jobAdds = (m, st) => sharedJobs(m, st).same.some((x) => st || x.states.length > 1);
+  const worst = (ids) => ids.reduce((a, b) => (ITEMS[b].s > ITEMS[a].s ? b : a));
+  const WHEN = { entry: "before trading starts", growth: "as the business grows", operating: "while operating" };
+  function pointsOf(m, st) {
+    const { row } = m;
+    if (view.lens === "dup") {
+      const parts = row.parts.filter(([, , states]) => !st || !states?.length || states.includes(st)).map(([why, n]) => [why, n]);
+      return !row.own && jobAdds(m, st) ? [...parts, [PROBLEM["same-job"], 2]] : parts;
+    }
+    if (view.lens === "com") return problemsOf(m, st).map(([tag, n]) => [PROBLEM[tag], n]);
+    const item = ITEMS[worst(itemsAt(m, st))], kind = D.points.kind[item.k], when = D.points.when[item.when];
+    return [[D.kinds[item.k], kind], [`When it applies: ${WHEN[item.when]}`, when], ["Binds every business in the industry", item.s - kind - when]].filter(([, n]) => n);
+  }
+  function problemsOf(m, st) {
+    const found = m.row.p[st || "NAT"];
+    return jobAdds(m, st) && !found.some(([tag]) => tag === "multi-agency" || tag === "cth-state-overlap") ? [...found, ["same-job", 2]] : found;
+  }
+  const scoreOf = (m, st) => (view.lens === "res" ? Math.max(0, ...itemsAt(m, st).map((i) => ITEMS[i].s)) : pointsOf(m, st).reduce((sum, [, n]) => sum + n, 0));
+  function whyOf(m, st) {
+    if (view.lens === "dup") return m.row.parts[0][0];
+    if (view.lens === "com") {
+      const all = problemsOf(m, st), main = all.filter(([tag]) => !["own-version", "three-levels", "same-job"].includes(tag));
+      return (main.length ? main : all).map(([tag]) => PROBLEM[tag]).join(" · ");
+    }
+    const item = ITEMS[worst(itemsAt(m, st))];
+    return D.kinds[item.k] + (item.when === "entry" ? ", before trading starts" : "");
+  }
+  // Whether the row belongs in the table for this place.
+  function belongs(m, st) {
+    const { row, cells, local } = m, inStates = STATES.filter((s) => cells[s]).length;
+    const inCouncils = !!(view.council ? local[st]?.[view.council] : local[st]);
+    if (view.lens === "res") return !st || !!(cells.CTH || cells[st] || inCouncils);
+    if (view.lens === "com") return problemsOf(m, st).length > 0 && (!st || !!(cells[st] || cells.CTH || local[st]));
+    if (row.lv === "fs" && !(cells.CTH && inStates)) return false;
+    if (row.lv === "ss" && (st || inStates < 2)) return false;
+    if (!st) return row.lv === "cc" ? Object.keys(local).length > 0 : inStates > 0;
+    if (row.lv === "cc") return inCouncils;
+    if (view.council && Object.keys(row.l).length) return inCouncils;
+    return !!cells[st];
+  }
+  function atLevel(m, st) {
+    if (!view.level) return true;
+    if (view.level === "same") return hasSameJob(m, st);
+    if (view.lens === "dup") return m.row.lv === view.level;
+    if (view.level === "cth") return !!m.cells.CTH;
+    if (view.level === "state") return st ? !!m.cells[st] : STATES.some((s) => m.cells[s]);
+    return st ? !!m.local[st] : Object.keys(m.local).length > 0;
+  }
+
+  // ---- The map. Its frame opens on Australia, then on the chosen state's council areas.
+  function stateValue(found, st) {
+    if (view.lens === "dup") return found.filter((m) => m.row.lv === "fs" && m.cells.CTH && m.cells[st]).length;
+    const here = found.filter((m) => m.cells[st]);
+    if (view.lens === "res") return here.filter((m) => Math.max(...m.cells[st].map((i) => ITEMS[i].s)) >= 5).length;
+    return here.reduce((sum, m) => sum + scoreOf(m, st), 0);
+  }
+  function councilValues(found, st) {
+    const ids = {};
+    for (const m of found) {
+      if (view.lens === "dup" && m.row.lv !== "cc" && m.row.lv !== "sc") continue;
+      for (const [code, list] of Object.entries(m.local[st] || {})) list.forEach((i) => (ids[code] ??= new Set()).add(i));
+    }
+    return Object.fromEntries(Object.entries(ids).map(([code, set]) => [code, set.size]));
+  }
+  // Up to 4 equal ranges of the values above 0, and the step of the lens's ramp for each.
+  function rangesOf(values) {
+    const above = values.filter((v) => v > 0);
+    if (!above.length) return [];
+    const lo = Math.min(...above), hi = Math.max(...above), n = Math.min(4, hi - lo + 1), width = (hi - lo + 1) / n;
+    const steps = { 1: [3], 2: [2, 4], 3: [1, 2, 4], 4: [1, 2, 3, 4] }[n];
+    return steps.map((step, i) => ({ from: Math.ceil(lo + i * width), to: Math.ceil(lo + (i + 1) * width) - 1, step }));
+  }
+  const stepOf = (value, ranges) => ranges.find((r) => value >= r.from && value <= r.to)?.step || 0;
+  const shade = (value, ranges) => (stepOf(value, ranges) ? `var(--l${stepOf(value, ranges)})` : "var(--map-none)");
+  function pressable(node, onPress, tip) {
+    node.addEventListener("click", onPress);
+    node.addEventListener("keydown", (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); onPress(); } });
+    node.addEventListener("pointermove", (e) => { if (e.pointerType === "mouse") showTip(tip, e); });
+    node.addEventListener("pointerleave", hideTip);
+  }
+  // The hatching for places not read yet: drawn at the same size on screen whatever the map's frame.
+  function addHatching(svg, scale) {
+    const pattern = el("pattern", { id: "unread", width: 8, height: 8, patternUnits: "userSpaceOnUse", patternTransform: `rotate(45) scale(${scale})` }, el("defs", {}, svg));
+    el("rect", { width: 8, height: 8, fill: "var(--map-none)" }, pattern);
+    el("rect", { width: 3, height: 8, fill: "var(--map-hatch)" }, pattern);
+  }
+  function drawLegend(label, ranges, extra) {
+    const box = (style, text) => `<span><span class="sw" style="background: ${style}"></span>${text}</span>`;
+    $("legend").innerHTML = `<span>${esc(label)}:</span>` +
+      (ranges.length ? ranges.map((r) => box(`var(--l${r.step})`, r.from === r.to ? r.from : `${r.from}–${r.to}`)).join("") : "<span>none recorded for this industry</span>") + extra;
+  }
+  const UNREAD = (text) => `<span><span class="sw unread"></span>${text}</span>`;
+  function drawMap(found) {
+    const svg = $("map"), st = view.state;
+    svg.innerHTML = "";
+    $("back").hidden = !st;
+    $("zoom").hidden = !st || !D.councils[st] || st === "ACT";
+    $("legend").innerHTML = "";
+    if (st) drawCouncils(svg, found, st); else drawStates(svg, found);
+    if (waiting()) $("map-title").textContent = "Choose an industry to shade the map";
+    $("map-about").textContent = waiting() ? "" : (st ? `Each council area is shaded by its number of ${COUNCIL_UNIT[view.lens][0].replace(/^C/, "c").replace(/^R/, "r")}. ` : `Each state is shaded by the count in the key. `) +
+      `Hatching marks a state or council area whose rules are mostly not read yet, which is not a finding that it has few. The counts are of rules in the register, so they rise as more laws are read.`;
+  }
+  function drawStates(svg, found) {
+    const wait = waiting(), partial = (st) => D.incomplete.includes(st);
+    svg.setAttribute("viewBox", D.map.viewBox);
+    addHatching(svg, 1);
+    $("map-title").textContent = { dup: "Federal and state duplication", res: "Highly restrictive state rules", com: "Complication points by state" }[view.lens];
+    const value = Object.fromEntries(STATES.map((st) => [st, wait ? 0 : stateValue(found, st)]));
+    const ranges = wait ? [] : rangesOf(STATES.filter((st) => !partial(st)).map((st) => value[st]));
+    const fill = (st) => (!wait && partial(st) ? "url(#unread)" : shade(value[st], ranges));
+    const federal = view.lens === "res" ? found.filter((m) => (m.cells.CTH || []).some((i) => ITEMS[i].s >= 5)).length : 0;
+    const open = (st) => () => choose({ state: st, council: "", level: "" });
+    const tip = (st) => `<strong>${esc(STATE_NAME[st])}</strong><br>` + (wait ? "Choose an industry first"
+      : plural(value[st], STATE_UNIT[view.lens][1]) + (federal ? `, plus ${whole(federal)} federal` : "") +
+        (partial(st) ? `<br>Incomplete: only ${whole(D.n[st])} of its rules are in the register` : ""));
+    const areas = D.map.areas.filter((a) => STATE_NAME[a.abbr]);
+    for (const a of areas) {
+      const path = el("path", { d: a.path, class: "geo", tabindex: 0, role: "button", fill: fill(a.abbr), "aria-label": `${a.name}: ${wait ? "choose an industry" : value[a.abbr]}` }, svg);
+      pressable(path, open(a.abbr), tip(a.abbr));
+    }
+    for (const a of areas) {
+      const st = a.abbr, [x, y] = a.label, strong = !wait && !partial(st) && stepOf(value[st], ranges) > 2 ? " strong" : "";
+      if (st === "ACT") {  // too small to press or read: a marker, with its name out to sea
+        el("line", { x1: x + 6, y1: y + 3, x2: x + 74, y2: y + 26, class: "callout" }, svg);
+        const dot = el("circle", { cx: x, cy: y, r: 9, fill: fill(st), class: "geo on" }, svg);
+        pressable(dot, open(st), tip(st));
+        el("text", { x: x + 80, y: y + 36, class: "name outside" }, svg).textContent = wait ? "ACT" : `ACT ${value[st]}`;
+        continue;
+      }
+      const small = st === "TAS" || st === "VIC";
+      el("text", { x, y: y - (wait ? -8 : small ? 2 : 8), class: `name${small ? " small" : ""}${strong}` }, svg).textContent = SHORT[st];
+      if (!wait) el("text", { x, y: y + (small ? 22 : 26), class: `value${small ? " small" : ""}${strong}` }, svg).textContent = value[st];
+    }
+    if (!wait) drawLegend(STATE_UNIT[view.lens][0], ranges, D.incomplete.length ? UNREAD("Register incomplete") : "");
+  }
+  function drawCouncils(svg, found, st) {
+    const wait = waiting(), layer = D.councilMap[st];
+    let frame = layer.viewBox.split(" ").map(Number);
+    if (view.zoom === "city" && st !== "ACT") {
+      const [x0, y0, x1, y1] = layer.city, pad = Math.max(x1 - x0, y1 - y0) * 0.06;
+      frame = [x0 - pad, y0 - pad, x1 - x0 + 2 * pad, y1 - y0 + 2 * pad];
+    }
+    svg.setAttribute("viewBox", frame.join(" "));
+    addHatching(svg, Math.max(frame[2], frame[3]) / 900);
+    $("map-title").textContent = st === "ACT" ? STATE_NAME.ACT : `Council areas in ${SHORT[st]}`;
+    const value = wait ? {} : councilValues(found, st), ranges = rangesOf(Object.values(value));
+    let picked = null;
+    for (const [code, d] of layer.areas) {
+      const council = COUNCIL[code];
+      if (!council) continue;
+      const read = READ.has(code), n = value[code] || 0, on = code === view.council;
+      const path = el("path", { d, class: `geo lga${on ? " on" : ""}`, tabindex: 0, role: "button", fill: wait || read ? shade(n, ranges) : "url(#unread)", "aria-label": `${council.name}: ${read ? n : "not read yet"}` }, svg);
+      pressable(path, () => choose({ council: on ? "" : code }), `<strong>${esc(council.name)}</strong><br>${read ? plural(n, ...COUNCIL_UNIT[view.lens].slice(1)) : "Council rules not in the register yet"}`);
+      if (on) picked = path;
+    }
+    if (picked) svg.append(picked);  // its outline on top of its neighbours
+    if (!wait) drawLegend(COUNCIL_UNIT[view.lens][0], ranges, `<span><span class="sw" style="background: var(--map-none)"></span>None recorded</span>${UNREAD("Not read yet")}`);
+  }
+
+  // ---- The table. Each law sits under the department responsible for it.
+  const lawName = (title) => title.replace(/ \((NSW|Vic|Qld|SA|WA|Tas|NT|ACT|Cth)\)/g, "");
+  const ownerName = (o) => o.d || o.m[0];  // a minister only where the government's list gives the law no department
+  const ownerKey = (o) => `${o.j}|${ownerName(o)}`;
+  const isUnder = (i, key) => i >= 0 && (ITEMS[i].r || []).some((k) => k !== null && ownerKey(D.own[k]) === key);
+  // The law shown for a rule: its first, unless the chosen department is responsible for another of them.
+  const lawIndex = (i) => (view.department ? Math.max(0, (ITEMS[i].r || []).findIndex((k) => k !== null && ownerKey(D.own[k]) === view.department)) : 0);
+  const lawOf = (i) => { const law = ITEMS[i].law[lawIndex(i)]; return law ? lawName(law[0]) : ITEMS[i].t; };
+  const ownerOf = (i) => (i < 0 ? null : ITEMS[i].r?.[lawIndex(i)] ?? null);
+  const othersOf = (o) => (o.x || []).map(([department, ministers]) => (department && ministers.length ? `${department} (${listAnd(ministers)})` : department || ministers[0]));
+  const groupBy = (list, key) => { const groups = new Map(); for (const x of list) { const k = key(x); if (groups.has(k)) groups.get(k).push(x); else groups.set(k, [x]); } return groups; };
+  // Where the longest words in the departments' names may break, in the narrow columns of the Australia view.
+  const BREAKS = ["Infra-structure", "Develop-ment", "Environ-ment", "Govern-ment", "Regu-lation", "Agri-culture", "Hospi-tality", "Diversi-fication", "Conser-vation", "Bio-diversity", "Queens-land", "Manufac-turing", "Employ-ment", "Commu-nities", "Partner-ships", "Explo-ration", "Con-struction", "Educa-tion", "Invest-ment"]
+    .map((w) => [w.replace("-", ""), w.replace("-", "&shy;")]);
+  const breakable = (text) => BREAKS.reduce((s, [word, split]) => s.replaceAll(word, split), esc(text));
+
+  function deptButton(k, ids, big) {
+    const o = D.own[k], on = view.department === ownerKey(o) ? " on" : "", more = o.x?.length || 0, data = `data-owner="${k}" data-items="${ids.join(",")}"`;
+    if (!big) return `<button type="button" class="dept${on}" ${data} title="${esc(ownerName(o))}"><b>${breakable(o.s)}</b>${more ? `<i>and ${more} more</i>` : ""}</button>`;
+    const others = othersOf(o);
+    return `<button type="button" class="dept big${on}" ${data}><span class="label">Responsible</span><b>${esc(ownerName(o))}</b>${o.d && o.m.length ? `<span>${esc(listAnd(o.m))}</span>` : ""}` +
+      (more ? `<i>Shared with: ${esc(listAnd(others.slice(0, 2)))}${more > 2 ? ` and ${more - 2} more` : ""}</i>` : "") + `</button>`;
+  }
+  // One government's laws in a row. In a state's table there is room for what each law asks.
+  function lawCell(ids, label, big, answers = "") {
+    const td = (inner) => `<td class="place" data-label="${esc(label)}"><div>${inner}${answers}</div></td>`;
+    if (!ids?.length) {
+      if (answers) return td(`<span class="sub">No rule recorded</span>`);
+      const unread = D.incomplete.some((state) => SHORT[state] === label);
+      return `<td class="place ${unread ? "unread" : "empty"}" data-label="${esc(label)}">${unread ? "Not read" : "–"}</td>`;
+    }
+    if (ids[0] < 0) return td("Same federal rule");
+    const laws = [...groupBy(ids, lawOf)];
+    if (view.department) laws.sort(([, a], [, b]) => b.some((i) => isUnder(i, view.department)) - a.some((i) => isUnder(i, view.department)));
+    const shown = laws.slice(0, big ? 4 : 2), rest = laws.slice(shown.length);
+    const missing = big && !ITEMS[ids[0]].lga ? `<div class="dept big"><span class="label">Responsible</span>${D.lists[ITEMS[ids[0]].j] ? "Not named in the official list" : "Directorate not loaded yet"}</div>` : "";
+    const lawButton = ([name, list]) => `<button type="button" class="law" data-items="${list.join(",")}">${esc(name)}</button>` +
+      (big ? `<p class="asks">${list.slice(0, 3).map((i) => esc(ITEMS[i].t)).join("; ")}</p>` : "");
+    return td([...groupBy(shown, ([, list]) => ownerOf(list[0]))].map(([k, group]) => (k === null ? missing : deptButton(k, group.flatMap(([, list]) => list), big)) + group.map(lawButton).join("")).join("") +
+      (rest.length ? `<button type="button" class="law" data-items="${rest.flatMap(([, list]) => list).join(",")}">${rest.length} more</button>` : ""));
+  }
+  function councilCell(m, st) {
+    const answers = answersBox(m, st, "local");
+    if (view.council) return lawCell(m.local[st]?.[view.council], "Council", true, answers);
+    const councils = Object.entries(m.local[st] || {});
+    const td = (inner) => `<td class="place" data-label="Councils"><div>${inner}${answers}</div></td>`;
+    if (!councils.length) {
+      const byCouncils = (m.cells[st] || []).some((i) => i >= 0 && ITEMS[i].who.some(([, , tier]) => tier === "local"));
+      if (byCouncils) return td("Councils administer the state rule");
+      return answers ? td(`<span class="sub">No rule recorded</span>`) : `<td class="place empty" data-label="Councils">–</td>`;
+    }
+    return td(`<strong>${plural(councils.length, "council")}</strong>` + councils.slice(0, 3).map(([code, ids]) => `<button type="button" class="law" data-items="${ids.join(",")}">${esc(COUNCIL[code].name)}</button>`).join("") +
+      (councils.length > 3 ? `<span class="sub">and ${councils.length - 3} more</span>` : ""));
+  }
+  // The bodies at one level of government, in that level's cell of a state's table.
+  function answersOf(m, st, tier) {
+    const jobs = new Map(), { byJob } = bodiesOf(m, st);
+    for (const [job, { noun }] of Object.entries(JOBS)) if (noun) for (const who of byJob[job]?.[tier] || []) jobs.set(who, [...(jobs.get(who) || []), noun]);
+    return [...jobs];
+  }
+  function answersBox(m, st, tier) {
+    const bodies = view.lens === "res" || !st ? [] : answersOf(m, st, tier);
+    if (!bodies.length) return "";
+    return `<div class="body"><span class="label">Business answers to</span>${bodies.slice(0, 3).map(([who, nouns]) => `<p><b>${esc(cap(who))}</b> for ${listAnd(nouns)}</p>`).join("")}${bodies.length > 3 ? `<p>and ${bodies.length - 3} more</p>` : ""}</div>`;
+  }
+
+  // ---- What sits behind a row: its points, who is responsible, the evidence and who a business answers to.
+  function responsibleHtml(m, st) {
+    const places = everywhere().map((j) => {
+      const ids = (m.cells[j] || []).filter((i) => i >= 0);
+      if (!ids.length) return "";
+      return `<li><strong>${SHORT[j]}</strong><div>${[...groupBy(ids, ownerOf)].map(([k, list]) => {
+        const laws = [...new Set(list.map(lawOf))], named = `<i>${esc(laws.slice(0, 4).join("; "))}${laws.length > 4 ? `; and ${laws.length - 4} more` : ""}</i>`;
+        if (k === null) return `<div class="dept">${D.lists[j] ? "Not named in the official list" : "Directorate not loaded yet"}${named}</div>`;
+        const o = D.own[k];
+        return `<button type="button" class="dept" data-owner="${k}" data-items="${list.join(",")}"><b>${esc(ownerName(o))}</b>${o.d && o.m.length ? `<span>${esc(listAnd(o.m))}</span>` : ""}${named}</button>`;
+      }).join("")}</div></li>`;
+    }).join("");
+    return places ? `<h3>Who is responsible for each law</h3><ul class="by-place">${places}</ul>` : "";
+  }
+  function answersHtml(m, st) {
+    if (view.lens === "res") return "";
+    const places = st ? [st] : placesOf(m), found = places.map((s) => bodiesOf(m, s).byJob), { same, similar } = sharedJobs(m, st);
+    const tag = (job) => (same.some((x) => x.job === job) ? ` <span class="job-tag">Same job</span>` : similar.some((x) => x.job === job) ? ` <span class="job-tag similar">Similar jobs</span>` : "");
+    const jobs = Object.entries(JOBS).map(([job, { heading }]) => {
+      const levels = TIERS.map((tier) => {
+        const at = found.filter((b) => b[job]?.[tier].size), names = [...new Set(at.flatMap((b) => [...b[job][tier]]))];
+        if (!names.length) return "";
+        if (tier === "local") return names[0];
+        if (tier === "state" && !st && names.length > 1) return `state bodies in ${at.length === 1 ? "1 state" : `${at.length} states and territories`}`;
+        return `${names.slice(0, 5).map(esc).join("; ")}${names.length > 5 ? `; and ${names.length - 5} more` : ""} (${TIER_NAME[tier]})`;
+      }).filter(Boolean);
+      return levels.length ? `<li><strong>${heading}</strong>${tag(job)}<br>${levels.join("; ")}</li>` : "";
+    }).join("");
+    if (!jobs) return "";
+    const note = m.row.sp ? "A desk review found that the federal and state bodies mostly cover different ground."
+      : similar.length && !same.length ? "The register doesn’t show whether the same business answers to both." : "";
+    return `<h3>Who it answers to</h3><ul>${jobs}</ul>${note ? `<p class="sub">${note}</p>` : ""}`;
+  }
+  function evidenceHtml(m, st) {
+    const issues = (m.row.iss || []).filter((i) => !st || !i.jur.length || i.jur.includes(st));
+    if (issues.length) {
+      return `<h3>What reviews found</h3><ul>${issues.map((i) => `<li>${esc(i.what)} ${web(i.url) ? link(i.url, `${i.pub}, ${i.yr}`) : ""}${i.st === "current" ? "" : " (partly addressed since)"}${i.q ? `<blockquote>“${esc(i.q)}”</blockquote>` : ""}</li>`).join("")}</ul>`;
+    }
+    const asks = everywhere().flatMap((j) => (m.cells[j] || []).filter((i) => i >= 0).slice(0, 2).map((i) => `<li><strong>${SHORT[j]}:</strong> ${esc(ITEMS[i].w)}</li>`));
+    return `<h3>What each rule asks</h3><ul>${asks.slice(0, 6).join("") || "<li>Councils each ask for their own approval.</li>"}</ul>`;
+  }
+  function detailHtml(m, st) {
+    const points = pointsOf(m, st).map(([why, n]) => `<dt>${esc(why)}</dt><dd>${fmtSigned(n, 0)}</dd>`).join("");
+    return `<div class="detail"><div><h3>Why it rates ${BANDS[bandOf(scoreOf(m, st))].toLowerCase()}</h3><dl class="points">${points}</dl>${responsibleHtml(m, st)}</div><div>${evidenceHtml(m, st)}${answersHtml(m, st)}</div></div>`;
+  }
+
+  // ---- The rows shown: at this place, at the level chosen, under the department chosen and matching the search, most
+  // severe first; then rules shared between governments, those in the most places, and those that reach most businesses.
+  const LEVEL_ORDER = { fs: 0, sc: 1, ss: 2, cc: 3 };
+  const reached = (m) => Object.values(m.cells).flat().reduce((sum, i) => sum + (i >= 0 ? ITEMS[i].n || 0 : 0), 0);
+  function searchText(m) {
+    const owners = (i) => (ITEMS[i].r || []).filter((k) => k !== null).map((k) => `${D.own[k].d} ${D.own[k].m.join(" ")}`).join(" ");
+    return `${m.row.t} ${itemsAt(m).map((i) => `${ITEMS[i].t} ${owners(i)} ${ITEMS[i].w || ""} ${ITEMS[i].law.map(([title]) => title).join(" ")}`).join(" ")}`.toLowerCase();
+  }
+  const atPlace = (found) => found.filter((m) => belongs(m, view.state) && atLevel(m, view.state));
+  const underDepartment = (m, key) => (m.cells[key.split("|")[0]] || []).some((i) => isUnder(i, key));
+  function rowsShown(rows) {
+    const words = view.text.toLowerCase().split(/\s+/).filter(Boolean);
+    let out = view.department ? rows.filter((m) => underDepartment(m, view.department)) : rows;
+    if (words.length) out = out.filter((m) => { const text = searchText(m); return words.every((w) => text.includes(w)); });
+    return out.map((m) => ({ ...m, score: scoreOf(m, view.state), places: Object.keys(m.cells).length, businesses: reached(m) })).sort((a, b) => b.score - a.score ||
+      (view.lens === "dup" ? LEVEL_ORDER[a.row.lv] - LEVEL_ORDER[b.row.lv] || b.places - a.places : 0) || b.businesses - a.businesses || a.row.t.localeCompare(b.row.t));
+  }
+  function rowHtml(m, n, columns) {
+    const st = view.state, band = bandOf(m.score), open = view.open === m.id, why = whyOf(m, st), shared = sharedLine(m, st);
+    const cells = st ? lawCell(m.cells[st], SHORT[st], true, answersBox(m, st, "state")) + councilCell(m, st)
+      : STATES.map((s) => (!m.cells[s] && m.local[s] ? `<td class="place" data-label="${SHORT[s]}">${plural(Object.keys(m.local[s]).length, "council")}</td>` : lawCell(m.cells[s], SHORT[s], false))).join("");
+    return `<tr class="row${open ? " open" : ""}"><td><div class="sev"><span class="no">${n}.</span><span class="meter" data-band="${band}" aria-hidden="true">${[1, 2, 3].map((k) => `<i${k <= band ? ' class="on"' : ""}></i>`).join("")}</span><span class="band">${BANDS[band]} (${m.score})</span></div></td>` +
+      `<td><button type="button" class="rule-name" data-open="${m.id}" aria-expanded="${open}">${esc(m.row.t)}</button>${shared && / bodies both do the /.test(why) ? "" : `<p class="sub">${esc(why)}</p>`}${shared}</td>` +
+      lawCell(m.cells.CTH, "Federal", !!st, answersBox(m, st, "cth")) + cells + `</tr>` +
+      (open ? `<tr class="more-row open"><td colspan="${columns}">${detailHtml(m, st)}</td></tr>` : "");
+  }
+  let TABLE = [];  // the rows on show, for the Excel file
+  function drawTable(found) {
+    const st = view.state, here = atPlace(found), rows = rowsShown(here);
+    fillDepartments(here);
+    TABLE = rows;
+    const columns = st ? [["Federal", 24], [SHORT[st], 24], [view.council ? COUNCIL[view.council].name : "Councils", 18]] : [["Federal", 9.4], ...STATES.map((s) => [SHORT[s], 8.4, D.lists[s] ? "" : "Directorates not loaded"])];
+    const head = `<colgroup><col style="width: ${st ? 9 : 6.9}%"><col style="width: ${st ? 25 : 16.5}%">${columns.map(([, width]) => `<col style="width: ${width}%">`).join("")}</colgroup>` +
+      `<thead><tr><th scope="col">Severity</th><th scope="col">${LENSES[view.lens].rule}</th>${columns.map(([name, , note]) => `<th scope="col">${esc(name)}${note ? `<small>${note}</small>` : ""}</th>`).join("")}</tr></thead>`;
+    $("rules-table").innerHTML = rows.length
+      ? `<table class="rules${st ? " one-state" : ""}">${head}<tbody>${rows.slice(0, view.shown).map((m, i) => rowHtml(m, i + 1, columns.length + 2)).join("")}</tbody></table>`
+      : `<div class="ask"><p>No rules match. Clear the search, choose another industry, or include rules that apply to every business.</p></div>`;
+    const [j, department] = view.department.split("|");
+    const under = department ? `, under ${/^(Department|Minister|Attorney|Treasur)/.test(department) ? "the " : ""}${j === "CTH" ? "federal " : ""}${department}${j === "CTH" ? "" : ` (${SHORT[j]})`}` : "";
+    $("rules-sub").textContent = `${plural(rows.length, view.lens === "com" ? "area" : "rule")} for ${industry()}${view.text.trim() ? " matching your search" : ""}${under}. Select a law to read the clause, a department to see its rules, or a title to see why it rates as it does.`;
+    $("keys").innerHTML = `<span><i class="dept-key"></i>Department responsible for the law</span>${st && view.lens !== "res" ? `<span><i class="body-key"></i>Body a business answers to day to day</span>` : ""}`;
+    const left = rows.length - view.shown;
+    $("more-rows").hidden = left <= 0;
+    $("more-rows").textContent = left > PAGE_ROWS ? `Show ${PAGE_ROWS} more of ${whole(left)}` : `Show the last ${whole(left)}`;
+    return rows;
+  }
+  // The departments with laws in the table, each with its number of rows.
+  function fillDepartments(rows) {
+    const n = {};
+    for (const m of rows) {
+      const keys = new Set();
+      for (const j of everywhere()) for (const i of m.cells[j] || []) if (i >= 0) for (const k of ITEMS[i].r || []) if (k !== null) keys.add(ownerKey(D.own[k]));
+      keys.forEach((k) => { n[k] = (n[k] || 0) + 1; });
+    }
+    if (view.department) n[view.department] ??= 0;
+    const group = (j) => {
+      const keys = Object.keys(n).filter((k) => k.startsWith(`${j}|`)).sort((a, b) => a.localeCompare(b));
+      return keys.length ? `<optgroup label="${SHORT[j]}">${keys.map((k) => `<option value="${esc(k)}"${k === view.department ? " selected" : ""}>${esc(k.slice(j.length + 1))} (${n[k]})</option>`).join("")}</optgroup>` : "";
+    };
+    $("department").innerHTML = `<option value="">All departments</option>${["CTH", ...STATES].map(group).join("")}`;
+  }
+
+  // ---- Beside the map: what is on show, and the industries with the most of it.
+  function drawReading(rows) {
+    if (waiting()) {
+      $("reading").innerHTML = `<h3>Choose an industry</h3><p>Complication depends on which rules a business has to follow, so this lens needs an industry before it shows anything.</p>`;
       return;
     }
-    const order = (a, b) => lawFlags(b.r).length - lawFlags(a.r).length || TIER_ORDER[a.r.tier] - TIER_ORDER[b.r.tier] || a.r.title.localeCompare(b.r.title);
-    const row = (o) => `<div class="law-row"><div class="law-title">${esc(o.r.title)}</div><div class="law-meta">${placeTag(o.r)}<span class="tag">${esc(o.r.kind)}</span>${lawFlags(o.r).map(flag).join("")}</div>` +
-      classTags(o) + ((o.r.laws || []).length ? `<p class="meta">${lawLinks(o.r, 3)}</p>` : "") + citeBox(o.r) +
-      `<p class="meta">${esc(names(o.r) || "No body linked yet")}</p>` +
-      `<p class="meta">${esc((D.regimes.find((g) => g.id === o.r.regime) || {}).name || "No regime yet")} · ${dataLink(o.r, "how it is coded")}</p></div>`;
-    const byReg = {};
-    for (const o of base) { const n = (D.regimes.find((g) => g.id === o.r.regime) || {}).name || "No regime yet"; byReg[n] = (byReg[n] || 0) + 1; }
-    $("laws").innerHTML = `<div class="laws">${[...ind].sort(order).map(row).join("") || `<p class="note">None recorded yet. Most industry-specific state laws come in the state batches.</p>`}</div>` +
-      `<details class="base"><summary>For every business: ${count(base.length, "law")}, by regime</summary>` +
-      `<p class="small muted">The same in every industry. Each is listed, with its marks, under Effect of each law on competition.</p>` +
-      `<div class="chips">${Object.entries(byReg).sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0])).map(([g, n]) => `<span class="tag">${esc(g)} <span class="num">${n}</span></span>`).join("")}</div></details>`;
+    const st = view.state, count = (test) => rows.filter(test).length;
+    const sameJob = [count((m) => hasSameJob(m, st)), "where several bodies do the same job"];
+    const figures = {
+      dup: () => [[count((m) => m.score >= 5), "rated high"], [count((m) => m.row.lv === "fs"), "between federal and state"], sameJob],
+      res: () => [[count((m) => m.score >= 5), "rated high"], [count((m) => m.cells.CTH), "federal rules"], st ? [count((m) => m.cells[st]), "state rules"] : [count((m) => STATES.some((s) => m.cells[s])), "kinds of state rule"]],
+      com: () => [[count((m) => m.score >= 5), "areas rated high"], sameJob, [count((m) => m.row.p[st || "NAT"].some(([tag]) => ["inconsistent", "cth-state-overlap", "local-variation"].includes(tag))), "with conflicting rules"]],
+    }[view.lens]();
+    const notes = [
+      rows[0] ? `Most severe: <strong>${esc(rows[0].row.t)}</strong>. ${esc(whyOf(rows[0], st)).replace(/\.$/, "")}.` : "",
+      ...D.incomplete.filter((s) => !st || s === st).map((s) => `${esc(STATE_NAME[s])} is incomplete: ${whole(D.n[s])} of its rules are in the register, compared with ${whole(D.n.NSW)} for NSW.`),
+      view.council && !READ.has(view.council) ? "This council’s rules are not in the register yet. The table shows federal and state rules only." : "",
+      st === "ACT" ? "The ACT has no councils." : "",
+    ].filter(Boolean);
+    $("reading").innerHTML = `<h3>${esc(place())}, ${esc(industry())}</h3><dl class="figs">${figures.map(([n, label]) => `<div><dt>${label}</dt><dd>${whole(n)}</dd></div>`).join("")}</dl>${notes.map((t) => `<p>${t}</p>`).join("")}`;
   }
-  const GAP = { "to-draft": "Gap: to draft", "not-found": "Gap: not found", blocked: "Gap: blocked", "not-searched": "Gap: not searched" };
-  function statesView(codes) {
-    const set = new Set(codes);
-    const reaches = (r, s) => r.reach.some((x) => (x.classes === "all" || x.classes.some((k) => set.has(k))) && (!x.inStates || x.inStates.includes(s)));
-    const fams = Object.entries(FAM).filter(([, by]) => Object.entries(by).some(([s, rs]) => rs.some((r) => reaches(r, s))));
-    const specific = ([, by]) => Object.values(by).flat().some((r) => r.reach.some((x) => x.classes !== "all"));
-    const cellFor = (f, by, s) => {
-      const on = s === st ? ' class="here"' : "", rs = by[s];
-      if (rs && rs.some((r) => reaches(r, s))) return `<td${on}><span aria-hidden="true">✓</span> Applies</td>`;
-      if (rs) return `<td${on}><span class="muted">Other industries</span></td>`;
-      const g = (D.gaps[f] || {})[s];
-      return `<td${on}><span class="muted">${g ? GAP[g] : "Not recorded"}</span></td>`;
+  function drawRank() {
+    $("rank").innerHTML = "";
+    if (waiting() || view.subdivision) return;
+    const chosen = { ...view }, inDivision = !!chosen.division, st = chosen.state;
+    const codes = inDivision ? Object.keys(D.subdivisions).filter((k) => D.subdivisions[k][1] === chosen.division) : Object.keys(D.divisions);
+    view.everyone = false;
+    const ranked = codes.map((code) => {
+      if (inDivision) view.subdivision = code; else view.division = code;
+      const rows = matches().filter((m) => belongs(m, st));
+      const n = { dup: () => rows.filter((m) => m.row.lv === "fs" || m.row.lv === "sc").length, res: () => rows.filter((m) => scoreOf(m, st) >= 5).length, com: () => rows.reduce((sum, m) => sum + scoreOf(m, st), 0) }[chosen.lens]();
+      return [code, n];
+    }).filter(([, n]) => n).sort((a, b) => b[1] - a[1]).slice(0, 7);
+    Object.assign(view, chosen);
+    if (ranked.length < 2) return;
+    $("rank").innerHTML = `<h3>${LENSES[view.lens].rank}, by ${inDivision ? "subindustry" : "industry"} (leaving out rules for every business)</h3>` +
+      ranked.map(([code, n]) => `<button type="button" data-code="${code}"><span>${esc(inDivision ? D.subdivisions[code][0] : D.divisions[code])}</span><i style="width: ${(100 * n) / ranked[0][1]}%"></i><em>${n}</em></button>`).join("");
+  }
+
+  // ---- The card: a law's clause (on hover, or held open by a press) or a department.
+  const card = $("card");
+  let held = null, timer;  // held: the button the card was opened from, while it is held open
+  function placeCard(from) {
+    card.hidden = false;
+    const r = from.getBoundingClientRect(), w = card.offsetWidth, h = card.offsetHeight;
+    const below = r.bottom + 6, above = r.top - h - 6;
+    card.style.left = `${Math.max(12, Math.min(r.left, innerWidth - w - 12))}px`;
+    card.style.top = `${Math.max(12, below + h <= innerHeight ? below : above > 0 ? above : innerHeight - h - 12)}px`;
+  }
+  function openCard(from, html, hold) {
+    clearTimeout(timer);
+    held = hold ? from : null;
+    card.innerHTML = (hold ? `<button type="button" class="btn close" data-close>Close</button>` : "") + html;
+    placeCard(from);
+    if (hold) card.focus({ preventScroll: true });
+  }
+  function closeCard(returnFocus) {
+    clearTimeout(timer);
+    card.hidden = true;
+    if (returnFocus) held?.focus({ preventScroll: true });
+    held = null;
+  }
+  const itemsIn = (button) => button.dataset.items.split(",").filter(Boolean).map(Number);
+  function lawCard(from, hold) {
+    const ids = itemsIn(from);
+    openCard(from, ids.slice(0, 4).map((i) => {
+      const item = ITEMS[i], law = item.law[0] || [], url = web(item.href) || web(law[1]);
+      return `<section><h3>${esc(item.t)}</h3>${item.w ? `<p>${esc(item.w)}</p>` : ""}${item.q ? `<blockquote>“${esc(item.q)}”</blockquote>` : ""}<p>${esc([law[0], item.loc || law[2]].filter(Boolean).join(", "))}</p>` +
+        `<p>${esc(D.kinds[item.k])}${item.n ? `. Reaches ${item.up ? "up to " : ""}${whole(item.n)} businesses (June ${D.year})` : ""}.</p>${url ? link(url, "Read the official text") : ""}<a href="register-data.html#q=${encodeURIComponent(item.id)}">See how it is coded</a></section>`;
+    }).join("") + (ids.length > 4 ? `<p>and ${ids.length - 4} more</p>` : ""), hold);
+  }
+  function departmentCard(from) {
+    const o = D.own[+from.dataset.owner], key = ownerKey(o), list = D.lists[o.j], note = list.notes[o.d];
+    const laws = new Map(itemsIn(from).map((i) => [lawOf(i), web(ITEMS[i].law[lawIndex(i)]?.[1]) || web(ITEMS[i].href)]));
+    const n = atPlace(matches()).filter((m) => underDepartment(m, key)).length;
+    const filter = view.department === key ? `<button type="button" class="btn" data-department="">Show all departments</button>`
+      : `<button type="button" class="btn" data-department="${esc(key)}">${n === 1 ? "Show only this row" : `Show all ${n} rows under this department`}</button>`;
+    openCard(from, `<section><h3>${esc(ownerName(o))}${o.j === "CTH" ? "" : ` (${SHORT[o.j]})`}</h3>${o.d && o.m.length ? `<p>Reports to the ${esc(listAnd(o.m))}.</p>` : ""}${note ? `<p>${esc(note)}</p>` : ""}</section>` +
+      `<section><p><strong>Responsible here for</strong></p>${[...laws].map(([name, url]) => (url ? link(url, name) : `<span>${esc(name)}</span>`)).join("")}${o.x ? `<p>Shared with: ${esc(listAnd(othersOf(o)))}.</p>` : ""}</section>` +
+      `<section>${filter}<p>Source: ${link(list.url, list.title)}, ${esc(list.date)}.${list.departments.length ? ` That list names ministers. Their departments come from ${listAnd(list.departments.map((d) => link(d.url, d.title)))}.` : ""}</p></section>`, true);
+  }
+
+  // ---- Market figures: at the bottom of the page, and only once an industry is chosen (owner, 23 December 2026).
+  // Business counts are for the industry or subindustry in the state or Australia; the rest only for whole industries.
+  const SIZES = ["Fewer than 20 employees (including none)", "20–199 employees", "200 or more employees"];
+  const sum = (list) => list.reduce((a, v) => a + (v || 0), 0);
+  // Replaces a chart with a sentence, in a new element so that the old chart stops redrawing when the window changes.
+  function noChart(id, text) {
+    const old = $(id), blank = old.cloneNode(false);
+    blank.innerHTML = `<p class="note">${esc(text)}</p>`;
+    old.replaceWith(blank);
+  }
+  const chart = (id, opts) => lineChart($(id), { zero: true, height: 220, yFmt: (v) => fmt(v, 0), ...opts });
+  function marketNow() {
+    const division = D.divisions[view.division], M = D.market;
+    return { division, name: industry(), where: place(), cabee: M.cabee[view.state || "AUS"]?.[view.subdivision || view.division], sales: M.sizeSales[view.division], top4: M.top4[view.division], year: last(M.years) };
+  }
+  function drawMarket() {
+    $("market").hidden = !view.division;
+    if (!view.division) return;
+    const now = marketNow(), { division, name, cabee, sales, top4, year } = now, M = D.market;
+    const where = view.state ? STATE_NAME[view.state] : "Australia", inPlace = view.state ? theState(view.state) : "Australia";
+    const national = [sales && "sales by size", top4 && "concentration"].filter(Boolean);
+    $("market-title").textContent = `Market conditions: ${name}`;
+    $("market-scope").textContent = `Business counts are for ${name} in ${inPlace}.` +
+      (national.length ? ` ${cap(listAnd(national))} ${sales ? "are" : "is"} published only for whole industries across Australia${view.subdivision ? `, so those figures cover all of ${division}` : ""}.` : "");
+
+    // Who the businesses are, and who makes the sales
+    const bar = (label, values) => {
+      const total = sum(values), share = values.map((v) => (100 * (v || 0)) / total);
+      return `<div class="sizebar"><div class="lab">${esc(label)}</div><div class="bar" role="img" aria-label="${esc(label)}: ${share.map((v, i) => `${SIZES[i]} ${pct(v)}`).join(", ")}">` +
+        share.map((v, i) => (v ? `<div class="seg b${i + 1}" style="width: ${v}%" title="${SIZES[i]}: ${pct(v)}">${v >= 9 ? pct(v, 0) : ""}</div>` : "")).join("") + `</div></div>`;
     };
-    const rowsOf = (list) => list.map(([f, by]) => {
-      const n = D.states.filter((s) => (by[s.code] || []).some((r) => reaches(r, s.code))).length;
-      const local = Object.values(by).flat().some((r) => r.tier === "local");
-      return `<tr><th scope="row">${esc(FAMTITLE[f])}<span class="small muted" style="display:block">${local ? "Capital city council · " : ""}applies in ${n} of 8</span></th>${D.states.map((s) => cellFor(f, by, s.code)).join("")}</tr>`;
+    const bands = businessSizes(cabee), salesBands = salesSizes(sales), none = (text) => `<p class="note">${esc(text)}</p>`;
+    $("chart-size").innerHTML = (bands ? bar(`Businesses: ${name}, ${where}, June ${year + 1}`, bands) : none(`No business counts for this industry in ${inPlace}.`)) +
+      (sales ? bar(`Sales: ${division}, Australia, ${salesYear()}`, salesBands) : none("Sales by business size are not published for this industry."));
+    $("legend-size").innerHTML = SIZES.map((s, i) => `<span><span class="sw seg b${i + 1}"></span>${s}</span>`).join("");
+    $("say-size").textContent = (bands ? `${pct((100 * bands[2]) / sum(bands))} of ${name} businesses in ${inPlace} have 200 or more employees.` : "") +
+      (sales ? ` Businesses that size make ${pct((100 * sales["200+"]) / sales.total)} of ${view.state || view.subdivision ? `all ${division} sales across Australia` : "the sales"}.` : "");
+
+    // Entry and exit
+    $("unit-entry").textContent = `Entries and exits in each financial year, % of businesses operating at its start, ${name}, ${where}`;
+    $("legend-entry").hidden = !cabee;
+    $("say-entry").textContent = "";
+    if (cabee) {
+      const [entry, exit, , [start, entries, exits, end]] = cabee;
+      chart("chart-entry", { x: M.years, xKind: "fy", tipFmt: (v) => pct(v), label: `Entry and exit rates, ${name}, ${where}`, series: [{ key: "entry", label: "Entry rate", values: entry, color: "var(--c-1)" }, { key: "exit", label: "Exit rate", values: exit, color: "var(--c-2)" }] });
+      $("say-entry").textContent = `In ${fyLabel(year)}, ${plural(entries, "business", "businesses")} started and ${whole(exits)} closed, leaving ${whole(end)} in June ${year + 1}.${start < 100 ? " With so few businesses, the rates swing widely from year to year." : ""}`;
+    } else noChart("chart-entry", `No business counts for this industry in ${inPlace}.`);
+
+    // Concentration
+    $("unit-top4").textContent = top4 ? `Share of each industry’s sales, %, ${division}, Australia, ${top4.years[0]}–${last(top4.years)} (${top4.industries} industries)` : `${division}, Australia`;
+    $("legend-top4").hidden = !top4;
+    if (top4) chart("chart-top4", { x: top4.years, xKind: "year", tipFmt: (v) => pct(v), label: `Share of sales made by the 4 largest firms, ${division}`, series: [{ key: "weighted", label: "Average, weighted by sales", values: top4.weighted, color: "var(--c-3)" }, { key: "median", label: "Median", values: top4.median, color: "var(--c-3)", dash: true }] });
+    else noChart("chart-top4", "Concentration is not published for this industry.");
+    drawCouncilMarket(division);
+  }
+  const businessSizes = (cabee) => { const b = cabee?.[2]; return b && sum(b) ? [sum(b.slice(0, 2)), b[2], b[3]] : null; };
+  const salesSizes = (sales) => (sales ? [sales.under20, sales["20-199"], sales["200+"]] : null);
+  const salesYear = () => D.market.sizeSalesYear.replace("-", "–");
+  // The chosen council area, and the region most of its residents live in: whole industries only.
+  function drawCouncilMarket(division) {
+    const council = COUNCIL[view.council], L = D.localMarket, R = D.regions;
+    $("card-local").hidden = $("card-region").hidden = !council;
+    if (!council) return;
+    const values = L.business[view.council]?.[view.division], all = last(L.business[view.council]?.[""]), jobs = L.jobs[view.council]?.[view.division], years = L.businessYears;
+    $("title-local").textContent = `Businesses in ${council.name}`;
+    $("unit-local").textContent = `Number of businesses at 30 June, ${division}, ${years[0]}–${last(years)}`;
+    $("say-local").textContent = "";
+    if (values?.some(isNum)) {
+      chart("chart-local", { x: years, xKind: "year", tipFmt: whole, label: `Businesses in ${division}, ${council.name}`, series: [{ key: "businesses", label: "Businesses", values, color: "var(--c-1)" }] });
+      $("say-local").textContent = `${plural(last(values), "business", "businesses")} in June ${last(years)}${all ? `, ${pct((100 * last(values)) / all)} of all businesses in the area` : ""}.` +
+        (isNum(jobs) ? ` ${plural(jobs, "employee job")} in ${fyLabel(L.jobsYear)}.` : "") + (view.subdivision ? " Council figures are published only for whole industries." : "");
+    } else noChart("chart-local", "No business counts for this industry in this council area.");
+
+    const combined = R.combined[council.sa4], u = R.unemployment[combined || council.sa4], [y, month] = R.latest.split("-").map(Number);
+    const businesses = R.business[council.sa4]?.[view.division], regionJobs = R.jobs[council.sa4]?.[view.division];
+    $("title-region").textContent = `The wider region: ${council.sa4Name}`;
+    $("unit-region").textContent = `Unemployment rate, %, average of each calendar year, all industries, ${R.years[0]}–${last(R.years)}`;
+    if (u) chart("chart-region", { x: R.years, xKind: "year", tipFmt: (v) => pct(v), label: `Unemployment rate, ${council.sa4Name}`, series: [{ key: "unemployment", label: "Unemployment rate", values: u.rate, color: "var(--c-2)" }] });
+    else noChart("chart-region", "No labour force estimates for this region.");
+    const when = new Date(y, month - 1, 1).toLocaleDateString("en-AU", { month: "long", year: "numeric" });
+    $("say-region").textContent = [
+      u ? `${pct(u.now)} of the labour force was unemployed in ${when}${combined ? " (Western Australia’s Outback, North and South together)" : ""}. These are ABS modelled estimates.` : "",
+      isNum(businesses) ? `The region had ${plural(businesses, "business", "businesses")} in ${division} in June ${last(years)}${isNum(regionJobs) ? `, and ${plural(regionJobs, "employee job")} in ${fyLabel(L.jobsYear)}` : ""}.` : "",
+      council.sa4s > 1 ? `${council.name} spans ${council.sa4s} regions; this is the one where most of its residents live.` : "",
+    ].filter(Boolean).join(" ");
+  }
+
+  // ---- Drawing the page
+  function choose(change) {
+    Object.assign(view, change);
+    // A state's table holds only its own departments and the federal ones.
+    if (view.department && view.state && !everywhere().includes(view.department.split("|")[0])) view.department = "";
+    view.shown = PAGE_ROWS;
+    view.open = null;
+    hideTip();
+    draw();
+  }
+  function fillControls() {
+    const option = (value, text, chosen) => `<option value="${esc(value)}"${value === chosen ? " selected" : ""}>${esc(text)}</option>`;
+    $("division").innerHTML = option("", view.lens === "com" ? "Choose an industry" : "All industries", view.division) + Object.entries(D.divisions).map(([k, name]) => option(k, name, view.division)).join("");
+    $("subdivision-field").hidden = $("everyone-field").hidden = !view.division;
+    $("subdivision").innerHTML = option("", `All of ${D.divisions[view.division] || ""}`, view.subdivision) +
+      Object.entries(D.subdivisions).filter(([, [, division]]) => division === view.division).map(([k, [name]]) => option(k, name, view.subdivision)).join("");
+    $("everyone").checked = view.everyone;
+    $("states").innerHTML = [["", "Australia"], ...STATES.map((st) => [st, SHORT[st]])].map(([st, name]) => `<button type="button" class="chip" data-state="${st}" aria-pressed="${st === view.state}">${name}</button>`).join("");
+    const councils = (view.state !== "ACT" && D.councils[view.state]) || [];
+    $("council-field").hidden = !councils.length;
+    $("council").innerHTML = option("", "All council areas", view.council) + [["In the register", true], ["Not read yet", false]].map(([label, read]) => {
+      const list = councils.filter((c) => READ.has(c.code) === read);
+      return list.length ? `<optgroup label="${label}">${list.map((c) => option(c.code, c.name, view.council)).join("")}</optgroup>` : "";
     }).join("");
-    const ind = fams.filter(specific), base = fams.filter((x) => !specific(x));
-    $("states-where").textContent = fams.length ? `${count(fams.length, "state or council requirement")} for ${cls ? "this industry" : "this division"}, in each state and territory. ${STATE[st]} is highlighted.` : "";
-    $("states-table").innerHTML = fams.length
-      ? `<thead><tr><th scope="col">Requirement</th>${D.states.map((s) => `<th scope="col"${s.code === st ? ' class="here"' : ""}><abbr title="${esc(s.name)}">${s.code}</abbr></th>`).join("")}</tr></thead><tbody>` +
-        (ind.length ? `<tr class="group"><th colspan="9" scope="colgroup">For this industry</th></tr>${rowsOf(ind)}` : "") +
-        (base.length ? `<tr class="group"><th colspan="9" scope="colgroup">For every business</th></tr>${rowsOf(base)}` : "") + `</tbody>`
-      : `<tbody><tr><td class="empty">No state or council requirement reaches this industry yet.</td></tr></tbody>`;
+    $("levels").innerHTML = LEVELS[view.lens].filter(([k]) => !(view.state && k === "ss")).map(([k, name]) => `<button type="button" class="chip" data-level="${k}" aria-pressed="${k === view.level}">${name}</button>`).join("");
+    $("search").value = view.text;
+    document.querySelectorAll(".lens").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.lens === view.lens)));
+    $("zoom").querySelectorAll("button").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.zoom === view.zoom)));
   }
-  let ctx = { reqs: [], regs: [] };
-
-  // ---- Market structure: counts for the class in the state (CABEE); sales by size and concentration for its division
-  // (ABS 8155.0; RBA RDP 2025-05), which are not published for single classes or states.
-  const MK = D.market;
-  const LAST = MK.years[MK.years.length - 1];
-  const FY = (y) => `${y}–${String((y + 1) % 100).padStart(2, "0")}`;
-  const pc = (v, d = 1) => (v == null || !Number.isFinite(v) ? "–" : `${fmt(v, d)}%`);
-  const nn = (v) => (v == null ? "–" : fmt(v, 0));
-  const lvl = (t) => `<span class="lvl">${esc(t)}</span>`;
-  const last = (a) => (a ? a[a.length - 1] : null);
-  // The scope of the market figures: the class, or the whole division (CABEE summed over its classes).
-  const scope = () => (cls ? { kind: "class", code: cls, division: div, name: CL[cls].name, label: cls } : { kind: "division", code: div, division: div, name: D.divisions[div], label: `Division ${div}` });
-  function mkt(sc, state) {
-    const m = ((sc.kind === "class" ? MK.cabee : MK.cabeeDivision)[state] || {})[sc.code];
-    if (!m) return null;
-    const [entry, exit, sizes, cnt] = m;
-    const total = sizes ? sizes.reduce((a, b) => a + (b || 0), 0) : 0;
-    return { entry, exit, sizes: sizes || [0, 0, 0, 0], total, start: cnt[0], entries: cnt[1], exits: cnt[2] };
-  }
-  function stats(pos, sc, state) {
-    const m = mkt(sc, state), ss = MK.sizeSales[sc.division], t4 = MK.top4[sc.division];
-    const here = lvl(sc.kind === "class" ? `${sc.code} · ${state} · CABEE` : `Division ${sc.code} · ${state} · CABEE, sum of its classes`);
-    const div = lvl(`Division ${sc.division} · Australia · ${String(MK.sizeSalesYear).replace("-", "–")} · ABS 8155.0`);
-    if (!m) return `<div class="mk-stats"><span class="line">No business counts for this industry in ${esc(STATE[state])}.</span></div>`;
-    const share = (k) => (m.total ? (100 * k) / m.total : null);
-    if (pos === "entrants") {
-      return `<div class="mk-stats"><span class="t-head">Market structure</span><span class="big">${pc(last(m.entry))}</span>` +
-        `<span class="line">of businesses were new in ${FY(LAST)} (${nn(m.entries)} of ${nn(m.start)} operating at its start)${here}</span>` +
-        `<span class="line">Closures: ${pc(last(m.exit))} (${nn(m.exits)}).</span></div>`;
-    }
-    if (pos === "smaller") {
-      const sme = ss && ss.total ? (100 * (ss.under20 + ss["20-199"])) / ss.total : null;
-      return `<div class="mk-stats"><span class="t-head">Market structure</span><span class="big">${pc(share(m.sizes[1] + m.sizes[2]))}</span>` +
-        `<span class="line">of businesses have 1–199 employees, at June ${LAST + 1}; ${pc(share(m.sizes[0]))} have none${here}</span>` +
-        `<span class="line">${sme != null ? `Businesses with fewer than 200 employees make ${pc(sme)} of the division's sales${div}` : "Sales by business size are not published for this division."}</span></div>`;
-    }
-    const big = ss && ss.total ? (100 * ss["200+"]) / ss.total : null;
-    return `<div class="mk-stats"><span class="t-head">Market structure</span><span class="big">${pc(share(m.sizes[3]), 1)}</span>` +
-      `<span class="line">of businesses (${nn(m.sizes[3])}) have 200 or more employees${here}</span>` +
-      `<span class="line">${big != null ? `They make ${pc(big)} of the division's sales${div}` : "Sales by business size are not published for this division."}</span>` +
-      `<span class="line">${t4 ? `The four largest firms hold ${pc(last(t4.weighted))} of sales in a typical industry of the division (${last(t4.years)}, sales-weighted)${lvl(`Division · RBA RDP 2025-05, from BLADE`)}` : "Concentration is not published for this division."}</span></div>`;
-  }
-  function marketView(sc, state) {
-    const c = sc, m = mkt(sc, state), ss = MK.sizeSales[sc.division], t4 = MK.top4[sc.division];
-    $("market-where").textContent = sc.kind === "class"
-      ? `${sc.code} ${sc.name} in ${STATE[state]}. Business counts are for the class in the state. Sales by size and concentration are for its division (${sc.division} ${D.divisions[sc.division] || ""}) across Australia, the finest level published.`
-      : `Division ${sc.code} ${sc.name} in ${STATE[state]}. Business counts are for the division in the state (the sum of its classes). Sales by size and concentration are for the division across Australia.`;
-    const bar = (label, parts, total) => `<div class="sizebar"><div class="lab">${label}</div><div class="bar" role="img" aria-label="${esc(label)}: ` +
-      parts.map(([n, v]) => `${n} ${pc(total ? (100 * v) / total : null)}`).join(", ") + `">` +
-      parts.map(([n, v], i) => { const w = total ? (100 * v) / total : 0; return `<div class="seg b${i + 1}" style="width:${w}%" title="${esc(n)}: ${pc(w)}">${w >= 9 ? pc(w, 0) : ""}</div>`; }).join("") + `</div></div>`;
-    const names = ["Fewer than 20 employees (including none)", "20–199 employees", "200 or more"];
-    let html = m ? bar(`Businesses · ${sc.label} in ${state} · June ${LAST + 1}`, [[names[0], m.sizes[0] + m.sizes[1]], [names[1], m.sizes[2]], [names[2], m.sizes[3]]], m.total) : `<p class="note">No business counts for this industry in this state.</p>`;
-    html += ss ? bar(`Sales · Division ${c.division} · Australia · ${String(MK.sizeSalesYear).replace("-", "–")}`, [[names[0], ss.under20], [names[1], ss["20-199"]], [names[2], ss["200+"]]], ss.total) : `<p class="note">Sales by business size are not published for this division (finance and insurance is not in the ABS table).</p>`;
-    $("ch-size").innerHTML = html;
-    $("lg-size").innerHTML = names.map((n, i) => `<span><span class="sw seg b${i + 1}"></span>${esc(n)}</span>`).join("");
-    if (m) lineChart($("ch-entry"), { x: MK.years, xKind: "fy", zero: true, height: 220, yFmt: (v) => fmt(v, 0), tipFmt: (v) => `${fmt(v, 1)}%`,
-      label: `Entry and exit rates, ${c.name}, ${STATE[state]}`, series: [{ key: "entry", label: "Entry rate", values: m.entry, color: "var(--c-1)" }, { key: "exit", label: "Exit rate", values: m.exit, color: "var(--c-2)" }] });
-    else $("ch-entry").innerHTML = `<p class="note">No business counts for this industry in this state.</p>`;
-    if (t4) lineChart($("ch-top4"), { x: t4.years, xKind: "year", zero: true, height: 220, yFmt: (v) => fmt(v, 0), tipFmt: (v) => `${fmt(v, 1)}%`,
-      label: `Four largest firms' share of sales, division ${c.division}`, series: [{ key: "w", label: "Sales-weighted mean", values: t4.weighted, color: "var(--c-3)" }, { key: "m", label: "Median industry", values: t4.median, color: "var(--c-3)", dash: true }] });
-    else $("ch-top4").innerHTML = `<p class="note">Concentration is not published for this division.</p>`;
-    $("u-top4").textContent = `Four largest firms' share of each industry's sales, %, ${t4 ? `${t4.years[0]}–${last(t4.years)}, ${t4.industries} industries in the division` : "not published"}`;
-    const src = MK.sources;
-    $("market-note").innerHTML = `Counts of businesses are not market shares. Sales by size and concentration are published only for divisions across Australia` +
-      `${sc.kind === "class" ? ", so they describe the wider industry, not this class in this state" : ""}. Businesses with 200 or more employees are the largest firms, not necessarily an oligopoly; ` +
-      `the four-firm share is the closer measure. The RBA's figures stop at 2019. The ABS alters small counts slightly to protect confidentiality, so rates for small industries jump around. ` +
-      `Sources: ${link(src.cabee[1], src.cabee[0])}; ${link(src.australianIndustry[1], src.australianIndustry[0] + ", Table 5")}; ${link(src.rba[1], src.rba[0])}. All CC BY 4.0.`;
+  function draw() {
+    const wait = waiting(), found = wait ? [] : matches(), focus = document.activeElement?.closest?.("#states button")?.dataset.state;
+    $("page").dataset.lens = view.lens;
+    fillControls();
+    if (focus !== undefined) $("states").querySelector(`[data-state="${focus}"]`).focus({ preventScroll: true });
+    drawMap(found);
+    drawRank();
+    drawMarket();
+    $("tools").hidden = $("keys").hidden = $("rules-sub").hidden = wait;
+    $("rules-title").textContent = wait ? LENSES.com.table : `${tableTitle()}, most severe first`;
+    $("rules-note").textContent = view.division && !view.everyone && !wait ? "Rules that apply to every business, such as work health and safety, are left out. Tick the box beside the map to include them." : "";
+    if (wait) {
+      TABLE = [];
+      $("more-rows").hidden = true;
+      $("rules-table").innerHTML = `<div class="ask"><p>Choose an industry to see where its rules are unclear or in conflict.</p><div class="chips">${["H", "E", "A", "Q", "I"].map((k) => `<button type="button" class="chip" data-division="${k}">${esc(D.divisions[k])}</button>`).join("")}</div></div>`;
+      drawReading([]);
+    } else drawReading(drawTable(found));
+    writeAddress();
   }
 
-  // ---- The chosen council area (DECISIONS E-800): its SA4 region, and its businesses by division (ABS Data by Region,
-  // LGA 2021). Only divisions and stocks are published for council areas, so a class falls back to its division.
-  function councilNote() {
-    const c = LGA[lga];
-    $("council-note").innerHTML = !c ? `Pick a council area to see its own laws and businesses. Council laws are recorded for ${COUNCILS_READ} council areas so far.`
-      : `In the ${esc(c.sa4Name)} region (SA4)${c.sa4s > 1 ? `, which holds ${fmt(c.share, 1)}% of its residents; the area spans ${c.sa4s} regions` : ""}. ` +
-        (LOCAL_N[lga] ? `${count(LOCAL_N[lga], "council requirement")} recorded.` : "No council laws recorded for it yet: not yet read, not a finding that there are none.");
-  }
-  function localView(sc) {
-    const LM = D.localMarket, c = LGA[lga], card = $("local-card");
-    card.hidden = !c;
-    if (!c) return;
-    const v = (LM.business[lga] || {})[sc.division], all = (LM.business[lga] || {})[""];
-    const jobs = (LM.jobs[lga] || {})[sc.division], ys = LM.businessYears, jy = LM.jobsYears;
-    $("h-local").textContent = `Businesses in ${c.name}`;
-    $("u-local").textContent = `Businesses at 30 June, division ${sc.division} ${D.divisions[sc.division] || ""}, ${ys[0]}–${last(ys)}`;
-    if (v && v.some((x) => x != null)) lineChart($("ch-local"), { x: ys, xKind: "year", zero: true, height: 220, yFmt: (x) => fmt(x, 0), tipFmt: (x) => fmt(x, 0),
-      label: `Businesses in division ${sc.division}, ${c.name}`, series: [{ key: "b", label: "Businesses", values: v, color: "var(--c-1)" }] });
-    else $("ch-local").innerHTML = `<p class="note">No business counts for this division in this council area.</p>`;
-    const share = v && all && last(all) ? (100 * last(v)) / last(all) : null;
-    const chg = v && v[0] ? (100 * (last(v) - v[0])) / v[0] : null;
-    $("local-stats").innerHTML = (v ? `${nn(last(v))} businesses in June ${last(ys)}${share != null ? `, ${pc(share)} of all businesses in the area` : ""}${chg != null ? `; ${signed(Math.round(chg * 10) / 10)}% since June ${ys[0]}` : ""}. ` : "") +
-      (jobs && last(jobs) != null ? `${nn(last(jobs))} employee jobs in ${FY(last(jy))}. ` : "") +
-      `${sc.kind === "class" ? "Figures are for the whole division: classes are not published for council areas. " : ""}` +
-      `Source: ${link(LM.source[1], LM.source[0])}, CC BY 4.0.${lvl(`Division ${sc.division} · ${c.name} · ABS Data by Region`)}`;
-  }
+  // ---- Text and sources that don't change with the choices
+  const SOURCE = (...keys) => sourceHtml(D.sources, keys);
+  const LISTS = Object.keys(D.lists).map((j) => `list-${j}`);
+  $("coverage").textContent = `The register holds ${whole(D.n.items)} requirements: ${whole(D.n.CTH)} federal, ${whole(sum(STATES.map((st) => D.n[st])))} state and territory, and ${whole(D.n.local)} from ${D.n.councils} councils, nearly all in Queensland and WA. A blank cell means the register holds no rule there, which is not proof that none exists.`;
+  $("map-source").innerHTML = SOURCE("boundaries");
+  $("method-departments").textContent = "The department that administers each law, from each government’s own list of who administers which Act. It is the one to approach to change a law. Where more than one shares a law, the first is the one that holds most of it, or is listed first. " +
+    "NSW, Victoria and SA list only a minister against each Act, so the department is the one the minister’s portfolio belongs to in that government’s other documents. Victoria announced new departments on 1 December 2026 and is setting them up in stages. " +
+    "A regulation takes the department of the Act it is made under. Councils administer their own local laws. The ACT’s directorates are not loaded, because its legislation website refused the download. NSW’s list is as at January 2025, so some of its entries may have changed.";
+  $("method-source").innerHTML = SOURCE(...LISTS);
+  $("source-size").innerHTML = SOURCE("cabee", "size");
+  $("source-entry").innerHTML = SOURCE("cabee");
+  $("source-top4").innerHTML = SOURCE("rba");
+  $("source-local").innerHTML = SOURCE("local");
+  $("source-region").innerHTML = SOURCE("labour", "region");
 
-  // The council area's SA4 (DECISIONS E-800, step 4): the regional labour market (modelled, all industries) and the
-  // division's businesses and jobs in the whole region, with the council area's share of them.
-  function regionView(sc) {
-    const R = D.regions, c = LGA[lga], card = $("region-card");
-    card.hidden = !c;
-    if (!c) return;
-    const lf = R.lf[R.lfRegion[c.sa4] || c.sa4], b = (R.business[c.sa4] || {})[sc.division], j = (R.jobs[c.sa4] || {})[sc.division];
-    const lb = (D.localMarket.business[lga] || {})[sc.division];
-    const ys = R.lfYears, [ly, lm] = R.lfLatest.split("-").map(Number);
-    const month = new Date(ly, lm - 1, 1).toLocaleDateString("en-AU", { month: "long", year: "numeric" });
-    $("h-region").textContent = `The wider region: ${c.sa4Name}`;
-    $("u-region").textContent = `Unemployment rate, %, average of each calendar year, ${ys[0]}–${last(ys)} (all industries)`;
-    if (lf) lineChart($("ch-region"), { x: ys, xKind: "year", zero: true, height: 220, yFmt: (x) => fmt(x, 0), tipFmt: (x) => `${fmt(x, 1)}%`,
-      label: `Unemployment rate, ${c.sa4Name}`, series: [{ key: "ur", label: "Unemployment rate", values: lf.ur, color: "var(--c-2)" }] });
-    else $("ch-region").innerHTML = `<p class="note">No modelled labour force estimates for this region.</p>`;
-    $("region-stats").innerHTML = (lf ? `In ${month}, ${fmt(lf.now[0], 1)} thousand people in the region were employed and ${fmt(lf.now[1], 1)}% of its labour force was unemployed${R.lfRegion[c.sa4] ? " (Western Australia's Outback, North and South together)" : ""}. ` : "") +
-      (b && last(b) != null ? `The region had ${nn(last(b))} businesses in division ${sc.division} in June ${last(D.localMarket.businessYears)}` +
-        (c.sa4s === 1 && lb && last(lb) != null ? `; ${esc(c.name)} has ${pc((100 * last(lb)) / last(b))} of them` : "") + `. ` : "") +
-      (j && last(j) != null ? `${nn(last(j))} employee jobs in the division in ${FY(last(D.localMarket.jobsYears))}. ` : "") +
-      `The labour force figures are ABS models for the whole region, not counts, and are not published by industry. ` +
-      `Sources: ${link(R.sources.lf[1], R.sources.lf[0])}; ${link(R.sources.dbr[1], R.sources.dbr[0])}. CC BY 4.0.${lvl(`SA4 ${c.sa4} · ${c.sa4Name}`)}`;
-  }
-
-  // ---- Rendering.
-  function pill(e) {
-    const [sym, word] = EFFECT[e.effect];
-    const major = e.strength === "strong" && e.effect !== "mixed" ? "Major " + word.toLowerCase() : word;
-    const n = e.total !== undefined && e.effect !== "mixed" ? ` ${signed(e.total)}` : "";
-    return `<span class="pill ${e.effect} ${e.strength || "strong"}"><span class="sym" aria-hidden="true">${sym}</span>${major}${n}</span>`;
-  }
-  function cell(o, p) {
-    const e = effect(o.r, p.id);
-    if (!e) return `<td class="none" data-label="${esc(p.label)}"><span aria-label="No effect">—</span></td>`;
-    const why = e.marks.map((m) => `<p class="why"><span class="ch">${esc(m.driver)} ${signed(m.mark)} (${esc(D.markLabels[m.mark])}):</span> ${esc(m.reason)}</p>`).join("");
-    const phrase = PHRASE[p.id] && PHRASE[p.id][e.effect] ? `<p class="phrase">${esc(PHRASE[p.id][e.effect])}</p>` : "";
-    return `<td class="c-${e.effect}" data-label="${esc(p.label)}"><div class="eff">${pill(e)}${phrase}${why}</div></td>`;
-  }
-  // In the division view, each law is tagged with the classes (or the subdivision or group) it applies to.
-  function classTags(o) {
-    if (cls || !o.tags) return "";
-    if (o.tags === "all") return `<div class="tags"><span class="tag">All industries in the division</span></div>`;
-    const chips = o.tags.map((k) => k.length === 4
-      ? `<button type="button" class="cls-tag" data-cls="${k}" title="Show ${esc(CL[k].name)} alone">${k} ${esc(CL[k].name)}</button>`
-      : `<span class="tag">${k.length === 1 ? "Whole division" : esc(LEVEL[k] || k)}</span>`);
-    const head = chips.slice(0, 8), rest = chips.slice(8);
-    return `<div class="tags">${head.join("")}${rest.length ? `<details class="more-tags"><summary>+${rest.length} more</summary>${rest.join("")}</details>` : ""}</div>`;
-  }
-  function lawCell(o) {
-    const r = o.r, tags = [];
-    if (r.type === "requirement") {
-      tags.push(`<span class="tag">${esc(r.kind)}</span>`);
-      if (r.councilsAdminister) tags.push(`<span class="tag">Councils administer</span>`);
-    } else {
-      if (r.kind === "barrier") tags.push(`<span class="tag">Non-legislative barrier</span>`);
-      else if (r.since && r.kind === "reform") tags.push(`<span class="tag">Since ${esc(r.since.slice(0, 4))}</span>`);
-      if (o.economy) tags.push(`<span class="tag" title="Assessed as economy-wide; it does not name this industry">Economy-wide, indirect</span>`);
-      else if (o.exposure === "indirect") tags.push(`<span class="tag">Indirect effect</span>`);
-      if (o.exposure === "economy-wide") tags.push(`<span class="tag">Economy-wide</span>`);
-    }
-    const fw = r.framework;
-    if (fw) tags.push(`<span class="tag" title="Overall framework mark: the sum of the driver marks">Framework ${coded(r) ? signed(fw.total) + " · " : ""}${esc(fw.rating)}${fw.mixed ? " (mixed)" : ""}</span>`);
-    const laws = lawLinks(r, 3);
-    const quals = [];
-    if (o.hits) {
-      for (const x of o.hits) {
-        if (x.condition) quals.push(`Applies ${esc(x.condition)}.`);
-        if (x.activities) quals.push(`Only for: ${esc(x.activities.join("; "))}.`);
-      }
-      // Legal forms: say so only when the reaches together leave some forms out.
-      const forms = new Set(o.hits.flatMap((x) => x.legalForms || Object.keys(LEGAL)));
-      if (forms.size < Object.keys(LEGAL).length) quals.push(`Only for ${esc([...forms].map((f) => LEGAL[f] || f).join(", "))}.`);
-    }
-    const more = [];
-    if (r.what) more.push(`<p>${esc(r.what)}</p>`);
-    if (fw) more.push(`<p><strong>Framework assessment:</strong> ${esc(fw.text)}${fw.main ? ` Main driver: ${esc(fw.main)}.` : ""} Reach: ${esc(REACH[fw.reach] || fw.reach)}. Confidence: ${esc(fw.confidence)}.${fw.note ? " " + esc(fw.note) : ""}</p>`);
-    if (r.triggers) more.push(`<p>When: ${esc(r.triggers.join("; "))}.</p>`);
-    const src = [];
-    for (const c of r.cites || []) src.push(`<li>${link(c.href, c.title)}${c.locator ? ", " + esc(c.locator) : ""} (${esc(c.publisher)})</li>`);
-    if (!(r.cites || []).length && r.source) src.push(`<li>${link(r.source.url, r.source.title)}${r.source.locator ? ", " + esc(r.source.locator) : ""} (${esc(r.source.publisher)})</li>`);
-    for (const u of [...((fw && fw.evidence) || []), ...(r.sources || [])].filter((u, i, a) => a.indexOf(u) === i).slice(0, 5)) src.push(`<li>${link(u, u.replace(/^https?:\/\//, "").slice(0, 70))}</li>`);
-    if (src.length) more.push(`<p>Sources:</p><ul>${src.join("")}</ul>`);
-    more.push(`<p>${r.reachConfidence ? `How sure the industries are: ${esc(r.reachConfidence)}. ` : ""}${dataLink(r, "How this item is coded, on Register data")}.</p>`);
-    tags.unshift(`<span class="tier-tag t-${r.tier}" title="${r.tier === "cth" ? "Commonwealth law" : r.tier === "state" ? "State or territory law" : "Council law"}">${esc(tierLabel(r))}</span>`);
-    return `<td><div class="law-title">${esc(r.title)}</div><div class="law-meta">${tags.join("")}</div>${classTags(o)}` +
-      (laws ? `<p class="law-names">${laws}</p>` : "") + citeBox(r) + (quals.length ? `<p class="qual">${quals.join(" ")}</p>` : "") +
-      (fw && fw.text ? `<p class="why-short">${esc(fw.text)}</p>` : "") +
-      `<details class="more"><summary>Details</summary>${more.join("")}</details></td>`;
-  }
-  function update() {
-    history.replaceState(null, "", `#division=${div}${cls ? "&class=" + cls : ""}&state=${st}${lga ? "&council=" + lga : ""}`);
-    if (csel.dataset.st !== st) fillCouncils();
-    csel.value = lga;
-    councilNote();
-    dsel.value = div;
-    if (filled !== div) { $("cls-search").value = ""; fillSelect(""); }
-    if (sel.value !== cls) { const o = sel.querySelector(`option[value="${cls}"]`); if (o) sel.value = cls; else { $("cls-search").value = ""; fillSelect(""); } }
-    const sc = scope(), codes = cls ? [cls] : DIVCLS[div];
-    if (cls) {
-      const c = CL[cls];
-      $("cls-head").innerHTML = `<span class="code">${c.code} · Division ${esc(c.division)} ${esc(D.divisions[c.division] || "")}</span>` +
-        `<h2>${esc(c.name)}</h2><p class="crumbs">${esc(c.subdivision)} › ${esc(c.group)}</p>` +
-        (c.mark ? `<p class="small"><span class="tag warn">${esc(c.mark)}</span> Kept and marked: few or none of its units are businesses.</p>` : "") +
-        (c.definition ? `<details class="defn"><summary>ABS definition</summary><p>${esc(c.definition)}</p></details>` : "");
-    } else {
-      const subs = new Set(DIVCLS[div].map((k) => CL[k].subdivision));
-      $("cls-head").innerHTML = `<span class="code">Division ${esc(div)}</span><h2>${esc(D.divisions[div])}</h2>` +
-        `<p class="crumbs">${DIVCLS[div].length} classes in ${subs.size} subdivisions. Pick a class, or a class tag below, to see one class alone.</p>`;
-    }
-    for (const e of svg.querySelectorAll("[data-st]")) {
-      const on = e.dataset.st === st;
-      if (e.hasAttribute("aria-pressed")) e.setAttribute("aria-pressed", String(on));
-      e.classList.toggle("on", on);
-    }
-    for (const b of $("state-chips").querySelectorAll("button")) b.setAttribute("aria-pressed", String(b.dataset.st === st));
-
-    marketView(sc, st);
-    councilMapView(codes);
-    localView(sc);
-    regionView(sc);
-    const found = applicable(codes, st);
-    ctx = { reqs: found.filter((o) => o.r.type === "requirement") };
-    ctx.regs = regimesFor(codes, ctx.reqs);
-    summaryView(ctx.reqs, ctx.regs, sc, st);
-    painView();
-    vennView();
-    gridView();
-    lawsView();
-    statesView(codes);
-    const all = found.filter((o) => (opt.indirect || o.exposure !== "indirect") && opt.tiers.has(o.r.tier));
-    // The table opens on the laws particular to the industry; the laws for every business are one tick away.
-    const own = (o) => (o.r.type === "requirement" ? o.specific : o.exposure === "direct" || (o.exposure === "indirect" && !o.economy));
-    const inScope = all.filter((o) => opt.baseline || own(o));
-    const shown = inScope.filter((o) => opt.uncoded || coded(o.r));
-    const place = lga ? `${LGA[lga].name} (${STATE[st]})` : STATE[st];
-    $("where").textContent = cls ? `Every law for ${cls} ${CL[cls].name} in ${place}, marked against the framework in the column of the market players it acts through.`
-      : `Every law for any class in division ${div} ${D.divisions[div]} in ${place}, tagged with the classes it applies to.`;
-
-    // Tally by position.
-    $("tiles").innerHTML = POS.map((p) => {
-      const n = { positive: 0, negative: 0, mixed: 0 };
-      for (const o of all) { const e = effect(o.r, p.id); if (e) n[e.effect] += 1; }
-      return `<div class="tile"><span class="t-label">${esc(p.label)}</span>${stats(p.id, sc, st)}<span class="t-head">The laws</span><span class="t-sub">${esc(p.question)}</span>` +
-        `<div class="tally"><span class="cnt positive">${n.positive} positive</span><span class="cnt negative">${n.negative} negative</span>` +
-        (n.mixed ? `<span class="cnt mixed">${n.mixed} mixed</span>` : "") + `</div></div>`;
-    }).join("");
-
-    $("lens-head").innerHTML = `<tr><th scope="col">Law or requirement</th>` + POS.map((p) => `<th scope="col">${esc(p.label)}<span class="q">${esc(p.question)}</span><span class="q">Drivers: ${esc(p.drivers.join(", "))}${p.id === "dominant" ? ", and bans, caps or exclusive rights (entry marks of ±2)" : ""}</span></th>`).join("") + `</tr>`;
-    const total = (o) => (o.r.framework && o.r.framework.total) || 0;
-    const byTier = (a, b) => (TIER_ORDER[a.r.tier] - TIER_ORDER[b.r.tier]) || (coded(b.r) - coded(a.r)) ||
-      (a.r.type === b.r.type ? 0 : a.r.type === "requirement" ? -1 : 1) || a.r.title.localeCompare(b.r.title);
-    const SORTS = {
-      tier: byTier,
-      negative: (a, b) => (total(a) - total(b)) || byTier(a, b),
-      positive: (a, b) => (total(b) - total(a)) || byTier(a, b),
-      title: (a, b) => a.r.title.localeCompare(b.r.title),
+  // ---- Excel files: every row of the table as filtered, and each chart
+  excelSetup({ sources: D.sources, built: D.built, links: [["Methods note", `${D.repo}docs/industry_lens.md`], ["Data sources register (all licences)", `${D.repo}data/SOURCES.md`]] });
+  const settings = () => [["Lens", LENSES[view.lens].name], ["Industry", industry()], ["Place", place()], ["Rules for every business", view.division ? (view.everyone ? "Included" : "Left out") : "Included"],
+    ["Department", view.department.split("|")[1]], ["Search", view.text.trim()]];
+  const fileName = () => `${industry()}, ${place()}`;
+  function tableSheet() {
+    const st = view.state, places = everywhere();
+    const owners = (ids) => [...new Set(ids.map(ownerOf).filter((k) => k !== null))].map((k) => [ownerName(D.own[k]), ...othersOf(D.own[k])].join("; ")).join("; ");
+    const cells = (m) => places.flatMap((j) => {
+      const ids = m.cells[j] || [];
+      if (ids[0] < 0) return ["Same federal rule", ""];
+      const councils = !st && !ids.length ? Object.keys(m.local[j] || {}).length : 0;
+      return councils ? [plural(councils, "council"), ""] : [[...new Set(ids.map(lawOf))].join("; "), owners(ids)];
+    });
+    const councilRules = (m) => (view.council ? [...new Set(localIds(m, st).map(lawOf))].join("; ") : Object.keys(m.local[st] || {}).map((code) => COUNCIL[code].name).join("; "));
+    const bodies = (m) => TIERS.flatMap((tier) => answersOf(m, st, tier).map(([who, nouns]) => `${cap(who)} (${listAnd(nouns)})`)).join("; ");
+    const same = view.lens !== "res", oneState = st && same;
+    return {
+      name: "Rules", title: tableTitle(), unit: "Severity points: high is 5 or more, medium is 3 or 4. The points for each lens are set out on the page and in the methods note.",
+      head: ["Rank", "Severity", "Points", LENSES[view.lens].rule, "Why it rates as it does", ...(same ? ["Several bodies, same job"] : []), ...places.flatMap((j) => [`${SHORT[j]}: law`, `${SHORT[j]}: department responsible`]), ...(st ? [view.council ? "Council: law" : "Councils with a rule"] : []), ...(oneState ? ["Business answers to"] : [])],
+      rows: TABLE.map((m, i) => [i + 1, BANDS[bandOf(m.score)], m.score, m.row.t, pointsOf(m, st).map(([why, n]) => `${why} (${fmtSigned(n, 0)})`).join("; "), ...(same ? [hasSameJob(m, st) ? sharedText(m, st, "same") : ""] : []), ...cells(m), ...(st ? [councilRules(m)] : []), ...(oneState ? [bodies(m)] : [])]),
+      fmts: ["#,##0", "text", "#,##0"],
     };
-    const body = [...shown].sort(SORTS[opt.sort]).map((o) => `<tr class="law">${lawCell(o)}${POS.map((p) => cell(o, p)).join("")}</tr>`).join("");
-    const hidden = inScope.length - shown.length, baseline = all.length - inScope.length;
-    $("lens-body").innerHTML = body || `<tr><td colspan="4" class="empty">No laws particular to this industry with a marked effect yet, for this place and level of government.${baseline ? " Tick “Include laws for every business” to see those." : ""}${hidden ? " Tick “Show laws with no material effect” to see the rest." : ""}</td></tr>`;
-
-    const specific = all.filter((o) => o.specific).length;
-    $("coverage").innerHTML = `${shown.length} of ${all.length} laws shown` + (baseline || hidden ? ` (${[baseline ? `${baseline} for every business hidden` : "", hidden ? `${hidden} with no material effect hidden` : ""].filter(Boolean).join("; ")})` : "") + ". " +
-      (specific ? `${specific} are particular to ${cls ? "this industry" : "some of the division's industries"}.` :
-        `<strong>No requirements particular to this industry are recorded yet.</strong> The table shows laws for every business, and register items about the industry.`) +
-      ` Council laws are recorded for ${COUNCILS_READ} council areas so far${lga && !LOCAL_N[lga] ? `, not yet ${esc(LGA[lga].name)}` : ""}. ${D.counts.industrySpecific} industry-specific requirements so far.`;
   }
-
-  $("opt-baseline").addEventListener("change", (e) => { opt.baseline = e.target.checked; update(); });
-  $("opt-uncoded").addEventListener("change", (e) => { opt.uncoded = e.target.checked; update(); });
-  $("opt-indirect").addEventListener("change", (e) => { opt.indirect = e.target.checked; update(); });
-  const TIERS = [["cth", "Commonwealth"], ["state", "State or territory"], ["local", "Council"]];
-  $("tier-filter").innerHTML = TIERS.map(([t, n]) => `<button type="button" class="chip" data-tier="${t}" aria-pressed="true"><span class="dot" style="background: var(--t-${t})"></span>${n}</button>`).join("");
-  $("tier-filter").addEventListener("click", (e) => {
-    const b = e.target.closest("button[data-tier]");
-    if (!b) return;
-    const t = b.dataset.tier;
-    if (opt.tiers.has(t) && opt.tiers.size > 1) opt.tiers.delete(t); else opt.tiers.add(t);
-    for (const x of $("tier-filter").querySelectorAll("button")) x.setAttribute("aria-pressed", String(opt.tiers.has(x.dataset.tier)));
-    update();
+  excelButton($("rules"), { anchor: $("tools"), title: tableTitle, settings, file: fileName, sources: LISTS, tables: () => [tableSheet()] });
+  const marketSettings = () => [["Industry", industry()], ["Place", place()]];
+  excelButton($("card-size"), {
+    settings: marketSettings, file: fileName,
+    tables: () => {
+      const { cabee, sales, division, name, year } = marketNow(), businesses = businessSizes(cabee), turnover = salesSizes(sales);
+      const share = (list, i) => (list ? (100 * (list[i] || 0)) / sum(list) : null);
+      return [{
+        name: "Sizes", unit: `Businesses: ${name}, ${view.state ? STATE_NAME[view.state] : "Australia"}, June ${year + 1}. Sales: ${division}, Australia, ${salesYear()}.`,
+        head: ["Employment size", "Businesses", "Share of businesses, %", "Sales, $ million", "Share of sales, %"],
+        rows: SIZES.map((s, i) => [s, businesses?.[i] ?? null, share(businesses, i), turnover?.[i] ?? null, share(turnover, i)]), fmts: ["text", "#,##0", "0.0", "#,##0", "0.0"],
+      }];
+    },
   });
-  $("sort-by").addEventListener("change", (e) => { opt.sort = e.target.value; update(); });
-  window.addEventListener("hashchange", () => {
-    const x = fromHash();
-    if (CL[x.class]) { cls = x.class; div = CL[cls].division; } else if (DIVCLS[x.division]) { div = x.division; cls = ""; }
-    if (STATE[x.state]) st = x.state;
-    lga = LGA[x.council] && LGA[x.council].state === st ? x.council : "";
-    update();
-  });
-  for (const id of ["lens-body", "laws"]) $(id).addEventListener("click", (e) => {
-    const b = e.target.closest("button.cls-tag");
-    if (!b) return;
-    cls = b.dataset.cls; div = CL[cls].division; update();
-    $("cls-head").scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "start" });
-  });
-  $("pain-more").addEventListener("click", (e) => { if (e.target.closest("#pain-toggle")) { painAll = !painAll; painView(); } });
-  $("venn").addEventListener("click", (e) => { const b = e.target.closest("button[data-reg]"); if (b) { regPick = b.dataset.reg; vennView(); } });
-  $("grid-scope").addEventListener("click", (e) => { const b = e.target.closest("button[data-scope]"); if (b) { gridAll = b.dataset.scope === "all"; gridView(); } });
-  $("law-view").addEventListener("click", (e) => { const b = e.target.closest("button[data-view]"); if (b) { lawView = b.dataset.view; lawsView(); } });
+  for (const id of ["card-entry", "card-top4", "card-local", "card-region"]) excelButton($(id), { settings: marketSettings, file: fileName });
 
-  $("legend").innerHTML = `<span>Key:</span>` + pill({ effect: "positive", strength: "weak", total: 1 }) + pill({ effect: "negative", strength: "weak", total: -1 }) +
-    pill({ effect: "negative", strength: "strong", total: -2 }) + pill({ effect: "mixed", strength: "weak" }) +
-    `<span>Framework marks run from −2 (major harm) to +2 (major gain), added up in each column. Darker means a mark of ±2.</span>`;
-  $("foot").innerHTML =
-    `<p>How the marks are placed in the columns, and the limits: ${link(D.repo + "docs/industry_lens.md", "the Industry lens methods note")}. The marking guide: ${link(D.repo + "docs/productivity_framework.md", "the productivity framework")}. Requirements: ${link(D.repo + "regulation-register/requirements", "regulation-register/requirements")}; register items: ${link(D.repo + "regulation-register/records", "regulation-register/records")}.</p>` +
-    `<p>Industries: ${link(D.sources.anzsic, "ABS, ANZSIC 2006 (Revision 2.0)")}, CC BY 4.0. Map: ${esc(D.map.source)}, ${esc(D.map.licence)}.</p>` +
-    `<p>Built ${esc(new Date(D.built + "T00:00:00").toLocaleDateString("en-AU", { day: "numeric", month: "long", year: "numeric" }))}. Unofficial research, not an Australian Government product.</p>`;
-
-  // The button opens the card in place (tap and keyboard). A law's name shows a preview on hover or focus.
-  document.addEventListener("click", (e) => {
-    const b = e.target.closest(".cite-btn");
-    if (!b) return;
-    const card = document.getElementById(b.getAttribute("aria-controls"));
-    const open = b.getAttribute("aria-expanded") !== "true";
-    b.setAttribute("aria-expanded", String(open));
-    card.hidden = !open;
+  // ---- What the reader presses
+  document.querySelectorAll(".lens").forEach((b) => b.addEventListener("click", () => choose({ lens: b.dataset.lens, level: "" })));
+  const onPress = (id, selector, act) => $(id).addEventListener("click", (e) => { const b = e.target.closest(selector); if (b) act(b); });
+  onPress("back", "button", () => choose({ state: "", council: "", level: "", zoom: "state" }));
+  onPress("zoom", "[data-zoom]", (b) => choose({ zoom: b.dataset.zoom }));
+  onPress("states", "[data-state]", (b) => choose({ state: b.dataset.state, council: "", level: "", zoom: "state" }));
+  onPress("levels", "[data-level]", (b) => { choose({ level: b.dataset.level }); $("levels").querySelector(`[data-level="${b.dataset.level}"]`).focus({ preventScroll: true }); });
+  onPress("rank", "[data-code]", (b) => choose(view.division ? { subdivision: b.dataset.code } : { division: b.dataset.code, subdivision: "" }));
+  $("division").addEventListener("change", (e) => choose({ division: e.target.value, subdivision: "" }));
+  $("subdivision").addEventListener("change", (e) => choose({ subdivision: e.target.value }));
+  $("everyone").addEventListener("change", (e) => choose({ everyone: e.target.checked }));
+  $("council").addEventListener("change", (e) => choose({ council: e.target.value }));
+  $("department").addEventListener("change", (e) => choose({ department: e.target.value }));
+  $("search").addEventListener("input", (e) => { Object.assign(view, { text: e.target.value, shown: PAGE_ROWS, open: null }); drawTable(matches()); });
+  $("more-rows").addEventListener("click", () => { view.shown += PAGE_ROWS; drawTable(matches()); });
+  const table = $("rules-table");
+  table.addEventListener("click", (e) => {
+    const department = e.target.closest("[data-owner]"), law = e.target.closest(".law"), title = e.target.closest("[data-open]"), pick = e.target.closest("[data-division]");
+    if (department) departmentCard(department);
+    else if (law) lawCard(law, true);
+    else if (pick) choose({ division: pick.dataset.division, subdivision: "" });
+    else if (title) {
+      const id = +title.dataset.open, y = scrollY, inner = table.scrollTop;
+      view.open = view.open === id ? null : id;
+      drawTable(matches());
+      table.scrollTop = inner;
+      scrollTo(0, y);
+      table.querySelector(`[data-open="${id}"]`)?.focus({ preventScroll: true });
+    }
   });
-  const pop = document.createElement("div");
-  pop.id = "cite-pop"; pop.className = "cite-card"; pop.setAttribute("role", "tooltip"); pop.hidden = true;
-  document.body.appendChild(pop);
-  let popFor = null;
-  function showPop(a) {
-    const c = CITES.get(a.dataset.cite);
-    if (!c) return;
-    pop.innerHTML = citeItem({ ...c, href: null });
-    pop.hidden = false;
-    popFor = a;
-    a.setAttribute("aria-describedby", "cite-pop");
-    const r = a.getBoundingClientRect(), w = pop.offsetWidth, h = pop.offsetHeight;
-    const below = r.bottom + 6 + h <= window.innerHeight;
-    pop.style.left = `${Math.max(16, Math.min(r.left, window.innerWidth - w - 16))}px`;
-    pop.style.top = `${below ? r.bottom + 6 : Math.max(8, r.top - h - 6)}px`;
-  }
-  function hidePop() {
-    if (popFor) popFor.removeAttribute("aria-describedby");
-    pop.hidden = true; popFor = null;
-  }
-  const lawAt = (e) => e.target.closest && e.target.closest("a.law-link");
-  document.addEventListener("mouseover", (e) => { const a = lawAt(e); if (a && matchMedia("(hover: hover)").matches) showPop(a); });
-  document.addEventListener("focusin", (e) => { const a = lawAt(e); if (a) showPop(a); });
-  document.addEventListener("mouseout", (e) => { if (lawAt(e) === popFor) hidePop(); });
-  document.addEventListener("focusout", (e) => { if (lawAt(e) === popFor) hidePop(); });
-  document.addEventListener("keydown", (e) => { if (e.key === "Escape") hidePop(); });
-  // Scrolling moves the preview with its law (focusing a law can scroll the page).
-  window.addEventListener("scroll", () => { if (popFor) showPop(popFor); }, { passive: true });
+  table.addEventListener("pointerover", (e) => {
+    const law = e.target.closest(".law");
+    if (!law || held || e.pointerType !== "mouse") return;
+    clearTimeout(timer);
+    timer = setTimeout(() => lawCard(law, false), 200);
+  });
+  const closeSoon = () => { if (held) return; clearTimeout(timer); timer = setTimeout(() => closeCard(false), 250); };
+  table.addEventListener("pointerout", (e) => { if (e.target.closest(".law")) closeSoon(); });
+  card.addEventListener("pointerenter", () => clearTimeout(timer));
+  card.addEventListener("pointerleave", closeSoon);
+  card.addEventListener("click", (e) => {
+    const department = e.target.closest("[data-department]");
+    if (e.target.closest("[data-close]")) closeCard(true);
+    else if (department) { closeCard(false); choose({ department: department.dataset.department }); $("rules-title").scrollIntoView(); }
+  });
+  document.addEventListener("keydown", (e) => { if (e.key === "Escape" && !card.hidden) closeCard(true); });
+  document.addEventListener("click", (e) => { if (held && !e.target.closest("#card, .law, .dept")) closeCard(false); });
+  addEventListener("scroll", () => { if (!card.hidden) closeCard(false); }, { passive: true });
+  addEventListener("hashchange", () => { readAddress(); draw(); });
 
-  fillSelect("");
-  update();
+  initTerms();
+  readAddress();
+  draw();
 })();
 </script>

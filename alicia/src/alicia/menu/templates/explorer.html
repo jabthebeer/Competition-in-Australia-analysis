@@ -234,7 +234,7 @@ table.st tr.grp th { text-align: left; font-size: var(--step--1); color: var(--i
 .d-list { margin: 0; padding-left: 1.1em; font-size: var(--step--1); display: grid; gap: 4px; }
 .d-list li { overflow-wrap: anywhere; }
 .close { justify-self: end; font: inherit; font-size: var(--step--1); background: none; border: 1px solid var(--line-strong); border-radius: 6px; color: var(--ink-2); padding: 2px 8px; cursor: pointer; }
-/* Where an item acts in the market (DECISIONS E-137): the Industry lens's three positions. */
+/* Where an item acts in the market (DECISIONS E-137): three market positions. */
 .pos-most { font-size: var(--step--1); color: var(--ink-2); }
 .pos-most strong { color: var(--ink); }
 .pos-cards { display: grid; gap: 6px; }
@@ -594,7 +594,7 @@ table.sc tr.sc-member th.item button { padding-left: 1.4rem; }
     unconfirmed: { label: "Sourced only", cls: "", help: "No machine-readable register date to check against" },
     "not-commenced": { label: "Not commenced", cls: "", help: "The change has not commenced" },
   };
-  // One vocabulary with the Industry lens (DECISIONS E-137): market positions, and types of influence.
+  // One vocabulary (DECISIONS E-137): market positions, and types of influence.
   const POS = DATA.positions || [];
   const POSL = Object.fromEntries(POS.map((p) => [p.id, p.label]));
   const PHRASE = DATA.effectPhrases || {};
@@ -641,7 +641,7 @@ table.sc tr.sc-member th.item button { padding-left: 1.4rem; }
     helpEvidence: ["Evidence", "What the site itself holds about an item, as facts anyone can check: whether its law is named with a link to the official register, whether the obligation is quoted word for word, whether its attributes are coded, and whether the businesses it reaches are counted. What reviews and other studies found is listed separately, under What others found."],
     helpBig: ["Impact classes", `${(DATA.impactClasses || []).map((c) => `${c.label}: ${c.help.charAt(0).toLowerCase()}${c.help.slice(1)}`).join(" ")} Only rules that apply today and have a negative overall mark are classed. ${DATA.exposureNote || ""}`],
     helpMarks: ["Overall marks", "Each item's marks on the eight drivers added up, split by type as in the chart beside it. Most reforms in the register were first chosen because they could be evaluated with public data, so the register is not yet a balanced sample of everything that weighs on productivity."],
-    mostAffects: ["Most affects", "The market position where an item's marks weigh most: entrants (starting up, or entering from other states and countries), existing competitors (their costs, and their ability and incentive to compete), or monopolies and oligopolies (shelter from rivals, or exposure to them). A tie names each. The Industry lens uses the same coding."],
+    mostAffects: ["Most affects", "The market position where an item's marks weigh most: entrants (starting up, or entering from other states and countries), existing competitors (their costs, and their ability and incentive to compete), or monopolies and oligopolies (shelter from rivals, or exposure to them). A tie names each."],
     legislative: ["Legislative influence", "A law, regulation or government policy, or a requirement a law places on businesses. A non-legislative barrier (market structure, business conduct or practice) has its own tag."],
     requirement: ["Requirement", "What a law requires a business to do: register, hold a licence, get an approval, pay, report or meet a standard. Each one quotes its law, and is shown inside the item for the same law where there is one."],
     reachSure: ["How sure the industries are", "High where the law names the activity, medium where official guidance does, and low where it is inferred from the ABS class definition."],
@@ -1080,7 +1080,7 @@ table.sc tr.sc-member th.item button { padding-left: 1.4rem; }
     const rest = DRV_KEYS.filter((d) => !a.marks.some((x) => x.driver === d)).map((d) => DRV[d].label);
     return `<div class="marks">${rows}</div>${rest.length ? `<p class="zero-note" title="${esc(rest.join(", "))}">No material effect on the other ${rest.length} driver${rest.length === 1 ? "" : "s"}.</p>` : ""}`;
   }
-  // --- Where an item acts in the market (DECISIONS E-137): the Industry lens's three positions --------------------
+  // --- Where an item acts in the market (DECISIONS E-137): three market positions ------------------------------
   const EFFECT_CLS = { positive: { strong: "m2", weak: "m1" }, negative: { strong: "mn2", weak: "mn1" }, mixed: { strong: "m0", weak: "m0" } };
   const EFFECT_SIGN = { positive: "+", negative: "−", mixed: "±" };
   function marketHtml(r) {
@@ -1506,7 +1506,7 @@ table.sc tr.sc-member th.item button { padding-left: 1.4rem; }
     <p><strong>How items are marked.</strong> ${esc(DATA.menuNote)} The full method, with its evidence, is on the <a href="framework.html">Framework</a> page.</p>
     <p><strong>Types of item.</strong> Reforms, existing settings and the requirements laws place on businesses are all legislative influences; the page splits them into laws and policies (the register's items) and requirements. A non-legislative barrier (market structure, business conduct or practice) keeps its own tag.</p>
     <p><strong>Requirements.</strong> A requirement is one thing a law requires a business to do, in one jurisdiction: register, hold a licence, get an approval, pay, report or meet a standard. Each one quotes its law from the official register (for NSW and SA, sometimes from the Open Australian Legal Corpus copy of the official text, which is not itself official) and lists the industries (ANZSIC classes) it reaches. A requirement that belongs to an item on this page (the same law in force) is shown inside that item, not as a row of its own. The same requirements appear on the <a href="industry-lens.html">Industry lens</a>, by industry and state. They are drafts from AI-assisted desk research and have not yet been checked. Method: <code>docs/methods_legislation_links.md</code>.</p>
-    <p><strong>Where an item acts in the market.</strong> Each mark is placed with the market players it acts through, as on the Industry lens: entrants, existing competitors, or monopolies and oligopolies. An item most affects the position whose marks weigh most; a tie names each. Method: <code>docs/industry_lens.md</code>.</p>
+    <p><strong>Where an item acts in the market.</strong> Each mark is placed with the market players it acts through: entrants, existing competitors, or monopolies and oligopolies. An item most affects the position whose marks weigh most; a tie names each. Method: <code>docs/market_positions.md</code>.</p>
     <p><strong>Impact classes and businesses reached.</strong> ${esc(DATA.exposureNote || "")} Method: <code>docs/plan_policy_tool.md</code>.</p>
     ${DATA.complianceCostCount ? `<p><strong>Compliance cost.</strong> ${DATA.complianceCostCount} requirements show what they cost the businesses they bind in staff time, a year, with the working. ${esc(DATA.complianceCostNote || "")} Method: <code>docs/compliance_costs.md</code>.</p>` : ""}
     ${DATA.licenceCostCount ? `<p><strong>What a licence costs.</strong> ${DATA.licenceCostCount} licences so far show what a business pays to get and renew them, in fees and staff time. ${esc(DATA.licenceCostNote || "")} Method: <code>docs/licence_costs.md</code>.</p>` : ""}

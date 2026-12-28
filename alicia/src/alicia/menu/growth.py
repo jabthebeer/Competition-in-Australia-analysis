@@ -745,12 +745,11 @@ def build_site(
     path = out / METHODOLOGY_PAGE[0]
     path.write_text(methodology.page(records, standalone, pages, repo=data_base), encoding="utf-8")
     written.append(path)
-    lens_path = out / LENS_PAGE[0]
-    lens_path.write_text(
-        render(LENS_PAGE[0], lens.payload(records, repo_base=data_base), LENS_PAGE[0], standalone, pages),
-        encoding="utf-8",
-    )
-    written.append(lens_path)
+    # Industry lens: a map and table of duplicated, restrictive and complicated rules.
+    path = out / LENS_PAGE[0]
+    html = render(LENS_PAGE[0], lens.payload(records, repo_base=data_base), LENS_PAGE[0], standalone, pages)
+    path.write_text(html.replace("<!--__FOOT__-->", site_foot()), encoding="utf-8")
+    written.append(path)
     # Regulatory overview by industry: the divisions and detailed industries compared, from the levers page's rows.
     path = out / OVERVIEW_PAGE[0]
     html = render(OVERVIEW_PAGE[0], overview.payload(menu, records), OVERVIEW_PAGE[0], standalone, pages)

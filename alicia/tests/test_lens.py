@@ -1,11 +1,13 @@
-"""The Industry lens (beta): framework marks placed by market position, the page's data, and the state map."""
+"""The Industry lens (beta): its 3 lenses' rows, market figures and maps; and framework marks by market position."""
 
 from __future__ import annotations
 
 import json
 import re
 
-from alicia.menu import growth, home, lens
+import pytest
+
+from alicia.menu import growth, home, lens, lens_rows
 from alicia.pipeline import boundaries
 from alicia.register import competition as C
 from alicia.register.catalogue import load_records
@@ -63,8 +65,6 @@ def test_a_column_adds_up_its_marks_and_flags_mixed_ones():
     assert cells["dominant"]["phrase"] == "Shelters monopolies and oligopolies from rivals"
     assert cells["smaller"]["phrase"] == C.EFFECT_PHRASES["smaller"]["mixed"]
     assert cells["entrants"]["strength"] == "strong" and cells["smaller"]["strength"] == "weak"
-    placed = C.placed_marks(assessment(mark("competition", 1)))
-    assert placed == [{"driver": "Competition", "mark": 1, "reason": "because", "positions": ["smaller", "dominant"]}]
 
 
 def test_every_requirement_is_assessed_and_agrees_with_the_register_on_the_same_law():
@@ -86,45 +86,110 @@ def test_every_requirement_is_assessed_and_agrees_with_the_register_on_the_same_
     )
 
 
-def test_the_page_data_covers_every_class_state_and_law_and_points_at_real_files():
-    records = load_records().records
-    p = lens.payload(records)
-    assert len(p["classes"]) == 506 and [s["code"] for s in p["states"]] == [
-        "NSW",
-        "VIC",
-        "QLD",
-        "SA",
-        "WA",
-        "TAS",
-        "NT",
-        "ACT",
-    ]
-    assert [x["id"] for x in p["positions"]] == ["entrants", "smaller", "dominant"]
-    assert p["markLabels"]["-2"] == "Major harm" and p["classes"][0]["mark"] == ""
-    assert len(p["map"]["areas"]) == 8 and all(a["path"].startswith("M") for a in p["map"]["areas"])
-    ids = {r["id"] for r in p["rows"]}
-    assert {"nsw-food-business-registration", "cth-gst-registration"} <= ids
-    assert not ids & {r.id for r in records if r.ended is not None}  # repealed or replaced items are left out
-    assert all((lens.ROOT / r["file"]).exists() for r in p["rows"])
-    post = next(r for r in p["rows"] if r["id"] == "cth-postal-reserved-services")
-    assert post["marks"][0]["positions"] == ["entrants", "dominant"] and post["framework"]["total"] == -2
-    gst = next(r for r in p["rows"] if r["id"] == "cth-gst-registration")
-    assert gst["reach"][0]["classes"] == "all" and {tuple(m["positions"]) for m in gst["marks"]} == {("smaller",)}
-    mixed = next(
-        r for r in p["rows"] if r["type"] == "requirement" and r["framework"].get("total") == 0 and r.get("marks")
-    )
-    assert "total" in mixed["framework"]  # a total of 0 is kept, not dropped as empty
+@pytest.fixture(scope="module")
+def page():
+    return lens.payload(load_records().records)
 
 
-def test_the_page_renders_with_no_placeholders_left_and_is_linked_from_the_home_page():
-    html = growth.render(lens.PAGE[0], lens.payload(load_records().records), lens.PAGE[0], standalone=True)
-    assert not re.search(r"__[A-Z_]+__", html) and "<title>ALICIA Industry lens (beta)</title>" in html
+def test_the_page_carries_every_requirement_and_the_restrictive_laws_with_none(page):
+    records = {r.id: r for r in load_records().records}
+    reqs = load_requirements().requirements
+    assert [s["code"] for s in page["states"]] == ["NSW", "VIC", "QLD", "SA", "WA", "TAS", "NT", "ACT"]
+    assert len(page["divisions"]) == 19 and len(page["subdivisions"]) == 86
+    assert len(page["map"]["areas"]) == 8 and all(a["path"].startswith("M") for a in page["map"]["areas"])
+    ids = [i["id"] for i in page["items"]]
+    assert ids[: len(reqs)] == [q.id for q in reqs] and len(set(ids)) == len(ids)
+    others = [records[i] for i in ids[len(reqs) :]]
+    assert others and all(r.kind == "setting" and r.ended is None for r in others)
+    # A setting that a requirement already stands for isn't listed again.
+    assert not {r.id for r in others} & {rid for q in reqs for rid in q.records}
+    gst = next(i for i in page["items"] if i["id"] == "cth-gst-registration")
+    assert gst["b"] == "all" and gst["k"] == "registration" and gst["href"].startswith("https://www.legislation.gov.au")
+    counts = page["n"]
+    assert counts["CTH"] + counts["local"] + sum(counts[s] for s in lens_rows.STATES) == counts["items"] == len(reqs)
+
+
+def test_every_row_points_at_items_of_its_own_jurisdiction(page):
+    items = page["items"]
+    for key, rows in page["rows"].items():
+        assert rows, key
+        for r in rows:
+            for j, ids in r["c"].items():
+                # -1 marks a state that shares in a federal rule.
+                assert ids and all(i == -1 or items[i]["j"] == j for i in ids), (key, r["t"], j)
+            for state, councils in r["l"].items():
+                for lga, ids in councils.items():
+                    assert ids and all(items[i]["j"] == state and items[i]["lga"] == lga for i in ids), (key, r["t"])
+    restricted = [i for r in page["rows"]["res"] for ids in r["c"].values() for i in ids]
+    assert {items[i]["k"] for i in restricted} <= lens_rows.RESTRICT
+
+
+def test_duplication_points_add_up_and_a_shared_job_needs_evidence(page):
+    rows = {r["t"]: r for r in page["rows"]["dup"]}
+    for r in rows.values():
+        assert r["s"] == sum(p[1] for p in r["parts"]) and r["lv"] in {"fs", "sc", "ss", "cc"}
+        if r["parts"][0][0].startswith("Each "):  # each state or council writes its own: repeated, not done twice
+            assert not r["own"] and not r["cf"]
+    # A pair the desk review found to overlap counts as the same job; one it found to split loses a point.
+    assert rows["Fertility clinics and embryo research"]["cf"] == 1
+    split = [r for r in rows.values() if r["sp"]]
+    assert split and all(["A desk review found the two mostly cover different ground", -1] in r["parts"] for r in split)
+    assert all("not reviewed" in rows[t]["parts"][0][0] for *_, t, _ in lens_rows.COUNCIL_PAIRS)
+
+
+def test_bans_are_rated_as_caps_but_gaming_caps_stay_as_coded(page):
+    reqs = {q.id: q for q in load_requirements().requirements}
+    kinds = {}
+    for item in page["items"]:
+        if item["id"] in reqs:
+            kinds.setdefault(reqs[item["id"]].family, set()).add(item["k"])
+    assert set(kinds) >= lens_rows.AS_CAP | lens_rows.AS_PRICE
+    assert all(kinds[f] == {"cap"} for f in lens_rows.AS_CAP)
+    assert all(kinds[f] == {"price-control"} for f in lens_rows.AS_PRICE)
+    gaming = [f for f in kinds if "gaming-machine" in f and f not in lens_rows.AS_CAP]
+    assert gaming and all("cap" not in kinds[f] for f in gaming)  # owner decision, E-407
+
+
+def test_complication_points_apply_only_where_the_review_does(page):
+    rows = page["rows"]["com"]
+    assert all(set(r["p"]) == {"NAT", *lens_rows.STATES} for r in rows)
+    for r in rows:
+        for issue in r["iss"]:
+            assert issue["tag"] in lens_rows.COMPLICATION and issue["st"] != "addressed"
+            for state in lens_rows.STATES if issue["jur"] else ():
+                if state not in issue["jur"] and not any(
+                    i["tag"] == issue["tag"] and (not i["jur"] or state in i["jur"]) for i in r["iss"]
+                ):
+                    assert issue["tag"] not in [tag for tag, _ in r["p"][state]], (r["t"], state)
+
+
+def test_a_state_with_few_rules_reads_as_not_read_rather_than_lightly_regulated():
+    counts = dict.fromkeys(lens_rows.STATES, 100) | {"VIC": 49, "ACT": 50}
+    assert lens.incomplete(counts) == ["VIC"]
+
+
+def test_the_page_renders_with_no_placeholders_left_and_is_linked_from_the_home_page(page):
+    html = growth.render(lens.PAGE[0], page, lens.PAGE[0], standalone=True)
+    # The site build fills in the foot, which links the other pages.
+    assert set(re.findall(r"__[A-Z_]+__", html)) == {"__FOOT__"}
+    assert "<title>ALICIA Industry lens (beta)</title>" in html
     assert '<a href="industry-lens.html" aria-current="page">Industry lens</a>' in html
     assert '<h1>Industry lens <span class="beta">' in html and 'class="beta-tip"' in html
-    data = json.loads(re.search(r'id="page-data">(.*?)</script>', html, re.S).group(1))
-    assert data["default"] == {"division": "H", "class": "", "state": "NSW"}  # a division first; its classes are tags
+    json.loads(re.search(r'id="page-data">(.*?)</script>', html, re.S).group(1))
     # Home's picker opens the lens on its default industry and state until the reader chooses others.
     assert 'id="pickGo" href="industry-lens.html#division=H&amp;state=NSW"' in home.routes_html({"industry-lens.html"})
+
+
+def test_the_page_reads_map_then_table_then_market_charts(page):
+    """Owner's design, 23 December 2026 (DECISIONS E-803): 3 lenses over a map, a searchable table below it, and the
+    market charts last, hidden until an industry is chosen. No tabs."""
+    html = growth.render(lens.PAGE[0], page, lens.PAGE[0], standalone=True)
+    markup = html[: html.index('<script type="application/json"')]
+    assert re.findall(r'<button type="button" class="lens" data-lens="(\w+)"', markup) == ["dup", "res", "com"]
+    order = [markup.index(f'id="{i}"') for i in ("map", "rules-title", "market")]
+    assert order == sorted(order)
+    assert re.search(r'<section[^>]*id="market"[^>]* hidden', markup)
+    assert 'role="tabpanel"' not in markup
 
 
 def test_the_state_map_is_projected_into_a_1000_wide_frame():
@@ -153,31 +218,28 @@ def test_the_state_map_is_projected_into_a_1000_wide_frame():
     assert {a["abbr"] for a in stored["areas"]} == {"NSW", "VIC", "QLD", "SA", "WA", "TAS", "NT", "ACT"}
 
 
-def test_market_structure_matches_its_sources_recomputed_independently():
+def test_market_structure_matches_its_sources_recomputed_independently(page):
     import pandas as pd
 
-    m = lens.market()
-    assert m["years"][0] == 2007 and len(m["years"]) == len(m["cabee"]["NSW"]["4511"][0])
+    m = page["market"]
+    assert m["years"][0] == 2007 and len(m["years"]) == len(m["cabee"]["NSW"]["45"][0])
     d = pd.read_parquet(lens.CABEE)
-    for state, cls in (("NSW", "4511"), ("QLD", "7712"), ("WA", "0142")):
-        x = d[(d.industry_level == "class") & (d.industry_code == cls) & (d.geo_code == state)]
-        tot = x[(x.breakdown == "") & (x.period == x.period.max())].set_index("measure").value
-        entry, exit_, sizes, counts = m["cabee"][state][cls]
-        assert entry[-1] == round(100 * tot["entries"] / tot["businesses_start"], 1)
-        assert exit_[-1] == round(100 * tot["exits"] / tot["businesses_start"], 1)
-        assert counts == [
-            int(tot["businesses_start"]),
-            int(tot["entries"]),
-            int(tot["exits"]),
-            int(tot["businesses_end"]),
-        ]
-        ends = (
-            x[(x.breakdown != "") & (x.measure == "businesses_end") & (x.period == x.period.max())]
-            .set_index("breakdown")
-            .value
-        )
+    d = d[(d.industry_level == "class") & d.industry_code.str.fullmatch(r"\d{4}")]
+    # Subdivision 45 is food and beverage services; 77 public order; division A's classes start 01 to 05.
+    for state, code, start in (
+        ("NSW", "45", ("45",)),
+        ("QLD", "77", ("77",)),
+        ("WA", "A", ("01", "02", "03", "04", "05")),
+    ):
+        x = d[d.industry_code.str.startswith(start) & (d.geo_code == state) & (d.period == d.period.max())]
+        total = x[x.breakdown == ""].groupby("measure").value.sum()
+        entry, exit_, sizes, counts = m["cabee"][state][code]
+        assert entry[-1] == round(100 * total["entries"] / total["businesses_start"], 1)
+        assert exit_[-1] == round(100 * total["exits"] / total["businesses_start"], 1)
+        assert counts == [int(total[k]) for k in ("businesses_start", "entries", "exits", "businesses_end")]
+        ends = x[(x.breakdown != "") & (x.measure == "businesses_end")].groupby("breakdown").value.sum()
         assert sizes == [int(ends[b]) for b in lens.SIZE_BANDS]
-    rates = [v for st in m["cabee"].values() for row in st.values() for v in row[0] + row[1] if v is not None]
+    rates = [v for place in m["cabee"].values() for row in place.values() for v in row[0] + row[1] if v is not None]
     assert rates and min(rates) >= 0
     ai = json.loads(lens.AUS_INDUSTRY.read_text("utf-8"))["tables"]["size_division"]["rows"]
     h = {r["size_band"]: r["sales"] for r in ai if r["anzsic"] == "H" and r["fy"] == m["sizeSalesYear"]}
@@ -197,14 +259,14 @@ def test_market_structure_matches_its_sources_recomputed_independently():
     )
 
 
-def test_division_figures_are_the_sum_of_their_classes():
-    m = lens.market()
-    divs = {c["code"]: c["division"] for c in lens.classes()}
-    h = m["cabeeDivision"]["NSW"]["H"]
-    rows = [v for k, v in m["cabee"]["NSW"].items() if divs[k] == "H"]
-    assert h[3][0] == sum(r[3][0] or 0 for r in rows) and h[3][1] == sum(r[3][1] or 0 for r in rows)
-    assert h[2] == [sum((r[2] or [0, 0, 0, 0])[i] or 0 for r in rows) for i in range(4)]
-    assert h[0][-1] == round(100 * h[3][1] / h[3][0], 1)
+def test_division_and_australian_figures_are_the_sums_of_their_parts(page):
+    m = page["market"]["cabee"]
+    under = [code for code, (_, division) in page["subdivisions"].items() if division == "H"]
+    assert under == ["44", "45"]
+    assert m["NSW"]["H"][3] == [sum(m["NSW"][k][3][i] for k in under) for i in range(4)]
+    assert m["NSW"]["H"][2] == [sum(m["NSW"][k][2][i] for k in under) for i in range(4)]
+    states = [m[g]["H"][3][0] for g in m if g != "AUS"]
+    assert m["AUS"]["H"][3][0] == sum(states)
 
 
 def test_every_requirement_reaches_all_the_classes_its_law_covers():
@@ -247,60 +309,6 @@ def test_award_coverage_checked_against_the_awards_text_is_sourced_clause_by_cla
             assert all("cl " in r.condition for r in q.reach if r.condition), q.id
 
 
-def test_items_assessed_as_economy_wide_reach_every_industry_on_the_lens():
-    p = lens.payload(load_records().records)
-    rows = {r["id"]: r for r in p["rows"]}
-    assert rows["nsw-insurance-duty"].get("economyWide") and rows["nsw-planning-zoning"].get("economyWide")
-    assert not rows["cth-pharmacy-location-rules"].get("economyWide")
-
-
-def test_the_page_leads_with_the_business_view_and_names_who_administers_each_law():
-    # Owner, 14 November 2026 (DECISIONS E-159, replacing the order in E-150): the business's own view first, in
-    # tabs: its market, its requirements, who it answers to, then pain points. Still no lede (E-150). The view across
-    # states is folded away while comparisons between states are shelved (E-161).
-    html = growth.render(lens.PAGE[0], lens.payload(load_records().records), lens.PAGE[0], standalone=True)
-    markup = html[: html.index('<script type="application/json"')]
-    assert 'class="lede"' not in markup and 'class="toc"' not in markup
-    assert re.findall(r'role="tab" id="tab-(\w+)" aria-controls="panel-\1"', markup) == [
-        "market",
-        "rules",
-        "who",
-        "pain",
-    ]
-    panels = dict(
-        re.findall(
-            r'(?s)<div class="tab-panel" role="tabpanel" id="panel-(\w+)"(.*?)(?=<div class="tab-panel"|<footer)',
-            markup,
-        )
-    )
-    inside = {
-        "market": ["h-market"],
-        "rules": ["h-laws", "h-table"],
-        "who": ["h-overlap"],
-        "pain": ["h-pain", "h-states"],
-    }
-    for key, ids in inside.items():
-        at = [panels[key].index(f'<h2 id="{i}">') for i in ids]
-        assert at == sorted(at), key
-    assert '<details class="shelf" id="states-shelf">' in panels["pain"]
-    assert " hidden" not in panels["market"].split(">")[0] and " hidden" in panels["pain"].split(">")[0]
-    assert "initTabs(document.querySelector('.tabs[role=\"tablist\"]'), { hash: false });" in html
-    p = lens.payload(load_records().records)
-    rows = {r["id"]: r for r in p["rows"]}
-    food = rows["nsw-food-business-registration"]
-    assert food["family"] == "food-business-registration" and food["regime"] == "food-safety"
-    assert {a["who"] for a in food["admin"]} == {"NSW Food Authority", "Local councils"}
-    assert food["overlap"] == {"Licenses, registers or accredits": ["NSW Food Authority", "Local councils"]}
-    assert food["stages"] == ["start"]
-    assert "overlap" not in rows["cth-gst-registration"]  # no overlap is dropped, not kept as an empty object
-    regimes = {g["id"]: g for g in p["regimes"]}
-    assert regimes["food-safety"]["issues"] and all(i["pub"] and i["quote"] for i in regimes["food-safety"]["issues"])
-    assert all(i["status"] != "addressed" for g in p["regimes"] for i in g.get("issues", []))
-    logged = json.loads((lens.default_register_dir() / "requirement-gaps.json").read_text("utf-8"))["gaps"]
-    assert p["gaps"] and all(p["gaps"][g["family"]][g["jurisdiction"]] == g["status"] for g in logged)
-    assert set(p["businessFacing"]) < set(p["functions"])
-
-
 def test_sa4_council_table_adds_up_and_covers_every_council_in_the_register():
     """The SA4-LGA table (DECISIONS E-800) splits each council area's residents over SA4s without loss, has one main
     SA4 per area, and knows every council the register records requirements for."""
@@ -321,27 +329,27 @@ def test_sa4_council_table_adds_up_and_covers_every_council_in_the_register():
     assert {q.lga for q in load_requirements().requirements if q.lga} <= known
 
 
-def test_council_figures_on_the_page_match_data_by_region():
+def test_council_figures_on_the_page_match_data_by_region(page):
     import pandas as pd
 
-    m = lens.local_market()
+    m = page["localMarket"]
     d = pd.read_parquet(lens.REGIONAL)
     d = d[(d.geo_level == "LGA") & (d.measure == "businesses") & (d.geo_code == "31000") & (d.industry_code == "H")]
     assert m["business"]["31000"]["H"] == [int(v) for v in d.sort_values("period")["value"]]
     assert m["businessYears"] == sorted(p.year for p in d["period"])
-    councils = lens.councils()
+    councils = page["councils"]
     codes = {c["code"] for cs in councils.values() for c in cs}
     assert {q.lga for q in load_requirements().requirements if q.lga} <= codes
     bne = next(c for c in councils["QLD"] if c["code"] == "31000")
     assert bne["sa4s"] > 1 and bne["sa4Name"].startswith("Brisbane")
 
 
-def test_regional_figures_sum_the_sa2s_and_cover_every_council_sa4():
+def test_regional_figures_sum_the_sa2s_and_cover_every_council_sa4(page):
     """The wider-region card (E-801): SA4 business counts are the sum of their SA2s, and every council area's main SA4
     has modelled labour force estimates, directly or through the combined WA Outback region."""
     import pandas as pd
 
-    r = lens.regions()
+    r = page["regions"]
     d = pd.read_parquet(lens.REGIONAL)
     d = d[
         (d.geo_level == "SA2")
@@ -349,11 +357,11 @@ def test_regional_figures_sum_the_sa2s_and_cover_every_council_sa4():
         & (d.industry_code == "H")
         & d.geo_code.str.startswith("305")
     ]
-    assert r["business"]["305"]["H"] == [int(v) for v in d.groupby("period")["value"].sum()]
-    for cs in lens.councils().values():
+    assert r["business"]["305"]["H"] == int(d[d.period == d.period.max()]["value"].sum())
+    for cs in page["councils"].values():
         for c in cs:
-            assert r["lfRegion"].get(c["sa4"], c["sa4"]) in r["lf"], c
-    assert all(0 < x["now"][1] < 30 for x in r["lf"].values())
+            assert r["combined"].get(c["sa4"], c["sa4"]) in r["unemployment"], c
+    assert all(0 < x["now"] < 30 and len(x["rate"]) == len(r["years"]) for x in r["unemployment"].values())
 
 
 def test_council_map_draws_every_council_in_the_picker_and_frames_each_capital():
@@ -361,10 +369,10 @@ def test_council_map_draws_every_council_in_the_picker_and_frames_each_capital()
     inside the state's frame."""
     m = lens.council_map()
     for st, cs in lens.councils().items():
-        layer = m["states"][st]
+        layer = m[st]
         drawn = {code for code, _ in layer["areas"]}
         assert {c["code"] for c in cs} <= drawn, st
         _, _, w, h = (float(x) for x in layer["viewBox"].split())
         x0, y0, x1, y1 = layer["city"]
         assert 0 <= x0 < x1 <= w + 1 and 0 <= y0 < y1 <= h + 1, st
-    assert all(path.startswith("M") for _, path in m["states"]["QLD"]["areas"])
+    assert all(path.startswith("M") for _, path in m["QLD"]["areas"])

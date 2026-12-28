@@ -23,7 +23,7 @@ The three main pages are too long to read. At desktop width on 14 November 2026:
 | Home | Tell a new reader what the site is and get them to the right page in one click | 4 headline figures, then 3 questions to start from |
 | Structural competitive conditions | Show the state of competition in Australia | A scorecard: entry, exit, concentration, mark-ups, returns |
 | Legislative levers influencing competition | Give an overview of the barriers to competition | How barriers act, who sets them, and the biggest ones ranked |
-| Industry lens | Show an industry as a business in one state sees it | One sentence: its market, its legal requirements, who it answers to |
+| Industry lens | Show where rules on business are duplicated, restrictive or hard to follow, and which department could change them (owner, 23 December 2026) | A map of Australia under one of 3 lenses, over a table of rules, most severe first |
 | Regulatory overview by industry | Compare industries by the regulation they face | A table of the 19 industry divisions; each row opens the lens |
 | Productivity framework | Explain how items are marked | One worked example of how to read a mark |
 | Methodology | Show how far to rely on each part of the site | A table: where each part comes from, how it is checked, its status |
@@ -39,7 +39,7 @@ The three main pages are too long to read. At desktop width on 14 November 2026:
 
 ## Owner's decisions (14 November 2026)
 
-1. **Industry lens order:** the business's view first (market, requirements, regulators). Pain points come later on the page. This replaces the order set in E-150.
+1. **Industry lens order:** the business's view first (market, requirements, regulators). Pain points come later on the page. This replaces the order set in E-150. (Replaced on 23 December 2026 by the owner's 3-lens design, E-803.)
 2. **Regulatory overview by industry:** build it as a real page from `data/processed/industry_regulation/`. It takes over the Industries view on the levers page.
 3. **Nav labels:** short labels ("Competitive conditions", "Legislative levers", "Regulatory overview") and one Beta badge beside the site's name. Page headings keep their full names and "(beta)".
 4. **Tabs** on the long pages.
@@ -54,7 +54,7 @@ Each phase is a pull request for the owner to merge. The site works after each, 
 | 2. Home | Headline figures from the data, 3 questions to start from, an industry and state picker for the lens | Done (14 November 2026) |
 | 3. Structural competitive conditions | An Overview tab with a scorecard of 5 figures and 3 findings; 5 tabs for the detail; the sources folded at the foot (the tabs component is built here) | Done (14 November 2026, E-160) |
 | 4. Legislative levers | An Overview tab: biggest barriers by impact class with the businesses each reaches, how barriers act, who sets the rules. The register (list, scorecard, timeline, what others recommend, industries) in its own tab | Done (14 November 2026, E-180) |
-| 5. Industry lens and Regulatory overview by industry | The lens in 4 tabs, the business's view first (its market, its requirements, who it answers to, pain points). Regulatory overview by industry built: the 19 divisions and 506 detailed industries compared | Done (14 November 2026, E-181) |
+| 5. Industry lens and Regulatory overview by industry | The lens in 4 tabs, the business's view first (its market, its requirements, who it answers to, pain points). Regulatory overview by industry built: the 19 divisions and 506 detailed industries compared | Done (14 November 2026, E-181). The lens was rebuilt as a map and table under 3 lenses (23 December 2026, E-803) |
 | 6. Framework and Methodology | Framework leads with a worked example, and says version 2 is being built; Methodology leads with a table of how far to rely on each part | Done (14 November 2026, E-182) |
 | 7. Finish | Every page checked at 1440, 390 and 320px, light and dark, on every tab: no console errors, no sideways scroll, one h1, no skipped heading level, every control named. Financial years take an en dash, states their short forms, and build dates are written out. Headline figures are recomputed by tests | Done (14 November 2026, E-183) |
 

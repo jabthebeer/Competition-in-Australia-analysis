@@ -112,6 +112,19 @@ RELIANCE = (
         "Draft judgements of whether a rule weighs on productivity. Not estimates",
     ),
     (
+        "The department responsible for each law",
+        "Each government's official list of who administers which Act; for NSW, Victoria and South Australia, a second "
+        "official document that places each minister's portfolio in a department",
+        "Tests check that every law outside the ACT is matched. The matching has not yet been checked by a person",
+        "A guide to whom to approach. The NSW list is as at January 2025, and the ACT's is not loaded",
+    ),
+    (
+        "Severity on the Industry lens",
+        "Points for what the register and published reviews show about each rule",
+        "Tests check that the points add up. The points themselves have not yet been reviewed",
+        "An order in which to look at rules. Not a measure of cost, or a finding that a rule is unnecessary",
+    ),
+    (
         "What others recommend",
         "Quoted from published reviews",
         "Quotes are checked against each document",
@@ -156,6 +169,7 @@ NOTES = (
     ("docs/recommendations.md", "Recommendations"),
     ("docs/industry_regulation.md", "Regulatory complexity by industry"),
     ("docs/industry_lens.md", "The Industry lens"),
+    ("docs/market_positions.md", "Market positions: who each mark acts through"),
     ("docs/methods_legislation_links.md", "Linking legislation to industries"),
     ("docs/fact_check_2026-11.md", "Fact-check of the website, October to November 2026"),
     ("data/SOURCES.md", "Every data source, with its licence"),
@@ -267,8 +281,8 @@ def body(c: dict, repo: str = REPO_MAIN) -> str:
         "levers": "\n".join(
             [
                 f"    <p>A register of {c['items']} items ({c['reform']} reforms, {c['setting']} existing settings and "
-                f"{c['barrier']} non-legislative barriers) and the {c['requirements']} requirements the Industry lens "
-                "shows. An item that applies in several jurisdictions has one record for each.</p>",
+                f"{c['barrier']} non-legislative barriers) and the {c['requirements']} requirements that sit "
+                "beside them. An item that applies in several jurisdictions has one record for each.</p>",
                 _list(
                     "Reforms, existing settings and requirements are all <strong>legislative influences</strong>. A "
                     "<strong>reform</strong> is a change in law, regulation or policy that is in force, passed or "
@@ -280,7 +294,7 @@ def body(c: dict, repo: str = REPO_MAIN) -> str:
                     "others are listed beside the items, as laws and policies and requirements.",
                     "Each item and requirement is tagged with the market position it most affects: entrants, existing "
                     "competitors, or monopolies and oligopolies. It is the position where its framework marks weigh "
-                    "most, as on the Industry lens.",
+                    "most.",
                     "Every date has a source. Dates are checked against the legislation registers that can be read "
                     "automatically: the Commonwealth, Queensland, Tasmania, the ACT, Western Australia and the "
                     "Northern "
@@ -331,11 +345,26 @@ def body(c: dict, repo: str = REPO_MAIN) -> str:
         ),
         "lens": "\n".join(
             [
-                "    <p>The laws a business in one industry deals with, in one state or territory.</p>",
+                "    <p>Where rules on business are duplicated, restrictive or hard to follow, and which department is "
+                "responsible for each. A map of Australia, by state and council area, sits above a table with the most "
+                "severe first.</p>",
                 _list(
-                    f"{c['requirements']} requirements, each one obligation in one jurisdiction: for example, to "
-                    "register, hold a licence, get an approval, pay a tax, report or meet a standard.",
-                    "Each requirement quotes its law from the official register. For NSW and SA, the quote may come "
+                    "<strong>Duplication</strong>: two or more governments, or several bodies, regulate the same "
+                    "thing. A row says ‘same job’ only where one rule names both bodies or a review found the overlap.",
+                    "<strong>Restrictiveness</strong>: bans and caps, price controls, licences, approvals and "
+                    "registrations, by the register's severity score.",
+                    "<strong>Complication</strong>: vague guidance, complex or changing rules, rules that conflict or "
+                    "vary, and many agencies. Each problem is documented by a review, except for council permits, "
+                    "which rest on ALICIA's own comparison of 18 councils.",
+                    "The severity points put rows in order. They are a draft judgement, not a measure of cost, and the "
+                    "page lists them in full.",
+                    "Each law shows the department responsible for it, from each government's official list of who "
+                    "administers which Act. Ministers delegate to their departments. Where a list names only a "
+                    "minister (NSW, Victoria and South Australia), the department comes from a second official "
+                    "document. The ACT's list is not loaded yet, and the NSW list is as at January 2025.",
+                    f"The page draws on {c['requirements']} requirements, each one obligation in one jurisdiction, and "
+                    "the laws that restrict entry or prices with no requirement of their own. Each requirement quotes "
+                    "its law from the official register. For NSW and SA, the quote may come "
                     "from the Open Australian Legal Corpus's copy of the official text. That copy is not official and "
                     "was last updated in March 2025. A few drafts quote the official Australian Business Licence and "
                     "Information Service (ABLIS) until the law itself is quoted.",
@@ -344,21 +373,13 @@ def body(c: dict, repo: str = REPO_MAIN) -> str:
                     "medium where official guidance does, and low where it is inferred from the ABS class definition.",
                     "Each requirement names the bodies that administer it: the department that sets the rules, and "
                     "the regulators and councils that license, inspect or collect. Each is quoted from the law or from "
-                    "the government's administrative arrangements. Where two or more bodies do the same job, the "
-                    "overlap is recorded: for example, the ACCC and the state fair trading offices both enforce the "
-                    "Australian Consumer Law.",
-                    "The page leads with pain points. They are problems published reviews have found in the regimes "
-                    "covering the industry, and the register's own flags: two bodies doing the same job, several "
-                    "levels of government, or versions that differ between states or councils. Flags describe the "
-                    "register's links. They are not findings that a law is excessive.",
-                    "Each law is marked against the framework. Each mark is shown under the market players it acts "
-                    "through: entrants, existing competitors, or monopolies and oligopolies.",
-                    "The market figures above each column (business counts, entry and exit rates, sales by business "
-                    "size and four-firm concentration) come from the ABS and the RBA. Each states its level and year, "
-                    "because no public source gives market shares for one industry in one state.",
+                    "the government's administrative arrangements.",
+                    "The market charts appear once an industry is chosen (business counts, entry and exit rates, sales "
+                    "by business size and the 4 largest firms' share). They come from the ABS and the RBA. Each states "
+                    "its level and year, because no public source gives market shares for one industry in one state.",
                 ),
-                '    <p class="note">Coverage is uneven, and councils are capital cities only. A short list means '
-                "not yet recorded, not no regulation.</p>",
+                '    <p class="note">Coverage is uneven, above all for Victoria and for councils. A blank cell means '
+                "no rule is recorded, not that there is none.</p>",
             ]
         ),
         "checks": _list(

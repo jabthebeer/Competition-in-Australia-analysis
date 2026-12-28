@@ -736,6 +736,21 @@
       },
       "title": "History",
       "type": "array"
+    },
+    "changes_rules": {
+      "default": [],
+      "description": "Reforms only: the register items or requirements whose rule this reform made, tightened or loosened (DECISIONS E-170, E-408). A reform that names a rule here is a change, not a rule of its own",
+      "items": {
+        "type": "string"
+      },
+      "title": "Changes Rules",
+      "type": "array"
+    },
+    "removes_rule": {
+      "default": false,
+      "description": "Reforms only: the reform removed a rule outright, so it has no rule to sit under",
+      "title": "Removes Rule",
+      "type": "boolean"
     }
   },
   "required": [

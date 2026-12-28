@@ -114,6 +114,13 @@ def cmd_validate(args) -> int:
         for h in r.history
         if h.record and h.record not in ids
     )
+    known = ids | {q.id for q in reqs.requirements}
+    problems.extend(
+        f"{r.id}.json: changes_rules: unknown item or requirement '{x}'"
+        for r in result.records
+        for x in r.changes_rules
+        if x not in known
+    )
     for p in problems:
         print(p)
     for w in warnings:

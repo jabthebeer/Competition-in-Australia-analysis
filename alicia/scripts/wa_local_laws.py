@@ -498,9 +498,72 @@ def build() -> None:
     print(f"{len(hits)} clauses in {len({h['council'] for h in hits})} councils")
 
 
+# ---------------------------------------------------------------- step Q-6: every business requirement
+
+# Families found when every law in force is read, not only the pilot's titles (DECISIONS E-379). Each pattern is
+# matched against a permit clause, and the law's title must suit the family (a law's text can run into the next one's).
+WIDER = {
+    "council-hoist-over-street-permit": (r"\bhoist\b|\bcrane\b", r"thorou|street|public place|trading|property"),
+    "council-commercial-fitness-permit": (
+        r"(teach|coach|train)[^.;]{0,30}for profit",
+        r"property|public place|reserve|beach|foreshore|consolidated|local laws?$",
+    ),
+    "council-shared-accommodation-approval": (r"keep[^.;]{0,40}lodging.?house", r"health"),
+    "council-animal-business-approval": (r"keep a kennel establishment without", r"dog|animal"),
+    "council-vehicle-wrecking-licence": (r"commercial wrecking", r"."),
+}
+
+
+def wider() -> None:
+    """Read every principal law not found repealed for the families in WIDER; writes wa_business_clauses.csv."""
+    global FAMILIES, OTHER
+    meta = gazette_meta()
+    laws = Laws()
+    laws.scan_gazettes()
+    CATEGORIES["any"] = r"."
+    OTHER, FAMILIES = r"^$", {f: p for f, (p, _) in WIDER.items()}
+    force = [r for r in in_force(laws, meta) if not r["repealed_by"]]
+    hits = []
+    for r in force:
+        if r["adopted_from"] == "?" or (r["adopted_from"] and not r["base_gazette"]):
+            continue
+        g, ln = (r["base_gazette"], int(r["base_line"])) if r["adopted_from"] else (r["gazette"], int(r["line"]))
+        for h in permit_clauses(laws.section(g, ln).split("\n")):
+            if SKIP.search(h["text"]) or not re.search(WIDER[h["family"]][1], r["title"], re.I):
+                continue
+            hits.append(
+                {
+                    "council": r["council"],
+                    "lga": r["lga"],
+                    "law": r["title"],
+                    "gazette": r["gazette"],
+                    "line": r["line"],
+                    "amendments": r["amendments"],
+                    "adopted_from": r["adopted_from"],
+                    "base_gazette": r["base_gazette"],
+                    "base_line": r["base_line"],
+                    "modified": "yes" if h["clause"] in r["modified_clauses"].split() else "",
+                    **h,
+                    "text": h["text"][:300],
+                }
+            )
+    with (OUT / "wa_business_clauses.csv").open("w", newline="", encoding="utf-8") as fh:
+        w = csv.DictWriter(fh, fieldnames=list(hits[0]))
+        w.writeheader()
+        w.writerows(hits)
+    fam = collections.defaultdict(set)
+    for h in hits:
+        fam[h["family"]].add(h["council"])
+    for f, s in sorted(fam.items()):
+        print(f"  {f}: {len(s)} councils")
+    print(f"{len(hits)} clauses from {len(force)} laws in force")
+
+
 if __name__ == "__main__":
     args = sys.argv[1:] or ["build"]
     if "fetch" in args:
         fetch()
     if "build" in args:
         build()
+    if "wider" in args:
+        wider()

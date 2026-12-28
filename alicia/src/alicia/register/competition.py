@@ -1,7 +1,7 @@
-"""Where each productivity framework mark lands among market players, for the Industry lens's columns and the
-"Most affects" tags on Legislative levers influencing competition (one vocabulary for both pages, DECISIONS E-137).
+"""Where each productivity framework mark lands among market players, for the "Most affects" tags and the market
+positions on Legislative levers influencing competition (DECISIONS E-137).
 
-Every law on either page (a requirement, or a register item) is marked against the ALICIA productivity impact
+Every law on the page (a requirement, or a register item) is marked against the ALICIA productivity impact
 framework (``register/framework.py``): each of eight drivers from -2 to +2, with a reason. Each mark is placed by the
 market position it acts through:
 
@@ -17,7 +17,7 @@ threshold do. A position's cell is the sum of its marks: positive, negative, or 
 The position an item **most affects** is the one whose marks weigh most (the largest sum of absolute marks); a tie
 names each.
 
-Methods note: ``docs/industry_lens.md``.
+Methods note: ``docs/market_positions.md``.
 """
 
 from __future__ import annotations
@@ -76,7 +76,7 @@ def positions(mark) -> tuple[str, ...]:
 
 
 def effects(assessment) -> dict[str, dict]:
-    """The lens's cells for one assessment: for each column, its effect, strength and the marks behind it."""
+    """One assessment's cells: for each market position, its effect, strength and the marks behind it."""
     cells: dict[str, list] = {}
     for m in assessment.marks:
         for pos in positions(m):
@@ -109,14 +109,6 @@ def most_affected(assessment) -> list[str]:
     return [p for p in POSITIONS if top and weight[p] == top]
 
 
-def placed_marks(assessment) -> list[dict]:
-    """Each mark once, with the columns it lands in: what the page adds up into its cells (as ``effects`` does)."""
-    return [
-        {"driver": DRIVERS[m.driver]["short"], "mark": m.mark, "reason": m.reason, "positions": list(positions(m))}
-        for m in assessment.marks
-    ]
-
-
 def summary(assessment) -> dict:
     """The assessment as a whole, as the legislation menu shows it."""
     return {
@@ -140,7 +132,6 @@ __all__ = [
     "POSITION_QUESTIONS",
     "effects",
     "most_affected",
-    "placed_marks",
     "positions",
     "summary",
 ]
