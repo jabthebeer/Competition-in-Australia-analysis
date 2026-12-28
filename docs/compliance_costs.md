@@ -36,9 +36,9 @@ In a steady state every entrant pays the start-up hours once, so this is the fra
 
 | Kind | Requirements | Costed | Task costed | Hours to start | Hours each year | Basis |
 |---|---:|---:|---|---|---|---|
-| Register | 139 | 129 | Register, then keep the details up to date | 1 (0.5 to 3) | 0.5 (0.25 to 1) | Assumed: most registrations are a short online form; updating details is occasional. |
-| Hold a licence, permit or accreditation | 1048 | 440 | Apply for the licence, then renew it | 4 (2 to 8) | 1 (0.5 to 2) | Assumed, as for the licence costs (E-175): an application means gathering identity, qualification and insurance documents and completing the form; a renewal, taken as yearly, is mostly an online payment. |
-| Get an approval for premises, a project or a product | 489 | 49 | Prepare and lodge an application for approval | 0 (0 to 0) | 10 (4 to 40) | Assumed: an approval is sought for each project, premises or product, so it is counted as one application a year for each business bound. Plans, reports and fees paid to consultants are not counted. |
+| Register | 158 | 129 | Register, then keep the details up to date | 1 (0.5 to 3) | 0.5 (0.25 to 1) | Assumed: most registrations are a short online form; updating details is occasional. |
+| Hold a licence, permit or accreditation | 1236 | 441 | Apply for the licence, then renew it | 4 (2 to 8) | 1 (0.5 to 2) | Assumed, as for the licence costs (E-175): an application means gathering identity, qualification and insurance documents and completing the form; a renewal, taken as yearly, is mostly an online payment. |
+| Get an approval for premises, a project or a product | 492 | 49 | Prepare and lodge an application for approval | 0 (0 to 0) | 10 (4 to 40) | Assumed: an approval is sought for each project, premises or product, so it is counted as one application a year for each business bound. Plans, reports and fees paid to consultants are not counted. |
 | Notify a regulator | 22 | 9 | Notify the regulator | 0 (0 to 0) | 0.5 (0.25 to 2) | Assumed: one notice a year, mostly a short form. |
 | Pay a tax, levy or fee | 90 | 69 | Work out and pay the tax, levy or fee (the time, not the amount) | 0 (0 to 0) | 4 (1 to 12) | Assumed: from one yearly payment to a monthly or quarterly return. The amount paid is a transfer to government and is left out (Regulatory Burden Measurement Framework, p. 4). |
 | Hold insurance | 16 | 16 | Arrange and renew the insurance (the time, not the premium) | 0 (0 to 0) | 2 (1 to 4) | Assumed: a yearly renewal. The premium is a substantive cost and is not counted. |
@@ -233,7 +233,7 @@ The laws behind the 40 largest exact costs (as ranked on 29 November 2026) were 
 
 ## Totals
 
-Of 2,235 requirements, 1,012 are costed: 389 exactly and 623 as upper bounds. 179 are not counted because their upper bound covers a quarter or more of their jurisdiction's businesses, and 1,044 are councils' rules or of kind other.
+Of 2,445 requirements, 1,013 are costed: 389 exactly and 624 as upper bounds. 179 are not counted because their upper bound covers a quarter or more of their jurisdiction's businesses, and 1,253 are councils' rules or of kind other.
 
 | | Low | Central | High |
 |---|---|---|---|
@@ -303,7 +303,7 @@ The total is a sum of assumed paperwork time, not an estimate of the burden of r
 | `tas-petroleum-production-licence-state-waters`: Hold a petroleum production licence (coastal waters) | kind | 0 (every business) | 4 hours × $91.54 × 0 new businesses a year + 1 hour × $91.54 × 0 businesses = $0 | no |
 | `wa-energy-retailer-authorisation`: Hold an electricity retail licence | kind | 16 (every business) | 4 hours × $91.54 × 0 new businesses a year + 1 hour × $91.54 × 16 businesses = $1,500 | up to: it binds only the businesses doing some activity, and the whole industry is counted |
 | `wa-long-service-leave`: Give employees long service leave | kind | 94,117 (employing businesses) | 8 hours × $91.54 × 94,117 businesses = $69 million | no |
-| `wa-pet-shop-approval`: Hold a pet shop approval to sell dogs | kind | 1,135 (every business) | 10 hours × $91.54 × 1,135 businesses = $1 million | up to: it binds only the businesses doing some activity, and the whole industry is counted |
+| `wa-pesticide-work-licence`: Hold a pest management technician licence | kind | 4,515 (every business) | 4 hours × $91.54 × 1,108 new businesses a year + 1 hour × $91.54 × 4,515 businesses = $820,000 | no |
 
 ## Rules not counted because their upper bound is too wide
 
