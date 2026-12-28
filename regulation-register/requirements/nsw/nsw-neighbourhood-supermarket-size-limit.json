@@ -1,0 +1,156 @@
+{
+  "id": "nsw-neighbourhood-supermarket-size-limit",
+  "family": "neighbourhood-supermarket-size-limit",
+  "jurisdiction": "NSW",
+  "tier": "state",
+  "lga": null,
+  "lga_name": null,
+  "regime": "planning-and-development",
+  "title": "Keep a neighbourhood supermarket to 1,000 square metres",
+  "kind": "standard",
+  "what": "Where a council plan allows a neighbourhood supermarket, its gross floor area must not exceed 1,000 square metres. All 146 council plans read carry the limit.",
+  "laws": [
+    {
+      "title": "Environmental Planning and Assessment Act 1979 (NSW)",
+      "jurisdiction": "NSW",
+      "kind": "act",
+      "register_id": "act-1979-203",
+      "register_url": "https://legislation.nsw.gov.au/view/whole/html/inforce/2024-12-13/act-1979-203",
+      "provisions": "s 3.20",
+      "applied": false
+    },
+    {
+      "title": "Liverpool Local Environmental Plan 2008 (NSW)",
+      "jurisdiction": "NSW",
+      "kind": "planning-instrument",
+      "register_id": "epi-2008-0403",
+      "register_url": "https://legislation.nsw.gov.au/view/whole/html/inforce/2024-09-27/epi-2008-0403",
+      "provisions": "cl 5.4(7AA)",
+      "applied": false
+    }
+  ],
+  "sources": [
+    {
+      "title": "Liverpool Local Environmental Plan 2008 (NSW)",
+      "publisher": "Official legislation register",
+      "url": "https://legislation.nsw.gov.au/view/whole/html/inforce/2024-09-27/epi-2008-0403",
+      "locator": "cl 5.4(7AA) (version of 2024-09-27)",
+      "quote": "If development for the purposes of a neighbourhood supermarket is permitted under this Plan, the gross floor area must not exceed 1,000 square metres.",
+      "accessed": "2026-12-23",
+      "checked": "corpus-copy",
+      "corpus_version_id": "nsw_legislation:2024-09-27/epi-2008-0403"
+    },
+    {
+      "title": "Albury Local Environmental Plan 2010 (NSW)",
+      "publisher": "Official legislation register",
+      "url": "https://legislation.nsw.gov.au/view/whole/html/inforce/2024-03-01/epi-2010-0433",
+      "locator": "cl 5.4(7AA) (version of 2024-03-01)",
+      "quote": "If development for the purposes of a neighbourhood supermarket is permitted under this Plan, the gross floor area must not exceed 1,000 square metres.",
+      "accessed": "2026-12-23",
+      "checked": "corpus-copy",
+      "corpus_version_id": "nsw_legislation:2024-03-01/epi-2010-0433"
+    },
+    {
+      "title": "Environmental Planning and Assessment Act 1979 (NSW)",
+      "publisher": "Official legislation register",
+      "url": "https://legislation.nsw.gov.au/view/whole/html/inforce/2024-12-13/act-1979-203",
+      "locator": "s 3.20(1) (version of 2024-12-13)",
+      "quote": "The Governor may, by order published on the NSW legislation website, prescribe the standard form and content of local environmental plans or other environmental planning instruments (a standard instrument).",
+      "accessed": "2026-12-23",
+      "checked": "corpus-copy",
+      "corpus_version_id": "nsw_legislation:2024-12-13/act-1979-203"
+    }
+  ],
+  "administered_by": [],
+  "administered_by_councils": true,
+  "administration": [
+    {
+      "function": "approves",
+      "who": "Consent authorities (mostly local councils, NSW)",
+      "bodies": [],
+      "tier": "local",
+      "jurisdictions": [],
+      "note": null,
+      "sources": [
+        {
+          "title": "Environmental Planning and Assessment Act 1979 (NSW)",
+          "publisher": "Official legislation register",
+          "url": "https://legislation.nsw.gov.au/view/whole/html/inforce/2024-12-13/act-1979-203",
+          "locator": "s 3.20(1) (version of 2024-12-13)",
+          "quote": "The Governor may, by order published on the NSW legislation website, prescribe the standard form and content of local environmental plans or other environmental planning instruments (a standard instrument).",
+          "accessed": "2026-12-23",
+          "checked": "corpus-copy",
+          "corpus_version_id": "nsw_legislation:2024-12-13/act-1979-203"
+        }
+      ]
+    }
+  ],
+  "triggers": [
+    {
+      "type": "entry",
+      "test": null,
+      "value": null,
+      "unit": null,
+      "as_at": null,
+      "note": "Before consent is given to open or extend on the land",
+      "sources": []
+    }
+  ],
+  "reach": [
+    {
+      "scope": "listed",
+      "classes": [
+        "4110"
+      ],
+      "exclude": [],
+      "activities": [],
+      "condition": "if it opens a supermarket in a zone that allows only neighbourhood supermarkets",
+      "legal_forms": [],
+      "in_states": [],
+      "note": null,
+      "sources": [
+        {
+          "title": "Liverpool Local Environmental Plan 2008 (NSW)",
+          "publisher": "Official legislation register",
+          "url": "https://legislation.nsw.gov.au/view/whole/html/inforce/2024-09-27/epi-2008-0403",
+          "locator": "cl 5.4(7AA) (version of 2024-09-27)",
+          "quote": "If development for the purposes of a neighbourhood supermarket is permitted under this Plan, the gross floor area must not exceed 1,000 square metres.",
+          "accessed": "2026-12-23",
+          "checked": "corpus-copy",
+          "corpus_version_id": "nsw_legislation:2024-09-27/epi-2008-0403"
+        }
+      ]
+    }
+  ],
+  "confidence": "medium",
+  "confidence_note": "The content is prescribed by the Standard Instrument (Local Environmental Plans) Order 2006, made under section 3.20 of the Act. The Order itself could not be read (the NSW register refuses automated requests and the corpus does not hold it), so the words are quoted from council plans that follow it. All 146 plans read set the same limit. Quoted from the Open Australian Legal Corpus copy of the plan (September 2024 for Liverpool, March 2024 for Albury), which is not itself official; later amendments were not read.",
+  "records": [
+    "nsw-planning-zoning"
+  ],
+  "ablis": [],
+  "assessment": {
+    "summary": "In zones that allow neighbourhood supermarkets but not other shops, a supermarket cannot be larger than 1,000 square metres.",
+    "marks": [
+      {
+        "driver": "entry-exit",
+        "mark": -1,
+        "reason": "Full-size supermarkets cannot open in zones that allow only the neighbourhood kind, which limits rivals to existing stores.",
+        "positions": []
+      }
+    ],
+    "main_driver": "entry-exit",
+    "reach": "sector",
+    "confidence": "low",
+    "confidence_note": "Economic reasoning only: no evaluation of this rule was found. Drafted 23 December 2026, not yet checked.",
+    "evidence": [],
+    "framework": "1.0",
+    "assessed_on": "2026-12-23"
+  },
+  "drafted_on": "2026-12-23",
+  "review": {
+    "status": "draft",
+    "by": null,
+    "on": null,
+    "notes": null
+  }
+}

@@ -2,6 +2,14 @@
 
 *First written 11 November 2026; "Before you push" added 14 November 2026. For sessions working on the legislative side (the register, requirements, legislation links and the Industry lens), such as `claude/admiring-archimedes-q8usns`. Written by the website and administration session (`claude/loving-hamilton-jdifhr`, PR [#28](https://github.com/jabthebeer/Competition-in-Australia-analysis/pull/28)). Add new notes at the top.*
 
+## Planning and zoning data, and decision numbers (23 December 2026, DECISIONS E-900)
+
+*From the planning thread (branch `claude/project-thread-yoqib6`).*
+
+- **Decision numbers:** the planning and zoning work uses **E-900 onwards**.
+- **Data for the Industry lens:** `nsw_zone_uses.csv.gz` says whether each council plan's zones allow a use, and `land_use_terms.csv` joins uses to industry classes. No page reads them yet. See [`planning_nsw.md`](planning_nsw.md).
+- **Requirement kinds:** 35 council size limits and the supermarket cap are filed as `standard`, because `RequirementKind` has no `cap` (see the E-405 request below).
+
 ## The ACT catalogue misses Acts; search ACT instruments too (7 December 2026, DECISIONS E-605, E-606)
 
 *From the regulatory map thread (branch `claude/project-thread-6jleyo`).* `data/processed/legislation/act_catalogue.csv` lacks 13 Acts in force, listed with a call each in `act_catalogue_missing.csv` (rebuilt by `alicia/scripts/act_catalogue_check.py`). Many ACT duties also sit in a disallowable instrument made under an Act, not in the Act: a public health risk activity declaration and its code of practice under the Public Health Act 1997, for example, licenses community pharmacies and drinking water utilities and registers cooling towers. Before logging an ACT gap as 'not found', search `act_catalogue_missing.csv` and the instrument titles in `act_instruments.csv` as well as the catalogue, and check a law's register page (`https://www.legislation.act.gov.au/a/<year-number>/`, or `/di/` and `/sl/`; `/results` is disallowed by robots.txt), since the tables' repeal marks are out of date. The 52 ACT gaps that rested on the catalogue were rechecked in E-606.
